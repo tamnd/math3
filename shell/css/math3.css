@@ -602,7 +602,9 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 .vol h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: .15rem; }
 .vol-meta { font-size: .98rem; color: var(--ink-3); margin: 0; }
 .vol-text { grid-area: text; font-size: 1.05rem; line-height: 1.55; color: var(--ink-2); margin: 0; }
-.vol-state { grid-area: state; margin: 0; }
+.vol-state { grid-area: state; margin: 0; font-size: 1.05rem; white-space: nowrap; }
+.vol-written { grid-column: 2 / -1; margin: .4rem 0 0; font-size: 1rem; line-height: 1.5; color: var(--ink-2); }
+.intro.more { margin-top: 3.5rem; }
 
 /* Reading paths. */
 .paths { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5rem; max-width: 60rem; }
@@ -705,6 +707,7 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
   .vol { grid-template-columns: 3.2rem minmax(0, 1fr); grid-template-areas: "code head" "code text" "code state"; }
   .vol-code { font-size: 1.8rem; }
   .vol-state { margin-top: .5rem; }
+  .vol-written { grid-column: 2; }
   .anatomy, .ladder { grid-template-columns: minmax(0, 1fr); }
   .masthead nav ul { gap: .2rem 1rem; }
   .facts > span { padding-inline: .8rem; }
