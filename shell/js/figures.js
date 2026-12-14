@@ -95,7 +95,7 @@
     // Two handles, one at the tip of each column. They take the pointer
     // (mouse, pen, touch) and the keyboard.
     var handles = el("g", { "class": "handles" });
-    var names = ["first column of A, the red arrow", "second column of A, the dark arrow"];
+    var names = ["first column of A, the blue arrow", "second column of A, the dark arrow"];
     var hs = [0, 1].map(function (j) {
       var g = el("g", { "class": "handle h" + (j + 1), tabindex: "0", role: "button",
         "aria-describedby": fig.querySelector(".fig-help").id });

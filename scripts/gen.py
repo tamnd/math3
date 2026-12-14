@@ -103,7 +103,7 @@ def linear_map_svg(m=A) -> str:
         '<title id="fig1-title">Figure 1: a linear map acting on the plane</title>',
         '<desc id="fig1-desc">The square grid of the plane, and its image under the matrix A '
         "with rows (3/2, 1/2) and (1/2, 3/2): a grid of parallelograms. The first column of A is "
-        "a red arrow to (3/2, 1/2), the second a dark arrow to (1/2, 3/2). The unit square, drawn "
+        "a blue arrow to (3/2, 1/2), the second a dark arrow to (1/2, 3/2). The unit square, drawn "
         "dashed, goes to a shaded parallelogram of area 2, the determinant of A.</desc>",
         f'<defs><clipPath id="fig1-clip"><rect x="{-h:.0f}" y="{-h:.0f}" '
         f'width="{2 * h:.0f}" height="{2 * h:.0f}"/></clipPath></defs>',
