@@ -19,7 +19,7 @@ Math 3.0 is a handbook of all of mathematics, from counting to current research,
 | `.github/workflows/deploy.yml` | Runs the same deploy on each push to `main`. |
 | `wrangler.jsonc` | The Worker `math3`: the folder of static assets and the domain math3.tamnd.com. |
 
-The site has no framework and loads nothing from other sites. The CSS is one file. Two small scripts set the theme and move the figures; without JavaScript the page shows the static figures. Light is the default, and a switch in the header changes to dark and keeps the choice in the browser. The fonts are Source Serif 4 for the text, Source Sans 3 for labels and JetBrains Mono for code, all under the SIL Open Font License and served from the site itself. KaTeX typesets the math at build time, so the pages need no script to show a formula.
+The site has no framework and loads nothing from other sites. The CSS is one file. Two small scripts set the theme and move the figures; without JavaScript the page shows the static figures. Light is the default, and a switch in the header changes to dark and keeps the choice in the browser. The site uses one typeface, Libertinus Serif, which is also the typeface of the PDF books. It is under the SIL Open Font License and served from the site itself. Code uses the monospace font of the system. KaTeX typesets the math at build time, so the pages need no script to show a formula.
 
 ## Preview
 

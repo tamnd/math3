@@ -6,7 +6,7 @@
   "use strict";
   var KEY = "math3-theme";
   var root = document.documentElement;
-  var PAPER = { light: "#fdfcfa", dark: "#181716" };
+  var PAPER = { light: "#ffffff", dark: "#141518" };
 
   function saved() {
     try { return localStorage.getItem(KEY); } catch (e) { return null; }
