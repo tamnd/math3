@@ -1,0 +1,13 @@
+// The site is served as a Cloudflare Worker with static assets from public/.
+// The custom domain math3.tamnd.com is attached by wrangler on deploy.
+{
+  "name": "math3",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [{ "pattern": "math3.tamnd.com", "custom_domain": true }],
+  "observability": { "enabled": false }
+}

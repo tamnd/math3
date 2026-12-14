@@ -17,7 +17,6 @@ mkdir -p "$out"
 rsync -a --exclude 'layout/' --exclude '.DS_Store' "$root/shell/" "$out/"
 # The generated pages. They may not replace a file of the shell.
 rsync -a --ignore-existing --exclude '.gitkeep' --exclude '.DS_Store' "$root/site/" "$out/"
-cp "$root/CNAME" "$out/CNAME"
 
 # The math, rendered at build time, so the reader runs no math script.
 if [[ ! -d "$root/node_modules/katex" ]]; then
