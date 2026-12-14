@@ -678,6 +678,9 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
   .part { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .part-head { position: static; display: flex; align-items: baseline; gap: .8rem; }
   .part-head .num { font-size: 2.4rem; margin: 0; }
+  /* A volume with links to read it: the links go under the text, so that the title keeps its width. */
+  .vol:has(.vol-state a) { grid-template-columns: 4rem minmax(0, 1fr); grid-template-areas: "code head" "code text" "code state"; }
+  .vol-state:has(a) { margin-top: .5rem; white-space: normal; }
   .part-head h2 { font-size: 1.6rem; }
   .levels { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .levels li, .levels li:nth-child(n) {
@@ -708,6 +711,7 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
   .vol-code { font-size: 1.8rem; }
   .vol-state { margin-top: .5rem; }
   .vol-written { grid-column: 2; }
+  .vol:has(.vol-state a) { grid-template-columns: 3.2rem minmax(0, 1fr); }
   .anatomy, .ladder { grid-template-columns: minmax(0, 1fr); }
   .masthead nav ul { gap: .2rem 1rem; }
   .facts > span { padding-inline: .8rem; }
