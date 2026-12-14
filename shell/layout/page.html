@@ -1,0 +1,49 @@
+<!doctype html>
+<!--
+  The template of a generated page. The web writer of the builder fills each
+  {{name}} field and writes the result under site/. Pages under site/ are never
+  edited by hand. This file is not deployed.
+
+  Fields: lang, title, description, canonical, volume_code, volume_title,
+  breadcrumbs, toc, body, prev, next, edition.
+-->
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}: Math 3.0</title>
+<meta name="description" content="{{description}}">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fdfcfa">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/source-serif-4-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css?v=0.19.1">
+<link rel="stylesheet" href="/css/math3.css?v=2">
+</head>
+<body class="reading">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="Breadcrumbs">{{breadcrumbs}}</nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="Contents of {{volume_code}} {{volume_title}}">{{toc}}</nav>
+  <main id="main" class="prose">
+{{body}}
+  </main>
+  <nav class="pager" aria-label="Previous and next">{{prev}} {{next}}</nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>{{volume_code}} {{volume_title}}, edition {{edition}}. By Duc-Tam Nguyen.</p>
+    <p class="fine">Text and figures: CC BY-NC-SA 4.0.</p>
+  </div>
+</footer>
+</body>
+</html>
