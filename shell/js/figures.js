@@ -1,5 +1,5 @@
 /* Math 3.0: the figures that the reader can move.
-   Each figure is in the page as a static SVG, computed by scripts/gen.py, so
+   Each figure is in the page as a static SVG, computed by mhb site gen (site/gen.py in tamnd/math3-agent), so
    it still teaches with JavaScript off. This file draws the same figures with
    the same rules when the reader moves them. Keep the two in step. */
 (function () {
