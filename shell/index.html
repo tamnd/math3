@@ -14,7 +14,7 @@
 <link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/libertinus-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/katex/katex.css?v=0.19.1">
-<link rel="stylesheet" href="/css/math3.css?v=2">
+<link rel="stylesheet" href="/css/math3.css?v=3">
 <script src="/js/figures.js?v=1" defer></script>
 <meta property="og:title" content="Math 3.0">
 <meta property="og:description" content="All of mathematics, from counting to current research, for self-learners and their friends.">
@@ -49,9 +49,10 @@
     <h1 id="hero-title">All of mathematics, from counting to current research.</h1>
     <p class="lede">Math 3.0 is one handbook that you can follow from your first numbers to the questions that mathematicians work on now. It keeps one notation from start to end, so a symbol that you learn in the first year means the same thing in a research volume. Each theorem has a complete proof, and a computer checks each formal statement in Lean.</p>
     <p class="facts"><span><span class="n">302</span> volumes</span><span><span class="n">10</span> shelves</span><span><span class="n">6</span> levels</span></p>
-    <p class="state"><span class="label">In preparation</span> No volume is out yet. The first seven volumes are in preparation, and A1 Linear Algebra comes first.</p>
+    <p class="state"><!-- read:state --><span class="label">In preparation</span> No volume is out yet.<!-- /read:state --> The first seven volumes are in preparation, and A1 Linear Algebra comes first.</p>
   </div>
-  <figure class="fig fig-hero" data-figure="linear-map" data-a="1.5 0.5 0.5 1.5">
+  <!-- Figure 1, linear-map: drawn by linear_map_svg in site/gen.py of tamnd/math3-agent; moved by linearMap in shell/js/figures.js -->
+  <figure class="fig fig-hero" data-figure="linear-map" data-a="1.5 0.5 0.5 1.5" data-source="tamnd/math3-agent site/gen.py linear_map_svg; shell/js/figures.js linearMap">
     <div class="fig-art">
 <!-- gen:linear-map -->
 <svg class="fig-svg fig-map" viewBox="-119 -119 238 238" role="img" aria-labelledby="fig1-title fig1-desc">
@@ -195,7 +196,8 @@
     </ol>
 
     <p class="prose">On the web, some figures move. Figure 2 comes from N1, the volume on calculus. Move the slider and watch the two sums come closer to the area under the curve.</p>
-    <figure class="fig fig-rs" data-figure="riemann">
+    <!-- Figure 2, riemann: drawn by riemann_svg in site/gen.py of tamnd/math3-agent; moved by riemann in shell/js/figures.js -->
+    <figure class="fig fig-rs" data-figure="riemann" data-source="tamnd/math3-agent site/gen.py riemann_svg; shell/js/figures.js riemann">
       <div class="fig-art">
 <!-- gen:riemann -->
 <svg class="fig-svg fig-rs" viewBox="0 0 300 222" role="img" aria-labelledby="fig2-title fig2-desc">
@@ -289,7 +291,8 @@
       <li><span class="lv-name">Graduate</span><span>Master's and the first years of a doctorate</span></li>
       <li><span class="lv-name">Research</span><span>The entry to a field of current research</span></li>
     </ol>
-    <div class="table-scroll" tabindex="0" role="region" aria-label="Volumes by shelf and level">
+    <!-- Table 1, shelf-map: made by shelf_map_table in site/gen.py of tamnd/math3-agent -->
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Volumes by shelf and level" data-source="tamnd/math3-agent site/gen.py shelf_map_table">
 <!-- gen:shelf-map -->
 <table class="shelf-map">
 <caption><span class="fig-n">Table 1.</span> Volumes planned on each shelf at each level: 302 in all.</caption>
@@ -415,7 +418,9 @@
           <p class="vol-meta">Needs school mathematics <span aria-hidden="true">·</span> 500 pages</p>
         </div>
         <p class="vol-text">Solve any system of linear equations, compute eigenvalues, fit data by least squares, and compress data with the singular value decomposition.</p>
+        <!-- read:A1 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:A1 -->
       </li>
       <li class="vol">
         <p class="vol-code">A2</p>
@@ -424,7 +429,9 @@
           <p class="vol-meta">Needs A1 and N1 <span aria-hidden="true">·</span> 450 pages</p>
         </div>
         <p class="vol-text">Any vector space over any field: the form that a linear map takes in a good basis, up to the Jordan normal form.</p>
+        <!-- read:A2 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:A2 -->
       </li>
       <li class="vol">
         <p class="vol-code">F1</p>
@@ -433,7 +440,9 @@
           <p class="vol-meta">Needs school mathematics <span aria-hidden="true">·</span> 350 pages</p>
         </div>
         <p class="vol-text">Read a proof line by line and write your own. Write your first short proofs that a computer checks, in Lean.</p>
+        <!-- read:F1 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:F1 -->
       </li>
       <li class="vol">
         <p class="vol-code">N1</p>
@@ -442,7 +451,9 @@
           <p class="vol-meta">Needs F1 <span aria-hidden="true">·</span> 550 pages</p>
         </div>
         <p class="vol-text">Why the rules of school calculus hold: every theorem of one variable, proved from the completeness of the real numbers.</p>
+        <!-- read:N1 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:N1 -->
       </li>
       <li class="vol">
         <p class="vol-code">N2</p>
@@ -451,7 +462,9 @@
           <p class="vol-meta">Needs N1 and A1 <span aria-hidden="true">·</span> 500 pages</p>
         </div>
         <p class="vol-text">The derivative becomes a matrix. The theorems of Green, Stokes and Gauss give the language of physics.</p>
+        <!-- read:N2 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:N2 -->
       </li>
       <li class="vol">
         <p class="vol-code">D1</p>
@@ -460,7 +473,9 @@
           <p class="vol-meta">Needs F1 <span aria-hidden="true">·</span> 450 pages</p>
         </div>
         <p class="vol-text">Count finite objects, solve recurrences, prove the first theorems on graphs, and say how long an algorithm takes.</p>
+        <!-- read:D1 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:D1 -->
       </li>
       <li class="vol">
         <p class="vol-code">P1</p>
@@ -469,9 +484,12 @@
           <p class="vol-meta">Needs N1 and D1 <span aria-hidden="true">·</span> 450 pages</p>
         </div>
         <p class="vol-text">Build a probability model and prove the two laws that make averages predictable: the law of large numbers and the central limit theorem.</p>
+        <!-- read:P1 -->
         <p class="vol-state"><span class="label">In preparation</span></p>
+        <!-- /read:P1 -->
       </li>
     </ul>
+    <!-- read:more --><!-- /read:more -->
   </div>
 </section>
 

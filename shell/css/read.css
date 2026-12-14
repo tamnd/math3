@@ -1,0 +1,191 @@
+/* Math 3.0: the reader, the pages of the volumes under /read/.
+   The pages are made by `mhb site pages` (tamnd/math3-agent) from the
+   handbook and filled into layout/page.html. This sheet comes after
+   math3.css and only adds what the reader needs. No rules and no boxes:
+   space and type alone mark the parts of a page. Borders are on controls
+   (the summary of a details element) only. */
+
+/* ------------------------------------------------------------ the page */
+
+.reading .page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "main" "pager" "toc";
+  gap: 2.5rem;
+  padding-block: 1.5rem 2rem;
+}
+.reading main { grid-area: main; min-width: 0; }
+.reading .toc { grid-area: toc; }
+.reading .pager { grid-area: pager; }
+@media (min-width: 64rem) {
+  .reading .page {
+    grid-template-columns: 15rem minmax(0, var(--measure)) minmax(0, 1fr);
+    grid-template-areas: "toc main ." "toc pager .";
+    column-gap: clamp(2rem, 4vw, 4.5rem);
+  }
+  .reading .toc {
+    position: sticky;
+    top: 1.5rem;
+    align-self: start;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+}
+
+/* The breadcrumbs in the header. */
+.crumbs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .1rem .5rem; font-size: 1rem; color: var(--ink-3); }
+.crumbs li + li::before { content: "/"; margin-right: .5rem; color: var(--ink-3); }
+.crumbs a { color: var(--ink-2); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; }
+.crumbs [aria-current] { color: var(--ink-2); }
+
+/* ------------------------------------------------------------ the contents */
+
+.toc { font-size: 1rem; line-height: 1.4; }
+.toc-head { margin: 0 0 .7rem; font-size: 1.05rem; color: var(--ink-2); }
+.toc-head a { color: var(--ink); text-decoration: none; }
+.toc-head a:hover { text-decoration: underline; }
+.toc-head .label { font-style: italic; color: var(--ink-3); display: block; font-size: .95rem; }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { margin: 0; }
+.toc-list > li { padding: .22rem 0; }
+.toc ol ol { margin: .3rem 0 .2rem 1.5rem; font-size: .95rem; }
+.toc ol ol .num { min-width: 2rem; }
+.toc ol ol li { padding: .12rem 0; }
+.toc a { color: var(--ink-2); text-decoration: none; display: flex; gap: .3rem; }
+.toc .num { flex: none; min-width: 1.4rem; }
+.toc a:hover { color: var(--ink); text-decoration: underline; }
+.toc .num { color: var(--ink-3); font-variant-numeric: lining-nums tabular-nums; }
+.toc [aria-current="page"] { color: var(--ink); font-weight: 700; }
+.toc .toc-todo { color: var(--ink-3); font-style: italic; }
+.toc-front, .toc-back, .toc-notation, .toc-index { font-style: italic; }
+
+/* The contents on the page of a volume. */
+.prose .toc-list { font-size: 1.05rem; list-style: none; padding-left: 0; }
+.prose .toc-list > li { padding: .2rem 0; margin: 0; }
+.prose .toc-list .num { color: var(--ink-3); }
+
+/* ------------------------------------------------------------ headings */
+
+.prose h1 { font-size: clamp(2rem, 1.5rem + 1.6vw, 2.7rem); margin: .5rem 0 1.6rem; }
+.prose h2 { font-size: 1.55rem; margin: 2.6rem 0 1rem; }
+.prose h3 { font-size: 1.25rem; font-weight: 700; margin: 2rem 0 .7rem; }
+.prose h4 { font-size: 1.1rem; font-weight: 700; margin: 1.6rem 0 .6rem; }
+.prose h1 .num, .prose h2 .num, .prose h3 .num { color: var(--ink-3); margin-right: .45em; font-variant-numeric: lining-nums; }
+.prose h1:first-child { margin-top: 0; }
+
+/* ------------------------------------------------------------ text */
+
+.prose ul, .prose ol { padding-left: 1.3rem; margin: 0 0 1em; }
+.prose li { margin-bottom: .25em; }
+.prose blockquote { margin: 0 0 1em; padding-left: 1.2rem; color: var(--ink-2); font-style: italic; }
+.prose sup, .prose sub { line-height: 0; }
+.prose code { background: var(--code-bg); padding: .05em .3em; }
+.prose pre { overflow-x: auto; background: var(--code-bg); padding: .8rem 1rem; line-height: 1.5; }
+.prose pre code { background: none; padding: 0; }
+.prose table { border-collapse: collapse; margin: 0 0 1.4rem; font-variant-numeric: lining-nums tabular-nums; display: block; max-width: 100%; overflow-x: auto; }
+.prose th, .prose td { padding: .25rem .9rem .25rem 0; text-align: left; vertical-align: baseline; }
+.prose th { font-weight: 400; font-style: italic; color: var(--ink-2); }
+.prose .al-r { text-align: right; }
+.prose .al-c { text-align: center; }
+.prose .anchor { display: block; height: 0; }
+.tex-d { display: block; margin: 1em 0; overflow-x: auto; overflow-y: hidden; }
+.tex-d .katex { font-size: 1.1em; }
+.homeref { font-size: .85em; color: var(--ink-3); }
+.homeref a { color: inherit; }
+
+/* ------------------------------------------------------------ statements */
+
+.stmt, .exercise { margin: 1.5rem 0; }
+.stmt > :last-child, .exercise > :last-child, .proof > :last-child, .box > :last-child { margin-bottom: 0; }
+.head { font-weight: 700; margin-right: .25em; }
+.stmt.theorem > p, .stmt.lemma > p, .stmt.proposition > p, .stmt.corollary > p, .stmt.conjecture > p { font-style: italic; }
+.stmt.theorem .head, .stmt.lemma .head, .stmt.proposition .head, .stmt.corollary .head, .stmt.conjecture .head { font-style: normal; }
+.stmt.theorem .katex, .stmt.lemma .katex, .stmt.proposition .katex, .stmt.corollary .katex { font-style: normal; }
+.stmt.example .head, .stmt.remark .head { font-weight: 400; font-style: italic; }
+.proof { margin: -.6rem 0 1.5rem; }
+.prooftitle { font-style: italic; margin-right: .25em; }
+.qed { float: right; margin-left: 1rem; color: var(--ink-2); }
+
+/* The boxes: check yourself, pitfall, in plain words, notes. Set in from
+   the left, with a small italic title, and no frame. */
+.box { margin: 1.5rem 0; padding-left: 1.2rem; }
+.box-title { font-style: italic; color: var(--ink-3); }
+.box > p:first-child { margin-bottom: .3rem; }
+.box.pitfall .box-title { color: var(--ink-2); }
+
+/* Algorithms: one line a row, the depth as an indent. */
+.algorithm { margin: -.4rem 0 1.5rem; font-variant-numeric: lining-nums; }
+.algline { padding-left: calc(2rem + var(--d, 0) * 1.4rem); text-indent: -2rem; }
+.algline.d1 { --d: 1; } .algline.d2 { --d: 2; } .algline.d3 { --d: 3; } .algline.d4 { --d: 4; } .algline.d5 { --d: 5; }
+.algline .ln { display: inline-block; width: 2rem; text-indent: 0; color: var(--ink-3); font-size: .9em; }
+.algline .cm { color: var(--ink-3); font-style: italic; }
+
+/* Exercises: the stars give the level. Hints, solutions and answers open
+   in place. */
+.exercise .stars { margin-left: .15rem; font-weight: 400; }
+.exercise details, .box details { margin-top: .3rem; }
+.exercise details + details { margin-top: .5rem; }
+details.hint > :not(summary), details.sol > :not(summary), details.ans > :not(summary) { color: var(--ink-2); }
+details.hint[open] > summary, details.sol[open] > summary, details.ans[open] > summary { margin-bottom: .5rem; }
+details.lean { margin: -.6rem 0 1.5rem; }
+details.lean[open] > summary { margin-bottom: .6rem; }
+details > summary { font-weight: 400; letter-spacing: 0; font-style: italic; }
+pre.lean, .lean pre { margin: .5rem 0; padding: .85rem 1rem; overflow-x: auto; background: var(--code-bg); font-size: .82rem; line-height: 1.6; }
+pre.lean code { background: none; padding: 0; }
+
+/* ------------------------------------------------------------ figures */
+
+.prose .fig { margin: 1.8rem 0; }
+.prose .fig img { display: block; width: 100%; max-width: 100%; height: auto; }
+.prose .fig figcaption { margin-top: .7rem; font-size: 1rem; line-height: 1.45; }
+.fig-w10 img { max-width: 10% !important; } .fig-w20 img { max-width: 20% !important; }
+.fig-w30 img { max-width: 30% !important; } .fig-w40 img { max-width: 40% !important; }
+.fig-w50 img { max-width: 50% !important; } .fig-w60 img { max-width: 60% !important; }
+.fig-w70 img { max-width: 70% !important; } .fig-w80 img { max-width: 80% !important; }
+.fig-w90 img { max-width: 90% !important; }
+@media (max-width: 40rem) {
+  .prose .fig[class*="fig-w"] img { max-width: 100% !important; }
+}
+.fig-src { font-style: italic; color: var(--ink-3); text-decoration: none; margin-left: .3rem; white-space: nowrap; }
+.fig-src:hover { color: var(--ink-2); text-decoration: underline; }
+.fig-missing { font-style: italic; color: var(--ink-3); }
+:root[data-theme="dark"] .prose .fig img { filter: invert(.92) hue-rotate(180deg); }
+
+/* ------------------------------------------------------------ the end of a page */
+
+.mhbrefs p { padding-left: 1.5rem; text-indent: -1.5rem; font-size: 1rem; }
+.index { columns: 2 14rem; column-gap: 2rem; font-size: 1rem; }
+.index p { margin: 0 0 .3rem; break-inside: avoid; }
+.idxletter { font-weight: 700; display: block; margin-top: .6rem; }
+.page-src { margin-top: 3rem; font-size: 1rem; font-style: italic; }
+.page-src a { color: var(--ink-3); }
+.page-src a:hover { color: var(--ink-2); }
+
+.pager { display: flex; justify-content: space-between; gap: 1.5rem; font-size: 1.05rem; }
+.pager a { text-decoration: none; display: block; max-width: 48%; }
+.pager a:hover .pager-title { text-decoration: underline; }
+.pager .next { margin-left: auto; text-align: right; }
+.pager-word { display: block; font-size: .95rem; font-style: italic; color: var(--ink-3); }
+
+/* ------------------------------------------------------------ the page of a volume, and /read/ */
+
+.vol-facts { color: var(--ink-2); font-style: italic; }
+.downloads { color: var(--ink-2); }
+.read-vols { list-style: none; padding: 0 !important; margin: 0; }
+.read-vols li { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: .1rem 1rem; padding: .8rem 0; align-items: baseline; }
+.read-vols .code { font-size: 1.8rem; line-height: 1; }
+.read-vols .meta { grid-column: 2; font-size: 1rem; font-style: italic; color: var(--ink-3); }
+
+@media print {
+  .reading .toc, .pager, .page-src, .fig-src { display: none; }
+  .reading .page { display: block; }
+}
+
+/* The pages of a chapter, at the end of its opening page. */
+.in-chapter { margin-top: 2.5rem; }
+.in-chapter .label { font-style: italic; color: var(--ink-3); margin-bottom: .4rem; }
+.prose .in-chapter ol { list-style: none; padding-left: 0; }
+.in-chapter li { margin-bottom: .3rem; }
