@@ -7,7 +7,10 @@ It fails on:
   - a word of the banned list of the writing rules;
   - a page without lang, title or a main landmark;
   - an inline SVG with role="img" but without a title;
-  - an inline script or style, which the Content-Security-Policy blocks.
+  - an inline script or style, which the Content-Security-Policy blocks
+    (KaTeX sets style attributes inside its .katex spans; the policy allows
+    style attributes, and the check allows them there only);
+  - math source that KaTeX did not render.
 """
 
 from __future__ import annotations
@@ -25,6 +28,7 @@ BANNED = [
     "it's worth noting", "in today's world", "alone", "without a teacher", "no teacher",
 ]
 DASHES = {"\u2014": "em dash", "\u2013": "en dash"}
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
 
 class Page(HTMLParser):
@@ -39,9 +43,18 @@ class Page(HTMLParser):
         self.skip = 0  # inside <code> or <pre>: text is not prose
         self.svg_img = 0
         self.svg_title = 0
+        self.stack: list[str] = []  # the open elements
+        self.katex: int | None = None  # the depth of the open .katex span
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        classes = (a.get("class") or "").split()
+        if self.katex is None and "katex" in classes:
+            self.katex = len(self.stack)
+        if tag not in VOID:
+            self.stack.append(tag)
+        if "tex" in classes or "tex-d" in classes:
+            self.problems.append("math source not rendered by KaTeX")
         if tag == "html" and a.get("lang"):
             self.lang = True
         if tag == "title":
@@ -58,7 +71,7 @@ class Page(HTMLParser):
             self.problems.append("inline <script>")
         if tag == "style":
             self.problems.append("inline <style>")
-        if "style" in a:
+        if "style" in a and self.katex is None:
             self.problems.append(f"style attribute on <{tag}>")
         for key in ("href", "src"):
             if a.get(key):
@@ -67,6 +80,11 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag in ("code", "pre"):
             self.skip -= 1
+        if tag in self.stack:
+            while self.stack and self.stack.pop() != tag:
+                pass
+        if self.katex is not None and len(self.stack) <= self.katex:
+            self.katex = None
 
     def handle_data(self, data):
         if not self.skip:
