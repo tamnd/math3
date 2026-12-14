@@ -54,9 +54,11 @@ for (const page of pages(out)) {
       count++;
       return `<div class="math-d">${render(tex, true, where)}</div>`;
     })
-    .replace(/<span class="tex">([\s\S]*?)<\/span>/g, (_, tex) => {
+    .replace(/<span class="tex">([\s\S]*?)<\/span>([,.;:!?)]*)/g, (_, tex, punct) => {
       count++;
-      return render(tex, false, where);
+      // Keep a comma or a full stop on the same line as the formula before it.
+      const math = render(tex, false, where);
+      return punct ? `<span class="nobr">${math}${punct}</span>` : math;
     });
   if (html !== src) fs.writeFileSync(page, html);
 }
