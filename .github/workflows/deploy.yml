@@ -1,5 +1,5 @@
-# Build the site and deploy it to Cloudflare Pages (project math3,
-# https://math3.tamnd.com) on each push to main. The same steps run from a
+# Build the site and deploy it as the Cloudflare Worker math3 with static
+# assets (https://math3.tamnd.com) on each push to main. The same steps run from a
 # workstation with scripts/deploy.sh.
 name: deploy
 
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: deploy-pages
+  group: deploy-site
   cancel-in-progress: false
 
 jobs:

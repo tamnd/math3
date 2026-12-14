@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Build the site and deploy it to Cloudflare Pages at https://math3.tamnd.com.
+# Build the site and deploy it as a Cloudflare Worker with static assets at
+# https://math3.tamnd.com. The settings are in wrangler.jsonc.
 #
 # Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID. When they are not in
 # the environment, the script reads them from $HOME/data/.env (or the file in
@@ -10,10 +11,6 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
-project=math3
-domain=math3.tamnd.com
-zone=tamnd.com
-
 if [[ -z "${CLOUDFLARE_API_TOKEN:-}" || -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]]; then
   env_file="${MATH3_ENV:-$HOME/data/.env}"
   if [[ ! -f "$env_file" ]]; then
@@ -32,5 +29,5 @@ if [[ "${1:-}" != "--no-build" ]]; then
   "$root/scripts/build.sh" --check
 fi
 
-python3 "$root/scripts/ensure_cloudflare_pages.py" --project "$project" --domain "$domain" --zone "$zone"
-npx -y wrangler@4 pages deploy "$root/public" --project-name="$project" --branch=main --commit-dirty=true
+cd "$root"
+npx -y wrangler@4 deploy
