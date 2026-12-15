@@ -36,6 +36,38 @@
   src: url(/fonts/libertinus-serif-bolditalic.woff2) format("woff2");
 }
 
+/* The same faces with the Vietnamese letters, for the pages in Vietnamese (lang="vi") and for the
+   name "Tiếng Việt" in the switch of languages. The English pages never load them. The bold italic is
+   the semibold italic of Libertinus 7.051, since its bold italic has no Ơ, ơ, Ư or ư. */
+@font-face {
+  font-family: "Libertinus Serif VI";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/libertinus-serif-vi-regular.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Libertinus Serif VI";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/libertinus-serif-vi-italic.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Libertinus Serif VI";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/libertinus-serif-vi-bold.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Libertinus Serif VI";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/libertinus-serif-vi-bolditalic.woff2) format("woff2");
+}
+
 :root {
   color-scheme: light;
   --paper: #ffffff;
@@ -54,6 +86,10 @@
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --measure: 32em;
   --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+:root:lang(vi) {
+  --serif: "Libertinus Serif VI", "Libertinus Serif", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
 
 :root[data-theme="dark"] {
@@ -144,6 +180,9 @@ button, input { font: inherit; color: inherit; }
 .nobr { white-space: nowrap; }
 .math-d { margin: 1em 0; overflow-x: auto; overflow-y: hidden; }
 .math-d .katex { font-size: 1.12em; }
+/* Words in a formula of a page in another language (\text{...} in the source): tex.mjs of tamnd/math3-agent
+   keeps them as plain text, set in the font of the page, since KaTeX has no Vietnamese letters. */
+.katex .plain { font-family: var(--serif); }
 
 /* Labels and small print are set in the sans. */
 .kicker, .label, .masthead nav, .theme-switch, .fig-n, .readout, .fig-help, .fig-controls,
@@ -187,6 +226,10 @@ button, input { font: inherit; color: inherit; }
   border-bottom: 1px solid transparent;
 }
 .masthead nav a:hover { color: var(--ink); border-bottom-color: var(--ink-3); }
+
+/* The links to the same page in the other languages, each in its own language. */
+.masthead nav.langs { margin-left: 0; }
+.langs a[lang="vi"] { font-family: "Libertinus Serif VI", var(--serif); }
 
 .theme-switch {
   display: inline-flex;
@@ -265,6 +308,8 @@ button, input { font: inherit; color: inherit; }
 
 .fig { margin: 0; }
 .hero .fig-hero { max-width: 34rem; justify-self: end; width: 100%; }
+/* A hero without a figure, as on the home page in Vietnamese. */
+.hero.solo { grid-template-columns: minmax(0, 1fr); }
 .fig-art { }
 .fig-svg { display: block; width: 100%; height: auto; font-family: var(--serif); }
 .fig figcaption { margin-top: 1rem; font-size: 1.02rem; line-height: 1.5; color: var(--ink-2); }
@@ -675,6 +720,8 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 @media (max-width: 48rem) {
   .masthead nav { order: 3; flex-basis: 100%; margin-left: 0; }
   .theme-switch { margin-left: auto; }
+  .masthead nav.langs { order: 0; flex-basis: auto; margin-left: auto; }
+  .langs + .theme-switch { margin-left: 0; }
   .part { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .part-head { position: static; display: flex; align-items: baseline; gap: .8rem; }
   .part-head .num { font-size: 2.4rem; margin: 0; }

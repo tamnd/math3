@@ -1,11 +1,15 @@
 <!doctype html>
 <!--
   The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
-  fills each {{name}} field and writes the result under site/read/. Pages
-  under site/ are never edited by hand. This file is not deployed.
+  fills each {{name}} field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
 
-  Fields: lang, title, description, canonical, volume_code, volume_title,
-  breadcrumbs, toc, toc_label, body, pager, footer, edition.
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload).
 -->
 <html lang="{{lang}}">
 <head>
@@ -17,19 +21,21 @@
 <meta name="theme-color" content="#ffffff">
 <script src="/js/theme.js"></script>
 <link rel="canonical" href="{{canonical}}">
+{{alternates}}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/{{font}}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/katex/katex.css?v=0.19.1">
-<link rel="stylesheet" href="/css/math3.css?v=4">
-<link rel="stylesheet" href="/css/read.css?v=2">
+<link rel="stylesheet" href="/css/math3.css?v=5">
+<link rel="stylesheet" href="/css/read.css?v=3">
 </head>
 <body class="reading">
-<a class="skip" href="#main">Skip to the content</a>
+<a class="skip" href="#main">{{skip}}</a>
 <header class="masthead">
   <div class="wrap masthead-in">
-    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
-    <nav aria-label="Breadcrumbs">{{breadcrumbs}}</nav>
-    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+    <a class="wordmark" href="{{home}}" aria-label="{{home_label}}">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="{{breadcrumbs_label}}">{{breadcrumbs}}</nav>
+    {{languages}}
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>{{dark}}</button>
   </div>
 </header>
 <div class="wrap page">
@@ -42,8 +48,8 @@
 <footer class="colophon">
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
-    <p>{{footer}} By Duc-Tam Nguyen.</p>
-    <p class="fine">Text and figures: CC BY-NC-SA 4.0.</p>
+    <p>{{footer}} {{byline}}</p>
+    <p class="fine">{{licence}}</p>
   </div>
 </footer>
 </body>
