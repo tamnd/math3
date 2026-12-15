@@ -8,7 +8,7 @@ Math 3.0 is a handbook of all of mathematics, from counting to current research,
 
 | Path | Contents |
 | --- | --- |
-| `shell/` | The hand-written part of the site: `index.html`, `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
+| `shell/` | The hand-written part of the site: `index.html` (the home page, a shelf of the books), `map/index.html` (the shelves, the levels and the reading paths), `about/index.html` (who the handbook is for, how a volume works, the author), `vi/` (the same pages in Vietnamese), `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
 | `shell/layout/` | `page.html`, the template of the generated pages of the volumes. The build does not copy it to the site. |
 | `wrangler.jsonc` | The Worker `math3`: the folder of static assets and the domain math3.tamnd.com. |
 | `.github/workflows/check.yml` | Installs math3-agent and runs the build with its checks. |
@@ -29,7 +29,7 @@ python3 -m http.server 8000 -d public
 
 Then open http://localhost:8000. The build needs Python 3, rsync, and Node with npm. On the first run it installs KaTeX with `npm ci` into `~/.cache/mhb/node`.
 
-The two static figures of the home page are computed by `mhb site gen`, which writes them into `shell/index.html` between the `<!-- gen:NAME -->` markers. Run it after a change to the figure code in math3-agent (`site/gen.py`). `mhb site gen --check` fails when `shell/index.html` is not current, and `mhb site build --check` runs it too.
+The static figures and the table of the shelves are computed by `mhb site gen`, which writes them into the pages of `shell/` between the `<!-- gen:NAME -->` markers (`about/index.html` and `map/index.html`). Run it after a change to the figure code in math3-agent (`site/gen.py`). `mhb site gen --check` fails when a computed part is not current, and `mhb site build --check` runs it too.
 
 ## The volumes on the web
 
@@ -41,7 +41,7 @@ mhb site sync --ref v0.1.0    # the handbook at a tag
 mhb site deploy               # then deploy
 ```
 
-The home page shows the written chapters of each volume. The build replaces the text between `<!-- read:CODE -->` and `<!-- /read:CODE -->` in the list of the first volumes with links to the pages, adds the other volumes with written chapters at `<!-- read:more -->`, and names a complete volume at `<!-- read:state -->`. Without `site/read/`, the home page stays as it is in `shell/index.html`. The figures of the home page name the program that draws them, in a `data-source` attribute and an HTML comment.
+The home page is a shelf of the books that have written chapters. The build fills three markers of `index.html` and `vi/index.html` from `site/read/volumes.json` (and `site/vi/read/volumes.json`): `<!-- shelf:css -->` becomes the link to the colours of the shelves, the text between `<!-- shelf:books -->` and `<!-- /shelf:books -->` becomes a row of covers for each stage (school, university, beyond) with the state of each book and its links, and the text between `<!-- shelf:next -->` and `<!-- /shelf:next -->` becomes the spines of the next volumes. Without `site/read/`, the home page keeps the link to `/read/` that is between the markers. Each cover is drawn from the data of its volume by math3-agent (`mhb/cover.py`): the colour of the shelf, the code, the title, the level and a picture for the shelf. The same cover is on the page of the volume and in its PDF and EPUB. The figures name the program that draws them, in a `data-source` attribute and an HTML comment.
 
 ## Deploy
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Math 3.0: toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay</title>
-<meta name="description" content="Math 3.0 là một bộ sách về toàn bộ toán học cho người tự học, từ đếm số đến nghiên cứu hiện nay, với chứng minh đầy đủ, hình vẽ, bài tập có lời giải, và một chứng minh Lean cho mỗi phát biểu hình thức. Đây là bản tiếng Việt.">
+<meta name="description" content="Math 3.0 là một bộ sách miễn phí về toàn bộ toán học cho người tự học, từ đếm số đến nghiên cứu hiện nay, với chứng minh đầy đủ, hình vẽ, bài tập có lời giải, và một chứng minh Lean cho mỗi phát biểu hình thức. Đây là bản tiếng Việt.">
 <meta name="author" content="Duc-Tam Nguyen">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
@@ -16,28 +16,24 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/libertinus-serif-vi-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/math3.css?v=6">
+<link rel="stylesheet" href="/css/math3.css?v=7">
+<!-- shelf:css -->
 <meta property="og:title" content="Math 3.0">
 <meta property="og:description" content="Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay, cho người tự học và bạn bè của họ.">
 <meta property="og:url" content="https://math3.tamnd.com/vi/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
 </head>
-<body>
-<!-- The home page in Vietnamese. build.sh of tamnd/math3-agent fills the marked parts from
-     site/vi/read/volumes.json, the translated volumes that `mhb site pages` writes under site/vi/read/. -->
+<body class="home">
+<!-- The home page in Vietnamese. build.sh of tamnd/math3-agent fills the parts between the shelf: markers
+     from site/vi/read/volumes.json (the translated volumes) and site/read/volumes.json (the volumes that
+     are only in English yet), with site/home.py. -->
 <a class="skip" href="#main">Chuyển đến nội dung</a>
 
 <header class="masthead">
   <div class="wrap masthead-in">
     <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
-    <nav aria-label="Các phần">
-      <ul>
-        <li><a href="#read">Các tập</a></li>
-        <li><a href="#translation">Bản dịch</a></li>
-        <li><a href="#author">Tác giả</a></li>
-      </ul>
-    </nav>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/" aria-current="page">Sách</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
     <nav class="langs" aria-label="Ngôn ngữ"><a href="/" hreflang="en" lang="en">English</a></nav>
     <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
   </div>
@@ -45,55 +41,21 @@
 
 <main id="main">
 
-<section class="hero solo wrap" aria-labelledby="hero-title">
-  <div class="hero-text">
-    <p class="kicker">Bộ sách cho người tự học</p>
-    <h1 id="hero-title">Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay.</h1>
-    <p class="lede">Math 3.0 là một bộ sách mà bạn có thể theo từ những con số đầu tiên đến những câu hỏi mà các nhà toán học đang nghiên cứu. Bộ sách giữ một hệ ký hiệu từ đầu đến cuối, nên một ký hiệu bạn học ở năm đầu vẫn mang cùng một nghĩa trong một tập nghiên cứu. Mỗi định lý có một chứng minh đầy đủ, và máy tính kiểm tra mỗi phát biểu hình thức bằng Lean.</p>
-    <p class="state"><!-- read:state --><span class="label">Đang dịch</span> Bản tiếng Việt đang được dịch từ bản tiếng Anh.<!-- /read:state --></p>
-  </div>
+<section class="opening wrap" aria-labelledby="hero-title">
+  <h1 id="hero-title">Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay.</h1>
+  <p class="lede">Sách miễn phí cho người tự học, với chứng minh đầy đủ, hình vẽ và bài tập. Máy tính kiểm tra mỗi phát biểu hình thức bằng Lean.</p>
 </section>
 
-<section class="part wrap" id="read" aria-labelledby="read-title">
-  <header class="part-head">
-    <p class="num" aria-hidden="true">1</p>
-    <h2 id="read-title">Các tập bằng tiếng Việt</h2>
-  </header>
-  <div class="part-body">
-    <p class="prose intro">Mỗi tập dưới đây có bản tiếng Việt để đọc trên trang web. Phần nào chưa dịch thì vẫn hiện bằng tiếng Anh, kèm ghi chú “Chưa dịch”.</p>
-    <!-- read:more --><!-- /read:more -->
-  </div>
-</section>
+<div class="shelves wrap" id="books">
+<!-- shelf:books -->
+<p class="lede"><a href="/vi/read/">Đọc các tập</a></p>
+<!-- /shelf:books -->
 
-<section class="part wrap" id="translation" aria-labelledby="translation-title">
-  <header class="part-head">
-    <p class="num" aria-hidden="true">2</p>
-    <h2 id="translation-title">Về bản dịch</h2>
-  </header>
-  <div class="part-body prose">
-    <p>Bản tiếng Anh là bản gốc. Các dịch giả dịch từng tệp của bản gốc, và khi bản gốc thay đổi thì bản dịch được cập nhật theo. Bản dịch mà người duyệt chưa đọc lại là bản nháp, và trang của nó ghi rõ điều đó.</p>
-    <p>Mỗi trang có liên kết English ở đầu trang, mở cùng trang đó bằng tiếng Anh. Khi bạn thấy lỗi trong bản dịch, hãy báo trong mục issues của <a href="https://github.com/tamnd/math3-handbook/issues">math3-handbook</a>.</p>
-  </div>
+<section class="shelf shelf-next" aria-labelledby="next-title">
+  <div class="shelf-head"><h2 id="next-title">Sắp ra mắt</h2><p>Có 302 tập theo kế hoạch, trên mười kệ sách. <a href="/map/" hreflang="en">Xem bản đồ</a> (tiếng Anh)</p></div>
+<!-- shelf:next --><!-- /shelf:next -->
 </section>
-
-<section class="part wrap" id="author" aria-labelledby="author-title">
-  <header class="part-head">
-    <p class="num" aria-hidden="true">3</p>
-    <h2 id="author-title">Tác giả</h2>
-  </header>
-  <div class="part-body prose">
-    <p>Math 3.0 do Duc-Tam Nguyen viết. Văn bản, hình vẽ và mã Lean cùng lớn lên theo từng tập, và mỗi bản phát hành được kiểm tra từ đầu đến cuối trước khi lên trang web này.</p>
-    <p>Văn bản và hình vẽ được đọc miễn phí ở đây, theo giấy phép <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license" class="nowrap">CC BY-NC-SA 4.0</a>.</p>
-    <h3 class="src-title">Mã nguồn</h3>
-    <p>Toàn bộ Math 3.0 là mã nguồn mở, trong bốn kho:</p>
-    <ul class="src">
-      <li><a href="https://github.com/tamnd/math3-handbook">math3-handbook</a><span>Văn bản, hình vẽ, các bản dịch, và danh mục khái niệm và ký hiệu</span></li>
-      <li><a href="https://github.com/tamnd/math3-lean">math3-lean</a><span>Mã Lean, một khai báo cho mỗi phát biểu hình thức</span></li>
-      <li><a href="https://github.com/tamnd/math3-agent">math3-agent</a><span>Các công cụ kiểm tra và dựng sách và các trang này</span></li>
-      <li><a href="https://github.com/tamnd/math3">math3</a><span>Trang web này</span></li>
-    </ul>
-  </div>
-</section>
+</div>
 
 </main>
 
