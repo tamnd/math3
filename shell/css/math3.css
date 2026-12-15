@@ -196,7 +196,7 @@ button, input { font: inherit; color: inherit; }
 /* Labels and small print are set in the sans. */
 .kicker, .label, .masthead nav, .theme-switch, .fig-n, .readout, .fig-help, .fig-controls,
 .specimen-tag, details > summary, .anatomy li::before, .levels, .shelf-map thead, .shelf-map tfoot,
-.vol-meta, .path-meta, .codes, .colophon, .side, .note { font-family: var(--sans); }
+.path-meta, .codes, .colophon, .side, .note { font-family: var(--sans); }
 
 /* ------------------------------------------------------------ masthead */
 
@@ -295,13 +295,6 @@ button, input { font: inherit; color: inherit; }
 .facts > span { padding-inline: 1.1rem; }
 .facts > span:first-child { padding-left: 0; }
 .facts .n { font-size: 1.8rem; color: var(--ink); font-variant-numeric: lining-nums; margin-right: .15rem; }
-.state { font-size: 1.05rem; color: var(--ink-2); max-width: 34em; }
-.state .label {
-  font-style: italic;
-  color: var(--accent);
-  white-space: nowrap;
-}
-
 .label {
   display: inline-block;
   color: var(--accent);
@@ -317,8 +310,6 @@ button, input { font: inherit; color: inherit; }
 
 .fig { margin: 0; }
 .hero .fig-hero { max-width: 34rem; justify-self: end; width: 100%; }
-/* A hero without a figure, as on the home page in Vietnamese. */
-.hero.solo { grid-template-columns: minmax(0, 1fr); }
 .fig-art { }
 .fig-svg { display: block; width: 100%; height: auto; font-family: var(--serif); }
 .fig figcaption { margin-top: 1rem; font-size: 1.02rem; line-height: 1.5; color: var(--ink-2); }
@@ -641,25 +632,6 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 .shelf-map tfoot > * > * { font-size: .98rem; color: var(--ink-2); height: auto; padding-top: .5rem; }
 .shelf-map tfoot th { text-align: left; font-weight: 400; }
 
-/* The first volumes, as the rows of a catalogue. */
-.vols { list-style: none; margin: 0; padding: 0; max-width: 64rem; }
-.vol {
-  display: grid;
-  grid-template-columns: 4.4rem minmax(0, 15rem) minmax(0, 1fr) auto;
-  grid-template-areas: "code head text state";
-  gap: .2rem 1.5rem;
-  align-items: baseline;
-  padding: 1.4rem 0 1.5rem;
-}
-.vol-code { grid-area: code; margin: 0; font-size: 2.4rem; line-height: 1; font-weight: 400; letter-spacing: -.02em; }
-.vol-head { grid-area: head; }
-.vol h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: .15rem; }
-.vol-meta { font-size: .98rem; color: var(--ink-3); margin: 0; }
-.vol-text { grid-area: text; font-size: 1.05rem; line-height: 1.55; color: var(--ink-2); margin: 0; }
-.vol-state { grid-area: state; margin: 0; font-size: 1.05rem; white-space: nowrap; }
-.vol-written { grid-column: 2 / -1; margin: .4rem 0 0; font-size: 1rem; line-height: 1.5; color: var(--ink-2); }
-.intro.more { margin-top: 3.5rem; }
-
 /* Reading paths. */
 .paths { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5rem; max-width: 60rem; }
 .path h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: .2rem; }
@@ -694,6 +666,176 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 /* Learn together. */
 .together code { color: var(--ink); background: var(--code-bg); padding: .05em .3em; }
 
+/* ------------------------------------------------------------ the shelf */
+
+/* The home page is a shelf of books. Each book stands on a plank, with its
+   cover, its code and level, its title, its state, and the links to read it
+   and to download it. The covers are drawn by mhb/cover.py of
+   tamnd/math3-agent from the data of each volume: the cloth of the shelf,
+   a figure of its subject, and the type set here in HTML. The colours of
+   each shelf come in /read/covers-<hash>.css (.shelf-A and so on). */
+
+:root {
+  --plank: #ebe5da;
+  --plank-edge: #d5ccbc;
+  --cover-shadow: 0 1px 2px rgb(30 20 10 / .14), 0 10px 22px -10px rgb(30 20 10 / .45);
+}
+:root[data-theme="dark"] {
+  --plank: #2b2c31;
+  --plank-edge: #1d1e22;
+  --cover-shadow: 0 1px 2px rgb(0 0 0 / .5), 0 10px 24px -10px rgb(0 0 0 / .9);
+}
+
+.masthead nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+
+.opening { padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(1.5rem, 3vw, 3rem); }
+.opening h1 {
+  font-size: clamp(2.6rem, 1.3rem + 4.4vw, 5.25rem);
+  line-height: 1.04;
+  letter-spacing: -.018em;
+  max-width: 13.5em;
+  margin-bottom: 1.5rem;
+}
+.opening .lede { margin-bottom: 0; max-width: 33em; }
+
+.shelf {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: 1.5rem clamp(2rem, 4.5vw, 5rem);
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+.shelf-head { align-self: start; position: sticky; top: 1.5rem; }
+.shelf-head h2 { font-size: 2.1rem; letter-spacing: -.005em; margin-bottom: .6rem; }
+.shelf-head p { font-size: .9em; line-height: 1.45; color: var(--ink-3); margin: 0; }
+
+.books {
+  --gap-x: clamp(1.25rem, 3vw, 2.75rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 3.25rem var(--gap-x);
+  overflow-x: clip;            /* the plank ends at the edges of the shelf */
+  overflow-y: visible;
+}
+.prose .books { padding: 0; }
+.book { margin: 0; min-width: 0; }
+.book-cover { position: relative; display: block; }
+/* The plank: each book draws its part, and the parts of a row join. */
+.book-cover::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--gap-x) / -2);
+  right: calc(var(--gap-x) / -2);
+  top: 100%;
+  height: .6rem;
+  background: linear-gradient(var(--plank) 55%, var(--plank-edge));
+}
+.book-text { padding-top: 1.55rem; }
+.book-code {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 .6em;
+  align-items: baseline;
+  margin: 0 0 .2rem;
+  font-size: .82em;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums;
+}
+.book-code span { font-style: italic; }
+.book-title { font-size: 1.32em; line-height: 1.15; margin: 0 0 .45rem; }
+.prose .book-title { margin: 0 0 .45rem; font-size: 1.32em; font-weight: 400; }
+.book-title a { color: var(--ink); text-decoration: none; }
+.book-title a:hover { text-decoration: underline; text-decoration-thickness: .05em; }
+.book-status { font-size: .86em; line-height: 1.4; color: var(--ink-2); margin: 0 0 .5rem; }
+.book-links, .book-langs { display: flex; flex-wrap: wrap; gap: .15rem 1em; margin: 0; font-size: .86em; line-height: 1.5; }
+.book-langs { color: var(--ink-3); margin-top: .2rem; }
+.book-langs a[lang="vi"] { font-family: "Libertinus Serif VI Name", var(--serif); }
+
+/* A cover: the picture of the cloth, and the type over it, sized to the
+   width of the cover. */
+.cover {
+  position: relative;
+  display: block;
+  container-type: inline-size;
+  aspect-ratio: 7 / 10;
+  background: var(--cloth, #2e383e);
+  color: var(--cloth-ink, #f6f1e4);
+  overflow: hidden;
+  border-radius: 2px 4px 4px 2px;
+  box-shadow: var(--cover-shadow);
+  font-family: var(--serif);
+  line-height: 1.05;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(0 0 0 / .2), rgb(255 255 255 / .08) 2.2%, rgb(0 0 0 / .05) 4%, transparent 7%);
+  pointer-events: none;
+}
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cover > span { position: absolute; left: 10%; right: 10%; }
+.cover-top {
+  top: 5.3%;
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+  font-size: 3.1cqw;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  opacity: .72;
+  white-space: nowrap;
+}
+.cover-top span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.cover-code { top: 62.5%; font-size: 12.6cqw; color: var(--cloth-gold, #e9c46a); font-variant-numeric: lining-nums; }
+.cover-title { top: 73%; font-size: 7.7cqw; text-wrap: balance; }
+.cover-author { bottom: 5%; font-size: 3.7cqw; opacity: .9; }
+.book:hover .cover, .book:focus-within .cover { transform: translateY(-5px); }
+@media (prefers-reduced-motion: reduce) {
+  .cover { transition: none; }
+  .book:hover .cover, .book:focus-within .cover { transform: none; }
+}
+
+/* The books that come next: their spines on a long plank, with room for
+   the rest of the series. */
+.spines {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 .6rem;
+  display: flex;
+  align-items: flex-end;
+  gap: .3rem;
+  min-height: 20rem;
+  background: linear-gradient(var(--plank) 55%, var(--plank-edge)) bottom / 100% .6rem no-repeat;
+}
+.spine {
+  writing-mode: vertical-rl;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 3.3rem;
+  height: 19rem;
+  padding: 1rem 0 1.2rem;
+  background: var(--cloth, #2e383e);
+  color: var(--cloth-ink, #f6f1e4);
+  border-radius: 2px 2px 0 0;
+  box-shadow: inset 4px 0 0 rgb(255 255 255 / .07), inset -5px 0 0 rgb(0 0 0 / .16);
+  font-size: .88em;
+  line-height: 1;
+}
+.spine:nth-child(3n + 2) { height: 17.75rem; width: 3rem; }
+.spine:nth-child(3n) { height: 18.5rem; width: 3.6rem; }
+.spine-code { writing-mode: horizontal-tb; color: var(--cloth-gold, #e9c46a); font-size: .9em; font-variant-numeric: lining-nums; }
+.spine-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 0; }
+
+/* ------------------------------------------------------------ a page of text: about, map */
+
+.hero .kicker, .opening .kicker { margin-bottom: 1rem; }
+
 /* ------------------------------------------------------------ footer */
 
 .colophon { margin-top: 1rem; }
@@ -722,11 +864,21 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero .fig-hero { max-width: 32rem; justify-self: start; }
   .anatomy, .ladder { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .vol { grid-template-columns: 4rem minmax(0, 1fr) auto; grid-template-areas: "code head state" "code text text"; }
-  .vol-text { margin-top: .4rem; }
+}
+
+@media (max-width: 62rem) {
+  .shelf { grid-template-columns: minmax(0, 1fr); }
+  .shelf-head { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.2rem; }
+  .shelf-head h2 { margin: 0; }
 }
 
 @media (max-width: 48rem) {
+  .books { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.75rem; }
+  .shelf-head h2 { font-size: 1.75rem; }
+  .spines { min-height: 17rem; }
+  .spine { height: 16rem; width: 2.8rem; font-size: .8em; padding: .8rem 0 1rem; }
+  .spine:nth-child(3n + 2) { height: 15rem; width: 2.6rem; }
+  .spine:nth-child(3n) { height: 16.5rem; width: 3rem; }
   .masthead nav { order: 3; flex-basis: 100%; margin-left: 0; }
   .theme-switch { margin-left: auto; }
   .masthead nav.langs { order: 0; flex-basis: auto; margin-left: auto; }
@@ -734,9 +886,6 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
   .part { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .part-head { position: static; display: flex; align-items: baseline; gap: .8rem; }
   .part-head .num { font-size: 2.4rem; margin: 0; }
-  /* A volume with links to read it: the links go under the text, so that the title keeps its width. */
-  .vol:has(.vol-state a) { grid-template-columns: 4rem minmax(0, 1fr); grid-template-areas: "code head" "code text" "code state"; }
-  .vol-state:has(a) { margin-top: .5rem; white-space: normal; }
   .part-head h2 { font-size: 1.6rem; }
   .levels { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .levels li, .levels li:nth-child(n) {
@@ -747,7 +896,6 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
     column-gap: .6rem;
     align-items: baseline;
   }
-  .levels li:nth-child(4) { }
   .levels li::before { display: none; }
   .shelf-map .subj { display: none; }
   .shelf-map td { width: 2.3rem; height: 2.6rem; }
@@ -763,11 +911,6 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 }
 
 @media (max-width: 30rem) {
-  .vol { grid-template-columns: 3.2rem minmax(0, 1fr); grid-template-areas: "code head" "code text" "code state"; }
-  .vol-code { font-size: 1.8rem; }
-  .vol-state { margin-top: .5rem; }
-  .vol-written { grid-column: 2; }
-  .vol:has(.vol-state a) { grid-template-columns: 3.2rem minmax(0, 1fr); }
   .anatomy, .ladder { grid-template-columns: minmax(0, 1fr); }
   .masthead nav ul { gap: .2rem 1rem; }
   .facts > span { padding-inline: .8rem; }

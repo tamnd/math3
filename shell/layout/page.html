@@ -9,7 +9,8 @@
   links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
   (the links to the other languages), dark, volume_code, volume_title, toc,
   toc_label, body, pager, footer, byline, licence, edition, font (the
-  regular face to preload).
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
 -->
 <html lang="{{lang}}">
 <head>
@@ -25,10 +26,10 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/{{font}}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/katex/katex.css?v=0.19.1">
-<link rel="stylesheet" href="/css/math3.css?v=6">
-<link rel="stylesheet" href="/css/read.css?v=3">
+<link rel="stylesheet" href="/css/math3.css?v=7">
+<link rel="stylesheet" href="/css/read.css?v=4">
 </head>
-<body class="reading">
+<body class="reading {{page_class}}">
 <a class="skip" href="#main">{{skip}}</a>
 <header class="masthead">
   <div class="wrap masthead-in">
