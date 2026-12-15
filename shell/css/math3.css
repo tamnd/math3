@@ -800,15 +800,20 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 }
 
 /* The books that come next: their spines on a long plank, with room for
-   the rest of the series. */
+   the rest of the series. The plank holds one row: the spines that do not
+   fit on a narrow screen wrap to a second row, which is cut off. The height
+   is the tallest spine and the plank. */
 .spines {
   list-style: none;
   margin: 0;
   padding: 0 0 .6rem;
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-end;
-  gap: .3rem;
-  min-height: 20rem;
+  align-content: flex-start;
+  gap: 3rem .3rem;
+  height: 19.6rem;
+  overflow: hidden;
   background: linear-gradient(var(--plank) 55%, var(--plank-edge)) bottom / 100% .6rem no-repeat;
 }
 .spine {
@@ -875,7 +880,7 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 @media (max-width: 48rem) {
   .books { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.75rem; }
   .shelf-head h2 { font-size: 1.75rem; }
-  .spines { min-height: 17rem; }
+  .spines { height: 17.1rem; }
   .spine { height: 16rem; width: 2.8rem; font-size: .8em; padding: .8rem 0 1rem; }
   .spine:nth-child(3n + 2) { height: 15rem; width: 2.6rem; }
   .spine:nth-child(3n) { height: 16.5rem; width: 3rem; }
