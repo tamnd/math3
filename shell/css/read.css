@@ -139,20 +139,20 @@ pre.lean code { background: none; padding: 0; }
 /* ------------------------------------------------------------ figures */
 
 .prose .fig { margin: 1.8rem 0; }
-.prose .fig img { display: block; width: 100%; max-width: 100%; height: auto; }
+.prose .fig :is(img, .fig-img) { display: block; width: 100%; max-width: 100%; height: auto; }
 .prose .fig figcaption { margin-top: .7rem; font-size: 1rem; line-height: 1.45; }
-.fig-w10 img { max-width: 10% !important; } .fig-w20 img { max-width: 20% !important; }
-.fig-w30 img { max-width: 30% !important; } .fig-w40 img { max-width: 40% !important; }
-.fig-w50 img { max-width: 50% !important; } .fig-w60 img { max-width: 60% !important; }
-.fig-w70 img { max-width: 70% !important; } .fig-w80 img { max-width: 80% !important; }
-.fig-w90 img { max-width: 90% !important; }
+.fig-w10 :is(img, .fig-img) { max-width: 10% !important; } .fig-w20 :is(img, .fig-img) { max-width: 20% !important; }
+.fig-w30 :is(img, .fig-img) { max-width: 30% !important; } .fig-w40 :is(img, .fig-img) { max-width: 40% !important; }
+.fig-w50 :is(img, .fig-img) { max-width: 50% !important; } .fig-w60 :is(img, .fig-img) { max-width: 60% !important; }
+.fig-w70 :is(img, .fig-img) { max-width: 70% !important; } .fig-w80 :is(img, .fig-img) { max-width: 80% !important; }
+.fig-w90 :is(img, .fig-img) { max-width: 90% !important; }
 @media (max-width: 40rem) {
-  .prose .fig[class*="fig-w"] img { max-width: 100% !important; }
+  .prose .fig[class*="fig-w"] :is(img, .fig-img) { max-width: 100% !important; }
 }
 .fig-src { font-style: italic; color: var(--ink-3); text-decoration: none; margin-left: .3rem; white-space: nowrap; }
 .fig-src:hover { color: var(--ink-2); text-decoration: underline; }
 .fig-missing { font-style: italic; color: var(--ink-3); }
-:root[data-theme="dark"] .prose .fig img { filter: invert(.92) hue-rotate(180deg); }
+:root[data-theme="dark"] .prose .fig :is(img, .fig-img) { filter: invert(.92) hue-rotate(180deg); }
 
 /* ------------------------------------------------------------ the end of a page */
 
