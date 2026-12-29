@@ -22,5 +22,5 @@ const Tales = {
     (still || box.firstChild).replaceWith(stage); make(stage, Tales.lang); box.dataset.ready = id;
   },
   // For the check of the plays: how many pixels the page is wider than the screen.
-  done() { const d = document.documentElement, over = d.scrollWidth - d.clientWidth; if (over > 0) d.dataset.wide = over; }
+  done() { const d = document.documentElement, over = d.scrollWidth - d.clientWidth; if (over > 0) d.dataset.wide = over; d.dataset.checked = 1; }
 };
