@@ -52,7 +52,7 @@ WORDS = {
     "vi": dict(
         home="/vi/", home_label="Math 3.0, trang chủ", skip="Chuyển đến nội dung", sections="Các phần", languages="Ngôn ngữ", dark="Tối",
         tabs=[("/vi/", "Sách"), ("/vi/tales/", "Truyện"), ("/vi/about/", "Giới thiệu")], font="libertinus-serif-vi-regular",
-        title="Truyện kể Math 3.0", heading="Vẫn là toán học ấy, kể bằng truyện.",
+        title="Truyện Xứ Toán", heading="Vẫn là toán học ấy, kể bằng truyện.",
         lede="Alice, Oliver, giáo sư Abel và một con mèo đi qua từng mục của bộ sách. Mỗi truyện dựa trên một mục. Hầu hết các truyện có một trò "
              "chơi để bạn tự tay thử, và mỗi tập cũng có bản PDF và EPUB.",
         description="Truyện kể cho từng mục của Math 3.0, có tranh, thơ và trò chơi nhỏ. Đọc ngay trên mạng, hoặc tải bản PDF hay EPUB.",
@@ -64,7 +64,7 @@ WORDS = {
         footer="Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.",
         fine="<a href=\"https://github.com/tamnd/math3-tales\">Mã nguồn của các truyện</a>, {version}, theo giấy phép CC BY-NC-SA 4.0. Trang web "
              "không đặt cookie và không tải gì từ trang khác.", around="Truyện trước và truyện sau",
-        at="{title}, một truyện kể của Math 3.0. {volume}, chương {c}: {chapter}."),
+        at="{title}, một truyện trong bộ Truyện Xứ Toán. {volume}, chương {c}: {chapter}."),
 }
 OTHER = {"en": "vi", "vi": "en"}
 NAME = {"en": "English", "vi": "Tiếng Việt"}
