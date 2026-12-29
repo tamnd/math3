@@ -8,10 +8,13 @@ Math 3.0 is a handbook of all of mathematics, from counting to current research,
 
 | Path | Contents |
 | --- | --- |
-| `shell/` | The hand-written part of the site: `index.html` (the home page, a shelf of the books), `map/index.html` (the shelves, the levels and the reading paths), `about/index.html` (who the handbook is for, how a volume works, the author), `vi/` (the same pages in Vietnamese), `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
-| `shell/layout/` | `page.html`, the template of the generated pages of the volumes. The build does not copy it to the site. |
+| `shell/` | The hand-written part of the site: `index.html` (the home page, a shelf of the books), `map/index.html` (the shelves, the levels and the reading paths), `about/index.html` (who the handbook is for, how a volume works, the author), `vi/` (the same pages in Vietnamese), `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `css/tales.css` (the tales), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
+| `shell/tales/`, `shell/vi/tales/` | The tales: the list, the covers, the plays and a page for each tale. `tools/tales.py` writes them from a release of [math3-tales](https://github.com/tamnd/math3-tales). Do not edit them by hand. |
+| `shell/layout/` | `page.html`, the template of the generated pages of the volumes, and `tale.html`, the template of the tales. The build does not copy them to the site. |
+| `tools/tales.py` | Takes the tales of the latest release of math3-tales. |
 | `wrangler.jsonc` | The Worker `math3`: the folder of static assets and the domain math3.tamnd.com. |
 | `.github/workflows/check.yml` | Installs math3-agent and runs the build with its checks. |
+| `.github/workflows/tales.yml` | Looks for a new release of math3-tales, runs `tools/tales.py` and the checks, and commits the new pages to `main`. |
 
 This repository holds only the static sources. The tools that build, check and deploy the site are in [math3-agent](https://github.com/tamnd/math3-agent), in its `site/` folder, and run as `mhb site`. They write two folders here that git ignores: `site/`, the generated pages of the volumes, and `public/`, the assembled site.
 
@@ -42,6 +45,19 @@ mhb site deploy               # then deploy
 ```
 
 The home page is a shelf of the books that have written chapters. The build fills three markers of `index.html` and `vi/index.html` from `site/read/volumes.json` (and `site/vi/read/volumes.json`): `<!-- shelf:css -->` becomes the link to the colours of the shelves, the text between `<!-- shelf:books -->` and `<!-- /shelf:books -->` becomes a row of covers for each stage (school, university, beyond) with the state of each book and its links, and the text between `<!-- shelf:next -->` and `<!-- /shelf:next -->` becomes the spines of the next volumes. Without `site/read/`, the home page keeps the link to `/read/` that is between the markers. Each cover is drawn from the data of its volume by math3-agent (`mhb/cover.py`): the colour of the shelf, the code, the title, the level and a picture for the shelf. The same cover is on the page of the volume and in its PDF and EPUB. The figures name the program that draws them, in a `data-source` attribute and an HTML comment.
+
+## The tales
+
+The tab Tales has the page [/tales/](https://math3.tamnd.com/tales/), and `/vi/tales/` in Vietnamese: the volumes of [math3-tales](https://github.com/tamnd/math3-tales) with their covers, the links to the PDF and EPUB files of the latest release, and each tale to read online with its play.
+
+The workflow `tales.yml` runs every three hours. When math3-tales has a new release, `tools/tales.py` takes `math3-tales-web.zip`, compares it with `SHA256SUMS`, and writes the pages. The workflow also checks the attestation of the archive, builds the site and runs its checks. It commits only when all of this passes. The next deploy puts the pages online. The PDF and EPUB links always go to the latest release, so they need no commit.
+
+```sh
+python3 -I tools/tales.py           # take the latest release, if it is new
+python3 -I tools/tales.py --force   # write the pages again, for example after a change of shell/layout/tale.html
+```
+
+The script reads the archive as data: it keeps only the tags and attributes that it knows, and the figures become `data:` URLs in the pages. A tale is at most three files, the two pages and the script of its play. Cloudflare takes at most 20,000 files, and the volumes of the handbook need most of them.
 
 ## Deploy
 

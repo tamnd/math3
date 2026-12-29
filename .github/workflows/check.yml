@@ -30,5 +30,7 @@ jobs:
           python-version: "3.14"
       - name: Install math3-agent
         run: uv tool install --python 3.14 --from git+https://github.com/tamnd/math3-agent@main mhb
+      - name: Stand-ins for the pages of the volumes
+        run: tools/stand-ins.sh
       - name: Build and check
         run: mhb site build --check --site .

@@ -236,6 +236,11 @@ button, input { font: inherit; color: inherit; }
 }
 .masthead nav a:hover { color: var(--ink); border-bottom-color: var(--ink-3); }
 
+/* The link to the tales in the header of the reader: the template has it in both languages, and the page shows its own. */
+.tales-tab { color: var(--ink-2); text-decoration: none; font-size: 1.1rem; }
+.tales-tab:hover { color: var(--ink); text-decoration: underline; }
+html:lang(vi) .tales-tab[lang="en"], html:not(:lang(vi)) .tales-tab[lang="vi"] { display: none; }
+
 /* The links to the same page in the other languages, each in its own language. */
 .masthead nav.langs { margin-left: 0; }
 .langs a[lang="vi"] { font-family: "Libertinus Serif VI Name", var(--serif); }
@@ -924,7 +929,7 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
 }
 
 @media print {
-  .masthead nav, .skip, .theme-switch, .fig-help, .fig-controls { display: none; }
+  .masthead nav, .tales-tab, .skip, .theme-switch, .fig-help, .fig-controls { display: none; }
   .part-head { position: static; }
   details > *:not(summary) { display: block; }
 }

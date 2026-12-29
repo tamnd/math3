@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+  The template of the pages under /tales/ and /vi/tales/. tools/tales.py fills each {{name}} field from the
+  release of tamnd/math3-tales. This file is not deployed.
+-->
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="{{canonical}}">
+{{alternates}}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/{{font}}.woff2" as="font" type="font/woff2" crossorigin>
+{{katex}}<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+{{scripts}}
+</head>
+<body class="{{page_class}}">
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{home}}" aria-label="{{home_label}}">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="{{sections}}"><ul>{{tabs}}</ul></nav>
+    <nav class="langs" aria-label="{{languages}}"><a href="{{other_page}}" hreflang="{{other}}" lang="{{other}}">{{other_name}}</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>{{dark}}</button>
+  </div>
+</header>
+
+<main id="main">
+{{body}}
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>{{footer}}</p>
+    <p class="fine">{{fine}}</p>
+  </div>
+</footer>
+</body>
+</html>
