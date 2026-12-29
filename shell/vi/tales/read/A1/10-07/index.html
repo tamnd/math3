@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tấm gương của ông Householder: Truyện Xứ Toán</title>
+<meta name="description" content="Tấm gương của ông Householder, một truyện trong bộ Truyện Xứ Toán. Xứ sở của những mũi tên, chương 10: Cây đàn nghe được tất cả.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/vi/tales/read/A1/10-07/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A1/10-07/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A1/10-07/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A1/10-07/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+<script src="/tales/js/tales.js" defer></script>
+<script src="/tales/js/A1/10-07.js" defer></script>
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/">Sách</a></li><li><a href="/vi/tales/" aria-current="true">Truyện</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
+    <nav class="langs" aria-label="Ngôn ngữ"><a href="/tales/read/A1/10-07/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/vi/tales/#A1">A1 · Xứ sở của những mũi tên</a> · Chương 10. Cây đàn nghe được tất cả</p>
+<h1>Tấm gương của ông Householder</h1>
+</header>
+<div class="sofar">
+<p><strong>Chuyện đã qua.</strong> Cây đàn đã đứng đúng chỗ dấu thập,
+nhưng mất mười một sợi dây. Cô Verity chỉ có mười. Một phím đàn câm,
+chín trăm vé đã bán, còn cô Eleanor về nhà không nói một lời. Trong nắp
+đàn chỉ còn lại một dòng: <em>Xoay tấm ván cho đến khi hàng ghế cuối
+nghe được điều hàng ghế đầu nghe.</em></p>
+</div>
+<p>Bảy giờ sáng thứ bảy, Oliver bấm chuông nhà cô Eleanor. Cậu đã chuẩn
+bị sẵn ba câu. Lúc cửa mở, cậu còn đúng một câu.</p>
+<p>“Tại cháu ạ,” cậu nói. “Cháu đọc được một con số mà không hỏi nó đang
+nói về cái gì.”</p>
+<p>Cô Eleanor nhìn cậu một lúc. Cô lại mặc áo khoác rồi, hoặc là vẫn
+chưa cởi ra.</p>
+<p>“Verity có mấy sợi dây?” cô hỏi.</p>
+<p>“Mười ạ.”</p>
+<p>“Thế phím nào không có dây?”</p>
+<p>Cậu nói cho cô biết.</p>
+<p>“Ôi, ai lại bỏ <em>phím ấy</em>!” cô Eleanor kêu lên, và cô đã xuống
+hết cầu thang trước cả cậu.</p>
+<p>Cô Verity tháo một sợi dây ra, mắc lại vào chỗ cách đó một chút. Bây
+giờ phím câm là một phím khác, và sau nốt ấy bản nhạc có một dấu lặng.
+“Người ta sẽ tưởng nhạc viết thế,” cô Eleanor nói. Cô cởi áo khoác. Rồi
+cô đàn một dòng và gọi xuống cuối phòng: “Hàng cuối nghe thấy gì ạ?”</p>
+<p>“Chẳng nghe thấy gì,” bà Rosamund đáp. Bà phải nói hai lần, vì trên
+sân khấu cũng chẳng ai nghe thấy bà.</p>
+<h2 id="gấp-nó-lại">Gấp nó lại</h2>
+<p>Tấm ván treo trên cây đàn bằng ba cánh tay, to như cánh cửa kho thóc.
+Có thể nâng nghiêng nó như cái nắp hộp rồi siết ốc cho chặt. Dưới dòng
+cuối cùng trên tờ giấy còn một dòng nữa, chữ nhỏ xíu: <em>Việc này phải
+nhờ householder.</em></p>
+<p>“Householder là gì ạ?” Alice hỏi.</p>
+<p>“Là người giữ nhà,” bác William nói. “Hồi trước là bà tôi. Giờ là
+tôi.”</p>
+<p>Giáo sư hắng giọng. “Tôi nghĩ cụ viết về <em>ông</em> Householder.
+Phép tính này mang tên ông ấy.”</p>
+<p>“Ông ấy sống ở đây ạ?”</p>
+<p>“Không,” giáo sư nói. “Ông ấy ở trong ngăn kéo của tôi.”</p>
+<p>Thế là họ đành làm mà không có ông ấy. Bác William nghiêng tấm ván,
+cô Eleanor đàn, còn bà Rosamund hễ nghe thấy gì thì giơ que đan lên. Đầu
+tiên âm thanh bay lên trần. Rồi hàng ghế thứ ba được hưởng trọn, rồi đến
+lượt cái tủ đựng chổi. Đến mười một giờ, bà Rosamund đã đan xong nửa ống
+tay áo mà chưa giơ que lần nào.</p>
+<p>Cô Verity chui xuống dưới nắp đàn, lắng nghe. “Dây trầm hất tiếng lên
+chéo,” cô nói. “Cứ ba bước ra trước thì bốn bước lên cao.”</p>
+<p>“Mà từ tấm ván thì nó phải đi thẳng ra cuối phòng,” bác William nói.
+“Hàng ghế cuối cao ngang tấm ván.”</p>
+<p>Alice lấy một tờ chương trình mới in, vẽ vào mặt sau. Từ một điểm, cô
+vẽ mũi tên họ đang có,
+<span class="tex">(3,4)</span>,
+và mũi tên họ muốn có,
+<span class="tex">(5,0)</span>.
+Cô vẽ chúng dài bằng nhau, vì gương không kéo dài cái gì cả, mà từ hôm
+qua ai cũng cẩn thận chuyện ấy.</p>
+<p>Bây giờ bạn có đúng những gì họ có: một tờ giấy, và hai mũi tên cùng
+đi ra từ một điểm, cùng dài năm. Đâu đó ở giữa có một tấm gương biến mũi
+này thành mũi kia. Không được tính toán, bạn tìm nó thế nào?</p>
+<p>Oliver vẫn đang nghĩ về mấy sợi dây. Cậu chẳng nghĩ gì đến tờ chương
+trình trong tay, nên cậu cứ thế mà gấp nó. Cậu gấp qua đúng cái điểm ấy
+rồi giơ lên trước đèn. Nhìn xuyên giấy thấy cả hai mũi tên, và đầu mũi
+này nằm gần trùng lên đầu mũi kia.</p>
+<p>Cậu đẩy nhẹ một chút cho đến khi chúng trùng khít. Rồi cậu lấy ngón
+cái miết nếp gấp.</p>
+<p>“Nó đây rồi,” cậu nói, và chính cậu cũng ngạc nhiên như mọi người.
+“Nếp gấp là tấm gương. Nó vừa <em>đặt</em> mũi này lên mũi kia đấy
+thôi.”</p>
+<p>Cậu mở tờ giấy ra. Nếp gấp đi qua chỗ hai mũi tên bắt đầu, và đi qua
+<span class="tex">(4,2)</span>,
+đúng giữa hai đầu mũi tên.</p>
+<figure>
+<img alt="Hình 1. Đặt đầu mũi tên này lên đầu mũi tên kia rồi miết. Nếp gấp chính là tấm gương." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 780 440' width='780' height='440' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EOn the left a sheet with squares, two arrows of length 5 from one point and a dashed crease between them. On the right the sheet is folded along the crease, and the one arrow lies on the other%3C/title%3E%3Crect width='780' height='440' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='780.0' height='440.0' fill='%23efe3cf' /%3E%3Cpolygon points='40.8,337.4 329.4,337.4 329.4,71.0 40.8,71.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.5' stroke-linejoin='round' /%3E%3Cline x1='63.0' y1='337.4' x2='63.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='100.0' y1='337.4' x2='100.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='137.0' y1='337.4' x2='137.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='337.4' x2='174.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='211.0' y1='337.4' x2='211.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='248.0' y1='337.4' x2='248.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='285.0' y1='337.4' x2='285.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='322.0' y1='337.4' x2='322.0' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='330.0' x2='329.4' y2='330.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='293.0' x2='329.4' y2='293.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='256.0' x2='329.4' y2='256.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='219.0' x2='329.4' y2='219.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='182.0' x2='329.4' y2='182.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='145.0' x2='329.4' y2='145.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='108.0' x2='329.4' y2='108.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='71.0' x2='329.4' y2='71.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.8' y1='285.6' x2='329.4' y2='141.3' stroke='%233b3a36' stroke-width='3.5' stroke-linecap='round' stroke-dasharray='12 8'/%3E%3Cline x1='211.0' y1='108.0' x2='285.0' y2='256.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' stroke-dasharray='3 6'/%3E%3Cline x1='100.0' y1='256.0' x2='202.4' y2='119.5' stroke='%231d4ed8' stroke-width='6' stroke-linecap='round' /%3E%3Cpolygon points='211.0,108.0 195.3,116.7 207.0,125.6' fill='%231d4ed8'/%3E%3Cline x1='100.0' y1='256.0' x2='270.6' y2='256.0' stroke='%23c2410c' stroke-width='6' stroke-linecap='round' /%3E%3Cpolygon points='285.0,256.0 268.6,248.7 268.6,263.3' fill='%23c2410c'/%3E%3Ccircle cx='100.0' cy='256.0' r='6.0' fill='%233b3a36' /%3E%3Ccircle cx='248.0' cy='182.0' r='6.0' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2.5'/%3E%3Ctext x='130.4' y='167.2' font-size='26' fill='%231d4ed8' text-anchor='middle' %3E5%3C/text%3E%3Ctext x='192.5' y='280.1' font-size='26' fill='%23c2410c' text-anchor='middle' %3E5%3C/text%3E%3Cpolygon points='392.8,285.6 392.8,337.4 681.4,337.4 681.4,141.3' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.5' stroke-linejoin='round' /%3E%3Cpolygon points='392.8,285.6 681.4,141.3 737.6,183.5 564.5,414.4' fill='%23e9dfc6' stroke='%233b3a36' stroke-width='2.5' stroke-linejoin='round' opacity='.93'/%3E%3Cline x1='452.0' y1='256.0' x2='617.8' y2='256.0' stroke='%23c2410c' stroke-width='9' stroke-linecap='round' /%3E%3Cpolygon points='637.0,256.0 615.1,246.2 615.1,265.8' fill='%23c2410c'/%3E%3Cline x1='452.0' y1='256.0' x2='625.8' y2='256.0' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='637.0,256.0 624.2,250.3 624.2,261.7' fill='%231d4ed8'/%3E%3Cline x1='392.8' y1='285.6' x2='681.4' y2='141.3' stroke='%233b3a36' stroke-width='5' stroke-linecap='round' /%3E%3Ccircle cx='452.0' cy='256.0' r='6.0' fill='%233b3a36' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Đặt đầu mũi tên này lên đầu mũi
+tên kia rồi miết. Nếp gấp chính là tấm gương.</figcaption>
+</figure>
+<p>“Hai bước ra trước, một bước lên cao,” bác William nói. Bác đặt ống
+thủy lên tấm ván, nghiêng nó cho đến khi cứ hai phần ngang thì lên một
+phần. Rồi bác siết ốc.</p>
+<p>Cô Eleanor đàn một dòng bằng tay trái.</p>
+<p>Tít cuối phòng, một que đan giơ lên.</p>
+<h2 id="hai-lần-cái-bóng">Hai lần cái bóng</h2>
+<p>“Có cách nào không tốn chương trình không?” ông Edmund hỏi. Chính ông
+đặt in, và ông đã đếm rồi.</p>
+<p>Alice lấy mũi tên này trừ mũi tên kia, đầu trừ đầu, được
+<span class="tex">(-2,4)</span>.
+Mũi tên ấy đứng vuông góc với nếp gấp. “Cái gì nằm dọc theo gương thì ở
+yên,” cô nói. “Cái gì đứng ngang qua gương thì lật sang bên kia. Vậy em
+cần cái bóng trên mũi tên này. Bỏ bóng đi một lần thì em ở <em>trên</em>
+mặt gương. Bỏ hai lần thì em sang hẳn bên kia.”</p>
+<div class="tex-d">(3,4)-2\cdot\frac{10}{20}\cdot(-2,4)=(5,0)</div>
+<p>“Thì ra ông bạn của giáo sư làm thế này,” cô nói với giáo sư. “Hai
+lần cái bóng.”</p>
+<p>“Ông ấy chỉ làm có thế thôi,” giáo sư nói.</p>
+<figure>
+<img alt="Hình 2. Phòng hòa nhạc nhìn từ bên cạnh. Tiếng của dây trầm đi lên tấm ván, rồi đi ngang ra hàng ghế cuối." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 880 460' width='880' height='460' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThe hall from the side. The sound goes from the piano three forward and four up to a tilted board, and from there level to a woman in the last row%3C/title%3E%3Crect width='880' height='460' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='880.0' height='460.0' fill='%23cbb7a0' /%3E%3Cpath d='M40 60 L400 34 H850 V400 H40 Z' fill='%23f1e4c9' stroke='%233b3a36' stroke-width='4'/%3E%3Crect x='40.0' y='366.0' width='380.0' height='34.0' fill='%23c9a15f' stroke='%233b3a36' stroke-width='2.5'/%3E%3Crect x='22.0' y='58.0' width='20.0' height='342.0' fill='%238f8a82' stroke='%233b3a36' stroke-width='2.5'/%3E%3Cpath d='M420 400 V400 H482 V378 H544 V356 H606 V334 H668 V312 H730 V290 H792 V268 H854 V430 H420 Z' fill='%23b08a5b' stroke='%233b3a36' stroke-width='2.5'/%3E%3Cline x1='96.0' y1='366.0' x2='96.0' y2='74.0' stroke='%233b3a36' stroke-width='9' stroke-linecap='round' /%3E%3Cline x1='96.0' y1='104.0' x2='236.0' y2='150.0' stroke='%233b3a36' stroke-width='6' stroke-linecap='round' /%3E%3Cline x1='212.0' y1='172.0' x2='380.0' y2='88.0' stroke='%233b3a36' stroke-width='15' stroke-linecap='round' /%3E%3Cline x1='214.0' y1='171.0' x2='378.0' y2='89.0' stroke='%23c98f4a' stroke-width='9' stroke-linecap='round' /%3E%3Cline x1='128.0' y1='336.0' x2='128.0' y2='366.0' stroke='%232f2e33' stroke-width='8' stroke-linecap='round' /%3E%3Cline x1='268.0' y1='336.0' x2='268.0' y2='366.0' stroke='%232f2e33' stroke-width='8' stroke-linecap='round' /%3E%3Cpath d='M106 312 H284 C294 312 298 320 298 330 V344 H106 Z' fill='%232f2e33' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='94.0' y='326.0' width='26.0' height='8.0' fill='%23fbf8ef' stroke='%233b3a36'/%3E%3Ccircle cx='512.0' cy='318.0' r='11.0' fill='%238a6a4a' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M498 378 V344 Q512 322 526 344 V378 Z' fill='%231d4ed8' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='574.0' cy='296.0' r='11.0' fill='%234a4038' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M560 356 V322 Q574 300 588 322 V356 Z' fill='%23a8553a' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='636.0' cy='274.0' r='11.0' fill='%23b08a5a' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M622 334 V300 Q636 278 650 300 V334 Z' fill='%235f7a52' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='698.0' cy='252.0' r='11.0' fill='%236b4a2e' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M684 312 V278 Q698 256 712 278 V312 Z' fill='%237a5a86' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='760.0' cy='230.0' r='11.0' fill='%237c7a75' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M746 290 V256 Q760 234 774 256 V290 Z' fill='%234f6d7a' stroke='%233b3a36' stroke-width='2'/%3E%3Cg transform='translate(822 268) scale(-0.9 0.9)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%232f5fa8' stroke='%232f5fa8' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='28.0' y2='-124.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='28.0' y2='-124.4' stroke='%232f5fa8' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='28.0' cy='-124.4' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -80.0 L12 -80.0 L15 -19.2 L-5 -19.2 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-131.0' r='8' fill='%23f2f0ea'/%3E%3Cpath d='M-15.5 -108.0 C-20 -131.0 12 -137.0 15 -118.0 C6 -120.0 -5 -121.0 -15.5 -108.0 Z' fill='%23f2f0ea'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -107.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='799.0' y1='160.0' x2='786.0' y2='108.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round' /%3E%3Ccircle cx='786.0' cy='107.0' r='5.0' fill='%23c2410c' stroke='%233b3a36' stroke-width='2.5'/%3E%3Cline x1='170.0' y1='298.0' x2='286.4' y2='142.8' stroke='%231d4ed8' stroke-width='7' stroke-linecap='round' /%3E%3Cpolygon points='296.0,130.0 278.5,139.7 291.6,149.5' fill='%231d4ed8'/%3E%3Cline x1='302.0' y1='130.0' x2='750.0' y2='130.0' stroke='%23c2410c' stroke-width='7' stroke-linecap='round' /%3E%3Cpolygon points='766.0,130.0 747.7,121.8 747.7,138.2' fill='%23c2410c'/%3E%3Ctext x='213.0' y='214.0' font-size='26' fill='%231d4ed8' text-anchor='middle' %3E5%3C/text%3E%3Ctext x='441.0' y='162.0' font-size='26' fill='%23c2410c' text-anchor='middle' %3E5%3C/text%3E%3Cline x1='170.0' y1='298.0' x2='296.0' y2='298.0' stroke='%233b3a36' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 7'/%3E%3Cline x1='296.0' y1='298.0' x2='296.0' y2='130.0' stroke='%233b3a36' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 7'/%3E%3Ctext x='312.0' y='226.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3E4%3C/text%3E%3Ctext x='258.2' y='290.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Phòng hòa nhạc nhìn từ bên cạnh.
+Tiếng của dây trầm đi lên tấm ván, rồi đi ngang ra hàng ghế
+cuối.</figcaption>
+</figure>
+<h2 id="gần-quá">Gần quá</h2>
+<p>“Tôi chỉ nghe thấy tay trái của cô thôi, cô Eleanor ạ,” đến trưa bà
+Rosamund gọi lên. “Tay phải bay qua mũ tôi mất rồi.”</p>
+<p>Cô Verity lại chui xuống dưới nắp đàn. Dây cao thì khác hẳn. Chúng
+gửi tiếng ra gần như nằm ngang, năm bước ra trước mới lên một phần năm
+bước:
+<span class="tex">(5;\,\text{0,2})</span>.
+Thế đã gần đúng rồi. Nhưng căn phòng dài ba mươi mét, và ra đến cuối thì
+cao quá mất hơn một mét.</p>
+<p>“Vậy cho chúng một tấm gương riêng,” Oliver nói. Ông Edmund về lấy
+cái khay bạc to nhất trong tiệm, còn Oliver vẽ mũi tên mới lên một tờ
+chương trình mới, rồi vẽ bên cạnh mũi tên họ muốn có.</p>
+<p>Cậu tìm mãi không biết bắt đầu từ đâu. Hai đầu mũi tên cách nhau một
+milimét. Cái chấm bút chì của cậu còn to hơn thế.</p>
+<p>Cậu cố đặt chấm chồng lên chấm, rồi miết. Để cho chắc, cậu làm lại,
+và được một nếp khác. Lần thứ ba lại khác nữa. “Ba tấm gương liền,” cậu
+nói, “mà anh làm từ cùng hai mũi tên!”</p>
+<p>“Tại chúng gần giống hệt nhau,” Alice nói. “Cái mình cần là <em>chỗ
+khác nhau</em>, mà chỗ ấy thì hầu như không có. Toàn là ngón tay cái của
+anh thôi.”</p>
+<p>Cô xoay tờ giấy hết chiều này sang chiều khác. Gương đâu chỉ biết làm
+một việc. Nó gửi mũi tên ra trước được, thì cũng gửi <em>ngược lại</em>
+được. Cô chấm một chấm ở phía bên kia, xa đúng bằng thế và nằm ngay đối
+diện. Từ đầu mũi tên này sang đầu kia giờ là mười ô. Rộng bằng cả bàn
+tay cô, và hơn kém một chấm bút chì thì chẳng sao cả.</p>
+<p>“Alice,” Oliver nói, “thế là em gửi nhạc đi ngược hướng khán giả.
+Đằng ấy là <em>bức tường</em> mà!”</p>
+<p>“Vâng,” Alice nói. “Thế tường thì làm gì ạ?”</p>
+<p>Bác William quay lại nhìn bức tường. Đá trần, thẳng đứng không chê
+vào đâu được. “Tôi cứ thắc mắc mãi, sao bà không bao giờ cho ai treo rèm
+ở đấy,” bác nói.</p>
+<p>Cái khay của ông Edmund được dựng gần như thẳng đứng trước nắp đàn.
+Tiếng dây cao từ khay đi về phía bức tường, rồi bức tường gửi nó trở
+lại, bay ngang qua cây đàn, thẳng vào phòng.</p>
+<p>Ở cuối phòng, hai que đan giơ lên.</p>
+<figure>
+<img alt="Hình 3. Bên trái, hai đầu mũi tên sát nhau quá, nên mỗi lần miết lại ra một nếp khác. Bên phải, mũi tên đi về phía bên kia, và chỉ có một nếp gấp." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 400' width='820' height='400' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EOn the left two arrows that are almost the same, and three different creases between them. On the right one arrow goes to the right and the other to the left, with one upright crease%3C/title%3E%3Crect width='820' height='400' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='820.0' height='400.0' fill='%23fffdf7' /%3E%3Cline x1='400.0' y1='30.0' x2='400.0' y2='370.0' stroke='%233b3a36' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='64.0' y1='210.0' x2='342.8' y2='198.8' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='354.0,198.4 341.0,193.2 341.5,204.6' fill='%231d4ed8'/%3E%3Cline x1='64.0' y1='210.0' x2='342.8' y2='210.0' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='354.0,210.0 341.2,204.3 341.2,215.7' fill='%23c2410c'/%3E%3Cline x1='32.6' y1='194.9' x2='346.4' y2='345.5' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' stroke-dasharray='12 8'/%3E%3Cline x1='29.2' y1='210.7' x2='377.1' y2='203.7' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' stroke-dasharray='12 8'/%3E%3Cline x1='33.2' y1='226.1' x2='341.6' y2='65.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' stroke-dasharray='12 8'/%3E%3Ccircle cx='64.0' cy='210.0' r='6.0' fill='%233b3a36' /%3E%3Cline x1='445.0' y1='210.0' x2='775.0' y2='203.4' stroke='%233b3a36' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='3 6'/%3E%3Cline x1='610.0' y1='210.0' x2='760.6' y2='204.0' stroke='%231d4ed8' stroke-width='6' stroke-linecap='round' /%3E%3Cpolygon points='775.0,203.4 758.3,196.7 758.9,211.4' fill='%231d4ed8'/%3E%3Cline x1='610.0' y1='210.0' x2='459.4' y2='210.0' stroke='%23c2410c' stroke-width='6' stroke-linecap='round' /%3E%3Cpolygon points='445.0,210.0 461.4,217.3 461.4,202.7' fill='%23c2410c'/%3E%3Cline x1='613.2' y1='368.4' x2='606.8' y2='51.6' stroke='%233b3a36' stroke-width='4' stroke-linecap='round' stroke-dasharray='12 8'/%3E%3Ccircle cx='610.0' cy='210.0' r='6.0' fill='%233b3a36' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Bên trái, hai đầu mũi tên sát
+nhau quá, nên mỗi lần miết lại ra một nếp khác. Bên phải, mũi tên đi về
+phía bên kia, và chỉ có một nếp gấp.</figcaption>
+</figure>
+<p>“Máy tính nào cũng làm thế,” giáo sư nói. “Có hai tấm gương để chọn,
+và nó lấy tấm ở xa. Rồi nó đổi dấu, mà đổi dấu thì chẳng mất gì.”</p>
+<p>Tối hôm ấy, trong nắp đàn, dưới những dòng mực nâu có thêm mấy dòng
+bút chì:</p>
+<div class="verse">
+<div class="line-block">Đầu kề đầu, miết một đường,<br>
+Nếp trên giấy ấy là gương ta cần.<br>
+Nằm theo gương, chẳng xoay vần,<br>
+Đứng ngang thì phải một lần sang bên.<br>
+Đôi khi hai mũi sát liền,<br>
+Ngón tay chẳng biết miết lên chỗ nào,<br>
+Bên kia, xa hẳn, gửi vào,<br>
+Bức tường khắc biết phải trao trả về.</div>
+</div>
+<div id="fold-line" class="play">
+<p><img alt="Squared paper with a blue arrow, a dashed crease and the red image of the arrow. Two rings mark the places where it can land" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 420' width='640' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ESquared paper with a blue arrow, a dashed crease and the red image of the arrow. Two rings mark the places where it can land%3C/title%3E%3Crect width='640' height='420' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='640.0' height='420.0' fill='%23fffdf7' /%3E%3Cline x1='12.0' y1='0.0' x2='12.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='56.0' y1='0.0' x2='56.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='100.0' y1='0.0' x2='100.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='144.0' y1='0.0' x2='144.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='188.0' y1='0.0' x2='188.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='232.0' y1='0.0' x2='232.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='276.0' y1='0.0' x2='276.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='320.0' y1='0.0' x2='320.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='364.0' y1='0.0' x2='364.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='408.0' y1='0.0' x2='408.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='452.0' y1='0.0' x2='452.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='496.0' y1='0.0' x2='496.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='540.0' y1='0.0' x2='540.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='584.0' y1='0.0' x2='584.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='628.0' y1='0.0' x2='628.0' y2='420.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='6.0' x2='640.0' y2='6.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='50.0' x2='640.0' y2='50.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='94.0' x2='640.0' y2='94.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='138.0' x2='640.0' y2='138.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='182.0' x2='640.0' y2='182.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='226.0' x2='640.0' y2='226.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='270.0' x2='640.0' y2='270.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='314.0' x2='640.0' y2='314.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='358.0' x2='640.0' y2='358.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='402.0' x2='640.0' y2='402.0' stroke='%23d8d2c2' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='82.4' y1='349.2' x2='557.6' y2='190.8' stroke='%233b3a36' stroke-width='4' stroke-linecap='round' stroke-dasharray='14 9'/%3E%3Cline x1='320.0' y1='270.0' x2='442.4' y2='106.8' stroke='%231d4ed8' stroke-width='7' stroke-linecap='round' /%3E%3Cpolygon points='452.0,94.0 434.5,103.7 447.6,113.5' fill='%231d4ed8'/%3E%3Cline x1='320.0' y1='270.0' x2='515.8' y2='327.1' stroke='%23c2410c' stroke-width='7' stroke-linecap='round' /%3E%3Cpolygon points='531.2,331.6 516.0,318.7 511.4,334.3' fill='%23c2410c'/%3E%3Ccircle cx='540.0' cy='270.0' r='14.0' fill='none' stroke='%23c2410c' stroke-width='4'/%3E%3Ccircle cx='100.0' cy='270.0' r='14.0' fill='none' stroke='%23c2410c' stroke-width='3' stroke-dasharray='5 5'/%3E%3Ccircle cx='320.0' cy='270.0' r='7.0' fill='%233b3a36' /%3E%3C/svg%3E"></p>
+<p><strong>Nếp gấp.</strong> Xoay nếp gấp quanh điểm gốc cho đến khi mũi
+tên rơi đúng vào dấu. Rồi bấm nút “Gần quá” và thử lại với một ngón tay
+cái vụng về. Hãy chấm dấu ở phía bên kia, xem khác thế nào. Làm trên
+giấy: lấy giấy mỏng, từ một điểm vẽ hai mũi tên dài bằng nhau, đặt đầu
+trùng đầu, giơ trước đèn rồi miết.</p>
+</div>
+<h2 id="tám-giờ-tối-thứ-bảy">Tám giờ tối thứ bảy</h2>
+<p>Đủ cả chín trăm người. Ngồi hàng đầu có bác thợ bánh mì. Ngồi hàng
+cuối có bà Rosamund, vì giờ bà không chịu đổi chỗ nữa.</p>
+<p>Cô Eleanor bước ra, ngồi xuống, nhìn tấm ván trên đầu, nhìn cái khay,
+nhìn mười sợi dây mới. Rồi cô bắt đầu. Tay trái chơi điệu Sóng, tay phải
+chơi Hành Khúc. Hai điệu vuông góc với nhau, và ra đến hàng ghế cuối vẫn
+còn vuông góc.</p>
+<p>Alice chờ phím đàn câm. Nó đến ở dòng thứ chín. Tiếng gỗ gõ khẽ một
+cái, rồi đến dấu lặng. Và trong khoảng lặng giữa hai nốt nhạc, có thể
+nghe thấy tiếng một chiếc kéo tỉa vườn.</p>
+<p><em>Xoẹt.</em></p>
+<p>Đúng nhịp, không sai một ly. Oliver nhìn Alice. Cửa sổ đóng kín, mà
+quảng trường Đồng Hồ thì làm gì có vườn. Khi dòng nhạc ấy trở lại, tiếng
+kéo cũng trở lại, và hình như trong phòng không ai thấy lạ cả.</p>
+<p>Giờ nghỉ, bà Rosamund cắp túi len đi xuống chỗ cây đàn.</p>
+<p>“Hay lắm, cô Eleanor ạ,” bà nói. “Tôi nghe được cả ba.”</p>
+<p>“Cả ba?” cô Eleanor hỏi.</p>
+<p>“Tay trái, tay phải, với cô.”</p>
+<p>Không ai nói gì. Ông Arthur nhìn xuống đôi giày.</p>
+<p>“Cô ngân nga,” cuối cùng ông nói. “Mỗi khi cô đàn. Lúc nào cũng thế.
+Tôi ngồi cạnh cô mười một năm. Tôi cứ tưởng ai cũng nghe thấy. Tôi tưởng
+<em>cô</em> cũng nghe thấy.”</p>
+<p>“Tôi <em>không</em> ngân nga,” cô Eleanor nói.</p>
+<p>Ông Arthur chẳng nói chẳng rằng, đưa cho Alice tờ giấy ông vừa ghi
+dòng cuối của tối nay, ghi bằng bút chì, vì lần nào ông cũng ghi. Trên
+giấy là
+<span class="tex">(12,-8,-6,2)</span>.
+Alice tính không lâu. Hai phần Sóng, như mọi khi, và ba phần Hành Khúc.
+Phần còn lại là mạnh, nhẹ, nhẹ, mạnh, và nó có mặt bảy lần.</p>
+<p>“Người Lạ,” Oliver nói.</p>
+<p>Cô Eleanor tái mặt đi, rồi đỏ bừng lên. “Nhưng tối nào nó cũng to hơn
+tối trước!”</p>
+<p>“Vì tối nào cô cũng đàn <em>hay</em> hơn tối trước,” ông Arthur nói.
+“Cô chỉ ngân nga khi cô quên mất là mình đang ở đó.”</p>
+<p>“Thế mà tôi đã nghỉ đàn vì nó,” cô Eleanor nói chậm rãi. “Tôi tưởng
+nó làm hỏng hai điệu kia.”</p>
+<p>“Nó có làm hỏng được đâu ạ,” Alice nói. “Nó vuông góc với cả hai mà.
+Nhân với tay trái của cô thì bằng không, nhân với tay phải cũng bằng
+không. Nó chưa từng lấy mất của hai tay cô chút gì. Lẽ ra lúc nào cô
+cũng có đủ cả ba.”</p>
+<p>Cô Eleanor ngồi xuống ghế đàn. Một lúc lâu. Rồi cô hỏi bà
+Rosamund:</p>
+<p>“Ngồi hàng cuối cũng nghe thấy nó ạ?”</p>
+<p>“Không sót nốt nào.”</p>
+<p>“Tốt,” cô Eleanor nói.</p>
+<figure>
+<img alt="Hình 4. Buổi hòa nhạc, và dãy số bút chì của ông Arthur. W là điệu Sóng, M là Hành Khúc, S là Người Lạ." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 520' width='820' height='520' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA pianist at a grand piano under a tilted board. Below, bars for four beats: two times W, three times M and seven times S together make the row 12, minus 8, minus 6, 2%3C/title%3E%3Crect width='820' height='520' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='820.0' height='520.0' fill='%23efe3cf' /%3E%3Cpath d='M0 0 H96 C72 90 78 190 40 284 H0 Z M820 0 H724 C748 90 742 190 780 284 H820 Z' fill='%239b2f3f' stroke='%233b3a36'/%3E%3Cpath d='M0 270 H820 V306 H0 Z' fill='%23d2b07c' stroke='%233b3a36'/%3E%3Cline x1='260.0' y1='88.0' x2='560.0' y2='30.0' stroke='%233b3a36' stroke-width='15' stroke-linecap='round' /%3E%3Cline x1='263.0' y1='87.0' x2='557.0' y2='31.0' stroke='%23c98f4a' stroke-width='9' stroke-linecap='round' /%3E%3Cg transform='translate(232 282) scale(0.95 0.95)'%3E%3Cpath d='M-6 -22.5 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.5 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -96.0 L11 -96.0 L15 -18.5 L-15 -18.5 Z' fill='%232b3350' stroke='%232b3350' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-90.0' x2='37.2' y2='-119.2' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-90.0' x2='37.2' y2='-119.2' stroke='%232b3350' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='37.2' cy='-119.2' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-115.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-2 -80.0 L12 -80.0 L14 -20.5 L-6 -20.5 Z' fill='%23f3ecd9'/%3E%3Ccircle cx='-13' cy='-129.0' r='8' fill='%233a2a22'/%3E%3Cpath d='M-15.5 -111.0 C-20 -133.0 12 -139.0 15 -120.0 C6 -121.0 -4 -123.0 -15.5 -111.0 Z' fill='%233a2a22'/%3E%3Cline x1='-14' y1='-113.0' x2='6' y2='-123.0' stroke='%23c79a2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -109.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='196.0' y='232.0' width='52.0' height='10.0' fill='%237a2f2f' stroke='%233b3a36' stroke-width='2.5'/%3E%3Cline x1='204.0' y1='242.0' x2='200.0' y2='284.0' stroke='%233b3a36' stroke-width='5' stroke-linecap='round' /%3E%3Cline x1='240.0' y1='242.0' x2='244.0' y2='284.0' stroke='%233b3a36' stroke-width='5' stroke-linecap='round' /%3E%3Cline x1='300.0' y1='236.0' x2='300.0' y2='284.0' stroke='%232f2e33' stroke-width='10' stroke-linecap='round' /%3E%3Cline x1='500.0' y1='236.0' x2='500.0' y2='284.0' stroke='%232f2e33' stroke-width='10' stroke-linecap='round' /%3E%3Cpath d='M272 186 H510 C526 186 530 198 530 212 V240 H272 Z' fill='%232f2e33' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M290 186 L330 96 C400 84 480 108 514 186 Z' fill='%2346454c' stroke='%233b3a36' stroke-width='2.5'/%3E%3Crect x='258.0' y='212.0' width='44.0' height='11.0' fill='%23fbf8ef' stroke='%233b3a36' stroke-width='1.5'/%3E%3Cg transform='translate(612 284) scale(-0.95 0.95)'%3E%3Cpath d='M-6 -22.5 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.5 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -96.0 L11 -96.0 L15 -18.5 L-15 -18.5 Z' fill='%2380868f' stroke='%2380868f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-90.0' x2='48.6' y2='-95.8' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-90.0' x2='48.6' y2='-95.8' stroke='%2380868f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.6' cy='-95.8' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-115.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -98.0 L11 -98.0 L14 -32.5 L-4 -32.5 Z' fill='%239b2f3f'/%3E%3Ccircle cx='6' cy='-86.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-72.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-58.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-15 -111.0 C-19 -118.0 -16 -124.0 -9 -125.0 C-8 -119.0 -10 -114.0 -15 -111.0 Z' fill='%235d5850'/%3E%3Cpath d='M-13 -123.0 L-10 -142.0 C-4 -146.0 8 -146.0 12 -141.0 L13 -123.0 Z' fill='%235d5850'/%3E%3Cpath d='M-13 -127.0 L13 -127.0' stroke='%23c79a2b' stroke-width='4'/%3E%3Cpath d='M-23 -123.0 L23 -123.0' stroke='%235d5850' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M0 -107.0 C3 -112.0 6 -111.0 8 -109.0 C10 -111.0 14 -112.0 18 -108.0' fill='none' stroke='%235d5850' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(684 284) scale(-0.9 0.9)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%232f5fa8' stroke='%232f5fa8' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='34.0' y2='-120.2' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='34.0' y2='-120.2' stroke='%232f5fa8' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='34.0' cy='-120.2' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -80.0 L12 -80.0 L15 -19.2 L-5 -19.2 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-131.0' r='8' fill='%23f2f0ea'/%3E%3Cpath d='M-15.5 -108.0 C-20 -131.0 12 -137.0 15 -118.0 C6 -120.0 -5 -121.0 -15.5 -108.0 Z' fill='%23f2f0ea'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -107.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='0.0' y='306.0' width='820.0' height='214.0' fill='%23fffdf7' /%3E%3Cline x1='0.0' y1='306.0' x2='820.0' y2='306.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='38.0' y1='420.0' x2='182.0' y2='420.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Crect x='48.0' y='407.6' width='26.0' height='12.4' fill='%231d4ed8' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='80.0' y='407.6' width='26.0' height='12.4' fill='%231d4ed8' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='112.0' y='420.0' width='26.0' height='12.4' fill='%231d4ed8' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='144.0' y='420.0' width='26.0' height='12.4' fill='%231d4ed8' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='110.0' y='506.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3EW%3C/text%3E%3Cline x1='218.0' y1='420.0' x2='362.0' y2='420.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Crect x='228.0' y='401.4' width='26.0' height='18.6' fill='%23c2410c' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='260.0' y='420.0' width='26.0' height='18.6' fill='%23c2410c' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='292.0' y='401.4' width='26.0' height='18.6' fill='%23c2410c' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='324.0' y='420.0' width='26.0' height='18.6' fill='%23c2410c' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='290.0' y='506.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3EM%3C/text%3E%3Cline x1='398.0' y1='420.0' x2='542.0' y2='420.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Crect x='408.0' y='376.6' width='26.0' height='43.4' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='440.0' y='420.0' width='26.0' height='43.4' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='472.0' y='420.0' width='26.0' height='43.4' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='504.0' y='376.6' width='26.0' height='43.4' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='470.0' y='506.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3ES%3C/text%3E%3Cline x1='608.0' y1='420.0' x2='752.0' y2='420.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Crect x='618.0' y='345.6' width='26.0' height='74.4' fill='%233b3a36' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='650.0' y='420.0' width='26.0' height='49.6' fill='%233b3a36' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='682.0' y='420.0' width='26.0' height='37.2' fill='%233b3a36' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='714.0' y='407.6' width='26.0' height='12.4' fill='%233b3a36' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='631.0' y='506.0' font-size='21' fill='%233b3a36' text-anchor='middle' %3E12%3C/text%3E%3Ctext x='663.0' y='506.0' font-size='21' fill='%233b3a36' text-anchor='middle' %3E%E2%88%928%3C/text%3E%3Ctext x='695.0' y='506.0' font-size='21' fill='%233b3a36' text-anchor='middle' %3E%E2%88%926%3C/text%3E%3Ctext x='727.0' y='506.0' font-size='21' fill='%233b3a36' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='200.0' y='430.0' font-size='34' fill='%233b3a36' text-anchor='middle' %3E+%3C/text%3E%3Ctext x='380.0' y='430.0' font-size='34' fill='%233b3a36' text-anchor='middle' %3E+%3C/text%3E%3Ctext x='574.0' y='430.0' font-size='34' fill='%233b3a36' text-anchor='middle' %3E=%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Buổi hòa nhạc, và dãy số bút chì
+của ông Arthur. W là điệu Sóng, M là Hành Khúc, S là Người
+Lạ.</figcaption>
+</figure>
+<h2 id="bí-mật-toán-học">Bí mật toán học</h2>
+<p>Lấy một mũi tên
+<span class="tex">\mathbf v</span>
+đứng vuông góc với mặt gương. Tấm gương để yên mọi thứ vuông góc với
+<span class="tex">\mathbf v</span>,
+và lật ngược mọi thứ nằm dọc theo
+<span class="tex">\mathbf v</span>.
+Vì thế phải bỏ cái bóng trên
+<span class="tex">\mathbf v</span>
+đi hai lần:</p>
+<div class="tex-d">H\mathbf x=\mathbf x-2\,\frac{\mathbf v\cdot\mathbf x}{\mathbf v\cdot\mathbf v}\,\mathbf v,\qquad H=I-\frac{2\,\mathbf v\mathbf v^{\mathsf T}}{\mathbf v^{\mathsf T}\mathbf v}</div>
+<p>Đó là <strong>phép phản xạ Householder</strong>. Soi gương hai lần
+thì mọi thứ lại như cũ, nên
+<span class="tex">H^2=I</span>.
+Nó không làm thay đổi độ dài nào, nên nó trực giao, và đường về của nó
+là chính nó. Còn nếu
+<span class="tex">\mathbf x</span>
+và
+<span class="tex">\mathbf y</span>
+dài bằng nhau thì
+<span class="tex">\mathbf v=\mathbf x-\mathbf y</span>
+cho ta đúng tấm gương gửi
+<span class="tex">\mathbf x</span>
+thành
+<span class="tex">\mathbf y</span>.
+Với
+<span class="tex">(3,4)</span>,
+có hai tấm gương làm nó nằm ngang:</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Gửi
+<span class="tex">(3,4)</span>
+đến</th>
+<th>Mũi tên
+<span class="tex">\mathbf v</span></th>
+<th>Bảng
+<span class="tex">H</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(5,0)</span></td>
+<td><span class="tex">(-2,4)</span></td>
+<td><span class="tex">\begin{bmatrix}\text{0,6}&amp;\text{0,8}\\\text{0,8}&amp;-\text{0,6}\end{bmatrix}</span></td>
+</tr>
+<tr>
+<td><span class="tex">(-5,0)</span></td>
+<td><span class="tex">(8,4)</span></td>
+<td><span class="tex">\begin{bmatrix}-\text{0,6}&amp;-\text{0,8}\\-\text{0,8}&amp;\text{0,6}\end{bmatrix}</span></td>
+</tr>
+</tbody>
+</table>
+<p>Trên giấy, tấm nào cũng tốt như nhau. Nhưng ngón tay cái của máy tính
+rất to, vì máy phải làm tròn. Nếu số đầu tiên của
+<span class="tex">\mathbf x</span>
+dương, máy gửi
+<span class="tex">\mathbf x</span>
+sang phía âm. Khi ấy nó cộng hai số, ở chỗ mà nếu làm cách kia thì phải
+trừ hai số gần bằng nhau.</p>
+<p>Máy cần mũi tên nằm ngang để làm gì? Để tạo ra số không. Tấm gương
+thứ nhất biến cột đầu của một bảng thành một số, bên dưới toàn số không.
+Tấm thứ hai để yên cột ấy và làm hệt như thế với cột sau:</p>
+<div class="tex-d">\begin{bmatrix}-\text{0,6}&amp;-\text{0,8}\\-\text{0,8}&amp;\text{0,6}\end{bmatrix}\begin{bmatrix}3&amp;1\\4&amp;3\end{bmatrix}=\begin{bmatrix}-5&amp;-3\\0&amp;1\end{bmatrix}</div>
+<p>Cuối cùng còn lại một tam giác, và đó là
+<span class="tex">R</span>
+của hôm thứ năm. Các tấm gương gộp lại thành
+<span class="tex">Q</span>.
+Vẫn là
+<span class="tex">A=QR</span>
+như trong lò rèn, nhưng không có gì bị uốn, cũng không có gì bị cắt đi.
+Vì vậy các cánh tay vẫn vuông góc, kể cả khi lúc đầu chúng gần như trùng
+nhau. Đó là cách chữa mà chúng tôi đã hứa với bạn hôm thứ năm.</p>
+<h2 id="thử-ở-nhà-tấm-gương-nói-thật">Thử ở nhà: tấm gương nói thật</h2>
+<p>Đứng trước gương và giơ tay phải lên. Người trong gương giơ bàn tay ở
+cùng phía với bạn, và với người ấy thì đó là tay trái. Bây giờ lấy hai
+chiếc gương nhỏ, ghép lại như quyển sách mở, thật vuông góc với nhau.
+Nhìn vào góc giữa hai gương rồi lại giơ tay phải. Lần này người trong
+gương giơ tay ở phía bên kia, đúng như một người thật đứng đối diện bạn.
+Hai tấm gương đã lật bạn hai lần, và lật hai lần thì thành quay, không
+còn là ảnh trong gương nữa.</p>
+<h2 id="câu-đố">Câu đố</h2>
+<ol>
+<li>Tiếng của một sợi dây khác đi theo
+<span class="tex">(5,12)</span>,
+và nó phải nằm ngang. Hai tấm gương nào làm được việc ấy? Máy tính sẽ
+chọn tấm nào?</li>
+<li>Gửi
+<span class="tex">(3,4)</span>
+qua tấm gương thứ nhất trong bảng ở trên, rồi gửi kết quả qua tấm thứ
+hai. Nó đến đâu? Còn một mũi tên bất kỳ thì đến đâu?</li>
+<li>Bốn phách cũng làm được. Một tấm gương gửi
+<span class="tex">(1,1,1,1)</span>
+đến
+<span class="tex">(-2,0,0,0)</span>.
+Trước khi tính, hãy nói xem: qua tấm gương ấy, số đầu tiên của Hành Khúc
+<span class="tex">(1,-1,1,-1)</span>
+phải là số mấy? Rồi tìm nốt các số kia.</li>
+</ol>
+<div class="answers">
+<p><strong>1.</strong> Độ dài là 13. Mũi tên
+<span class="tex">(-8,12)</span>
+gửi nó đến
+<span class="tex">(13,0)</span>,
+còn
+<span class="tex">(18,12)</span>
+gửi nó đến
+<span class="tex">(-13,0)</span>.
+Máy tính chọn tấm thứ hai. <strong>2.</strong> Đến
+<span class="tex">(-3,-4)</span>.
+Mũi tên nào cũng đến đúng chỗ đối diện, vì hai tấm gương vuông góc với
+nhau. Đó chính là quyển sách mở. <strong>3.</strong> Phải là số không.
+Hành Khúc vuông góc với
+<span class="tex">(1,1,1,1)</span>,
+gương thì giữ nguyên mọi góc vuông, nên Hành Khúc mới vuông góc với
+<span class="tex">(-2,0,0,0)</span>.
+Với
+<span class="tex">\mathbf v=(3,1,1,1)</span>,
+ta được
+<span class="tex">(0,-\frac43,\frac23,-\frac43)</span>.
+Độ dài của nó vẫn là 2.</p>
+</div>
+<h2 id="chỗ-câu-chuyện-nói-chưa-thật">Chỗ câu chuyện nói chưa thật</h2>
+<p>Âm thanh không phải mũi tên. Nó tỏa ra mọi phía, và chỉ những nốt
+cao, có sóng ngắn, mới bị tấm ván hắt lại như ánh sáng bị gương hắt lại.
+Nốt trầm thì đi vòng qua. Vì thế trong một phòng hòa nhạc thật, người ta
+sẽ đối xử với hai tay ngược lại, và người ta sẽ đo hàng tuần. Tiếng nhạc
+từ bức tường trở lại cũng còn phải lọt qua cái khay của ông Edmund,
+chuyện này trong phòng không ai nhắc tới. Và không ai tách được ba phần
+của một buổi hòa nhạc chỉ bằng bốn con số bút chì. Nhưng một người có
+thể ngân nga bên đàn suốt nhiều năm mà không hay biết, chuyện ấy thì có
+thật. Có một tấm thẻ nói về nó.</p>
+<h2 id="trên-bến-tàu">Trên bến tàu</h2>
+<p>Chuông báo phần hai đang reo thì có người ngã nhào vào cửa hậu. Đó là
+bác Henry ở đài thiên văn. Bác không đội mũ, tay ôm chặt một quyển sổ
+lớn trước ngực.</p>
+<p>“Năm đêm,” bác nói khi đã thở được. “Cái đốm sáng mới ấy. Tôi đo năm
+lần, không sai lần nào, mà năm con số chẳng con nào chịu con nào! Tuần
+sau cả làng muốn <em>tôi</em> nói cho biết nó sẽ ở đâu.”</p>
+<p>“Thế con số nào sai ạ?” Oliver hỏi.</p>
+<p>“Chẳng con nào sai cả! Khổ là ở chỗ ấy.”</p>
+<p>“Ngồi xuống đi bác,” cô Eleanor nói. “Lát nữa bác tuyệt vọng cũng còn
+kịp. Bây giờ là nhạc đã.”</p>
+<p>Cô bước ra, cô đàn, và lần này thì cô biết. Ở giữa có một bài hát
+không ghi trên tờ nhạc nào. Cô hát như cô vẫn hát xưa nay, miệng chỉ hé
+ra một chút, thế mà ngồi tận hàng cuối vẫn nghe rõ từng lời.</p>
+<div class="verse">
+<div class="line-block">Bàn tay bên trái một đường,<br>
+Bàn tay bên phải chọn phương của mình.<br>
+Giữa hai, ai bước lặng thinh,<br>
+Bao năm tôi chẳng biết hình dáng ai.<br>
+Chẳng hề vướng nhịp cả hai.<br>
+Tôi thưa: “Tên gọi là ai, hỡi người?”<br>
+“Đêm nào ta cũng đây thôi,”<br>
+Người cười, “ta với người ngồi là ta.”</div>
+</div>
+<p>Bác Henry ngồi giữa Alice và Oliver, trên đầu gối là năm con số. Mãi
+đến khi hết nhạc bác mới nhớ ra để nhìn chúng.</p>
+<h2 id="hai-tấm-thẻ-trong-ngăn-kéo-của-giáo-sư">Hai tấm thẻ trong ngăn
+kéo của giáo sư</h2>
+<p><em>Điều gì viết trên thẻ đều có thật. Còn lại là truyện.</em></p>
+<div class="card">
+<p><strong>Người ấy là ai? · Ông Householder thật</strong></p>
+<p>Alston Householder sinh năm 1904 ở Rockford, bang Illinois. Vào đại
+học, thoạt đầu ông học triết chứ không học toán. Sau khi lấy bằng tiến
+sĩ năm 1937, ông làm tám năm về toán học của sự sống, và là đồng tác giả
+một cuốn sách về hệ thần kinh. Năm 1946 ông đến phòng thí nghiệm Oak
+Ridge và lại đổi nghề lần nữa: có máy tính mới rồi, tính thế nào cho
+tốt? Khi ấy có rất nhiều phương pháp, và ông chỉ ra rằng không ít phương
+pháp thật ra chỉ là một, mặc áo khác nhau. Năm 1961 ông mời các chuyên
+gia về họp ở dãy núi Smoky. Những cuộc họp ấy vẫn tiếp tục cả sau khi
+ông đã rời đi.</p>
+<p><em>Nguồn: MacTutor History of Mathematics, “Alston Scott
+Householder”.</em></p>
+</div>
+<div class="card">
+<p><strong>Lời của chính họ · “Nó cứ thế mà có thôi”</strong></p>
+<p>Nghệ sĩ dương cầm người Canada Glenn Gould vừa đàn vừa hát, và trong
+các bản thu của ông ta nghe được tiếng hát ấy. Năm 1974, một nhà báo hỏi
+nếu bỏ được thì ông có bỏ không. Có chứ, Gould đáp, giá mà nó chỉ nằm ở
+một tần số, một tần số mà cây đàn không cần tới: “Tôi sẽ cắt nó đi ngay
+trong một giây; với tôi nó chẳng phải vốn quý gì, nó chỉ là một thứ
+không tránh được, lúc nào cũng đi theo tôi.” Hồi ông chín, mười tuổi,
+người ta đã nói với ông y như bây giờ. Một lần khác ông bảo, không có nó
+thì ông chơi “kém đi rất nhiều”.</p>
+<p><em>Nguồn: bài phỏng vấn của Jonathan Cott trên Rolling Stone, 1974,
+và Richard Beaudoin, “Gould’s Creaking Chair, Schoenberg’s Metric
+Clarity”, Music Theory Online 27.1, 2021.</em></p>
+</div>
+<div class="links">
+<p><strong>Truyện sau:</strong> 11.1. Bác Henry có năm nhân chứng, ai
+cũng nói thật, mà không đường thẳng nào đi qua cả năm.</p>
+<p><strong>Quay lại:</strong> 10.1, <em>Góc giữa hai điệu nhạc</em>, nơi
+Người Lạ chưa biết tên mình, và 3.5, <em>Tấm gương của những con
+số</em>, nơi một cái bảng soi gương lần đầu tiên.</p>
+<p><strong>Bưu thiếp từ ga A20</strong> (Những tấm gương không khép
+lại): <em>“Alice thân mến, tôi đứng giữa hai tấm gương, và có vô hạn ông
+tôi. Từ thứ ba đến giờ chúng tôi vẫn đang bàn xem ai phải quét tiệm.
+Edmund &amp; Sons, và Sons, và Sons, chi nhánh gương.”</em></p>
+<p><strong>Trong Math3 Handbook:</strong> A1, mục 10.7, định nghĩa
+<code>def:householder-reflection</code>, các mệnh đề
+<code>prop:orth-householder</code> và
+<code>prop:orth-householder-target</code>, ví dụ
+<code>ex:orth-reflect-34</code>, thuật toán
+<code>alg:householder-qr</code>, và cạm bẫy
+<code>pit:orth-householder-sign</code>.</p>
+</div>
+</article>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A1/10-06/">← 10.6 Cỗ máy không làm thay đổi khoảng cách</a><a href="/vi/tales/#A1">Tất cả các truyện</a><a rel="next" href="/vi/tales/read/A1/12-01/">12.1 Những mũi tên không cần số ảo →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.2.3, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+  </div>
+</footer>
+</body>
+</html>

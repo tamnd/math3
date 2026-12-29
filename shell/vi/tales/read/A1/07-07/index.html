@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phương pháp bí mật của ông Cramer: Truyện Xứ Toán</title>
+<meta name="description" content="Phương pháp bí mật của ông Cramer, một truyện trong bộ Truyện Xứ Toán. Xứ sở của những mũi tên, chương 7: Thửa ruộng của người đo đất.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/vi/tales/read/A1/07-07/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A1/07-07/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A1/07-07/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A1/07-07/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+<script src="/tales/js/tales.js" defer></script>
+<script src="/tales/js/A1/07-07.js" defer></script>
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/">Sách</a></li><li><a href="/vi/tales/" aria-current="true">Truyện</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
+    <nav class="langs" aria-label="Ngôn ngữ"><a href="/tales/read/A1/07-07/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/vi/tales/#A1">A1 · Xứ sở của những mũi tên</a> · Chương 7. Thửa ruộng của người đo đất</p>
+<h1>Phương pháp bí mật của ông Cramer</h1>
+</header>
+<div class="sofar">
+<p><strong>Chuyện đã qua.</strong> Mọi thứ đã sẵn sàng. Kho thóc có dấu,
+thửa ruộng có dấu, chỉ còn việc ký vào tờ giấy đất. Trưa Chủ nhật, ông
+thư ký sẽ từ lâu đài xuống. Từ tối thứ Bảy, tờ giấy nằm ngoài ruộng,
+trên chiếc bàn gấp của cô Gwen, có hòn đá chặn lên. Và trong đêm, Alice
+với Oliver nghe thấy một con ngỗng của ông Gregory kêu lên, nghe rất hài
+lòng.</p>
+</div>
+<p>Tờ giấy vẫn còn đó. Hòn đá cũng còn đó. Giữa hai thứ là hai cái
+lỗ.</p>
+<p><em>Từ hòn đá góc, đi (lỗ thủng) lần dọc bức tường và (lỗ thủng) lần
+dọc hàng rào. Giếng ở đấy.</em></p>
+<p>“Nó ăn mất mấy con số rồi,” cô Gwen nói. Cô giơ tờ giấy lên trời, và
+qua đó người ta nhìn thấy hai mẩu nhỏ của buổi sáng Chủ nhật. “Đúng mấy
+con số thôi. Còn lại vẫn nguyên.”</p>
+<p>“Số thì tôi viết bằng mực mộc qua,” bà Queenie nói. “Cho nó
+ngọt.”</p>
+<p>Con ngỗng đứng cạnh bàn, mắt nhìn đi đâu đâu.</p>
+<p>“Con này xưa nay vẫn ham đọc,” ông Gregory nói.</p>
+<figure>
+<img alt="Hình 1. Thiếu mất hai con số. Con ngỗng biết đấy, nhưng nó giữ trong bụng." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 360' width='760' height='360' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA deed with two holes stands on a folding table on the hill, the sky shows through the holes; around it stand five people, and under the table a goose looks away; on the hill behind stands a well%3C/title%3E%3Crect width='760' height='360' fill='%23fffdf7'/%3E%3Crect width='760' height='360' fill='%23dfeaf2'/%3E%3Cpath d='M0 150 Q200 92 420 130 T760 118 V360 H0 Z' fill='%23b9cf97'/%3E%3Cpath d='M0 250 Q300 214 760 246 V360 H0 Z' fill='%23cfe0b4'/%3E%3Cg transform='translate(676.0 146.0) scale(0.9)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Cpath d='M300 336 L330 262 M330 336 L300 262 M520 336 L550 262 M550 336 L520 262' stroke='%237a5a36' stroke-width='6'/%3E%3Crect x='276' y='252' width='300' height='12' rx='3' fill='%23a87c4c' stroke='%235e4426' stroke-width='1.6'/%3E%3Cpath fill-rule='evenodd' d='M330 60 H530 V236 H330 Z M366 116 q8 -12 22 -8 q16 -2 16 12 q8 14 -8 18 q-16 8 -26 -2 q-12 -8 -4 -20 Z M446 160 q10 -10 22 -5 q14 0 13 13 q6 13 -9 16 q-14 7 -24 -3 q-10 -9 -2 -21 Z' fill='%23fffdf7' stroke='%238d8063' stroke-width='2'/%3E%3Cline x1='350.0' y1='82.0' x2='510.0' y2='82.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='350.0' y1='98.0' x2='486.0' y2='98.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='350.0' y1='206.0' x2='470.0' y2='206.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='416.0' y1='122.0' x2='510.0' y2='122.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='350.0' y1='168.0' x2='432.0' y2='168.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='492.0' y1='168.0' x2='512.0' y2='168.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='350.0' y1='148.0' x2='400.0' y2='148.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='424.0' y1='142.0' x2='506.0' y2='142.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='350.0' y1='188.0' x2='440.0' y2='188.0' stroke='%23d8d2c2' stroke-width='2.4' stroke-linecap='round' /%3E%3Ccircle cx='486' cy='214' r='12' fill='%23c2410c' opacity='.8'/%3E%3Ccircle cx='512' cy='214' r='12' fill='%231d4ed8' opacity='.8'/%3E%3Cg transform='translate(252 344) scale(1.12 1.12)'%3E%3Cpath d='M-6 -23.0 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -23.0 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -100.0 L11 -100.0 L15 -19.0 L-15 -19.0 Z' fill='%235b6b8c' stroke='%235b6b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-94.0' x2='28.0' y2='-130.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-94.0' x2='28.0' y2='-130.4' stroke='%235b6b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='28.0' cy='-130.4' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-119.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-2 -84.0 L12 -84.0 L14 -21.0 L-6 -21.0 Z' fill='%23f3ecd9'/%3E%3Ccircle cx='-13' cy='-133.0' r='8' fill='%233a2a22'/%3E%3Cpath d='M-15.5 -115.0 C-20 -137.0 12 -143.0 15 -124.0 C6 -125.0 -4 -127.0 -15.5 -115.0 Z' fill='%233a2a22'/%3E%3Cline x1='-14' y1='-117.0' x2='6' y2='-127.0' stroke='%23c79a2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -113.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(160 342) scale(1.05 1.05)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%23a8503a' stroke='%23a8503a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='48.6' y2='-87.8' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='48.6' y2='-87.8' stroke='%23a8503a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.6' cy='-87.8' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23e6dfd0'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23e6dfd0'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(74 344) scale(1.05 1.05)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%237c6a45' stroke='%237c6a45' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='48.6' y2='-93.8' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='48.6' y2='-93.8' stroke='%237c6a45' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.6' cy='-93.8' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%23cbb58b'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%23cbb58b'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(602 346) scale(-0.95 0.95)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='28.9' y2='-88.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='28.9' y2='-88.0' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='28.9' cy='-88.0' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(688 348) scale(-0.95 0.95)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='40.5' y2='-81.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='40.5' y2='-81.9' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='40.5' cy='-81.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(424.0 344.0) scale(1.25 1.25)'%3E%3Cpath d='M-3 0 v8 M5 0 v8' stroke='%23d97706' stroke-width='2.4'/%3E%3Cpath d='M-20 -14 C-14 4 14 6 18 -8 C20 -18 6 -20 -4 -17 C-10 -16 -14 -16 -20 -14 Z' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.4'/%3E%3Cpath d='M14 -9 C12 -22 13 -32 18 -36' fill='none' stroke='%233b3a36' stroke-width='8.4' stroke-linecap='round'/%3E%3Cpath d='M14 -9 C12 -22 13 -32 18 -36' fill='none' stroke='%23fffdf7' stroke-width='5.8' stroke-linecap='round'/%3E%3Cpath d='M20 -39 L30 -35 L20 -33 Z' fill='%23d97706'/%3E%3Ccircle cx='19' cy='-37.4' r='1.3' fill='%233b3a36'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Thiếu mất hai con số. Con ngỗng
+biết đấy, nhưng nó giữ trong bụng.</figcaption>
+</figure>
+<p>“Thế hai số ấy là mấy ạ?” Alice hỏi.</p>
+<p>“Tôi biết đâu đấy,” bà Queenie nói. “Tôi chép từ tờ giấy cũ sang.
+Chép thì ai lại đi <em>đọc</em>. Còn tờ cũ thì sáng nay tôi nhóm bếp
+rồi.”</p>
+<h2 id="công-thức-chưa-ai-nấu-được">Công thức chưa ai nấu được</h2>
+<p>“Thì mình đo lại,” Oliver nói. “Giếng ở đâu ạ?”</p>
+<p>Cái giếng thì dễ tìm. Nó nằm trên đá, sáu mươi năm nay chưa nhúc
+nhích. Cô Gwen đã ghi nó theo ô vuông trong sổ, tính từ hòn đá góc thì
+chín ô về đông, tám ô lên bắc.</p>
+<p>“Vậy cô cứ viết <em>chín</em> với <em>tám</em>,” Oliver nói.</p>
+<p>“Trong giấy không nói ô. Trong giấy nói tường với hàng rào.” Cô Gwen
+đặt bản vẽ cổ nhất xuống bên cạnh. “Bức tường đi ba ô về đông, một ô lên
+bắc. Hàng rào hồi ấy đi một ô về đông, hai ô lên bắc. Câu này ông thư ký
+thuộc lòng. Chỉ cần số khác với sáu mươi năm trước là ông ấy biết
+ngay.”</p>
+<div class="tex-d">\text{tường}=\begin{pmatrix}3\\1\end{pmatrix}\qquad\text{hàng rào}=\begin{pmatrix}1\\2\end{pmatrix}\qquad\text{giếng}=\begin{pmatrix}9\\8\end{pmatrix}</div>
+<p>“Mấy lần tường, mấy lần hàng rào thì thành cái giếng?” Alice nói.</p>
+<p>“Hai phép tính, hai ẩn số. Để anh <em>kéo</em>,” Oliver nói, rồi lật
+mặt sau một tờ khai thuế.</p>
+<p>Nhưng bà Queenie đã vào nhà, rồi trở ra với một quyển sách nấu ăn
+phải buộc dây mới khỏi rời từng tờ. “Bà tôi có món cho việc này đấy,” bà
+nói. “Ở tít cuối sách, sau các loại mứt. Nhà tôi ba đời đem ra làm bánh.
+Lần nào cũng kết thúc bằng bột mì trên trần nhà.”</p>
+<p><em>Phương pháp bí mật của ông Cramer. Để biết trong cả mẻ có bao
+nhiêu phần của một thứ. Lấy thứ ấy ra. Đặt cả mẻ vào chỗ nó. Đo. Chia
+cho số đo lúc trước.</em></p>
+<p>“Chẳng thấy có mộc qua,” ông Gregory nói.</p>
+<p>“Chẳng thấy có <em>gì</em> cả,” bà Queenie nói. “Khổ thế đấy.”</p>
+<p>Alice đọc hai lần. Rồi cô nhìn bản vẽ. Có hai cạnh, bức tường và hàng
+rào, ở giữa là thửa ruộng, và con số của nó là năm.</p>
+<p>“Lấy thứ ấy ra,” cô lẩm bẩm, và lấy tay che bức tường đi. “Đặt cả mẻ
+vào chỗ nó.” Tay kia cô kẻ một đường từ hòn đá góc đến tận cái giếng.
+“Thế là thành một thửa ruộng mới. Một cạnh là giếng, một cạnh là hàng
+rào.”</p>
+<div class="tex-d">\begin{vmatrix}9&amp;1\\8&amp;2\end{vmatrix}=9\cdot2-8\cdot1=10</div>
+<p>Thửa ruộng ấy dài và hẹp, con số của nó là mười. Lúc trước là năm.
+Bạn đã thấy công thức muốn nói gì chưa? Hãy tự tay thử trước khi đọc
+tiếp. Bạn được đẩy cái giếng đi, nhưng chỉ được đẩy dọc theo hàng
+rào.</p>
+<div id="well-finder" class="play">
+<p><img alt="A hill with a wall, a hedge and a well, and the long field between the well and the hedge with the number ten" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 300' width='460' height='300' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA hill with a wall, a hedge and a well, and the long field between the well and the hedge with the number ten%3C/title%3E%3Crect width='460' height='300' fill='%23fffdf7'/%3E%3Crect width='460' height='300' rx='12' fill='%23b9cf97'/%3E%3Cline x1='60.0' y1='286.0' x2='60.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='90.0' y1='286.0' x2='90.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='120.0' y1='286.0' x2='120.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='150.0' y1='286.0' x2='150.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='180.0' y1='286.0' x2='180.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='210.0' y1='286.0' x2='210.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='240.0' y1='286.0' x2='240.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='286.0' x2='270.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='300.0' y1='286.0' x2='300.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='330.0' y1='286.0' x2='330.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='360.0' y1='286.0' x2='360.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='390.0' y1='286.0' x2='390.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='420.0' y1='286.0' x2='420.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='286.0' x2='420.0' y2='286.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='260.0' x2='420.0' y2='260.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='234.0' x2='420.0' y2='234.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='208.0' x2='420.0' y2='208.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='182.0' x2='420.0' y2='182.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='156.0' x2='420.0' y2='156.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='130.0' x2='420.0' y2='130.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='104.0' x2='420.0' y2='104.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='78.0' x2='420.0' y2='78.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='52.0' x2='420.0' y2='52.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='26.0' x2='420.0' y2='26.0' stroke='%23a3ba82' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='60.0' y1='286.0' x2='420.0' y2='182.0' stroke='%237f98d6' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpolygon points='60.0,286.0 300.0,130.0 330.0,78.0 90.0,234.0' fill='%23bfe0c4' stroke='%233b3a36' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='60.0' y1='286.0' x2='141.5' y2='262.4' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='150.0,260.0 139.1,258.5 141.6,267.1' fill='%231d4ed8'/%3E%3Cline x1='60.0' y1='286.0' x2='292.6' y2='134.8' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='300.0,130.0 289.1,131.7 294.0,139.2' fill='%234d7c5a'/%3E%3Cline x1='60.0' y1='286.0' x2='85.6' y2='241.6' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='90.0,234.0 81.1,240.5 88.9,244.9' fill='%23c2410c'/%3E%3Cg transform='translate(330.0 78.0) scale(0.9)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Crect x='181.0' y='163.8' width='40' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='186.0' cy='176.8' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='216.0' cy='176.8' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='201.0' y='182.8' font-size='18' fill='%233b3a36' text-anchor='middle' %3E10%3C/text%3E%3C/svg%3E"></p>
+<p><strong>Mấy lần tường, mấy lần hàng rào?</strong> Thửa ruộng xanh có
+hai cạnh là giếng và hàng rào. Hãy đẩy đầu bên kia dọc theo hàng rào và
+nhìn con số trên tấm biển. Khi đầu ấy nằm đúng trên đường của bức tường,
+bạn đếm được ngay. Rồi hãy nói phải đi mấy lần tường, mấy lần hàng rào
+thì tới giếng. Có bốn cái giếng, và cuối cùng là một chỗ mà tường với
+hàng rào nằm trên cùng một đường thẳng. Nếu chơi trên giấy, hãy vẽ
+tường, hàng rào và giếng lên giấy kẻ ô, rồi từ giếng đi lùi từng lần
+hàng rào một.</p>
+</div>
+<h2 id="cái-giếng-biết-trượt">Cái giếng biết trượt</h2>
+<p>“Mười chia năm được hai,” Alice nói. “Hai lần tường!”</p>
+<p>“Biết đâu ăn may,” cô Gwen nói. Làm nghề đo đất thì phải cẩn thận.
+“Sao lại là số lần tường? Trong đó có cả hàng rào nữa mà.”</p>
+<p>Câu hỏi ấy hay. Alice mang nó đi quanh bàn một vòng. Cô nhớ đến món
+mộc qua đóng bánh của bà Queenie, cái bánh cắt lát có thể xô nghiêng mà
+chẳng to ra cũng chẳng nhỏ đi. Nếu xô <em>dọc theo hàng rào</em> …</p>
+<p>“Cháu dời cái giếng được không ạ?” cô hỏi.</p>
+<p>“Nó nằm trên đá đấy,” ông Gregory nói.</p>
+<p>“Cháu chỉ dời trên giấy thôi.”</p>
+<p>Cô đặt ngón tay lên cái giếng và đẩy lùi một lần hàng rào. Cạnh bên
+kia của thửa ruộng trượt đi trên chính đường của nó, và thửa ruộng vẫn
+là mười. Cô đẩy thêm một lần hàng rào, vẫn là mười. Cô đẩy lần thứ ba.
+Bây giờ ngón tay cô nằm trên bức tường, nói cho đúng là trên đường kéo
+dài của bức tường. Nó nằm đúng chỗ mà bức tường <em>thứ hai</em> sẽ kết
+thúc.</p>
+<p>“Đây rồi!” Alice kêu lên. “Nhìn này. Bây giờ là hai thửa ruộng, thửa
+nọ nối thửa kia. Dài đúng hai bức tường. Mà từ nãy đến giờ nó vẫn là
+mười.” Cô nói mỗi lúc một nhanh. “Mấy lần hàng rào trong cái giếng chẳng
+tính vào đâu cả! Cháu đi dọc hàng rào thì thửa ruộng có hàng rào không
+hề hay biết. Nó chỉ biết có tường thôi. Thế là mình hỏi được
+<em>riêng</em> số lần tường.”</p>
+<p>“Còn số lần hàng rào?” cô Gwen hỏi.</p>
+<p>“Thì cháu để yên bức tường và lấy hàng rào ra.”</p>
+<div class="tex-d">\begin{vmatrix}3&amp;9\\1&amp;8\end{vmatrix}=3\cdot8-9\cdot1=15</div>
+<p>“Mười lăm chia năm,” Alice nói.</p>
+<figure>
+<img alt="Hình 2. Lùi ba lần hàng rào, cái giếng nằm lên đường của bức tường. Con số vẫn là mười." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 370' width='760' height='370' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThe field of well and hedge, with its far end pushed back along the hedge by one step and by three steps; at the end it lies on the line of the wall and is made of two copies of the field with the number five%3C/title%3E%3Crect width='760' height='370' fill='%23fffdf7'/%3E%3Crect width='760' height='370' fill='%23fffdf7'/%3E%3Cline x1='14.0' y1='330.0' x2='14.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='36.4' y1='330.0' x2='36.4' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='58.8' y1='330.0' x2='58.8' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='81.2' y1='330.0' x2='81.2' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='103.6' y1='330.0' x2='103.6' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='126.0' y1='330.0' x2='126.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='148.4' y1='330.0' x2='148.4' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='170.8' y1='330.0' x2='170.8' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='193.2' y1='330.0' x2='193.2' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='215.6' y1='330.0' x2='215.6' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='238.0' y1='330.0' x2='238.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='330.0' x2='238.0' y2='330.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='300.0' x2='238.0' y2='300.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='270.0' x2='238.0' y2='270.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='240.0' x2='238.0' y2='240.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='210.0' x2='238.0' y2='210.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='180.0' x2='238.0' y2='180.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='150.0' x2='238.0' y2='150.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='120.0' x2='238.0' y2='120.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='90.0' x2='238.0' y2='90.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='60.0' x2='238.0' y2='60.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='30.0' x2='238.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='330.0' x2='238.0' y2='230.0' stroke='%239db4e6' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpolygon points='14.0,330.0 215.6,90.0 238.0,30.0 36.4,270.0' fill='%23bfe0c4' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='14.0' y1='330.0' x2='209.9' y2='96.7' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='215.6,90.0 205.7,94.8 212.6,100.6' fill='%234d7c5a'/%3E%3Crect x='108.0' y='167.0' width='36' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='113.0' cy='180.0' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='139.0' cy='180.0' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='126.0' y='186.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E10%3C/text%3E%3Cline x1='14.0' y1='330.0' x2='33.3' y2='278.2' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='36.4,270.0 28.7,277.8 37.1,281.0' fill='%23c2410c'/%3E%3Cg transform='translate(215.6 90.0) scale(0.75)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Cline x1='270.0' y1='330.0' x2='270.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='292.4' y1='330.0' x2='292.4' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='314.8' y1='330.0' x2='314.8' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='337.2' y1='330.0' x2='337.2' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='359.6' y1='330.0' x2='359.6' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='382.0' y1='330.0' x2='382.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='404.4' y1='330.0' x2='404.4' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='426.8' y1='330.0' x2='426.8' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='449.2' y1='330.0' x2='449.2' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='471.6' y1='330.0' x2='471.6' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='494.0' y1='330.0' x2='494.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='330.0' x2='494.0' y2='330.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='300.0' x2='494.0' y2='300.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='270.0' x2='494.0' y2='270.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='240.0' x2='494.0' y2='240.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='210.0' x2='494.0' y2='210.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='180.0' x2='494.0' y2='180.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='150.0' x2='494.0' y2='150.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='120.0' x2='494.0' y2='120.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='90.0' x2='494.0' y2='90.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='60.0' x2='494.0' y2='60.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='30.0' x2='494.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='270.0' y1='330.0' x2='494.0' y2='230.0' stroke='%239db4e6' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpolygon points='270.0,330.0 449.2,150.0 471.6,90.0 292.4,270.0' fill='%23bfe0c4' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='270.0' y1='330.0' x2='443.0' y2='156.2' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='449.2,150.0 438.9,154.0 445.3,160.3' fill='%234d7c5a'/%3E%3Crect x='364.0' y='194.0' width='36' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='369.0' cy='207.0' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='395.0' cy='207.0' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='382.0' y='213.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E10%3C/text%3E%3Cline x1='270.0' y1='330.0' x2='289.3' y2='278.2' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='292.4,270.0 284.7,277.8 293.1,281.0' fill='%23c2410c'/%3E%3Cline x1='471.6' y1='90.0' x2='451.7' y2='143.3' stroke='%23d98a7c' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='449.2,150.0 455.5,143.6 448.6,141.0' fill='%23d98a7c'/%3E%3Cg transform='translate(471.6 90.0) scale(0.75)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Cline x1='522.0' y1='330.0' x2='522.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='544.4' y1='330.0' x2='544.4' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='566.8' y1='330.0' x2='566.8' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='589.2' y1='330.0' x2='589.2' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='611.6' y1='330.0' x2='611.6' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='634.0' y1='330.0' x2='634.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='656.4' y1='330.0' x2='656.4' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='678.8' y1='330.0' x2='678.8' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='701.2' y1='330.0' x2='701.2' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='723.6' y1='330.0' x2='723.6' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='746.0' y1='330.0' x2='746.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='330.0' x2='746.0' y2='330.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='300.0' x2='746.0' y2='300.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='270.0' x2='746.0' y2='270.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='240.0' x2='746.0' y2='240.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='210.0' x2='746.0' y2='210.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='180.0' x2='746.0' y2='180.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='150.0' x2='746.0' y2='150.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='120.0' x2='746.0' y2='120.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='90.0' x2='746.0' y2='90.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='60.0' x2='746.0' y2='60.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='30.0' x2='746.0' y2='30.0' stroke='%23e0dac8' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='522.0' y1='330.0' x2='746.0' y2='230.0' stroke='%239db4e6' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpolygon points='522.0,330.0 589.2,300.0 611.6,240.0 544.4,270.0' fill='%23cfe0b4' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cpolygon points='589.2,300.0 656.4,270.0 678.8,210.0 611.6,240.0' fill='%23bfe0c4' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='522.0' y1='330.0' x2='581.2' y2='303.6' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='589.2,300.0 578.2,300.0 581.9,308.2' fill='%231d4ed8'/%3E%3Cline x1='589.2' y1='300.0' x2='648.4' y2='273.6' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='656.4,270.0 645.4,270.0 649.1,278.2' fill='%231d4ed8'/%3E%3Crect x='551.8' y='272.0' width='30' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='556.8' cy='285.0' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='576.8' cy='285.0' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='566.8' y='291.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E5%3C/text%3E%3Crect x='619.0' y='242.0' width='30' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='624.0' cy='255.0' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='644.0' cy='255.0' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='634.0' y='261.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E5%3C/text%3E%3Cline x1='522.0' y1='330.0' x2='541.3' y2='278.2' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='544.4,270.0 536.7,277.8 545.1,281.0' fill='%23c2410c'/%3E%3Cline x1='678.8' y1='210.0' x2='658.9' y2='263.3' stroke='%23d98a7c' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='656.4,270.0 662.7,263.6 655.8,261.0' fill='%23d98a7c'/%3E%3Cline x1='701.2' y1='150.0' x2='681.3' y2='203.3' stroke='%23d98a7c' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='678.8,210.0 685.1,203.6 678.2,201.0' fill='%23d98a7c'/%3E%3Cline x1='723.6' y1='90.0' x2='703.7' y2='143.3' stroke='%23d98a7c' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='701.2,150.0 707.5,143.6 700.6,141.0' fill='%23d98a7c'/%3E%3Cg transform='translate(723.6 90.0) scale(0.75)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Lùi ba lần hàng rào, cái giếng
+nằm lên đường của bức tường. Con số vẫn là mười.</figcaption>
+</figure>
+<p>“<em>Hai và ba!</em>” hai giọng cùng kêu lên một lúc.</p>
+<p>Một giọng là của Alice. Giọng kia từ dưới gầm bàn vọng ra, nơi Oliver
+ngồi trong bóng râm với tờ khai thuế.</p>
+<p>“Ba x cộng y bằng chín,” cậu vừa nói vừa bò ra. “Còn x cộng hai y
+bằng tám. Gấp đôi dòng đầu, bớt đi dòng sau, còn lại năm x bằng mười.
+Anh xong trước.”</p>
+<p>“Em xong trước!”</p>
+<p>“Hai đứa bằng nhau chằn chặn,” ông Gregory nói. “Phải tôi thì tôi hỏi
+con ngỗng.”</p>
+<figure>
+<img alt="Hình 3. Ba thửa ruộng của Alice. Năm, mười và mười lăm." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 330' width='760' height='330' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThree fields that begin at the corner stone: wall and hedge with the number five, well and hedge with ten, wall and well with fifteen%3C/title%3E%3Crect width='760' height='330' fill='%23fffdf7'/%3E%3Crect width='760' height='330' fill='%23fffdf7'/%3E%3Cline x1='26.0' y1='296.0' x2='26.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='51.0' y1='296.0' x2='51.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='76.0' y1='296.0' x2='76.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='101.0' y1='296.0' x2='101.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='126.0' y1='296.0' x2='126.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='151.0' y1='296.0' x2='151.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='26.0' y1='296.0' x2='151.0' y2='296.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='26.0' y1='271.0' x2='151.0' y2='271.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='26.0' y1='246.0' x2='151.0' y2='246.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='26.0' y1='221.0' x2='151.0' y2='221.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='26.0' y1='196.0' x2='151.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cpolygon points='26.0,296.0 101.0,271.0 126.0,221.0 51.0,246.0' fill='%23cfe0b4' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='26.0' y1='296.0' x2='92.7' y2='273.8' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='101.0,271.0 90.1,269.9 92.9,278.4' fill='%231d4ed8'/%3E%3Cline x1='26.0' y1='296.0' x2='47.1' y2='253.9' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='51.0,246.0 42.5,253.0 50.5,257.0' fill='%23c2410c'/%3E%3Crect x='56.0' y='245.5' width='40' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='61.0' cy='258.5' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='91.0' cy='258.5' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='76.0' y='264.5' font-size='18' fill='%233b3a36' text-anchor='middle' %3E5%3C/text%3E%3Ccircle cx='26' cy='296' r='5' fill='%233b3a36'/%3E%3Cline x1='196.0' y1='296.0' x2='196.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='221.0' y1='296.0' x2='221.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='246.0' y1='296.0' x2='246.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='271.0' y1='296.0' x2='271.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='296.0' y1='296.0' x2='296.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='321.0' y1='296.0' x2='321.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='346.0' y1='296.0' x2='346.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='371.0' y1='296.0' x2='371.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='396.0' y1='296.0' x2='396.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='421.0' y1='296.0' x2='421.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='446.0' y1='296.0' x2='446.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='296.0' x2='446.0' y2='296.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='271.0' x2='446.0' y2='271.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='246.0' x2='446.0' y2='246.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='221.0' x2='446.0' y2='221.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='196.0' x2='446.0' y2='196.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='171.0' x2='446.0' y2='171.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='146.0' x2='446.0' y2='146.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='121.0' x2='446.0' y2='121.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='96.0' x2='446.0' y2='96.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='71.0' x2='446.0' y2='71.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='46.0' x2='446.0' y2='46.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cpolygon points='196.0,296.0 421.0,96.0 446.0,46.0 221.0,246.0' fill='%23bfe0c4' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='196.0' y1='296.0' x2='414.4' y2='101.8' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='421.0,96.0 410.5,99.3 416.5,106.0' fill='%234d7c5a'/%3E%3Cline x1='196.0' y1='296.0' x2='217.1' y2='253.9' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='221.0,246.0 212.5,253.0 220.5,257.0' fill='%23c2410c'/%3E%3Cg transform='translate(421.0 96.0) scale(0.8)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Crect x='301.0' y='158.0' width='40' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='306.0' cy='171.0' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='336.0' cy='171.0' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='321.0' y='177.0' font-size='18' fill='%233b3a36' text-anchor='middle' %3E10%3C/text%3E%3Ccircle cx='196' cy='296' r='5' fill='%233b3a36'/%3E%3Cline x1='478.0' y1='296.0' x2='478.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='499.0' y1='296.0' x2='499.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='520.0' y1='296.0' x2='520.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='541.0' y1='296.0' x2='541.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='562.0' y1='296.0' x2='562.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='583.0' y1='296.0' x2='583.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='604.0' y1='296.0' x2='604.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='625.0' y1='296.0' x2='625.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='646.0' y1='296.0' x2='646.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='667.0' y1='296.0' x2='667.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='688.0' y1='296.0' x2='688.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='709.0' y1='296.0' x2='709.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='730.0' y1='296.0' x2='730.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='296.0' x2='730.0' y2='296.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='275.0' x2='730.0' y2='275.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='254.0' x2='730.0' y2='254.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='233.0' x2='730.0' y2='233.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='212.0' x2='730.0' y2='212.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='191.0' x2='730.0' y2='191.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='170.0' x2='730.0' y2='170.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='149.0' x2='730.0' y2='149.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='128.0' x2='730.0' y2='128.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='107.0' x2='730.0' y2='107.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='478.0' y1='86.0' x2='730.0' y2='86.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cpolygon points='478.0,296.0 541.0,275.0 730.0,107.0 667.0,128.0' fill='%23f4dc9c' stroke='%236f8a4e' stroke-width='1.6' stroke-linejoin='round' /%3E%3Cline x1='478.0' y1='296.0' x2='532.7' y2='277.8' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='541.0,275.0 530.1,273.9 532.9,282.4' fill='%231d4ed8'/%3E%3Cline x1='478.0' y1='296.0' x2='660.4' y2='133.8' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='667.0,128.0 656.5,131.3 662.5,138.0' fill='%234d7c5a'/%3E%3Cg transform='translate(667.0 128.0) scale(0.8)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Crect x='584.0' y='188.5' width='40' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='589.0' cy='201.5' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='619.0' cy='201.5' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='604.0' y='207.5' font-size='18' fill='%233b3a36' text-anchor='middle' %3E15%3C/text%3E%3Ccircle cx='478' cy='296' r='5' fill='%233b3a36'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Ba thửa ruộng của Alice. Năm,
+mười và mười lăm.</figcaption>
+</figure>
+<p>Bà Queenie cầm lại quyển sách nấu ăn. Bà đọc trang ấy thêm một lần,
+thật chậm, rồi nhìn nó như người ta nhìn một ông hàng xóm bị mình nghĩ
+oan suốt sáu mươi năm.</p>
+<p>“Hóa ra chưa bao giờ là chuyện <em>bánh</em>,” bà nói.</p>
+<h2 id="mười-một-thửa-ruộng">Mười một thửa ruộng</h2>
+<p>“Nhưng cách của em hay hơn,” Alice nói, trong lúc cô Gwen viết hai
+con số vào hai cái lỗ, lần này bằng mực thường. “Nhìn là biết <em>vì
+sao</em>.”</p>
+<p>“Cách của anh nhanh hơn,” Oliver nói. “Thử có mười thứ xem. Mười ẩn
+số, như ngọn đồi hôm thứ Sáu ấy. Em cần mấy thửa ruộng?”</p>
+<p>Alice đếm. Một thửa để nguyên mọi thứ. Rồi mỗi thứ lấy ra lại thêm
+một thửa. “Mười một.”</p>
+<p>“Mười một con số to đùng! Thửa nào cũng dùng dây mà kéo thì hết hơn
+ba nghìn bảy trăm phép nhân. Anh kéo một lần cho tất cả, mất bốn trăm ba
+mươi.”</p>
+<p>“Nhưng nếu em chỉ muốn biết <em>một</em> trong mười thứ, em khỏi phải
+nhìn đến chín thứ kia.”</p>
+<p>“Thế vẫn cần hai thửa. Vẫn nhiều hơn anh.”</p>
+<p>Alice nghĩ một lúc. Tiếc thay, đúng thật. “Nhưng nếu trong đó là chữ
+chứ không phải số,” cô nói, “thì dây của anh rối tung lên, còn em viết
+gọn trong một dòng.”</p>
+<p>Oliver nghĩ một lúc. Tiếc thay, cũng đúng thật.</p>
+<p>“Thế ngộ nhỡ số năm kia là số không thì sao?” có người hỏi. Ông thư
+ký đứng ngay sau lưng họ, mặc chiếc áo đẹp, và lần này không đội mũ ngủ.
+Lúc ấy là mười hai giờ kém mười lăm.</p>
+<p>“Thì tường với hàng rào nằm trên cùng một đường thẳng,” Alice nói. “Ở
+giữa chẳng có ruộng nào, và cháu không chia được ạ.”</p>
+<p>“Còn cái giếng?”</p>
+<p>“Nếu nó ở ngoài đường thẳng thì không bao giờ tới được,” Oliver nói.
+“Còn nếu nó ở trên đường thẳng thì có cả đống lối đi. Công thức không
+nói được là trường hợp nào. Chỗ đó thì <em>phải</em> kéo ạ.”</p>
+<p>Ông thư ký gật đầu, như thể đó là điều cuối cùng ông còn muốn
+biết.</p>
+<figure>
+<img alt="Hình 4. Tường và hàng rào nằm trên một đường thẳng. Tới cái giếng thứ nhất thì không có lối nào, tới cái thứ hai thì có nhiều lối." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 250' width='760' height='250' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo drawings in which the wall and the hedge lie on one line; in the first the well stands beside the line with a question mark, in the second it stands on the line and can be reached%3C/title%3E%3Crect width='760' height='250' fill='%23fffdf7'/%3E%3Crect width='760' height='250' fill='%23fffdf7'/%3E%3Cline x1='40.0' y1='220.0' x2='40.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='82.0' y1='220.0' x2='82.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='124.0' y1='220.0' x2='124.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='166.0' y1='220.0' x2='166.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='208.0' y1='220.0' x2='208.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='250.0' y1='220.0' x2='250.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='292.0' y1='220.0' x2='292.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='334.0' y1='220.0' x2='334.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='220.0' x2='334.0' y2='220.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='178.0' x2='334.0' y2='178.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='136.0' x2='334.0' y2='136.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='94.0' x2='334.0' y2='94.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='52.0' x2='334.0' y2='52.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='10.0' x2='334.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='220.0' x2='334.0' y2='73.0' stroke='%23d8d2c2' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='40.0' y1='220.0' x2='197.3' y2='141.4' stroke='%23c2410c' stroke-width='7' stroke-linecap='round' /%3E%3Cpolygon points='208.0,136.0 193.0,136.7 198.5,147.6' fill='%23c2410c'/%3E%3Cline x1='40.0' y1='220.0' x2='116.8' y2='181.6' stroke='%231d4ed8' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='124.0,178.0 114.0,178.4 117.7,185.7' fill='%231d4ed8'/%3E%3Cg transform='translate(250.0 52.0) scale(0.95)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Ctext x='276.0' y='47.8' font-size='26' fill='%23c2410c' text-anchor='middle' %3E?%3C/text%3E%3Cline x1='410.0' y1='220.0' x2='410.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='452.0' y1='220.0' x2='452.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='494.0' y1='220.0' x2='494.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='536.0' y1='220.0' x2='536.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='578.0' y1='220.0' x2='578.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='620.0' y1='220.0' x2='620.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='662.0' y1='220.0' x2='662.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='704.0' y1='220.0' x2='704.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='220.0' x2='704.0' y2='220.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='178.0' x2='704.0' y2='178.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='136.0' x2='704.0' y2='136.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='94.0' x2='704.0' y2='94.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='52.0' x2='704.0' y2='52.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='10.0' x2='704.0' y2='10.0' stroke='%23d8d2c0' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='410.0' y1='220.0' x2='704.0' y2='73.0' stroke='%23d8d2c2' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='410.0' y1='220.0' x2='567.3' y2='141.4' stroke='%23c2410c' stroke-width='7' stroke-linecap='round' /%3E%3Cpolygon points='578.0,136.0 563.0,136.7 568.5,147.6' fill='%23c2410c'/%3E%3Cline x1='410.0' y1='220.0' x2='486.8' y2='181.6' stroke='%231d4ed8' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='494.0,178.0 484.0,178.4 487.7,185.7' fill='%231d4ed8'/%3E%3Cg transform='translate(662.0 94.0) scale(0.95)' stroke='%233b3a36' stroke-width='1.6'%3E%3Cpath d='M-10 -12 V-36 M10 -12 V-36' fill='none' stroke-width='3'/%3E%3Cpath d='M-17 -34 L0 -50 L17 -34 Z' fill='%23a8503a'/%3E%3Cpath d='M-14 0 V-14 H14 V0 Z' fill='%23cfc8ba'/%3E%3Cpath d='M-14 -7 H14 M-5 -14 V-7 M6 -7 V0' fill='none' stroke-width='1'/%3E%3C/g%3E%3Cline x1='574.0' y1='124.0' x2='641.6' y2='89.3' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='648.0,86.0 639.0,86.5 642.4,93.0' fill='%231d4ed8'/%3E%3Crect x='670.0' y='11.0' width='40' height='26' rx='4' fill='%23c9a13b' stroke='%233b3a36'/%3E%3Ccircle cx='675.0' cy='24.0' r='1.6' fill='%237a5e1c'/%3E%3Ccircle cx='705.0' cy='24.0' r='1.6' fill='%237a5e1c'/%3E%3Ctext x='690.0' y='30.0' font-size='18' fill='%233b3a36' text-anchor='middle' %3E0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Tường và hàng rào nằm trên một
+đường thẳng. Tới cái giếng thứ nhất thì không có lối nào, tới cái thứ
+hai thì có nhiều lối.</figcaption>
+</figure>
+<h2 id="bí-mật-toán-học">Bí mật toán học</h2>
+<p>Ta tìm hai số
+<span class="tex">x</span>
+và
+<span class="tex">y</span>
+sao cho
+<span class="tex">x\,\mathbf a+y\,\mathbf b=\mathbf c</span>.
+Trong truyện,
+<span class="tex">\mathbf a</span>
+là bức tường,
+<span class="tex">\mathbf b</span>
+là hàng rào và
+<span class="tex">\mathbf c</span>
+là cái giếng. Thửa ruộng có hai cạnh
+<span class="tex">\mathbf c</span>
+và
+<span class="tex">\mathbf b</span>
+là</p>
+<div class="tex-d">\det(\mathbf c,\mathbf b)=\det(x\,\mathbf a+y\,\mathbf b,\ \mathbf b)=x\det(\mathbf a,\mathbf b)+y\det(\mathbf b,\mathbf b)=x\det(\mathbf a,\mathbf b)</div>
+<p>Phần cuối biến mất, vì hai cạnh mà là một thì không có đất. Thế là
+chỉ còn việc chia. Đó là <strong>quy tắc Cramer</strong>, và nó đúng với
+bao nhiêu ẩn số cũng được:</p>
+<div class="tex-d">x_i=\frac{\det A_i}{\det A}</div>
+<p>Trong
+<span class="tex">A_i</span>,
+cột thứ
+<span class="tex">i</span>
+của bảng
+<span class="tex">A</span>
+được lấy ra và vế phải được đặt vào chỗ ấy. Quy tắc cần
+<span class="tex">\det A\neq0</span>.</p>
+<p>Nếu làm việc này một lần cho mọi cái giếng có thể có, ta được công
+thức cho đường về. Với bốn con số thì nó ngắn đủ để học thuộc:</p>
+<div class="tex-d">\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}^{-1}=\frac{1}{ad-bc}\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}</div>
+<p>Với bảng lớn hơn, ở đó là các phần bù đại số của truyện 7.5, có hàng
+và cột đổi chỗ cho nhau. Bảng ấy tên là <strong>ma trận phụ
+hợp</strong>.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Số ẩn</th>
+<th>Oliver, một lần kéo cho tất cả</th>
+<th>Alice, mọi thửa ruộng đều dùng dây</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>6</td>
+<td>11</td>
+</tr>
+<tr>
+<td>10</td>
+<td>430</td>
+<td>3.739</td>
+</tr>
+</tbody>
+</table>
+<p>Bảng này đếm số phép nhân và phép chia. Vì thế gặp hệ lớn người ta
+dùng cách của Oliver. Quy tắc Cramer là để nhìn, để chứng minh, và để
+dùng khi có chữ.</p>
+<h2 id="thử-tại-nhà-chiếc-cúc-giấu">Thử tại nhà: chiếc cúc giấu</h2>
+<p>Trò này chơi hai người, với giấy kẻ ô. Hãy vẽ một hòn đá góc, và từ
+đó vẽ hai mũi tên. Một mũi tên sang phải hai ô, lên một ô, mũi kia sang
+phải một ô, lên ba ô. Người thứ nhất nghĩ thầm hai số nhỏ, đi dọc mũi
+tên thứ nhất bấy nhiêu lần, dọc mũi tên thứ hai bấy nhiêu lần, rồi đặt
+một chiếc cúc vào đó. Người kia chỉ nhìn thấy chiếc cúc, và phải tìm ra
+hai số bằng ba thửa ruộng.</p>
+<figure>
+<img alt="Hình 5. Chiếc cúc nằm ở (8, 9). Người thứ nhất đã nghĩ đến hai số nào?" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 330' width='760' height='330' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ESquared paper with two arrows from one corner and an orange button far away from it, Oliver on the left and Alice on the right with question marks%3C/title%3E%3Crect width='760' height='330' fill='%23fffdf7'/%3E%3Crect width='760' height='330' fill='%23efe3cb'/%3E%3Crect x='150' y='14' width='330' height='302' fill='%23fffdf7' stroke='%23b9ae97' stroke-width='2'/%3E%3Cline x1='174.0' y1='296.0' x2='174.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='202.0' y1='296.0' x2='202.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='230.0' y1='296.0' x2='230.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='258.0' y1='296.0' x2='258.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='286.0' y1='296.0' x2='286.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='314.0' y1='296.0' x2='314.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='342.0' y1='296.0' x2='342.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='370.0' y1='296.0' x2='370.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='398.0' y1='296.0' x2='398.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='426.0' y1='296.0' x2='426.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='454.0' y1='296.0' x2='454.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='296.0' x2='454.0' y2='296.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='268.0' x2='454.0' y2='268.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='240.0' x2='454.0' y2='240.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='212.0' x2='454.0' y2='212.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='184.0' x2='454.0' y2='184.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='156.0' x2='454.0' y2='156.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='128.0' x2='454.0' y2='128.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='100.0' x2='454.0' y2='100.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='72.0' x2='454.0' y2='72.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='44.0' x2='454.0' y2='44.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='16.0' x2='454.0' y2='16.0' stroke='%23cfe0ea' stroke-width='1' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='296.0' x2='222.1' y2='271.9' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='230.0,268.0 219.0,268.5 223.0,276.5' fill='%231d4ed8'/%3E%3Cline x1='174.0' y1='296.0' x2='199.2' y2='220.3' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='202.0,212.0 194.6,220.1 203.1,222.9' fill='%23c2410c'/%3E%3Ccircle cx='174' cy='296' r='5' fill='%233b3a36'/%3E%3Ccircle cx='398' cy='44' r='13' fill='%23d9843b' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='394' cy='40' r='2.2' fill='%233b3a36'/%3E%3Ccircle cx='394' cy='48' r='2.2' fill='%233b3a36'/%3E%3Ccircle cx='402' cy='40' r='2.2' fill='%233b3a36'/%3E%3Ccircle cx='402' cy='48' r='2.2' fill='%233b3a36'/%3E%3Cg transform='translate(90 300) scale(1.35 1.35)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='33.0' y2='-97.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='33.0' y2='-97.9' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='33.0' cy='-97.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(590 302) scale(-1.35 1.35)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='33.0' y2='-83.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='33.0' y2='-83.9' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='33.0' cy='-83.9' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='642.0' y='130.0' font-size='40' fill='%23d8d2c2' text-anchor='middle' %3E?%3C/text%3E%3Ctext x='700.0' y='168.0' font-size='28' fill='%23d8d2c2' text-anchor='middle' %3E?%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 5. Chiếc cúc nằm ở (8, 9). Người thứ
+nhất đã nghĩ đến hai số nào?</figcaption>
+</figure>
+<p>Với chiếc cúc trong hình, ba thửa ruộng là
+<span class="tex">2\cdot3-1\cdot1=5</span>,
+rồi
+<span class="tex">8\cdot3-1\cdot9=15</span>
+và
+<span class="tex">2\cdot9-8\cdot1=10</span>.
+Vậy hai số là ba và hai. Bây giờ hãy lấy ngón tay đi thử. Dùng số âm
+cũng được, khi ấy chiếc cúc có thể nằm ở phía sau hòn đá góc.</p>
+<h2 id="câu-đố">Câu đố</h2>
+<ol>
+<li>Chuồng gà ở
+<span class="tex">(7,4)</span>.
+Từ hòn đá góc, đi mấy lần tường và mấy lần hàng rào cũ thì tới?</li>
+<li>Con bù nhìn đứng ở
+<span class="tex">(1,-3)</span>,
+phía nam bức tường. Dùng tường và hàng rào thì đi tới nó thế nào?</li>
+<li>Ở một thửa ruộng khác, bức tường là
+<span class="tex">(2,1)</span>
+và hàng rào là
+<span class="tex">(4,2)</span>.
+Một cái cọc ở
+<span class="tex">(6,3)</span>,
+một cái ở
+<span class="tex">(5,4)</span>.
+Công thức nói gì, và sự thật là gì?</li>
+</ol>
+<div class="answers">
+<p><strong>1.</strong> Hai thửa ruộng là
+<span class="tex">7\cdot2-1\cdot4=10</span>
+và
+<span class="tex">3\cdot4-7\cdot1=5</span>,
+vậy hai lần tường và một lần hàng rào. <strong>2.</strong> Hai thửa
+ruộng là
+<span class="tex">1\cdot2-1\cdot(-3)=5</span>
+và
+<span class="tex">3\cdot(-3)-1\cdot1=-10</span>.
+Tức là một lần tường, rồi hai lần hàng rào đi ngược. <strong>3.</strong>
+Công thức không nói gì, vì ruộng của hai cạnh này mang số 0 và không
+chia được cho nó. Tới
+<span class="tex">(6,3)</span>
+thì có nhiều lối, chẳng hạn ba lần tường, hoặc một lần tường và một lần
+hàng rào. Tới
+<span class="tex">(5,4)</span>
+thì không có lối nào.</p>
+</div>
+<h2 id="chỗ-câu-chuyện-nói-chưa-thật">Chỗ câu chuyện nói chưa thật</h2>
+<p>Alice bảo có thể hỏi riêng số lần tường. Điều ấy đúng, nhưng chỉ rẻ
+khi có hai hay ba ẩn số. Còn các con số của Oliver thì coi bước nào cũng
+như bước nào. Máy tính còn có nỗi lo khác, chẳng hạn chuyện làm tròn, và
+khi con số ở dưới gần bằng không thì cả hai cách đều lung lay.</p>
+<p>Quy tắc của ông Cramer cũng không nằm sau các loại mứt. Ông in nó ở
+cuối một quyển sách viết về đường cong.</p>
+<h2 id="trên-bến-tàu">Trên bến tàu</h2>
+<p>Còn một lúc nữa mới đến trưa, mà trời thì nóng. Thế là hai anh em
+chạy xuống bến tàu, thả chân xuống nước, và Oliver đem công thức nấu ăn
+ra hát, vì hát được.</p>
+<div class="verse">
+<div class="line-block">Một phần cứ lấy hẳn ra,<br>
+đem nguyên cả mẻ thay qua chỗ này.<br>
+Số xưa chia với số nay,<br>
+phần kia bao bận, biết ngay tức thì.</div>
+</div>
+<p>Lúc họ trở lên ruộng, chuông lâu đài đang điểm mười hai tiếng. Ông
+Gregory đã ký xong, chữ to tướng. Bà Queenie cầm bút trong tay. Chỉ còn
+thiếu tên bà.</p>
+<p><em>Tõm.</em></p>
+<p>Tất cả quay lại. Con ngỗng đi bơi. Nó bơi vòng vòng, ngay giữa thửa
+ruộng, trên mặt ao.</p>
+<p>Bà Queenie hạ bút xuống.</p>
+<p>“Trong giấy viết gì về cái <em>ao</em>?” bà hỏi.</p>
+<p>Trong giấy không viết gì về cái ao. Ông thư ký xem cả mặt sau.</p>
+<p>“Việc đã bắt đầu lúc giữa trưa thì được làm cho xong trước khi mặt
+trời lặn,” cuối cùng ông nói. Ông ngồi xuống thành giếng và lấy ra một
+cái bánh mì kẹp. “Nhưng ruộng có lỗ thì tôi không đóng dấu. Cái ao rộng
+bao nhiêu?”</p>
+<h2 id="hai-tấm-thẻ-trong-ngăn-kéo-của-giáo-sư">Hai tấm thẻ trong ngăn
+kéo của giáo sư</h2>
+<p><em>Điều gì viết trên thẻ đều có thật. Còn lại là truyện.</em></p>
+<div class="card">
+<p><strong>Người ấy là ai? · Hai giáo sư chung một ghế</strong></p>
+<p>Năm 1724, ở Geneva có ba người cùng muốn làm giáo sư. Một người lớn
+tuổi và giàu kinh nghiệm, hai người kia mới 20 và 21 tuổi. Thành phố
+không biết chọn ai, bèn tìm chỗ cho cả ba. Hai người trẻ, Gabriel Cramer
+và Giovanni Ludovico Calandrini, phải chung một ghế, chung cả lương.
+Nhưng mỗi người được đi xa hai hoặc ba năm, trong lúc ấy người ở lại làm
+hết mọi việc và lĩnh hết tiền. Bạn bè gọi họ là Castor và Pollux, như
+cặp song sinh trên trời. Năm 1750, Cramer in quy tắc của mình trong phần
+phụ lục một quyển sách về đường cong. Ông cần nó để tìm đường cong đi
+qua những điểm cho trước.</p>
+<p><em>Nguồn: MacTutor History of Mathematics, “Gabriel Cramer” và
+“Matrices and determinants”.</em></p>
+</div>
+<div class="card">
+<p><strong>Định lý này của ai? · Vị giáo sư trên tường
+thành</strong></p>
+<p>Quy tắc Cramer cho hai và ba ẩn số đã được in trước đó hai năm, trong
+một quyển sách của Colin Maclaurin. Ông viết nó trong những năm 1730,
+nhưng mãi đến 1748 sách mới ra, và lúc ấy ông đã mất. Năm 1745, khi một
+đạo quân tiến về Edinburgh, Maclaurin được giao lo việc tường thành. Ông
+kể rằng mình đã “làm việc ngày đêm”. Chẳng ăn thua, thành phố mở cổng,
+và ông phải chạy trốn. Đường về gặp cái rét mùa đông và một cú ngã ngựa.
+Ông lâm bệnh và mất vào mùa hè năm sau.</p>
+<p><em>Nguồn: MacTutor History of Mathematics, “Colin Maclaurin” và
+“Matrices and determinants”.</em></p>
+</div>
+<div class="links">
+<p><strong>Truyện sau:</strong> 7.8, <em>Khi cả thế giới co lại</em>, về
+một cái ao tròn ở trong sổ mà ngoài đồi lại không tròn.</p>
+<p><strong>Quay lại:</strong> 7.2, <em>Ba điều luật của người đo
+đất</em>, có món mộc qua đóng bánh xô nghiêng được.</p>
+<p><strong>Bưu thiếp từ ga S9</strong> (Nhà máy xi-rô): <em>“Alice thân
+mến, hai phần thứ này, ba phần thứ kia, việc ấy chúng tôi làm suốt ngày.
+Nhưng chưa ai bảo rằng có thể nếm riêng hai phần đầu. Edmund &amp; Sons,
+chi nhánh Xi-rô.”</em></p>
+<p><strong>Bưu thiếp từ ga P2</strong> (Phòng Cân và Ngờ): <em>“Oliver
+thân mến, cháu bảo cháu xong trước. Alice bảo Alice xong trước. Chúng
+tôi đã cân cả hai lời khai, và ngờ hai bên ngang nhau. Edmund &amp;
+Sons, chi nhánh Ngờ vực.”</em></p>
+<p><strong>Trong Math3 Handbook:</strong> A1, mục 7.7, định nghĩa
+<code>def:adjugate</code>, mệnh đề <code>prop:adjugate</code> và hệ quả
+<code>cor:cramer</code>. Số không nằm ở dưới là cái bẫy
+<code>pit:cramer-singular</code>.</p>
+</div>
+</article>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A1/07-06/">← 7.6 Hai lần biến đổi một mảnh đất</a><a href="/vi/tales/#A1">Tất cả các truyện</a><a rel="next" href="/vi/tales/read/A1/07-08/">7.8 Khi cả thế giới co lại →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.2.3, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+  </div>
+</footer>
+</body>
+</html>
