@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guess a Power: Math 3.0 Tales</title>
+<meta name="description" content="Guess a Power, a tale of Math 3.0. The City of Bridges, chapter 6: The Paving Branch.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/06-02/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/06-02/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/06-02/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/06-02/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+<script src="/tales/js/tales.js" defer></script>
+<script src="/tales/js/D1/06-02.js" defer></script>
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/06-02/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/#D1">D1 · The City of Bridges</a> · Chapter 6. The Paving Branch</p>
+<h1>Guess a Power</h1>
+</header>
+<div class="sofar">
+<p><strong>The story so far.</strong> Edmund has promised never to lay
+the same pattern twice, and the clerk of the town hall wants to know how
+many patterns there are for the path to the laundry, 32 steps. With
+short stones and long stones each count is the sum of the two counts
+before it. That is only adding. But on Sunday evening a barge brought
+the new stones, and half of the long ones are red.</p>
+</div>
+<p>Oliver had added until bedtime. On Monday morning he brought his
+sheet to the shop, folded very small, and he did not show it to anybody.
+He put it into the stove.</p>
+<p>“Is a long red stone really something else than a long grey one?”
+asked Edmund. “It’s only colour.”</p>
+<p>They asked Lommisk. Monday is washing day, and her basket was so high
+that she had to come through the shop door on her knees. She stopped in
+front of two paths and looked at the ground between her feet. “This one
+is mine,” she said. “That one has a red stone in it. I wouldn’t go in
+there.” And she went on, still on her knees.</p>
+<p>“So it’s something else,” said Oliver.</p>
+<p>Alice was standing on the last stone of a path. “It can be short,”
+she said. “Then there’s a path under it that is one step shorter. Or
+it’s long and grey, and the rest is two steps shorter. Or it’s long and
+<em>red</em>, and the rest is two steps shorter again.” She moved her
+foot from one to the next. “So the one from before, and two times the
+one before that.”</p>
+<div class="tex-d">a_n = a_{n-1} + 2a_{n-2}</div>
+<p>For a path without a step there is one pattern, the one without
+stones. For one step there is one. After that Oliver could say them
+while he walked: 1, 1, 3, 5, 11, 21, 43.</p>
+<figure>
+<img alt="Figure 1. All the paths of four steps, sorted by the last stone. There are 5 with a short one, 3 with a long grey one and 3 with a long red one. That makes 11." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 370' width='800' height='370' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EEleven paths of four steps in three groups. Five end in a short stone, three end in a long grey stone, and three end in a long red stone%3C/title%3E%3Crect width='800' height='370' fill='%23fffdf7'/%3E%3Crect x='16' y='14' width='246' height='342' rx='12' fill='%23b9cc9c' opacity='.45'/%3E%3Crect x='44.5' y='35.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='92.5' y='35.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='188.5' y='35.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='44.5' y='91.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='92.5' y='91.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='188.5' y='91.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='44.5' y='147.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='140.5' y='147.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='188.5' y='147.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='44.5' y='203.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='140.5' y='203.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='188.5' y='203.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='44.5' y='259.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='92.5' y='259.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='140.5' y='259.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='188.5' y='259.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Ctext x='139.0' y='340.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E5%3C/text%3E%3Crect x='276' y='14' width='246' height='342' rx='12' fill='%23b9cc9c' opacity='.45'/%3E%3Crect x='304.5' y='35.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='400.5' y='35.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='304.5' y='91.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='400.5' y='91.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='304.5' y='147.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='352.5' y='147.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='400.5' y='147.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Ctext x='399.0' y='340.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3Crect x='536' y='14' width='246' height='342' rx='12' fill='%23b9cc9c' opacity='.45'/%3E%3Crect x='564.5' y='35.5' width='93.0' height='37.0' rx='5' fill='%238f9ba6' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='660.5' y='35.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='564.5' y='91.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='660.5' y='91.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='564.5' y='147.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='612.5' y='147.5' width='45.0' height='37.0' rx='5' fill='%23c9c3b4' stroke='%233b3a36' stroke-width='1.6' /%3E%3Crect x='660.5' y='147.5' width='93.0' height='37.0' rx='5' fill='%23c4553b' stroke='%233b3a36' stroke-width='1.6' /%3E%3Ctext x='659.0' y='340.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. All the paths of four steps,
+sorted by the last stone. There are 5 with a short one, 3 with a long
+grey one and 3 with a long red one. That makes 11.</figcaption>
+</figure>
+<h2 id="two-long-sheets">Two long sheets</h2>
+<p>The clerk of the town hall took no risk this time. He brought two
+people with him who add all day because they like it, the row clerk and
+the column clerk. He put them at two tables, back to back. “Up to
+thirty-two,” he said. “Then we’ll compare.”</p>
+<p>It was quiet all morning. One heard only the two pens and the
+clock.</p>
+<figure>
+<img alt="Figure 2. Half past eleven. The row clerk and the column clerk have added up to 32 steps, back to back." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' width='800' height='400' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo clerks sit back to back at two tables, each with a pen and a long sheet that hangs down. Edmund stands on the left, the clerk of the town hall on the right, and the cat sleeps between the chairs%3C/title%3E%3Crect width='800' height='400' fill='%23fffdf7'/%3E%3Crect width='800' height='400' fill='%23efe4cc'/%3E%3Crect y='318' width='800' height='82' fill='%23d9b98a'/%3E%3Ccircle cx='400' cy='66' r='38' fill='%23fff' stroke='%233b3a36' stroke-width='4'/%3E%3Cline x1='400.0' y1='66.0' x2='392.0' y2='46.0' stroke='%233b3a36' stroke-width='5' stroke-linecap='round' /%3E%3Cline x1='400.0' y1='66.0' x2='400.0' y2='94.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' /%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(0 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(30 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(60 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(90 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(120 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(150 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(180 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(210 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(240 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(270 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(300 400 66)'/%3E%3Cpath d='M400 34 v7' stroke='%233b3a36' stroke-width='3' transform='rotate(330 400 66)'/%3E%3Crect x='40' y='40' width='150' height='120' fill='%23cfe3ec' stroke='%233b3a36' stroke-width='2.5'/%3E%3Cline x1='115.0' y1='40.0' x2='115.0' y2='160.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Crect x='610' y='40' width='150' height='120' fill='%23cfe3ec' stroke='%233b3a36' stroke-width='2.5'/%3E%3Cline x1='685.0' y1='40.0' x2='685.0' y2='160.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Cg transform='translate(330 340) scale(-1.28 1.28)'%3E%3Cpath d='M-24 0 V-44 H20 M20 0 V-44 M-24 -44 V-104' stroke='%238a5a2b' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M4 -46 H32 V-6 H42' fill='none' stroke='%233b3a36' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-16 -98 H16 L20 -46 H-20 Z' fill='%236b5b4a' stroke='%236b5b4a' stroke-width='8' stroke-linejoin='round'/%3E%3Cpath d='M4 -90 L46 -74' stroke='%23fffdf7' stroke-width='12' stroke-linecap='round'/%3E%3Cpath d='M4 -90 L46 -74' stroke='%236b5b4a' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='-73' r='5' fill='%23f0cba8'/%3E%3Cpath d='M48 -74 l9 -18' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ccircle cx='0' cy='-118' r='15' fill='%23f0cba8'/%3E%3Cpath d='M-15 -114 C-20 -132 -8 -136 -3 -134 C-8 -124 -8 -118 -15 -114 Z' fill='%238d8a86'/%3E%3Cpath d='M6 -111 q8 -4 14 2 q-8 3 -14 -2' fill='%238d8a86'/%3E%3Ccircle cx='5' cy='-119' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-119' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M38 -66 H150' stroke='%238a5a2b' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M58 -62 V0 M138 -62 V0' stroke='%238a5a2b' stroke-width='6'/%3E%3Cpath d='M58 -71 H132 L132 -8 q10 8 20 0 L152 -71' fill='%23fff' stroke='%233b3a36' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M136 -62 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -54 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -46 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -38 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -30 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -22 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -14 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(470 340) scale(1.28 1.28)'%3E%3Cpath d='M-24 0 V-44 H20 M20 0 V-44 M-24 -44 V-104' stroke='%238a5a2b' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M4 -46 H32 V-6 H42' fill='none' stroke='%233b3a36' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -110 H11 L14 -46 H-14 Z' fill='%234a6a78' stroke='%234a6a78' stroke-width='8' stroke-linejoin='round'/%3E%3Cpath d='M4 -102 L46 -74' stroke='%23fffdf7' stroke-width='12' stroke-linecap='round'/%3E%3Cpath d='M4 -102 L46 -74' stroke='%234a6a78' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='-73' r='5' fill='%23f0cba8'/%3E%3Cpath d='M48 -74 l9 -18' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ccircle cx='0' cy='-130' r='15' fill='%23f0cba8'/%3E%3Cpath d='M-15 -125 C-20 -148 10 -154 15 -135 C4 -138 -6 -138 -15 -125 Z' fill='%238d4a2a'/%3E%3Ccircle cx='-11' cy='-143' r='8' fill='%238d4a2a'/%3E%3Ccircle cx='5' cy='-131' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-131' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -124 q4 3 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M38 -66 H150' stroke='%238a5a2b' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M58 -62 V0 M138 -62 V0' stroke='%238a5a2b' stroke-width='6'/%3E%3Cpath d='M58 -71 H132 L132 -8 q10 8 20 0 L152 -71' fill='%23fff' stroke='%233b3a36' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M136 -62 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -54 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -46 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -38 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -30 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -22 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3Cpath d='M136 -14 H148' stroke='%238a8578' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(724 372) scale(-1.22 1.22)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%232b2a2e' stroke='%232b2a2e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-78.7' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-78.7' stroke='%232b2a2e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-78.7' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -80.0 L12 -80.0 L15 -18.9 L-4 -18.9 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -104.0 C-21 -113.0 -18 -122.0 -11 -123.0 C-9 -116.0 -10 -109.0 -15 -104.0 Z' fill='%23b9a27a'/%3E%3Cpath d='M7 -107.0 C2 -108.0 -2 -104.0 -5 -99.0 C1 -99.0 5 -102.0 8 -104.0 C11 -102.0 16 -99.0 20 -100.0 C18 -105.0 13 -108.0 7 -107.0 Z' fill='%23b9a27a'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(724 372) scale(-1.22 1.22)'%3E%3Crect x='0' y='-84' width='13' height='66' fill='%232b2a2e'/%3E%3Cpath d='M-13 -86 L12 -34' stroke='%23c79a2b' stroke-width='4'/%3E%3Crect x='38' y='-98' width='26' height='34' rx='2' fill='%23fff' stroke='%233b3a36' stroke-width='1.3' transform='rotate(8 50 -80)'/%3E%3Cpath d='M43 -86 H59 M43 -79 H59' stroke='%233b3a36' stroke-width='1.4'/%3E%3C/g%3E%3Cg transform='translate(400 392) scale(0.9 0.9)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Cg transform='translate(76 376) scale(1.2 1.2)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%234a5560' stroke='%234a5560' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='39.2' y2='-115.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='39.2' y2='-115.0' stroke='%234a5560' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='39.2' cy='-115.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%237b4b2a'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%237b4b2a'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Half past eleven. The row clerk
+and the column clerk have added up to 32 steps, back to
+back.</figcaption>
+</figure>
+<p>At half past eleven the row clerk laid his pen down, straight. The
+column clerk laid hers down a moment later. Each of them had a long
+sheet with thirty-three numbers on it. The clerk of the town hall looked
+at the last line of the one sheet and then at the last line of the
+other.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>32 steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the row clerk</td>
+<td>2,863,311,531</td>
+</tr>
+<tr>
+<td>the column clerk</td>
+<td>2,875,108,101</td>
+</tr>
+</tbody>
+</table>
+<p>“One of you has made a mistake,” he said.</p>
+<p>“Yes,” said the row clerk.</p>
+<p>“Yes,” said the column clerk.</p>
+<p>They did not turn round.</p>
+<p>“Which line is wrong?” asked Edmund.</p>
+<p>“If one line is wrong, then all the lines after it are wrong too,”
+said Oliver. “Each number comes out of the two in front of it. To check
+the last one you have to do all of them again.”</p>
+<p>“Then we’ll do it again,” said the row clerk, and he took a new
+sheet.</p>
+<p>“And if we get a third number?” asked the clerk of the town hall. He
+looked at the clock. He has his bread at noon. He is not a man who
+doubts other people, but he has to sign, and he likes to know what. “I
+want one line,” he said. “One that I can work out myself. I don’t want
+to believe thirty others first.”</p>
+<h2 id="nearly-double">Nearly double</h2>
+<p>Oliver lay down on the floor of the shop with the first few numbers.
+He can think better when he is flat.</p>
+<div class="tex-d">1,\ \ 1,\ \ 3,\ \ 5,\ \ 11,\ \ 21,\ \ 43,\ \ 85</div>
+<p>“They’re nearly doubling,” he said after a while. “Twice 5 is 10, and
+it’s 11. Twice 11 is 22, and it’s 21. It’s always one beside.”</p>
+<p>“Then let them double,” said Edmund. “What’s one stone among
+friends?”</p>
+<p>“One beside, each time,” said the clerk of the town hall. “I can’t
+sign <em>nearly</em>.”</p>
+<p>Oliver wrote down the numbers that really double: 1, 2, 4, 8, 16, 32.
+Then he did something that he could not explain later. He asked them if
+they knew the rule. “4 is 2 and twice 1,” he read. “8 is 4 and twice 2.
+16 is 8 and twice 4.” He sat up. “They <em>do</em> know it! The doubling
+numbers keep the rule of the stones. They keep it exactly.”</p>
+<p>“Then why are they wrong?” asked Alice.</p>
+<p>“They’re not wrong. They only start wrong. For one step they say two
+paths, and there’s one.” He lay down again. “That’s a pity. They’re so
+easy. You can say the thirty-second one without the others. It’s just
+two times two times two, thirty-two of them.”</p>
+<p>Alice looked at the word <em>two</em> for a while.</p>
+<p>“And why two?” she asked. “Why not three times, each time? Or some
+other number?”</p>
+<p>They tried. Put some number, and then the number times itself, and
+see if the rule holds. With three it would be 1, 3, 9. But the rule
+wants 3 and twice 1, and that is 5. With one it would be 1, 1, 1. But
+the rule wants 3.</p>
+<p>Stop here for a moment and look for it yourself. You take 1, then a
+number, then the same number times itself, and the last must be the
+number and two more. Two can do it. Who else can do it?</p>
+<p>“Ten is much too large,” said Edmund, who had got a taste for it.</p>
+<p>“What’s on the other side?” asked Alice.</p>
+<p>“The other side of what?”</p>
+<p>“Of nothing.” She took the chalk. “Minus one. Times minus one, each
+time. Then it goes 1, minus 1, 1, minus 1.” She put her finger on the
+numbers, one after the other. “Minus 1 and twice 1 makes 1. That’s
+right! And 1 and twice minus 1 makes minus 1. It’s right again. It’s
+right for ever!”</p>
+<p>“I don’t stock minus stones,” said Edmund.</p>
+<p>“You don’t have to lay them,” said Alice. “You only have to add
+them.”</p>
+<h2 id="two-lines-and-one-sheet">Two lines and one sheet</h2>
+<p>So now there were two lines that kept the rule, one that grew and one
+that only hopped. Neither of them began with 1 and 1.</p>
+<p>“When I add two of my rows,” the row clerk said suddenly, “the sum is
+a row.” He still did not turn round. But he had been listening.</p>
+<p>“And if both keep a rule like yours,” said the column clerk, “then
+the sum keeps it too. One can add first and then use the rule, or use
+the rule first and then add.” She was quiet for a moment. “It’s the same
+in columns.”</p>
+<p>Oliver was already writing. He did not take each line once, because
+then one would begin with 2 and 1. He tried it a few times on the edge
+of the sheet. Then he took the doubling line twice and the hopping line
+once.</p>
+<table>
+<thead>
+<tr>
+<th>steps</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>twice the doubling line</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>16</td>
+<td>32</td>
+<td>64</td>
+<td>128</td>
+</tr>
+<tr>
+<td>the hopping line</td>
+<td>1</td>
+<td>−1</td>
+<td>1</td>
+<td>−1</td>
+<td>1</td>
+<td>−1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>together</td>
+<td>3</td>
+<td>3</td>
+<td>9</td>
+<td>15</td>
+<td>33</td>
+<td>63</td>
+<td>129</td>
+</tr>
+</tbody>
+</table>
+<p>“3 and 3,” said Alice. “We need 1 and 1.”</p>
+<p>“Three times too much,” said Oliver. “But three times too much in
+<em>both</em> places. Then it’s three times too much everywhere.” He
+divided. “1, 1, 3, 5, 11, 21, 43.”</p>
+<p>Nobody said anything. One could hear that the two clerks had put down
+their pens for the second time that morning.</p>
+<figure>
+<img alt="Figure 3. The smooth line is the doubling line with two thirds of it taken. The true counts hop over it and under it, always by a third of a path." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 430' width='800' height='430' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA smooth blue line that doubles with each step. The counts 1, 1, 3, 5 and 11 lie in turn a little over the line and a little under it%3C/title%3E%3Crect width='800' height='430' fill='%23fffdf7'/%3E%3Crect width='800' height='430' fill='%23fffdf7'/%3E%3Cline x1='56.0' y1='366.0' x2='760.0' y2='366.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='56.0' y1='309.0' x2='760.0' y2='309.0' stroke='%23e4dcc8' stroke-width='1.2' stroke-linecap='round' /%3E%3Ctext x='38.0' y='316.0' font-size='19' fill='%236b665b' text-anchor='middle' %3E2%3C/text%3E%3Cline x1='56.0' y1='252.0' x2='760.0' y2='252.0' stroke='%23e4dcc8' stroke-width='1.2' stroke-linecap='round' /%3E%3Ctext x='38.0' y='259.0' font-size='19' fill='%236b665b' text-anchor='middle' %3E4%3C/text%3E%3Cline x1='56.0' y1='195.0' x2='760.0' y2='195.0' stroke='%23e4dcc8' stroke-width='1.2' stroke-linecap='round' /%3E%3Ctext x='38.0' y='202.0' font-size='19' fill='%236b665b' text-anchor='middle' %3E6%3C/text%3E%3Cline x1='56.0' y1='138.0' x2='760.0' y2='138.0' stroke='%23e4dcc8' stroke-width='1.2' stroke-linecap='round' /%3E%3Ctext x='38.0' y='145.0' font-size='19' fill='%236b665b' text-anchor='middle' %3E8%3C/text%3E%3Cline x1='56.0' y1='81.0' x2='760.0' y2='81.0' stroke='%23e4dcc8' stroke-width='1.2' stroke-linecap='round' /%3E%3Ctext x='38.0' y='88.0' font-size='19' fill='%236b665b' text-anchor='middle' %3E10%3C/text%3E%3Cpolyline points='80.0,347.0 87.1,346.3 94.2,345.6 101.3,344.9 108.4,344.2 115.5,343.4 122.6,342.6 129.7,341.8 136.8,340.9 143.9,340.0 151.0,339.1 158.1,338.2 165.2,337.2 172.3,336.2 179.4,335.1 186.5,334.0 193.6,332.9 200.7,331.8 207.8,330.5 214.9,329.3 222.0,328.0 229.1,326.7 236.2,325.3 243.3,323.8 250.4,322.3 257.5,320.8 264.6,319.2 271.7,317.6 278.8,315.9 285.9,314.1 293.0,312.3 300.1,310.4 307.2,308.4 314.3,306.4 321.4,304.3 328.5,302.1 335.6,299.8 342.7,297.5 349.8,295.1 356.9,292.6 364.0,290.0 371.1,287.3 378.2,284.5 385.3,281.7 392.4,278.7 399.5,275.6 406.6,272.4 413.7,269.1 420.8,265.7 427.9,262.2 435.0,258.5 442.1,254.7 449.2,250.8 456.3,246.7 463.4,242.5 470.5,238.2 477.6,233.7 484.7,229.0 491.8,224.2 498.9,219.2 506.0,214.0 513.1,208.6 520.2,203.1 527.3,197.3 534.4,191.4 541.5,185.2 548.6,178.9 555.7,172.3 562.8,165.4 569.9,158.4 577.0,151.0 584.1,143.5 591.2,135.6 598.3,127.5 605.4,119.1 612.5,110.4 619.6,101.4 626.7,92.0 633.8,82.4 640.9,72.4 648.0,62.0 655.1,51.3 662.2,40.2 669.3,28.7 676.4,16.8' fill='none' stroke='%231d4ed8' stroke-width='4'/%3E%3Cline x1='80.0' y1='347.0' x2='80.0' y2='337.5' stroke='%23c2410c' stroke-width='5' stroke-linecap='round' /%3E%3Ccircle cx='80' cy='337.5' r='10' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='54.0' y='327.5' font-size='28' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='80.0' y='396.0' font-size='22' fill='%236b665b' text-anchor='middle' %3E0%3C/text%3E%3Cline x1='222.0' y1='328.0' x2='222.0' y2='337.5' stroke='%23c2410c' stroke-width='5' stroke-linecap='round' /%3E%3Ccircle cx='222' cy='337.5' r='10' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='252.0' y='357.5' font-size='28' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='222.0' y='396.0' font-size='22' fill='%236b665b' text-anchor='middle' %3E1%3C/text%3E%3Cline x1='364.0' y1='290.0' x2='364.0' y2='280.5' stroke='%23c2410c' stroke-width='5' stroke-linecap='round' /%3E%3Ccircle cx='364' cy='280.5' r='10' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='338.0' y='270.5' font-size='28' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3Ctext x='364.0' y='396.0' font-size='22' fill='%236b665b' text-anchor='middle' %3E2%3C/text%3E%3Cline x1='506.0' y1='214.0' x2='506.0' y2='223.5' stroke='%23c2410c' stroke-width='5' stroke-linecap='round' /%3E%3Ccircle cx='506' cy='223.5' r='10' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='536.0' y='243.5' font-size='28' fill='%233b3a36' text-anchor='middle' %3E5%3C/text%3E%3Ctext x='506.0' y='396.0' font-size='22' fill='%236b665b' text-anchor='middle' %3E3%3C/text%3E%3Cline x1='648.0' y1='62.0' x2='648.0' y2='52.5' stroke='%23c2410c' stroke-width='5' stroke-linecap='round' /%3E%3Ccircle cx='648' cy='52.5' r='10' fill='%23c79a2b' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='622.0' y='42.5' font-size='28' fill='%233b3a36' text-anchor='middle' %3E11%3C/text%3E%3Ctext x='648.0' y='396.0' font-size='22' fill='%236b665b' text-anchor='middle' %3E4%3C/text%3E%3Ctext x='420.0' y='422.0' font-size='20' fill='%236b665b' text-anchor='middle' font-style='italic'%3En%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The smooth line is the doubling
+line with two thirds of it taken. The true counts hop over it and under
+it, always by a third of a path.</figcaption>
+</figure>
+<p>“It can’t be anything else,” said Oliver slowly. “It keeps the rule,
+and the first two numbers are right. And if the first two are right, the
+rule makes all the others. It has no choice.”</p>
+<p>He wrote it down on a clean piece of paper for the clerk of the town
+hall, in one line.</p>
+<div class="tex-d">a_n = \frac{2^{n+1} + (-1)^n}{3}</div>
+<p>The clerk of the town hall took it to the window. For 32 steps he
+needed two times itself thirty-three times. He did it in his own way:
+ten doublings make 1,024, so three times ten doublings are 1,024 times
+1,024 times 1,024, and then there are three left. It took him a quarter
+of an hour, and he hummed.</p>
+<div class="tex-d">\begin{aligned}
+\text{1,024} \cdot \text{1,024} \cdot \text{1,024} \cdot 8 &amp;= \text{8,589}{,}\text{934,592} \\
+\text{8,589}{,}\text{934,592} + 1 &amp;= \text{8,589}{,}\text{934,593} \\
+\text{8,589}{,}\text{934,593} : 3 &amp;= \text{2,863}{,}\text{311,531}
+\end{aligned}</div>
+<p>“The row clerk,” he said.</p>
+<p>The row clerk straightened his pen, although it was straight. The
+column clerk took her sheet and did not say a word. She did not begin at
+the top. She tried the line of Oliver on number 24, and hers was wrong.
+She tried number 12, and hers was right. Three tries later she had it.
+“Sixteen steps,” she said. “It’s 43,691. I wrote 43,961.” She looked at
+the two numbers with something like respect. “They have the same digits.
+I’d have gone past them again and again.”</p>
+<p>“You could check one line without the others,” said professor Abel.
+He had been sitting on the stairs with a cup of tea and had let them
+work. “That’s the difference. The rule tells you how to go one step. A
+formula tells you where you are.”</p>
+<p>“And how did we find it?” asked Alice. “We only guessed.”</p>
+<p>“You guessed a power,” said the professor. “But then you tried it,
+and after that it wasn’t a guess.”</p>
+<p>The row clerk and the column clerk had turned their chairs round.
+They wrote a verse together, he the lines and she the rhymes, and the
+clerk of the town hall put a stamp on it.</p>
+<div class="verse">
+<div class="line-block">Guess a power. Try it out.<br>
+If it fits, you need not doubt.<br>
+If another one fits too,<br>
+any sum of both will do.<br>
+Mix them till the start is right,<br>
+and you’ll be home before the night.</div>
+<p><em>This hangs in the office of the two clerks, over the desk where
+the sheets with the mistakes are kept. They are not thrown away.
+Somebody may need one.</em></p>
+</div>
+<h2 id="the-mathematical-secret">The mathematical secret</h2>
+<p>A rule like
+<span class="tex">a_n = a_{n-1} + 2a_{n-2}</span>
+is a <strong>linear recurrence</strong> of order two: each number is a
+sum of fixed multiples of the two before it. Try
+<span class="tex">a_n = r^n</span>
+with a number
+<span class="tex">r</span>
+that is not zero. The rule says
+<span class="tex">r^n = r^{n-1} + 2r^{n-2}</span>.
+Divide by
+<span class="tex">r^{n-2}</span>,
+and one short equation is left, the same for each
+<span class="tex">n</span>:</p>
+<div class="tex-d">r^2 = r + 2, \qquad \text{or} \qquad (r-2)(r+1) = 0.</div>
+<p>So
+<span class="tex">2^n</span>
+and
+<span class="tex">(-1)^n</span>
+keep the rule, and no other powers do. The polynomial
+<span class="tex">x^2 - x - 2</span>
+is the <strong>characteristic polynomial</strong> of the rule.</p>
+<p>If two sequences keep the rule, then so does each mixture
+<span class="tex">b_1 2^n + b_2 (-1)^n</span>,
+because one may add the two rules. Now choose the mixture so that it
+begins right. For
+<span class="tex">n = 0</span>
+and
+<span class="tex">n = 1</span>
+it must give 1 and 1:</p>
+<div class="tex-d">b_1 + b_2 = 1, \qquad 2b_1 - b_2 = 1.</div>
+<p>This gives
+<span class="tex">b_1 = \frac{2}{3}</span>
+and
+<span class="tex">b_2 = \frac{1}{3}</span>.
+A sequence that keeps the rule is fixed by its first two numbers, so
+this mixture <em>is</em> the sequence of the counts. The method works
+for each rule of this kind if the equation has two different roots. If
+the last step can look back at
+<span class="tex">k</span>
+numbers, one needs
+<span class="tex">k</span>
+different roots and
+<span class="tex">k</span>
+first numbers.</p>
+<div id="two-lines" class="play">
+<p><img alt="Two rows of numbers, 1, 2, 4, 8, 16 and 1, minus 1, 1, minus 1, 1, and under a line the row 1, 1, 3, 5, 11" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 170' width='420' height='170' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo rows of numbers, 1, 2, 4, 8, 16 and 1, minus 1, 1, minus 1, 1, and under a line the row 1, 1, 3, 5, 11%3C/title%3E%3Crect width='420' height='170' fill='%23fffdf7'/%3E%3Crect width='420' height='170' fill='%23fffdf7'/%3E%3Ctext x='108.0' y='46.0' font-size='28' fill='%231d4ed8' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='176.0' y='46.0' font-size='28' fill='%231d4ed8' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='244.0' y='46.0' font-size='28' fill='%231d4ed8' text-anchor='middle' %3E4%3C/text%3E%3Ctext x='312.0' y='46.0' font-size='28' fill='%231d4ed8' text-anchor='middle' %3E8%3C/text%3E%3Ctext x='380.0' y='46.0' font-size='28' fill='%231d4ed8' text-anchor='middle' %3E16%3C/text%3E%3Ctext x='108.0' y='96.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='176.0' y='96.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E%E2%88%921%3C/text%3E%3Ctext x='244.0' y='96.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='312.0' y='96.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E%E2%88%921%3C/text%3E%3Ctext x='380.0' y='96.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='108.0' y='146.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='176.0' y='146.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='244.0' y='146.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3Ctext x='312.0' y='146.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3E5%3C/text%3E%3Ctext x='380.0' y='146.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3E11%3C/text%3E%3Ctext x='40.0' y='46.0' font-size='28' fill='%231d4ed8' text-anchor='middle' %3E? %C3%97%3C/text%3E%3Ctext x='40.0' y='96.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E? %C3%97%3C/text%3E%3Ctext x='40.0' y='146.0' font-size='28' fill='%233b3a36' text-anchor='middle' %3E3 %C3%97%3C/text%3E%3Cline x1='20.0' y1='112.0' x2='400.0' y2='112.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3C/svg%3E"></p>
+<p><strong>Mix two powers.</strong> The quarry sends stones in other
+colours. First find the two numbers whose powers keep the rule. Then mix
+the two lines, some of the one and some of the other, until the start is
+right. Look at what the right mixture has to do with the two numbers.
+<em>On paper: short stones have one colour and long stones have six.
+Which two powers keep the rule? How many paths are there with four
+steps?</em></p>
+</div>
+<h2 id="puzzles">Puzzles</h2>
+<ol>
+<li>The quarry sends short stones in two colours and long stones in
+three. Then
+<span class="tex">a_n = 2a_{n-1} + 3a_{n-2}</span>,
+with
+<span class="tex">a_0 = 1</span>
+and
+<span class="tex">a_1 = 2</span>.
+Find a formula. How many paths of six steps are there?</li>
+<li>The clerk of the town hall wants to test one of the numbers in this
+tale, but he has no time. He looks if it is odd. Is that a good test for
+the numbers 1, 1, 3, 5, 11, 21? Would it have found the mistake of the
+column clerk?</li>
+<li>A line of numbers begins with 0 and 1, and each number is the one
+before it <em>minus</em> the one before that. Write down the first eight
+numbers. Which powers keep this rule?</li>
+</ol>
+<div class="answers">
+<p><strong>1.</strong>
+<span class="tex">r^2 = 2r + 3</span>
+has the roots 3 and −1, and
+<span class="tex">a_n = \frac{1}{4}(3^{n+1} + (-1)^n)</span>.
+For six steps this is
+<span class="tex">(2187 + 1) : 4 = 547</span>.
+<strong>2.</strong> All the numbers are odd, because each is an odd
+number and two times something. So an even number is certainly wrong.
+But 43,961 is odd, and all the numbers after it are odd as well, so the
+test would have found nothing. <strong>3.</strong> 0, 1, 1, 0, −1, −1,
+0, 1. It repeats after six. No number on the line fits, because
+<span class="tex">r^2 = r - 1</span>
+has no real root. There are two complex ones, and with them everything
+in this tale works as before, although the numbers in the sequence stay
+whole.</p>
+</div>
+<h2 id="where-the-story-is-not-quite-true">Where the story is not quite
+true</h2>
+<p>Two people who add for a whole morning do not make only one mistake.
+The author knows this, because the author tried.</p>
+<p>The equation
+<span class="tex">r^2 = r + 2</span>
+is friendly. It has two whole numbers as its roots, and a girl with a
+piece of chalk can find them. Most rules have less friendly ones. The
+stones that Edmund had on Saturday, before the red ones came, lead to
+<span class="tex">r^2 = r + 1</span>,
+and there is no whole number for that. Try it. One is too small, and two
+is too large.</p>
+<h2 id="on-the-landing">On the landing</h2>
+<p>Oliver did try it, on the stairs, on Monday evening. “It must be
+between one and two,” he said.</p>
+<p>“Between one and two there’s nothing,” said Edmund. “I’d know. I
+stock both.”</p>
+<p>He was in a very good mood. On the form of the town hall there was a
+number now, and it had ten digits. If he laid one path each day, they
+would last for more than seven million years. “The mayor should see
+that,” he said. “Not only a number. He should see <em>paths</em>.” So he
+had ordered a sample board for his window, with all the paths of six
+steps, one under the other. For samples one needs no real stones. Little
+ones will do, as long as a thumb, and those can have any length one
+likes.</p>
+<p>“Any length?” asked Oliver.</p>
+<p>“One, two, three, four, five or six,” said Edmund. “All of them are
+in the cellar. You’ll carry them up tomorrow, won’t you? It can’t be
+many.”</p>
+<p>Oliver looked at Edmund. It was the same voice in which he had said
+on Saturday that he could count it on his fingers.</p>
+<p>“I’d like to know the number first,” said Oliver.</p>
+<h2 id="two-cards-from-the-professors-drawer">Two cards from the
+professor’s drawer</h2>
+<p><em>Everything on a card is true. Everything else is a tale.</em></p>
+<div class="card">
+<p><strong>Who was it? · Ernst Jacobsthal, who wanted to go to
+England</strong></p>
+<p>The numbers 1, 1, 3, 5, 11, 21, 43 are called after Ernst Jacobsthal,
+born in Berlin in 1882. As a Jew he lost the right to teach in 1934. In
+1939 he left to join his brother in England, and on the way he stopped
+in Trondheim to visit his friend Max Dehn. The war began, and he stayed.
+In 1942 he had to flee, although he was no skier. “Even if they have to
+creep on their bellies across the border, they have to get away,” was
+the message from Professor Tambs Lyche, who had long been in the camp at
+Falstad. He came to Sweden. After the war he went back to Trondheim and
+became a Norwegian.</p>
+<p><em>Source: J. J. O’Connor and E. F. Robertson, “Ernst Jacobsthal”,
+MacTutor History of Mathematics; the numbers: OEIS, A001045.</em></p>
+</div>
+<div class="card">
+<p><strong>At work today · The toy that added up its own
+voice</strong></p>
+<p>In June 1978 a toy from Texas Instruments came into the shops that
+could talk. The Speak &amp; Spell had the first speech synthesizer on a
+single chip. Inside was a linear recurrence: each small piece of the
+sound was made out of fixed multiples of the pieces just before it, and
+a little push. Before the toy was shown, one of its makers rang the
+scientists whose work he had used. John Markel asked where his royalties
+were. They would arrive soon, he was told. A week later came a Speak
+&amp; Spell.</p>
+<p><em>Source: Robert M. Gray, “Linear Predictive Coding and the
+Internet Protocol”, 2010, Section 20.</em></p>
+</div>
+<div class="links">
+<p><strong>Next tale:</strong> 6.3, <em>When Both Guesses Are the
+Same</em>, in which Oliver goes to the cellar only when he knows how
+often.</p>
+<p><strong>Look back:</strong> 6.1, <em>The Last Stone Is One or
+Two</em>, for the foot on the last stone. And A1 8.1, <em>The Arrow That
+Would Not Turn</em>, for things that are only stretched and never
+bent.</p>
+<p><strong>A postcard from the station A1</strong> (Linear Algebra):
+<em>“Dear Oliver, we heard that two lines of yours can be added and
+still keep the rule. We have a word for a place like that, and a room,
+and in the room two chairs. Edmund &amp; Sons, Branch for
+Spaces.”</em></p>
+<p><strong>In the Math3 Handbook:</strong> D1, Section 6.2, theorem
+<code>thm:distinct-roots-solution</code> and example
+<code>ex:rec-two-roots</code>. The rule with period six is
+<code>ex:rec-complex-roots</code>.</p>
+</div>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/06-01/">← 6.1 The Last Stone Is One or Two</a><a href="/tales/#D1">All tales</a><span></span></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.1, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
