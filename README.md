@@ -9,7 +9,7 @@ Math 3.0 is a handbook of all of mathematics, from counting to current research,
 | Path | Contents |
 | --- | --- |
 | `shell/` | The hand-written part of the site: `index.html` (the home page, a shelf of the books), `map/index.html` (the shelves, the levels and the reading paths), `about/index.html` (who the handbook is for, how a volume works, the author), `vi/` (the same pages in Vietnamese), `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `css/tales.css` (the tales), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
-| `shell/tales/`, `shell/vi/tales/` | The tales: the list, the covers, the plays and a page for each tale. `tools/tales.py` writes them from a release of [math3-tales](https://github.com/tamnd/math3-tales). Do not edit them by hand. |
+| `shell/tales/`, `shell/vi/tales/` | The tales: the shelf of the volumes, the covers, the plays, a page for each volume with the list of its tales, and a page for each tale. `tools/tales.py` writes them from a release of [math3-tales](https://github.com/tamnd/math3-tales). Do not edit them by hand. |
 | `shell/layout/` | `page.html`, the template of the generated pages of the volumes, and `tale.html`, the template of the tales. The build does not copy them to the site. |
 | `tools/tales.py` | Takes the tales of the latest release of math3-tales. |
 | `wrangler.jsonc` | The Worker `math3`: the folder of static assets and the domain math3.tamnd.com. |

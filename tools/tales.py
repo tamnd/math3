@@ -10,7 +10,7 @@ unpacks no file to the disk, it knows the names that it wants, and it keeps only
 TeX, and the build of the site renders them with KaTeX as on the other pages. The figures go into the pages as data: URLs, because the host takes
 at most 20,000 files.
 
-It writes shell/tales/ (the list of the volumes, the covers, the plays and the English tales) and shell/vi/tales/ (the Vietnamese ones), with the
+It writes shell/tales/ (the shelf, a page for each volume, the covers, the plays and the English tales) and shell/vi/tales/ (the Vietnamese ones), with the
 template shell/layout/tale.html. Do not edit these files by hand. Only the Python standard library.
 """
 
@@ -39,12 +39,14 @@ WORDS = {
         home="/", home_label="Math 3.0, home", skip="Skip to the content", sections="Sections", languages="Languages", dark="Dark",
         tabs=[("/", "Books"), ("/map/", "Map"), ("/tales/", "Tales"), ("/about/", "About")], font="libertinus-serif-regular",
         title="Math 3.0 Tales", heading="The same mathematics, told as tales.",
-        lede="Alice, Oliver, Professor Abel and a cat walk through the sections of the books. Each tale stands on one section. Most tales have a "
-             "play that you move with your finger, and each volume is also a PDF and an EPUB.",
+        lede="Alice, Oliver, Professor Abel and a cat walk through the sections of the books. Read a volume here, with plays that you "
+             "move with your finger, or take the PDF or the EPUB.",
         description="Tales for the sections of Math 3.0, with pictures, verses and small plays. Read them online, or take the PDF or the EPUB.",
         draft="These tales are drafts. If a sentence stops you, please <a href=\"https://github.com/tamnd/math3-tales/issues\">tell us where</a>.",
-        chapter="Chapter", contents="All tales", state="{n} of {all} tales written", read="Start to read",
-        levels={"elementary": "To read aloud to a child", "middle": "Middle school", "high": "High school", "undergraduate": "University",
+        chapter="Chapter", contents="All volumes", list="The tales of {code}", state="{n} of {all} tales", all_state="Complete, {n} tales",
+        read="Start to read", read_short="Read",
+        about_volume="{title}, volume {code} of the tales of Math 3.0: all chapters and tales, with the PDF and the EPUB.",
+        levels={"elementary": "To read aloud", "middle": "Middle school", "high": "High school", "undergraduate": "University",
                 "graduate": "Graduate school"},
         footer="All of mathematics, from counting to current research. By Duc-Tam Nguyen.",
         fine="<a href=\"https://github.com/tamnd/math3-tales\">Source of the tales</a>, {version}, under CC BY-NC-SA 4.0. The site sets no cookies and "
@@ -53,13 +55,15 @@ WORDS = {
         home="/vi/", home_label="Math 3.0, trang chủ", skip="Chuyển đến nội dung", sections="Các phần", languages="Ngôn ngữ", dark="Tối",
         tabs=[("/vi/", "Sách"), ("/vi/tales/", "Truyện"), ("/vi/about/", "Giới thiệu")], font="libertinus-serif-vi-regular",
         title="Truyện Xứ Toán", heading="Vẫn là toán học ấy, kể bằng truyện.",
-        lede="Alice, Oliver, giáo sư Abel và một con mèo đi qua từng mục của bộ sách. Mỗi truyện dựa trên một mục. Hầu hết các truyện có một trò "
-             "chơi để bạn tự tay thử, và mỗi tập cũng có bản PDF và EPUB.",
+        lede="Alice, Oliver, giáo sư Abel và một con mèo đi qua từng mục của bộ sách. Đọc ngay tại đây, với những trò chơi để bạn "
+             "tự tay thử, hoặc tải bản PDF hay EPUB.",
         description="Truyện kể cho từng mục của Math 3.0, có tranh, thơ và trò chơi nhỏ. Đọc ngay trên mạng, hoặc tải bản PDF hay EPUB.",
         draft="Các truyện này còn là bản nháp. Nếu có câu nào làm bạn khựng lại, hãy <a href=\"https://github.com/tamnd/math3-tales/issues\">cho "
               "chúng tôi biết</a>.",
-        chapter="Chương", contents="Tất cả các truyện", state="Đã viết {n} trên {all} truyện", read="Bắt đầu đọc",
-        levels={"elementary": "Người lớn đọc cho bé nghe", "middle": "Trung học cơ sở", "high": "Trung học phổ thông", "undergraduate": "Đại học",
+        chapter="Chương", contents="Tất cả các tập", list="Các truyện của {code}", state="{n}/{all} truyện", all_state="Trọn tập, {n} truyện",
+        read="Bắt đầu đọc", read_short="Đọc",
+        about_volume="{title}, tập {code} của Truyện Xứ Toán: mục lục các chương và các truyện, kèm bản PDF và EPUB.",
+        levels={"elementary": "Đọc cho bé nghe", "middle": "Trung học cơ sở", "high": "Trung học phổ thông", "undergraduate": "Đại học",
                 "graduate": "Sau đại học"},
         footer="Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.",
         fine="<a href=\"https://github.com/tamnd/math3-tales\">Mã nguồn của các truyện</a>, {version}, theo giấy phép CC BY-NC-SA 4.0. Trang web "
@@ -220,34 +224,61 @@ def fill(template, lang, at, version, **fields):
     return re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], re.sub(r"<!--.*?-->\n", "", template, count=1, flags=re.DOTALL))
 
 
+def first_page(v, lang):
+    return f"{base(lang)}read/{v['code']}/{v['chapters'][0]['tales'][0]['page'][:-5]}/"
+
+
+def files_of(v, k):
+    """The links to the PDF and the EPUB of a volume in the language k."""
+    return " ".join(f'<a href="{LATEST}/{f}">{x.upper()}</a>' for x, f in v["files"][k].items())
+
+
+def count(v):
+    return sum(len(c["tales"]) for c in v["chapters"])
+
+
+def state(v, lang):
+    w, n = WORDS[lang], count(v)
+    return w["all_state" if n >= v["sections"] else "state"].format(n=n, all=v["sections"])
+
+
 def index(data, lang):
-    w, rows = WORDS[lang], []
+    """The shelf: only the cover, the title and the links of each volume. The list of its tales is on the page of the volume."""
+    w = WORDS[lang]
+    books = "".join(f"""<li class="book">
+<a class="book-cover" href="{base(lang)}read/{v['code']}/" tabindex="-1" aria-hidden="true"><img class="tale-cover" src="/tales/covers/{v['code']}-{lang}.svg" width="1200" height="1800" alt="" loading="lazy"></a>
+<div class="book-text">
+<p class="book-code">{v['code']}<span>{html.escape(w['levels'].get(v['level'], ''))}</span></p>
+<h2 class="book-title" id="{v['code']}"><a href="{base(lang)}read/{v['code']}/">{html.escape(v['title'][lang])}</a></h2>
+<p class="book-status">{state(v, lang)}</p>
+<p class="book-links"><a href="{first_page(v, lang)}">{w['read_short']}</a> {files_of(v, lang)}</p>
+</div>
+</li>
+""" for v in data["volumes"])
+    return f'<section class="opening wrap">\n<h1>{w["heading"]}</h1>\n<p class="lede">{w["lede"]}</p>\n<p class="tale-draft">{w["draft"]}</p>\n</section>\n<div class="wrap">\n<ul class="books">\n{books}</ul>\n</div>'
 
-    def path(code, t):
-        return f"{base(lang)}read/{code}/{t['page'][:-5]}/"
 
-    for v in data["volumes"]:
-        e = {k: html.escape(v[k][lang]) for k in ("title", "about")}
-        tales = [(c, t) for c in v["chapters"] for t in c["tales"]]
-        chapters = "".join(
-            f'<h3>{w["chapter"]} {c["number"]}. {html.escape(c["title"][lang])}</h3>\n<ul>\n' + "".join(
-                f'<li><a href="{path(v["code"], t)}"><span class="num">{c["number"]}.{t["number"]}</span> {html.escape(t["title"][lang])}</a></li>\n' for t in c["tales"])
-            + "</ul>\n" for c in v["chapters"])
-        first = path(v["code"], tales[0][1])
-        files = " ".join(
-            f'<span><b>{NAME[k]}</b> ' + " ".join(f'<a href="{LATEST}/{f}">{x.upper()}</a>' for x, f in v["files"][k].items()) + "</span>" for k in (lang, OTHER[lang]))
-        level = html.escape(w["levels"].get(v["level"], ""))
-        rows.append(f"""<section class="tale-volume" aria-labelledby="{v['code']}">
-<a class="tale-cover" href="{first}" tabindex="-1" aria-hidden="true"><img src="/tales/covers/{v['code']}-{lang}.svg" width="1200" height="1800" alt="" loading="lazy"></a>
+def volume_page(v, lang):
+    """The page of one volume: what it is about, the links, and the list of its chapters and tales."""
+    w, code = WORDS[lang], v["code"]
+    chapters = "".join(
+        f'<h2>{w["chapter"]} {c["number"]}. {html.escape(c["title"][lang])}</h2>\n<ul>\n' + "".join(
+            f'<li><a href="{base(lang)}read/{code}/{t["page"][:-5]}/"><span class="num">{c["number"]}.{t["number"]}</span> {html.escape(t["title"][lang])}</a></li>\n'
+            for t in c["tales"]) + "</ul>\n" for c in v["chapters"])
+    files = " ".join(f'<span><b lang="{k}">{NAME[k]}</b> {files_of(v, k)}</span>' for k in (lang, OTHER[lang]))
+    return f"""<div class="wrap">
+<section class="tale-volume">
+<a class="tale-front" href="{first_page(v, lang)}" tabindex="-1" aria-hidden="true"><img class="tale-cover" src="/tales/covers/{code}-{lang}.svg" width="1200" height="1800" alt=""></a>
 <div>
-<p class="book-code">{v['code']} <span>{level}</span></p>
-<h2 id="{v['code']}">{e['title']}</h2>
-<p>{e['about']}</p>
-<p class="tale-state">{w['state'].format(n=len(tales), all=v['sections'])}</p>
-<p class="tale-links"><a class="tale-start" href="{first}">{w['read']}</a> {files}</p>
-{chapters}</div>
-</section>""")
-    return f'<section class="opening wrap">\n<h1>{w["heading"]}</h1>\n<p class="lede">{w["lede"]}</p>\n<p class="tale-draft">{w["draft"]}</p>\n</section>\n<div class="wrap">\n' + "\n".join(rows) + "\n</div>"
+<p class="book-code">{code} <span>{html.escape(w['levels'].get(v['level'], ''))}</span></p>
+<h1>{html.escape(v['title'][lang])}</h1>
+<p>{html.escape(v['about'][lang])}</p>
+<p class="tale-state">{state(v, lang)}</p>
+<p class="tale-links"><a class="tale-start" href="{first_page(v, lang)}">{w['read']}</a> {files}</p>
+{chapters}<p class="tale-back"><a href="{base(lang)}#{code}">{w['contents']}</a></p>
+</div>
+</section>
+</div>"""
 
 
 def shape(data):
@@ -297,6 +328,13 @@ def main():
         code = v["code"]
         for lang in WORDS:
             files[f"tales/covers/{code}-{lang}.svg"] = edition.read(f"covers/{code}-{lang}.svg")
+        at = f"read/{code}/"
+        paths.append(at)
+        for lang, w in WORDS.items():
+            title = v["title"][lang]
+            files[f"{base(lang)[1:]}{at}index.html"] = fill(
+                template, lang, at, version, title=f"{html.escape(title)}: {w['title']}", body=volume_page(v, lang), scripts="", page_class="tales-index", katex="",
+                description=html.escape(w["about_volume"].format(title=title, code=code)))
         tales = [(c, t) for c in v["chapters"] for t in c["tales"]]
         for i, (c, t) in enumerate(tales):
             folder = t["page"][:-5]
@@ -314,8 +352,8 @@ def main():
                         around.append(f'<a rel="{rel}" href="{base(lang)}read/{code}/{o["page"][:-5]}/">{text}</a>')
                     else:
                         around.append("<span></span>")
-                around.insert(1, f'<a href="{base(lang)}#{code}">{w["contents"]}</a>')
-                body = (f'<article class="tale {html.escape(v["level"])}">\n<header>\n<p class="kicker"><a href="{base(lang)}#{code}">{code} · {volume}</a> · '
+                around.insert(1, f'<a href="{base(lang)}read/{code}/">{w["list"].format(code=code)}</a>')
+                body = (f'<article class="tale {html.escape(v["level"])}">\n<header>\n<p class="kicker"><a href="{base(lang)}read/{code}/">{code} · {volume}</a> · '
                         f'{w["chapter"]} {c["number"]}. {html.escape(c["title"][lang])}</p>\n<h1>{title}</h1>\n</header>\n'
                         f'{Tale(edition, f"{lang}/{code}/{t["page"]}", code).body}\n</article>\n<nav class="tale-way" aria-label="{w["around"]}">{"".join(around)}</nav>')
                 scripts = f'<script src="/tales/js/tales.js" defer></script>\n<script src="/tales/js/{code}/{folder}.js" defer></script>' if t["play"] else ""
@@ -333,7 +371,7 @@ def main():
         shutil.rmtree(SHELL / folder, ignore_errors=True)
     for name, content in files.items():
         write(SHELL / name, content)
-    print(f"tales: {version}, {len(paths) - 1} tales, {len(files)} files, {sum(len(x) for x in files.values()) // 1024} KB")
+    print(f"tales: {version}, {len(paths) - 1 - len(data["volumes"])} tales, {len(files)} files, {sum(len(x) for x in files.values()) // 1024} KB")
 
 
 if __name__ == "__main__":
