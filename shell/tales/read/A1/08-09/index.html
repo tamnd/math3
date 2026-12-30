@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eigenvectors in the Kitchen Drawer: Math 3.0 Tales</title>
+<meta name="description" content="Eigenvectors in the Kitchen Drawer, a tale of Math 3.0. The Land of Arrows, chapter 8: The Arrow That Would Not Turn.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A1/08-09/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A1/08-09/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A1/08-09/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A1/08-09/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+<script src="/tales/js/tales.js" defer></script>
+<script src="/tales/js/A1/08-09.js" defer></script>
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A1/08-09/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/#A1">A1 · The Land of Arrows</a> · Chapter 8. The Arrow That Would Not Turn</p>
+<h1>Eigenvectors in the Kitchen Drawer</h1>
+</header>
+<p>In the kitchen of the red brick shed there is a drawer that has not
+been closed since Easter. It holds an old stocking, a felt pen, a bag of
+dried beans, some string, and a spoon that belongs to nobody. Professor
+Abel says that it is the best equipped laboratory in town. Three
+experiments wait in it, and ten puzzles after them. For the first
+experiment a pencil is enough, and you need not even wash your
+hands.</p>
+<h2 id="the-laboratory">The laboratory</h2>
+<h3 id="experiment-1.-find-the-lines-that-stay">Experiment 1. Find the
+lines that stay</h3>
+<p>Here are five machines. A blue arrow goes in and an orange arrow
+comes out. Turn the blue arrow until the orange one lies on the same
+line. Then you have found an eigenvector, its number appears below the
+picture, and a dashed line marks the place.</p>
+<p>Before you touch anything, make a guess: how many such lines does the
+machine have?</p>
+<div id="rubber-sheet" class="play">
+<p><img alt="A blue arrow goes into the rubber map and an orange one comes out" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA blue arrow goes into the rubber map and an orange one comes out%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3CclipPath id='frame'%3E%3Crect x='4' y='4' width='692' height='352'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23frame)'%3E%3Cline x1='-580' y1='1110' x2='40' y2='-130' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-580' y1='1110' x2='660' y2='490' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-456' y1='1048' x2='164' y2='-192' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-518' y1='986' x2='722' y2='366' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-332' y1='986' x2='288' y2='-254' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-456' y1='862' x2='784' y2='242' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-208' y1='924' x2='412' y2='-316' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-394' y1='738' x2='846' y2='118' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-84' y1='862' x2='536' y2='-378' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-332' y1='614' x2='908' y2='-6' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='40' y1='800' x2='660' y2='-440' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-270' y1='490' x2='970' y2='-130' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='164' y1='738' x2='784' y2='-502' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-208' y1='366' x2='1032' y2='-254' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='288' y1='676' x2='908' y2='-564' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-146' y1='242' x2='1094' y2='-378' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='412' y1='614' x2='1032' y2='-626' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-84' y1='118' x2='1156' y2='-502' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='536' y1='552' x2='1156' y2='-688' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='-22' y1='-6' x2='1218' y2='-626' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='660' y1='490' x2='1280' y2='-750' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='40' y1='-130' x2='1280' y2='-750' stroke='%23e3dcc9' stroke-width='1.3' stroke-linecap='round'/%3E%3Cline x1='164' y1='366' x2='536' y2='-6' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3C/g%3E%3Cline x1='350' y1='180' x2='493.29' y2='65.37' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Cpolygon points='505,56 497,71.62 488.01,60.37' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='350' y1='180' x2='403.06' y2='153.47' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='412,149 404.38,158.35 399.95,149.49' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='514.3' y='62.2' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ecomes out: (2.5, 2)%3C/text%3E%3Ctext x='418.2' y='170.7' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Egoes in: (1, 0.5)%3C/text%3E%3Ctext x='16' y='34' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe rubber map%3C/text%3E%3Cline x1='16' y1='58' x2='60' y2='58' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='70' y='63' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ea line that stays%3C/text%3E%3C/svg%3E"></p>
+<p><strong>The rubber sheet.</strong> Choose a machine, guess the number
+of its lines, and look for them by turning the blue arrow. The button
+“One more pass” puts the orange arrow in again. On paper: draw a cross
+with east and north, choose an arrow
+<span class="tex">(x,y)</span>,
+and draw the arrow that the table below makes of it. Try the eight
+directions of a compass first: east, north-east, north, and so on all
+the way round. Then try some in between. The picture shows the start
+<span class="tex">(1,\ 0.5)</span>
+on the rubber map.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Machine</th>
+<th>What it makes of
+<span class="tex">(x,y)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The rubber map</td>
+<td><span class="tex">(2x+y,\ x+2y)</span></td>
+</tr>
+<tr>
+<td>The sideways push</td>
+<td><span class="tex">(x+y,\ y)</span></td>
+</tr>
+<tr>
+<td>The mirror</td>
+<td><span class="tex">(x,\ -y)</span></td>
+</tr>
+<tr>
+<td>The crooked press</td>
+<td><span class="tex">(2x,\ x+y)</span></td>
+</tr>
+<tr>
+<td>The quarter turn</td>
+<td><span class="tex">(-y,\ x)</span></td>
+</tr>
+</tbody>
+</table>
+<p>When you have found all the lines you can, look at three things more
+closely. Do the two lines of the crooked press stand at a right angle?
+What happens in the mirror to an arrow that points straight up, and does
+it count? And where does the button “One more pass” take you on the
+rubber map, if you press it again and again? The answers stand below the
+puzzles.</p>
+<h3 id="experiment-2.-the-stocking">Experiment 2. The stocking</h3>
+<p>You need an old thin stocking, a felt pen, a plate, a ruler, and
+somebody who holds the other end.</p>
+<ol>
+<li>Lay the stocking flat on the table, without pulling. Draw round the
+plate, or a cup if the stocking is narrow. Mark the middle, and draw
+eight arrows from the middle to the rim, like the spokes of a
+wheel.</li>
+<li>Now each of you takes one end and pulls, slowly and evenly. The
+circle becomes long.</li>
+<li>Which arrows still point where they pointed before? Which ones lean
+over, and to which side?</li>
+</ol>
+<figure>
+<img alt="Figure 1. The stocking before and after the pull, if it becomes 1.5 times as long and 0.8 times as wide. The dashed lines are the old directions of the blue arrows." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA circle with eight arrows on a stocking becomes long%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='20' y='66' width='280' height='168' rx='26' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='29' y1='88' x2='29' y2='212' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='32' y1='88' x2='32' y2='212' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='35' y1='88' x2='35' y2='212' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='38' y1='88' x2='38' y2='212' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='222,150 221.81,145.14 221.24,140.3 220.29,135.53 218.97,130.84 217.28,126.27 215.24,121.85 212.86,117.61 210.16,113.56 207.15,109.73 203.84,106.16 200.27,102.85 196.44,99.84 192.39,97.14 188.15,94.76 183.73,92.72 179.16,91.03 174.47,89.71 169.7,88.76 164.86,88.19 160,88 155.14,88.19 150.3,88.76 145.53,89.71 140.84,91.03 136.27,92.72 131.85,94.76 127.61,97.14 123.56,99.84 119.73,102.85 116.16,106.16 112.85,109.73 109.84,113.56 107.14,117.61 104.76,121.85 102.72,126.27 101.03,130.84 99.71,135.53 98.76,140.3 98.19,145.14 98,150 98.19,154.86 98.76,159.7 99.71,164.47 101.03,169.16 102.72,173.73 104.76,178.15 107.14,182.39 109.84,186.44 112.85,190.27 116.16,193.84 119.73,197.15 123.56,200.16 127.61,202.86 131.85,205.24 136.27,207.28 140.84,208.97 145.53,210.29 150.3,211.24 155.14,211.81 160,212 164.86,211.81 169.7,211.24 174.47,210.29 179.16,208.97 183.73,207.28 188.15,205.24 192.39,202.86 196.44,200.16 200.27,197.15 203.84,193.84 207.15,190.27 210.16,186.44 212.86,182.39 215.24,178.15 217.28,173.73 218.97,169.16 220.29,164.47 221.24,159.7 221.81,154.86' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='160' y1='150' x2='213' y2='150' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='222,150 212,154.5 212,145.5' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='197.48' y2='112.52' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='203.84,106.16 199.95,116.41 193.59,110.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='160' y2='97' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='160,88 164.5,98 155.5,98' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='122.52' y2='112.52' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='116.16,106.16 126.41,110.05 120.05,116.41' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='107' y2='150' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='98,150 108,145.5 108,154.5' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='122.52' y2='187.48' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='116.16,193.84 120.05,183.59 126.41,189.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='160' y2='203' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='160,212 155.5,202 164.5,202' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='160' y1='150' x2='197.48' y2='187.48' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='203.84,193.84 193.59,189.95 199.95,183.59' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='160' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebefore the pull%3C/text%3E%3Ctext x='160' y='292' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%86%92 8 cm     %E2%86%91 8 cm%3C/text%3E%3Crect x='310' y='81' width='380' height='138' rx='26' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='319' y1='103' x2='319' y2='197' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='322' y1='103' x2='322' y2='197' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='325' y1='103' x2='325' y2='197' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='328' y1='103' x2='328' y2='197' stroke='%23d9cfb8' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='593,150 592.71,146.11 591.86,142.24 590.43,138.42 588.45,134.67 585.92,131.02 582.86,127.48 579.3,124.08 575.24,120.85 570.72,117.79 565.76,114.93 560.4,112.28 554.66,109.87 548.59,107.71 542.22,105.81 535.59,104.18 528.74,102.83 521.71,101.77 514.55,101.01 507.3,100.55 500,100.4 492.7,100.55 485.45,101.01 478.29,101.77 471.26,102.83 464.41,104.18 457.78,105.81 451.41,107.71 445.34,109.87 439.6,112.28 434.24,114.93 429.28,117.79 424.76,120.85 420.7,124.08 417.14,127.48 414.08,131.02 411.55,134.67 409.57,138.42 408.14,142.24 407.29,146.11 407,150 407.29,153.89 408.14,157.76 409.57,161.58 411.55,165.33 414.08,168.98 417.14,172.52 420.7,175.92 424.76,179.15 429.28,182.21 434.24,185.07 439.6,187.72 445.34,190.13 451.41,192.29 457.78,194.19 464.41,195.82 471.26,197.17 478.29,198.23 485.45,198.99 492.7,199.45 500,199.6 507.3,199.45 514.55,198.99 521.71,198.23 528.74,197.17 535.59,195.82 542.22,194.19 548.59,192.29 554.66,190.13 560.4,187.72 565.76,185.07 570.72,182.21 575.24,179.15 579.3,175.92 582.86,172.52 585.92,168.98 588.45,165.33 590.43,161.58 591.86,157.76 592.71,153.89' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='500' y1='150' x2='584' y2='150' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='593,150 583,154.5 583,145.5' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='541.01' y2='108.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='500' y1='150' x2='557.82' y2='119.16' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='565.76,114.93 559.06,123.6 554.82,115.66' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='500' y2='109.4' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='500,100.4 504.5,110.4 495.5,110.4' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='458.99' y2='108.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='500' y1='150' x2='442.18' y2='119.16' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='434.24,114.93 445.18,115.66 440.94,123.6' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='416' y2='150' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='407,150 417,145.5 417,154.5' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='458.99' y2='191.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='500' y1='150' x2='442.18' y2='180.84' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='434.24,185.07 440.94,176.4 445.18,184.34' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='500' y2='190.6' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='500,199.6 495.5,189.6 504.5,189.6' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='500' y1='150' x2='541.01' y2='191.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='500' y1='150' x2='557.82' y2='180.84' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='565.76,185.07 554.82,184.34 559.06,176.4' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='500' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Epulled%3C/text%3E%3Ctext x='500' y='292' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%86%92 12 cm     %E2%86%91 6.4 cm%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The stocking before and after
+the pull, if it becomes 1.5 times as long and 0.8 times as wide. The
+dashed lines are the old directions of the blue arrows.</figcaption>
+</figure>
+<p>The arrows along the pull only become longer, and the arrows across
+it only become shorter. The four others lean towards the pull. So the
+stocking has two lines that stay, and you can measure their eigenvalues:
+divide the new length by the old one. In the picture an arrow of 8
+centimetres became 12 centimetres along the pull and 6.4 centimetres
+across it. The eigenvalues are
+<span class="tex">12:8=1.5</span>
+and
+<span class="tex">6.4:8=0.8</span>.
+For the matrix we need two axes. Let the first one run along the pull
+and the second one across it. Then the matrix is</p>
+<div class="tex-d">A=\begin{pmatrix}1.5&amp;0\\0&amp;0.8\end{pmatrix}</div>
+<p>Your own numbers will be different. Use them to predict something
+that you have not measured. An arrow at
+<span class="tex">45^\circ</span>
+goes from
+<span class="tex">(1,1)</span>
+to
+<span class="tex">(1.5,\ 0.8)</span>,
+and that is an angle of
+<span class="tex">28^\circ</span>.
+Pull again and check it with the pen on the cloth.</p>
+<p>The rule is not perfect. Near your hands the stocking is gathered
+into folds, and there it stretches in a different way. A matrix
+describes only a stretch that is the same everywhere, so keep your
+circle in the middle.</p>
+<h3 id="experiment-3.-three-pots-of-beans">Experiment 3. Three pots of
+beans</h3>
+<p>You need three pots, a bag of dried beans, and a sheet of paper. Put
+25 beans in each pot. In every round do this:</p>
+<ul>
+<li>First pot: count the beans, and add one bean for every five.</li>
+<li>Second pot: do nothing.</li>
+<li>Third pot: count the beans, and take one away for every five.</li>
+</ul>
+<p>If the number cannot be divided by five, divide all the same and
+round to the nearest bean. With 43 beans you get
+<span class="tex">43:5=8.6</span>,
+so nine beans go in, and there are 52. What do you think, how many beans
+will be in each pot after six rounds? Cover the table, and write your
+guess down before you start.</p>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First pot, times 1.2</td>
+<td>25</td>
+<td>30</td>
+<td>36</td>
+<td>43</td>
+<td>52</td>
+<td>62</td>
+<td>74</td>
+</tr>
+<tr>
+<td>Second pot, times 1</td>
+<td>25</td>
+<td>25</td>
+<td>25</td>
+<td>25</td>
+<td>25</td>
+<td>25</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Third pot, times 0.8</td>
+<td>25</td>
+<td>20</td>
+<td>16</td>
+<td>13</td>
+<td>10</td>
+<td>8</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 2. The beans in the three pots after each round." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree rows of dots that grow, stay and die out%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Cline x1='80' y1='290' x2='470.6' y2='290' stroke='%238a8a8a' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='70' y='295' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='212.5' x2='470.6' y2='212.5' stroke='%23e6e6e6' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='70' y='217.5' fill='%238a8a8a' text-anchor='end' font-size='14'%3E25%3C/text%3E%3Cline x1='80' y1='135' x2='470.6' y2='135' stroke='%23e6e6e6' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='70' y='140' fill='%238a8a8a' text-anchor='end' font-size='14'%3E50%3C/text%3E%3Cline x1='80' y1='57.5' x2='470.6' y2='57.5' stroke='%23e6e6e6' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='70' y='62.5' fill='%238a8a8a' text-anchor='end' font-size='14'%3E75%3C/text%3E%3Cline x1='80' y1='290' x2='80' y2='48' stroke='%238a8a8a' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='80' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ebeans%3C/text%3E%3Ctext x='80' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='142' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='204' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='266' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='328' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='390' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='452' y='311' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Ctext x='470.6' y='334' fill='%232b2b2b' text-anchor='end' font-size='16'%3Eround%3C/text%3E%3Cpolyline points='80,212.5 142,197 204,178.4 266,156.7 328,128.8 390,97.8 452,60.6' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='212.5' r='5' fill='%23d9730d'/%3E%3Ccircle cx='142' cy='197' r='5' fill='%23d9730d'/%3E%3Ccircle cx='204' cy='178.4' r='5' fill='%23d9730d'/%3E%3Ccircle cx='266' cy='156.7' r='5' fill='%23d9730d'/%3E%3Ccircle cx='328' cy='128.8' r='5' fill='%23d9730d'/%3E%3Ccircle cx='390' cy='97.8' r='5' fill='%23d9730d'/%3E%3Ccircle cx='452' cy='60.6' r='5' fill='%23d9730d'/%3E%3Ctext x='466' y='65.6' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Efirst pot, times 1.2%3C/text%3E%3Cpolyline points='80,212.5 142,212.5 204,212.5 266,212.5 328,212.5 390,212.5 452,212.5' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='142' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='204' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='266' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='328' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='390' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='452' cy='212.5' r='5' fill='%238a8a8a'/%3E%3Ctext x='466' y='217.5' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Esecond pot, times 1%3C/text%3E%3Cpolyline points='80,212.5 142,228 204,240.4 266,249.7 328,259 390,265.2 452,271.4' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='212.5' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='142' cy='228' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='204' cy='240.4' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='266' cy='249.7' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='328' cy='259' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='390' cy='265.2' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='452' cy='271.4' r='5' fill='%232a6fbb'/%3E%3Ctext x='466' y='276.4' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Ethird pot, times 0.8%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The beans in the three pots
+after each round.</figcaption>
+</figure>
+<p>The three pots together are one arrow with three numbers, and the
+round is a machine with the eigenvalues
+<span class="tex">1.2</span>,
+<span class="tex">1</span>
+and
+<span class="tex">0.8</span>.
+A part with an eigenvalue above
+<span class="tex">1</span>
+grows, with
+<span class="tex">1</span>
+it stays as it is, and with a positive number below
+<span class="tex">1</span>
+it dies out. (Real beans are rounded, so a very small heap stops getting
+smaller: two beans have no fifth to give away.) At the start the first
+pot had 33 % of all beans, and after six rounds it has 70 %. If you had
+the patience and enough beans, its share would come as near to 100 % as
+you like, although nobody ever took a bean from the second pot. This is
+the power method, made of beans.</p>
+<p>Now begin once more with the first pot empty. One bean for every five
+of nothing is nothing, and the first pot stays empty for ever. This time
+the second pot wins, with the eigenvalue
+<span class="tex">1</span>.
+A part that is missing at the start never comes in.</p>
+<h2 id="puzzles">Puzzles</h2>
+<p>The first five are short. For 6, 7 and 8 have tales 8.4, 8.6 and 8.7
+at hand, and for 10 tale 8.8.</p>
+<ol>
+<li>A machine makes the east number three times as large, and it
+multiplies the north number by
+<span class="tex">-2</span>.
+Which of the arrows
+<span class="tex">(1,0)</span>,
+<span class="tex">(0,1)</span>
+and
+<span class="tex">(1,1)</span>
+are eigenvectors, and what are their eigenvalues?</li>
+<li>A machine has the rows
+<span class="tex">(4,1)</span>
+and
+<span class="tex">(2,3)</span>.
+Test the arrows
+<span class="tex">(1,1)</span>,
+<span class="tex">(1,0)</span>
+and
+<span class="tex">(1,-2)</span>.</li>
+<li>On the plate of a machine with two rows you can still read the trace
+<span class="tex">7</span>
+and the determinant
+<span class="tex">10</span>.
+Find the eigenvalues.</li>
+<li>A machine has the rows
+<span class="tex">(5,1)</span>
+and
+<span class="tex">(0,5)</span>.
+How many independent eigenvectors has it? Can it be diagonalized?</li>
+<li>A machine with two rows has the eigenvalue
+<span class="tex">4</span>
+twice, and it can be diagonalized. Which machine is it?</li>
+<li>Take the machine of puzzle 2 and put
+<span class="tex">(2,-1)</span>
+through it three times. Split the arrow into eigenvectors first, so that
+you need no matrix at all.</li>
+<li>A machine has the rows
+<span class="tex">(1,-1)</span>
+and
+<span class="tex">(1,1)</span>.
+By how much does it stretch, and by which angle does it turn? What has
+become of
+<span class="tex">(1,0)</span>
+after eight passes?</li>
+<li>A list begins with
+<span class="tex">1,3</span>,
+and each next number is three times the last one minus twice the one
+before. Find a formula.</li>
+<li>When a certain machine is used twice, the result is the same as if
+it had been used once. Which eigenvalues can it have?</li>
+<li>A locked machine has the eigenvalues
+<span class="tex">2</span>
+and
+<span class="tex">-3</span>.
+Which one does the power method find, and what does the arrow do on the
+way? How do you find the other one without opening the machine?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers.</strong> First the three questions of Experiment 1,
+with all the lines.</p>
+<ul>
+<li>The rubber map keeps two lines, the one at
+<span class="tex">45^\circ</span>
+with
+<span class="tex">\lambda=3</span>
+and the one at
+<span class="tex">-45^\circ</span>
+with
+<span class="tex">\lambda=1</span>.
+“One more pass” takes you to the line at
+<span class="tex">45^\circ</span>,
+unless you start exactly on the other one.</li>
+<li>The sideways push keeps only the east line, with
+<span class="tex">\lambda=1</span>.</li>
+<li>The mirror keeps the east line with
+<span class="tex">\lambda=1</span>
+and the north line with
+<span class="tex">\lambda=-1</span>.
+The arrow that points up comes out backwards, but on its own line, so it
+counts.</li>
+<li>The crooked press keeps the line at
+<span class="tex">45^\circ</span>
+with
+<span class="tex">\lambda=2</span>
+and the north line with
+<span class="tex">\lambda=1</span>.
+These two are not at a right angle.</li>
+<li>The quarter turn keeps none.</li>
+</ul>
+<p>And now the puzzles.</p>
+<ol>
+<li><span class="tex">(1,0)</span>
+with
+<span class="tex">3</span>
+and
+<span class="tex">(0,1)</span>
+with
+<span class="tex">-2</span>.
+The arrow
+<span class="tex">(1,1)</span>
+goes to
+<span class="tex">(3,-2)</span>
+and is not one.</li>
+<li><span class="tex">(1,1)</span>
+goes to
+<span class="tex">(5,5)</span>,
+so
+<span class="tex">\lambda=5</span>.
+<span class="tex">(1,-2)</span>
+goes to
+<span class="tex">(2,-4)</span>,
+so
+<span class="tex">\lambda=2</span>.
+<span class="tex">(1,0)</span>
+goes to
+<span class="tex">(4,2)</span>
+and has turned.</li>
+<li>Two numbers with the sum
+<span class="tex">7</span>
+and the product
+<span class="tex">10</span>
+are
+<span class="tex">5</span>
+and
+<span class="tex">2</span>.</li>
+<li>Only one:
+<span class="tex">(1,0)</span>
+and its multiples. Two would be needed, so it cannot be
+diagonalized.</li>
+<li>It can be diagonalized, so it has two independent eigenvectors, both
+with the
+<span class="tex">4</span>.
+Every arrow is a sum of a part along the one and a part along the other,
+and both parts become four times as large. So every arrow becomes four
+times as large. The rows are
+<span class="tex">(4,0)</span>
+and
+<span class="tex">(0,4)</span>.</li>
+<li><span class="tex">(2,-1)=(1,1)+(1,-2)</span>.
+After three passes this is
+<span class="tex">125\,(1,1)+8\,(1,-2)=(133,109)</span>.</li>
+<li>The eigenvalues are
+<span class="tex">1\pm i</span>.
+The machine stretches by
+<span class="tex">\sqrt2</span>
+and turns by
+<span class="tex">45^\circ</span>.
+Eight times
+<span class="tex">45^\circ</span>
+is a full turn, and
+<span class="tex">(\sqrt2)^8=16</span>,
+so the arrow is
+<span class="tex">(16,0)</span>.</li>
+<li>The equation
+<span class="tex">\lambda^2-3\lambda+2=0</span>
+has the solutions
+<span class="tex">1</span>
+and
+<span class="tex">2</span>.
+The list is
+<span class="tex">1,3,7,15,31,\dots</span>,
+and
+<span class="tex">a_k=2^{k+1}-1</span>
+if we begin to count at
+<span class="tex">k=0</span>.</li>
+<li>Take an eigenvector,
+<span class="tex">A\mathbf v=\lambda\mathbf v</span>.
+One pass makes
+<span class="tex">\lambda\mathbf v</span>
+of it and two passes make
+<span class="tex">\lambda^2\mathbf v</span>.
+Both are to be the same and
+<span class="tex">\mathbf v</span>
+is not the zero vector, so
+<span class="tex">\lambda^2=\lambda</span>.
+Only
+<span class="tex">0</span>
+and
+<span class="tex">1</span>
+do that. The shadow at noon has both.</li>
+<li>It finds
+<span class="tex">-3</span>,
+because
+<span class="tex">3</span>
+is greater than
+<span class="tex">2</span>
+and the sign does not count. The arrow turns to face the other way in
+each pass, and its line comes to rest. For the other one add twice the
+arrow that went in to the arrow that came out. This is
+<span class="tex">A+2I</span>,
+with the eigenvalues
+<span class="tex">4</span>
+and
+<span class="tex">-1</span>.
+Now
+<span class="tex">4</span>
+wins, and
+<span class="tex">4-2=2</span>.</li>
+</ol>
+</div>
+<h2 id="the-notebook-of-the-chapter">The notebook of the chapter</h2>
+<figure>
+<img alt="Figure 3. How the eight tales hang together. In the middle stands the question that decides between three of them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 448' width='700' height='448' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EEight boxes, one for each tale, and between them a question with three answers%3C/title%3E%3Crect width='700' height='448' fill='%23fff'/%3E%3Crect x='12' y='14' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='116' y='41' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.1 Eigenvector%3C/text%3E%3Ctext x='116' y='63' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ean arrow keeps its line%3C/text%3E%3Crect x='246' y='14' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='41' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.2 Polynomial%3C/text%3E%3Ctext x='350' y='63' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efind the numbers%3C/text%3E%3Crect x='480' y='14' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='584' y='41' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.3 Eigenspace%3C/text%3E%3Ctext x='584' y='63' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eall arrows of a number%3C/text%3E%3Crect x='12' y='224' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='116' y='251' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.4 Diagonalization%3C/text%3E%3Ctext x='116' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone multiplication each%3C/text%3E%3Crect x='246' y='224' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='251' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.5 Multiplicities%3C/text%3E%3Ctext x='350' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe Jordan form helps%3C/text%3E%3Crect x='480' y='224' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='584' y='251' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.6 Complex numbers%3C/text%3E%3Ctext x='584' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Estretch and turn%3C/text%3E%3Crect x='12' y='370' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='116' y='397' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.7 Recurrences%3C/text%3E%3Ctext x='116' y='419' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emonth 100 in one step%3C/text%3E%3Crect x='246' y='370' width='208' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='397' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8.8 Power method%3C/text%3E%3Ctext x='350' y='419' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe strongest line wins%3C/text%3E%3Cline x1='224' y1='46' x2='232.2' y2='46' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='242,46 231.2,50.86 231.2,41.14' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='458' y1='46' x2='466.2' y2='46' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='476,46 465.2,50.86 465.2,41.14' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='584' y1='82' x2='584' y2='100' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='584,110 579.05,99 588.95,99' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='114' width='676' height='46' rx='9' fill='%23fff' fill-opacity='1' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='350' y='143' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAre there enough independent eigenvectors?%3C/text%3E%3Cline x1='116' y1='164' x2='116' y2='210' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='116,220 111.05,209 120.95,209' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='128' y='196' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eyes%3C/text%3E%3Cline x1='350' y1='164' x2='350' y2='210' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='350,220 345.05,209 354.95,209' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='362' y='196' fill='%232b2b2b' text-anchor='start' font-size='15'%3Etoo few%3C/text%3E%3Cline x1='584' y1='164' x2='584' y2='210' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='584,220 579.05,209 588.95,209' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='596' y='196' fill='%232b2b2b' text-anchor='start' font-size='15'%3Enone is real%3C/text%3E%3Cline x1='110' y1='292' x2='110' y2='356' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='110,366 105.05,355 114.95,355' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='150' y1='292' x2='291.03' y2='361.58' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='300,366 287.95,365.57 292.33,356.69' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='250' y='325' fill='%232b2b2b' text-anchor='start' font-size='15'%3EUse it again and again%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. How the eight tales hang
+together. In the middle stands the question that decides between three
+of them.</figcaption>
+</figure>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Tale</th>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8.1 Eigenvector and eigenvalue</td>
+<td>Does any arrow keep its line?</td>
+<td><span class="tex">A\mathbf v=\lambda\mathbf v</span>
+with
+<span class="tex">\mathbf v\ne\mathbf 0</span></td>
+</tr>
+<tr>
+<td>8.2 Characteristic polynomial</td>
+<td>How do you find the numbers?</td>
+<td>Solve
+<span class="tex">\det(\lambda I-A)=0</span></td>
+</tr>
+<tr>
+<td>8.3 Eigenspace</td>
+<td>How many arrows belong to one number?</td>
+<td>All solutions of
+<span class="tex">(A-\lambda I)\mathbf v=\mathbf 0</span>,
+a line or more</td>
+</tr>
+<tr>
+<td>8.4 Diagonalization</td>
+<td>What does the machine do along its eigenvectors?</td>
+<td>One multiplication for each of them,
+<span class="tex">A=PDP^{-1}</span></td>
+</tr>
+<tr>
+<td>8.5 Multiplicities</td>
+<td>When is there no such form?</td>
+<td>When a number has fewer independent eigenvectors than its
+multiplicity</td>
+</tr>
+<tr>
+<td>8.6 Complex eigenvalues</td>
+<td>What if everything turns?</td>
+<td><span class="tex">a\pm bi</span>
+gives a stretch
+<span class="tex">r</span>
+and an angle
+<span class="tex">\theta</span></td>
+</tr>
+<tr>
+<td>8.7 Recurrences</td>
+<td>What will be in month 100?</td>
+<td>Powers of the eigenvalues, mixed as the start demands</td>
+</tr>
+<tr>
+<td>8.8 Power method</td>
+<td>What if the matrix is unknown or very large?</td>
+<td>Put the result in again until the line comes to rest</td>
+</tr>
+</tbody>
+</table>
+<div class="verse">
+<p><strong>What Was in the Drawer</strong></p>
+<div class="line-block">I went to the drawer for a spoon and some
+string<br>
+    And came on an arrow instead.<br>
+I pulled at a stocking. Most arrows would swing,<br>
+    But two of them went straight ahead.<br>
+<br>
+Each of those two has a number to wear.<br>
+    Subtract it: the square will go flat.<br>
+Two lines of that kind, and you’re rid of all care:<br>
+    You multiply twice, and that’s that.<br>
+<br>
+If there is but one, then a
+<span class="tex">k</span>
+joins the crew.<br>
+    If none, it is
+<span class="tex">i</span>
+at the wheel.<br>
+The soup has gone cold while I looked these things through,<br>
+    And still there’s no spoon for my meal.</div>
+</div>
+<h2 id="the-next-door">The next door</h2>
+<p>When the last bean was counted it was evening, and Oliver and Alice
+climbed the clock tower. From the top you can see three squares with a
+lamp in each. Every hour, when the clock strikes, half of the people in
+each square stay where they are, and the other half walk on to the next
+square. Nobody comes and nobody leaves.</p>
+<figure>
+<img alt="Figure 4. The three squares, and where 800 people are if all of them start in the first one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree squares in a ring and a table of six hours%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='126' y='40' width='88' height='68' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='170' y1='98' x2='170' y2='68' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='170' cy='61' r='9' fill='%23f2b632'/%3E%3Ctext x='170' y='30' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Esquare 1%3C/text%3E%3Crect x='224' y='202' width='88' height='68' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='268' y1='260' x2='268' y2='230' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='268' cy='223' r='9' fill='%23f2b632'/%3E%3Ctext x='268' y='290' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Esquare 2%3C/text%3E%3Crect x='34' y='202' width='88' height='68' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='78' y1='260' x2='78' y2='230' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='78' cy='223' r='9' fill='%23f2b632'/%3E%3Ctext x='78' y='290' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Esquare 3%3C/text%3E%3Cline x1='200' y1='114' x2='241.11' y2='187.28' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='246,196 236.3,188.83 244.94,183.98' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='218' y1='236' x2='140' y2='236' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='130,236 141,231.05 141,240.95' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='100' y1='196' x2='137.44' y2='122.9' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='142,114 141.39,126.05 132.58,121.53' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='240' y='146' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ehalf%3C/text%3E%3Ctext x='174' y='224' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehalf%3C/text%3E%3Ctext x='104' y='146' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ehalf%3C/text%3E%3Ctext x='390' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Epeople in the squares 1, 2 and 3%3C/text%3E%3Ctext x='446' y='74' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ehour 0%3C/text%3E%3Crect x='460' y='50' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.85'/%3E%3Ctext x='494' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E800%3C/text%3E%3Crect x='534' y='50' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.05'/%3E%3Ctext x='568' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='608' y='50' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.05'/%3E%3Ctext x='642' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='446' y='117' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ehour 1%3C/text%3E%3Crect x='460' y='93' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.45'/%3E%3Ctext x='494' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E400%3C/text%3E%3Crect x='534' y='93' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.45'/%3E%3Ctext x='568' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E400%3C/text%3E%3Crect x='608' y='93' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.05'/%3E%3Ctext x='642' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='446' y='160' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ehour 2%3C/text%3E%3Crect x='460' y='136' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='494' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E200%3C/text%3E%3Crect x='534' y='136' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.45'/%3E%3Ctext x='568' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E400%3C/text%3E%3Crect x='608' y='136' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='642' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E200%3C/text%3E%3Ctext x='446' y='203' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ehour 3%3C/text%3E%3Crect x='460' y='179' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='494' y='203' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E200%3C/text%3E%3Crect x='534' y='179' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='568' y='203' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E300%3C/text%3E%3Crect x='608' y='179' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='642' y='203' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E300%3C/text%3E%3Ctext x='446' y='246' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ehour 4%3C/text%3E%3Crect x='460' y='222' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='494' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E250%3C/text%3E%3Crect x='534' y='222' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='568' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E250%3C/text%3E%3Crect x='608' y='222' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='642' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E300%3C/text%3E%3Ctext x='446' y='289' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ehour 5%3C/text%3E%3Crect x='460' y='265' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.33'/%3E%3Ctext x='494' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E275%3C/text%3E%3Crect x='534' y='265' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='568' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E250%3C/text%3E%3Crect x='608' y='265' width='68' height='36' rx='4' fill='%23d9730d' fill-opacity='0.33'/%3E%3Ctext x='642' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E275%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The three squares, and where
+800 people are if all of them start in the first one.</figcaption>
+</figure>
+<p>Oliver wanted to follow one man with a suitcase, and lost him at
+once. Alice did not look at single people. She counted how many stood in
+each square, wrote the three numbers into one arrow, and saw that the
+clock did the same thing to it each hour. It was a machine again, with
+halves in it. And she already knew an arrow that this machine would
+leave alone: a third of the people in every square.</p>
+<p>Will the crowd come to rest there, even if it starts at one lamp?
+What happens in a city where the same machine runs every hour?</p>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/08-08/">← 8.8 The Crate That Was Fed Its Own Slips</a><a href="/tales/#A1">All tales</a><a rel="next" href="/tales/read/A1/09-01/">9.1 The Traveller Who Asked a Coin →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
