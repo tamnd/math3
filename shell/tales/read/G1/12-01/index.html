@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Library Without a Single Book: Math 3.0 Tales</title>
+<meta name="description" content="The Library Without a Single Book, a tale of Math 3.0. The World That Would Not Tear, chapter 12: The Library of Machines.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/G1/12-01/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/G1/12-01/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/G1/12-01/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/G1/12-01/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/G1/12-01/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/G1/">G1 · The World That Would Not Tear</a> · Chapter 12. The Library of Machines</p>
+<h1>The Library Without a Single Book</h1>
+</header>
+<div class="motto">
+<p>I have eleven hundred gears, a whistle and a bell, and I must share a
+card with something that has one gear.</p>
+<p>A large machine, letter of complaint</p>
+</div>
+<p>Nobody had ever fallen asleep over a book in Ascoli’s library,
+because there was not a single book in it. The shelves held machines.
+They were made of brass, each about as large as a teapot, and each had a
+slot on the left for a number, a crank, and a small window on the right
+where the answer came up. Instead of a reading lamp, every table had an
+oil can.</p>
+<p>Ascoli, the librarian, wore felt slippers and a hat, and in the band
+of the hat he kept the catalogue cards that he had not yet put away. He
+led Alice and Oliver to a long shelf. On it stood a row of machines that
+never came to an end. The first one answered with the number that you
+gave it. The second multiplied the number by itself. The third used it
+three times as a factor, and so on:
+<span class="keep"><span class="tex">x</span>,</span>
+<span class="keep"><span class="tex">x^2</span>,</span>
+<span class="keep"><span class="tex">x^3</span>.</span></p>
+<p>Each of them was as smooth as butter. If you changed the number a
+little, the answer changed a little. A machine that never jumps is
+called <strong>continuous</strong>. But at the place where the row was
+heading there was a hook with a label, and the machine on the label did
+have a jump.</p>
+<p>How can a row of smooth machines lead to a machine that jumps?</p>
+<h2 id="one-card-for-two-machines">One card for two machines</h2>
+<p>First Oliver wanted to know how anybody finds a machine in such a
+library. He had noticed two of them on the lowest shelf. One had a
+single gear. The other had eleven hundred gears, a whistle and a bell.
+It added
+<span class="tex">1</span>
+to your number, multiplied the result by itself, took away your number
+twice, took away
+<span class="keep"><span class="tex">1</span>,</span>
+rang the bell and gave the answer. Oliver was sure that they stood at
+opposite ends of the catalogue.</p>
+<p>They had the same card. For
+<span class="tex">3</span>
+the small machine says
+<span class="keep"><span class="tex">9</span>,</span>
+and the large one goes from
+<span class="tex">4</span>
+to
+<span class="tex">16</span>
+to
+<span class="tex">10</span>
+to
+<span class="keep"><span class="tex">9</span>.</span>
+For each number that you put in, both give its square. Ascoli files a
+machine by its answers and by nothing else, and mathematics does the
+same: a machine that is known only by its answers is called a
+<strong>function</strong>, and two functions are equal when they give
+the same answer for each input.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Input</th>
+<th>One gear</th>
+<th>Eleven hundred gears and a bell</th>
+<th>The doubling machine</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>9</td>
+<td>9</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>The doubling machine agrees with the other two at
+<span class="tex">0</span>
+and at
+<span class="keep"><span class="tex">2</span>.</span>
+That does not help it. It gives a different answer at
+<span class="keep"><span class="tex">1</span>,</span>
+so it has a card of its own.</p>
+<figure>
+<img alt="Figure 1. A machine of the library. A number goes in on the left, and the answer comes up in the window on the right. Only the answers decide which card a machine gets." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOliver and the librarian Ascoli beside a brass machine: the number 3 goes in on the left and 9 comes out on the right%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Crect x='40' y='250' width='620' height='12' rx='0' fill='%23b98a55' fill-opacity='1'/%3E%3Cg transform='translate(110 250) scale(1.25 1.25)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='40.9' y2='-79.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='40.9' y2='-79.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='40.9' cy='-79.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(610 250) scale(-1.25 1.25)'%3E%3Cpath d='M-6 -23.6 L-6 -3 L0 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -23.6 L7 -3 L13 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -104.0 L11 -104.0 L15 -19.6 L-15 -19.6 Z' fill='%232f5a5a' stroke='%232f5a5a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-98.0' x2='46.5' y2='-112.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-98.0' x2='46.5' y2='-112.4' stroke='%232f5a5a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='46.5' cy='-112.4' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-123.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -106.0 L11 -106.0 L14 -33.6 L-4 -33.6 Z' fill='%239b2f3f'/%3E%3Ccircle cx='6' cy='-94.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-80.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-66.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-15 -119.0 C-19 -126.0 -16 -132.0 -9 -133.0 C-8 -127.0 -10 -122.0 -15 -119.0 Z' fill='%233b3b44'/%3E%3Cpath d='M-13 -131.0 L-10 -150.0 C-4 -154.0 8 -154.0 12 -149.0 L13 -131.0 Z' fill='%233b3b44'/%3E%3Cpath d='M-13 -135.0 L13 -135.0' stroke='%23c79a2b' stroke-width='4'/%3E%3Cpath d='M-23 -131.0 L23 -131.0' stroke='%233b3b44' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M0 -115.0 C3 -120.0 6 -119.0 8 -117.0 C10 -119.0 14 -120.0 18 -116.0' fill='none' stroke='%233b3b44' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-124.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-124.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Crect x='598' y='70' width='10' height='15' rx='0' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='612' y='70' width='10' height='15' rx='0' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='262' y='119.5' width='217.5' height='116' rx='10' fill='%23d8b25c' fill-opacity='1' stroke='%238a6a24' stroke-width='2.5'/%3E%3Crect x='285.2' y='235.5' width='23.2' height='14.5' rx='0' fill='%238a6a24' fill-opacity='1'/%3E%3Crect x='433.1' y='235.5' width='23.2' height='14.5' rx='0' fill='%238a6a24' fill-opacity='1'/%3E%3Cpath d='M224.3 136.9L267.8 157.2V197.8L224.3 218.1z' fill='%23efd79a' fill-opacity='1' stroke='%238a6a24' stroke-width='2' /%3E%3Crect x='409.9' y='145.6' width='55.1' height='58' rx='4' fill='%23fff' fill-opacity='1' stroke='%238a6a24' stroke-width='2'/%3E%3Cline x1='349' y1='119.5' x2='349' y2='99.2' stroke='%238a6a24' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='349' y1='99.2' x2='383.8' y2='87.6' stroke='%238a6a24' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='383.8' cy='87.6' r='8.7' fill='%232b2b2b'/%3E%3Ccircle cx='241.7' cy='177.5' r='18.85' fill='%23fff'/%3E%3Ctext x='241.7' y='183.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='437.45' y='181.6' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Ctext x='337.4' y='183.3' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex %C2%B7 x%3C/text%3E%3Ctext x='232' y='280' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Enumber in%3C/text%3E%3Ctext x='470' y='280' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eanswer out%3C/text%3E%3Ctext x='405' y='82' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ecrank%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. A machine of the library. A
+number goes in on the left, and the answer comes up in the window on the
+right. Only the answers decide which card a machine gets.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Catalogue</strong></p>
+<div class="line-block">One has eleven hundred wheels,<br>
+    A whistle and a bell.<br>
+It hums a tune, it rings, it squeals,<br>
+    And smokes a bit as well.<br>
+<br>
+The other has a single gear,<br>
+    No whistle and no light.<br>
+It gives its answer, plain and clear,<br>
+    And then it says good night.<br>
+<br>
+But give them two, and give them three,<br>
+    Give every number there:<br>
+If all their answers still agree,<br>
+    One card is what they share.</div>
+</div>
+<h2 id="a-whole-machine-becomes-one-point">A whole machine becomes one
+point</h2>
+<p>Suppose that a machine has only two inputs,
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">2</span>.</span>
+Then its two answers say everything about it. The square machine is the
+pair
+<span class="keep"><span class="tex">(1,4)</span>,</span>
+and the doubling machine is the pair
+<span class="keep"><span class="tex">(2,4)</span>.</span>
+But a pair of numbers is a point of the plane. So Alice drew two axes,
+one for the answer to
+<span class="tex">1</span>
+and one for the answer to
+<span class="keep"><span class="tex">2</span>,</span>
+and each machine became one dot.</p>
+<figure>
+<img alt="Figure 2. On the left two machines are drawn as answers above their inputs 1 and 2. On the right each whole machine is one point." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 356' width='700' height='356' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe square machine and the double machine as graphs over the inputs 1 and 2, and as the points (1, 4) and (2, 4) of the plane%3C/title%3E%3Crect width='700' height='356' fill='%23fff'/%3E%3Cline x1='130' y1='280' x2='130' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='130' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='190' y1='280' x2='190' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='190' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='250' y1='280' x2='250' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='250' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='70' y1='232' x2='250' y2='232' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='60' y='237' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='184' x2='250' y2='184' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='60' y='189' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='70' y1='136' x2='250' y2='136' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='60' y='141' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='70' y1='88' x2='250' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='60' y='93' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='70' y1='280' x2='261' y2='280' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='268,280 260,283.6 260,276.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='70' y1='280' x2='70' y2='77' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='70,70 73.6,78 66.4,78' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='60' y='300' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='274' y='285' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ex%3C/text%3E%3Ctext x='70' y='62' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eanswer%3C/text%3E%3Cline x1='121' y1='280' x2='121' y2='232' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='121' cy='232' r='6' fill='%232a6fbb'/%3E%3Cline x1='181' y1='280' x2='181' y2='88' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='181' cy='88' r='6' fill='%232a6fbb'/%3E%3Cline x1='139' y1='280' x2='139' y2='184' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='139' cy='184' r='6' fill='%23d9730d'/%3E%3Cline x1='199' y1='280' x2='199' y2='88' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='199' cy='88' r='6' fill='%23d9730d'/%3E%3Ccircle cx='76' cy='334' r='6' fill='%232a6fbb'/%3E%3Ctext x='88' y='339' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esquare%3C/text%3E%3Ccircle cx='212' cy='334' r='6' fill='%23d9730d'/%3E%3Ctext x='224' y='339' fill='%232b2b2b' text-anchor='start' font-size='15'%3Edouble%3C/text%3E%3Cline x1='460' y1='280' x2='460' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='460' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='520' y1='280' x2='520' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='520' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='580' y1='280' x2='580' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='580' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='640' y1='280' x2='640' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='640' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='400' y1='232' x2='640' y2='232' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='237' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='400' y1='184' x2='640' y2='184' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='189' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='400' y1='136' x2='640' y2='136' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='141' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='400' y1='88' x2='640' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='93' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='400' y1='280' x2='651' y2='280' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='658,280 650,283.6 650,276.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='400' y1='280' x2='400' y2='77' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='400,70 403.6,78 396.4,78' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='390' y='300' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='620' y='320' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eanswer to 1%3C/text%3E%3Ctext x='356' y='60' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eanswer to 2%3C/text%3E%3Cline x1='460' y1='280' x2='460' y2='88' stroke='%232a6fbb' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Ccircle cx='460' cy='88' r='8' fill='%232a6fbb'/%3E%3Cline x1='520' y1='280' x2='520' y2='88' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Ccircle cx='520' cy='88' r='8' fill='%23d9730d'/%3E%3Ctext x='494' y='48' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esquare: (1, 4)%3C/text%3E%3Cline x1='474' y1='54' x2='464' y2='78' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='534' y='78' fill='%232b2b2b' text-anchor='start' font-size='15'%3Edouble: (2, 4)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. On the left two machines are
+drawn as answers above their inputs 1 and 2. On the right each whole
+machine is one point.</figcaption>
+</figure>
+<p>With three inputs a machine is a point in space. With all the numbers
+from
+<span class="tex">0</span>
+to
+<span class="tex">1</span>
+as inputs it is still one point, but the space has one direction for
+each input, and nobody can draw it. If
+<span class="tex">X</span>
+is the set of inputs and
+<span class="tex">Y</span>
+is the set of possible answers, the set of all functions from
+<span class="tex">X</span>
+to
+<span class="tex">Y</span>
+is written
+<span class="keep"><span class="tex">Y^X</span>.</span>
+The sign looks like a power for a good reason. Two possible answers for
+each of three inputs make
+<span class="tex">2^3=8</span>
+functions. The continuous functions among them have their own name,
+<span class="keep"><span class="tex">C(X,Y)</span>.</span></p>
+<p>In Topolia a set becomes a place when we say which sets are its
+neighbourhoods. So Alice asked what it means for two machines to be near
+each other.</p>
+<h2 id="a-slip-with-a-last-line">A slip with a last line</h2>
+<p>A catalogue card belongs to one machine. For the neighbours Ascoli
+used another kind of paper, a long white slip that he pulled out of his
+pocket. On it he wrote a few inputs, and beside each of them a window
+for the answer: at
+<span class="tex">0.2</span>
+the answer must be close to
+<span class="keep"><span class="tex">0.75</span>,</span>
+at
+<span class="tex">0.45</span>
+close to
+<span class="keep"><span class="tex">0.3</span>,</span>
+at
+<span class="tex">0.8</span>
+close to
+<span class="keep"><span class="tex">0.6</span>.</span>
+All machines that pass these tests together make up one neighbourhood.
+What a machine does at the other inputs is its own affair.</p>
+<figure>
+<img alt="Figure 3. A slip with three tests. The calm blue machine and the wild orange one both pass, so this slip cannot tell them apart." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree windows and two graphs that pass all of them, one calm and one that swings widely between them%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Cline x1='80' y1='290' x2='647' y2='290' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='654,290 646,293.6 646,286.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='80' y1='290' x2='80' y2='41' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='80,34 83.6,42 76.4,42' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='660' y='295' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ex%3C/text%3E%3Ctext x='70' y='308' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='70' y='65' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='620' y='310' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cpolyline points='80,129 81.35,128.99 82.7,128.98 84.05,128.95 85.4,128.92 86.75,128.87 88.1,128.82 89.45,128.75 90.8,128.68 92.15,128.6 93.5,128.51 94.85,128.41 96.2,128.3 97.55,128.19 98.9,128.07 100.25,127.94 101.6,127.8 102.95,127.66 104.3,127.52 105.65,127.36 107,127.2 108.35,127.04 109.7,126.87 111.05,126.69 112.4,126.52 113.75,126.33 115.1,126.15 116.45,125.95 117.8,125.76 119.15,125.56 120.5,125.36 121.85,125.16 123.2,124.95 124.55,124.74 125.9,124.53 127.25,124.32 128.6,124.11 129.95,123.9 131.3,123.68 132.65,123.47 134,123.25 135.35,123.03 136.7,122.82 138.05,122.6 139.4,122.39 140.75,122.18 142.1,121.97 143.45,121.76 144.8,121.55 146.15,121.34 147.5,121.14 148.85,120.94 150.2,120.74 151.55,120.55 152.9,120.35 154.25,120.17 155.6,119.98 156.95,119.81 158.3,119.63 159.65,119.46 161,119.3 162.35,119.14 163.7,118.98 165.05,118.84 166.4,118.7 167.75,118.56 169.1,118.43 170.45,118.31 171.8,118.2 173.15,118.09 174.5,117.99 175.85,117.9 177.2,117.82 178.55,117.75 179.9,117.68 181.25,117.63 182.6,117.58 183.95,117.55 185.3,117.52 186.65,117.51 188,117.5 189.35,117.53 190.7,117.62 192.05,117.77 193.4,117.98 194.75,118.25 196.1,118.57 197.45,118.95 198.8,119.38 200.15,119.86 201.5,120.4 202.85,120.98 204.2,121.61 205.55,122.29 206.9,123.02 208.25,123.79 209.6,124.6 210.95,125.46 212.3,126.35 213.65,127.29 215,128.26 216.35,129.28 217.7,130.32 219.05,131.41 220.4,132.52 221.75,133.67 223.1,134.85 224.45,136.06 225.8,137.3 227.15,138.56 228.5,139.86 229.85,141.17 231.2,142.51 232.55,143.87 233.9,145.26 235.25,146.66 236.6,148.08 237.95,149.52 239.3,150.98 240.65,152.45 242,153.93 243.35,155.43 244.7,156.94 246.05,158.45 247.4,159.98 248.75,161.51 250.1,163.05 251.45,164.6 252.8,166.15 254.15,167.7 255.5,169.25 256.85,170.8 258.2,172.35 259.55,173.9 260.9,175.45 262.25,176.99 263.6,178.52 264.95,180.05 266.3,181.56 267.65,183.07 269,184.57 270.35,186.05 271.7,187.52 273.05,188.98 274.4,190.42 275.75,191.84 277.1,193.24 278.45,194.63 279.8,195.99 281.15,197.33 282.5,198.64 283.85,199.94 285.2,201.2 286.55,202.44 287.9,203.65 289.25,204.83 290.6,205.98 291.95,207.09 293.3,208.18 294.65,209.22 296,210.24 297.35,211.21 298.7,212.15 300.05,213.04 301.4,213.9 302.75,214.71 304.1,215.48 305.45,216.21 306.8,216.89 308.15,217.52 309.5,218.1 310.85,218.64 312.2,219.12 313.55,219.55 314.9,219.93 316.25,220.25 317.6,220.52 318.95,220.73 320.3,220.88 321.65,220.97 323,221 324.35,220.99 325.7,220.96 327.05,220.91 328.4,220.83 329.75,220.74 331.1,220.63 332.45,220.5 333.8,220.35 335.15,220.18 336.5,219.99 337.85,219.79 339.2,219.57 340.55,219.33 341.9,219.07 343.25,218.79 344.6,218.5 345.95,218.19 347.3,217.87 348.65,217.53 350,217.18 351.35,216.81 352.7,216.42 354.05,216.03 355.4,215.61 356.75,215.19 358.1,214.74 359.45,214.29 360.8,213.82 362.15,213.34 363.5,212.85 364.85,212.35 366.2,211.83 367.55,211.31 368.9,210.77 370.25,210.22 371.6,209.66 372.95,209.09 374.3,208.51 375.65,207.92 377,207.32 378.35,206.71 379.7,206.1 381.05,205.47 382.4,204.84 383.75,204.2 385.1,203.55 386.45,202.89 387.8,202.23 389.15,201.56 390.5,200.88 391.85,200.2 393.2,199.51 394.55,198.82 395.9,198.12 397.25,197.42 398.6,196.71 399.95,196 401.3,195.28 402.65,194.57 404,193.84 405.35,193.12 406.7,192.39 408.05,191.66 409.4,190.92 410.75,190.19 412.1,189.45 413.45,188.72 414.8,187.98 416.15,187.24 417.5,186.5 418.85,185.76 420.2,185.02 421.55,184.28 422.9,183.55 424.25,182.81 425.6,182.08 426.95,181.34 428.3,180.61 429.65,179.88 431,179.16 432.35,178.43 433.7,177.72 435.05,177 436.4,176.29 437.75,175.58 439.1,174.88 440.45,174.18 441.8,173.49 443.15,172.8 444.5,172.12 445.85,171.44 447.2,170.77 448.55,170.11 449.9,169.45 451.25,168.8 452.6,168.16 453.95,167.53 455.3,166.9 456.65,166.29 458,165.68 459.35,165.08 460.7,164.49 462.05,163.91 463.4,163.34 464.75,162.78 466.1,162.23 467.45,161.69 468.8,161.17 470.15,160.65 471.5,160.15 472.85,159.66 474.2,159.18 475.55,158.71 476.9,158.26 478.25,157.81 479.6,157.39 480.95,156.97 482.3,156.58 483.65,156.19 485,155.82 486.35,155.47 487.7,155.13 489.05,154.81 490.4,154.5 491.75,154.21 493.1,153.93 494.45,153.67 495.8,153.43 497.15,153.21 498.5,153.01 499.85,152.82 501.2,152.65 502.55,152.5 503.9,152.37 505.25,152.26 506.6,152.17 507.95,152.09 509.3,152.04 510.65,152.01 512,152 513.35,152.01 514.7,152.04 516.05,152.09 517.4,152.17 518.75,152.26 520.1,152.37 521.45,152.5 522.8,152.64 524.15,152.81 525.5,152.99 526.85,153.18 528.2,153.4 529.55,153.62 530.9,153.87 532.25,154.12 533.6,154.39 534.95,154.67 536.3,154.97 537.65,155.28 539,155.59 540.35,155.92 541.7,156.26 543.05,156.61 544.4,156.97 545.75,157.33 547.1,157.71 548.45,158.09 549.8,158.48 551.15,158.88 552.5,159.28 553.85,159.68 555.2,160.1 556.55,160.51 557.9,160.93 559.25,161.35 560.6,161.78 561.95,162.21 563.3,162.64 564.65,163.07 566,163.5 567.35,163.93 568.7,164.36 570.05,164.79 571.4,165.22 572.75,165.65 574.1,166.07 575.45,166.49 576.8,166.9 578.15,167.32 579.5,167.72 580.85,168.12 582.2,168.52 583.55,168.91 584.9,169.29 586.25,169.67 587.6,170.03 588.95,170.39 590.3,170.74 591.65,171.08 593,171.41 594.35,171.72 595.7,172.03 597.05,172.33 598.4,172.61 599.75,172.88 601.1,173.13 602.45,173.38 603.8,173.6 605.15,173.82 606.5,174.01 607.85,174.19 609.2,174.36 610.55,174.5 611.9,174.63 613.25,174.74 614.6,174.83 615.95,174.91 617.3,174.96 618.65,174.99 620,175' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cpolyline points='80,129 81.35,123.94 82.7,118.9 84.05,113.92 85.4,109.02 86.75,104.23 88.1,99.58 89.45,95.1 90.8,90.82 92.15,86.77 93.5,82.97 94.85,79.44 96.2,76.2 97.55,73.28 98.9,70.69 100.25,68.44 101.6,66.56 102.95,65.04 104.3,63.91 105.65,63.16 107,62.8 108.35,62.84 109.7,63.26 111.05,64.07 112.4,65.27 113.75,66.83 115.1,68.76 116.45,71.04 117.8,73.66 119.15,76.59 120.5,79.82 121.85,83.33 123.2,87.1 124.55,91.1 125.9,95.3 127.25,99.68 128.6,104.21 129.95,108.86 131.3,113.61 132.65,118.41 134,123.25 135.35,128.09 136.7,132.89 138.05,137.64 139.4,142.29 140.75,146.82 142.1,151.2 143.45,155.4 144.8,159.4 146.15,163.17 147.5,166.68 148.85,169.91 150.2,172.84 151.55,175.46 152.9,177.74 154.25,179.67 155.6,181.23 156.95,182.43 158.3,183.24 159.65,183.66 161,183.7 162.35,183.34 163.7,182.59 165.05,181.46 166.4,179.94 167.75,178.06 169.1,175.81 170.45,173.22 171.8,170.3 173.15,167.06 174.5,163.53 175.85,159.73 177.2,155.68 178.55,151.4 179.9,146.92 181.25,142.27 182.6,137.48 183.95,132.58 185.3,127.6 186.65,122.56 188,117.5 189.35,109.46 190.7,101.61 192.05,94.07 193.4,86.96 194.75,80.4 196.1,74.49 197.45,69.33 198.8,65.01 200.15,61.59 201.5,59.15 202.85,57.72 204.2,57.34 205.55,58.02 206.9,59.76 208.25,62.54 209.6,66.33 210.95,71.08 212.3,76.73 213.65,83.2 215,90.41 216.35,98.25 217.7,106.62 219.05,115.39 220.4,124.45 221.75,133.67 223.1,142.92 224.45,152.08 225.8,161.01 227.15,169.59 228.5,177.71 229.85,185.26 231.2,192.13 232.55,198.25 233.9,203.53 235.25,207.91 236.6,211.34 237.95,213.8 239.3,215.25 240.65,215.71 242,215.18 243.35,213.7 244.7,211.31 246.05,208.07 247.4,204.06 248.75,199.37 250.1,194.08 251.45,188.31 252.8,182.16 254.15,175.77 255.5,169.25 256.85,162.73 258.2,156.34 259.55,150.19 260.9,144.42 262.25,139.13 263.6,134.44 264.95,130.43 266.3,127.19 267.65,124.8 269,123.32 270.35,122.79 271.7,123.25 273.05,124.7 274.4,127.16 275.75,130.59 277.1,134.97 278.45,140.25 279.8,146.37 281.15,153.24 282.5,160.79 283.85,168.91 285.2,177.49 286.55,186.42 287.9,195.58 289.25,204.83 290.6,214.05 291.95,223.11 293.3,231.88 294.65,240.25 296,248.09 297.35,255.3 298.7,261.77 300.05,267.42 301.4,272.17 302.75,275.96 304.1,278.74 305.45,280.48 306.8,281.16 308.15,280.78 309.5,279.35 310.85,276.91 312.2,273.49 313.55,269.17 314.9,264.01 316.25,258.1 317.6,251.54 318.95,244.43 320.3,236.89 321.65,229.04 323,221 324.35,210.92 325.7,201.06 327.05,191.67 328.4,182.98 329.75,175.2 331.1,168.53 332.45,163.12 333.8,159.1 335.15,156.57 336.5,155.59 337.85,156.18 339.2,158.32 340.55,161.94 341.9,166.97 343.25,173.26 344.6,180.65 345.95,188.96 347.3,197.97 348.65,207.46 350,217.18 351.35,226.88 352.7,236.32 354.05,245.26 355.4,253.47 356.75,260.72 358.1,266.85 359.45,271.67 360.8,275.07 362.15,276.95 363.5,277.25 364.85,275.96 366.2,273.08 367.55,268.69 368.9,262.87 370.25,255.76 371.6,247.51 372.95,238.33 374.3,228.41 375.65,217.99 377,207.32 378.35,196.64 379.7,186.2 381.05,176.23 382.4,166.98 383.75,158.66 385.1,151.45 386.45,145.51 387.8,140.98 389.15,137.95 390.5,136.48 391.85,136.59 393.2,138.27 394.55,141.44 395.9,146.02 397.25,151.88 398.6,158.86 399.95,166.76 401.3,175.38 402.65,184.49 404,193.84 405.35,203.19 406.7,212.29 408.05,220.89 409.4,228.78 410.75,235.73 412.1,241.55 413.45,246.1 414.8,249.23 416.15,250.85 417.5,250.9 418.85,249.37 420.2,246.27 421.55,241.66 422.9,235.65 424.25,228.35 425.6,219.93 426.95,210.58 428.3,200.51 429.65,189.96 431,179.16 432.35,168.36 433.7,157.81 435.05,147.76 436.4,138.43 437.75,130.04 439.1,122.78 440.45,116.8 441.8,112.24 443.15,109.19 444.5,107.72 445.85,107.83 447.2,109.52 448.55,112.73 449.9,117.35 451.25,123.27 452.6,130.31 453.95,138.29 455.3,147 456.65,156.21 458,165.68 459.35,175.15 460.7,184.39 462.05,193.15 463.4,201.19 464.75,208.32 466.1,214.33 467.45,219.07 468.8,222.41 470.15,224.26 471.5,224.55 472.85,223.26 474.2,220.42 475.55,216.09 476.9,210.36 478.25,203.35 479.6,195.24 480.95,186.21 482.3,176.48 483.65,166.27 485,155.82 486.35,145.39 487.7,135.23 489.05,125.57 490.4,116.64 491.75,108.67 493.1,101.83 494.45,96.29 495.8,92.19 497.15,89.6 498.5,88.61 499.85,89.21 501.2,91.4 502.55,95.12 503.9,100.27 505.25,106.72 506.6,114.31 507.95,122.86 509.3,132.14 510.65,141.94 512,152 513.35,162.09 514.7,171.94 516.05,181.33 517.4,190.02 518.75,197.8 520.1,204.47 521.45,209.88 522.8,213.89 524.15,216.41 525.5,217.39 526.85,216.79 528.2,214.65 529.55,211.01 530.9,205.97 532.25,199.66 533.6,192.25 534.95,183.91 536.3,174.87 537.65,165.35 539,155.59 540.35,145.85 541.7,136.36 543.05,127.37 544.4,119.11 545.75,111.8 547.1,105.61 548.45,100.71 549.8,97.23 551.15,95.27 552.5,94.88 553.85,96.08 555.2,98.85 556.55,103.13 557.9,108.83 559.25,115.82 560.6,123.93 561.95,132.97 563.3,142.74 564.65,152.99 566,163.5 567.35,174.01 568.7,184.26 570.05,194.03 571.4,203.07 572.75,211.18 574.1,218.17 575.45,223.87 576.8,228.15 578.15,230.92 579.5,232.12 580.85,231.73 582.2,229.77 583.55,226.29 584.9,221.39 586.25,215.2 587.6,207.89 588.95,199.63 590.3,190.64 591.65,181.15 593,171.41 594.35,161.65 595.7,152.13 597.05,143.09 598.4,134.75 599.75,127.34 601.1,121.03 602.45,115.99 603.8,112.35 605.15,110.21 606.5,109.61 607.85,110.59 609.2,113.11 610.55,117.12 611.9,122.53 613.25,129.2 614.6,136.98 615.95,145.67 617.3,155.06 618.65,164.91 620,175' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cline x1='188' y1='99.1' x2='188' y2='135.9' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='188' y1='101.1' x2='188' y2='133.9' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='188' y1='290' x2='188' y2='135.9' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Ctext x='188' y='310' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.2%3C/text%3E%3Ccircle cx='188' cy='117.5' r='4' fill='%232b2b2b'/%3E%3Cline x1='323' y1='202.6' x2='323' y2='239.4' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='323' y1='204.6' x2='323' y2='237.4' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='323' y1='290' x2='323' y2='239.4' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Ctext x='323' y='310' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.45%3C/text%3E%3Ccircle cx='323' cy='221' r='4' fill='%232b2b2b'/%3E%3Cline x1='512' y1='133.6' x2='512' y2='170.4' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='512' y1='135.6' x2='512' y2='168.4' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='512' y1='290' x2='512' y2='170.4' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Ctext x='512' y='310' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.8%3C/text%3E%3Ccircle cx='512' cy='152' r='4' fill='%232b2b2b'/%3E%3Cline x1='210' y1='22' x2='244' y2='22' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='254' y='27' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ecalm machine%3C/text%3E%3Cline x1='420' y1='22' x2='454' y2='22' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='464' y='27' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ewild machine%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. A slip with three tests. The
+calm blue machine and the wild orange one both pass, so this slip cannot
+tell them apart.</figcaption>
+</figure>
+<p>A slip can have as many tests as you like, but it has a last line.
+The number of tests is finite. A topology is the list of all
+neighbourhoods of a place, and the one that these slips give is the
+<strong>topology of pointwise convergence</strong> on
+<span class="keep"><span class="tex">Y^X</span>.</span>
+We met it in Chapter 9 under another name. There a point of a product
+chose one present in each room of a palace, and a neighbourhood gave
+orders to finitely many rooms. A function chooses one answer for each
+input. So the inputs are the rooms, and this is the product
+topology.</p>
+<p>Why does Ascoli not allow a slip with infinitely many tests? Oliver
+wrote one: “At each input
+<span class="tex">x</span>
+above
+<span class="keep"><span class="tex">0</span>,</span>
+the answer must be smaller than
+<span class="keep"><span class="tex">x^2</span>.”</span>
+The machine that always says
+<span class="tex">0</span>
+passes. Now look at the machines
+<span class="keep"><span class="tex">x</span>,</span>
+<span class="keep"><span class="tex">\frac x2</span>,</span>
+<span class="tex">\frac x3</span>
+and so on. Anybody would say that this row goes down to the machine
+<span class="keep"><span class="tex">0</span>.</span>
+But take machine number
+<span class="keep"><span class="tex">5</span>,</span>
+which divides by
+<span class="keep"><span class="tex">5</span>,</span>
+and give it the input
+<span class="keep"><span class="tex">\frac15</span>.</span>
+The slip wants an answer smaller than
+<span class="keep"><span class="tex">\frac15\cdot\frac15=\frac1{25}</span>,</span>
+and the machine says
+<span class="tex">\frac15</span>
+divided by
+<span class="keep"><span class="tex">5</span>,</span>
+which is exactly
+<span class="keep"><span class="tex">\frac1{25}</span>.</span>
+It fails. Machine number
+<span class="tex">6</span>
+fails at
+<span class="keep"><span class="tex">\frac16</span>,</span>
+machine number
+<span class="tex">100</span>
+at
+<span class="keep"><span class="tex">\frac1{100}</span>,</span>
+and so each machine of the row fails somewhere. By this slip the row
+never comes near the machine
+<span class="keep"><span class="tex">0</span>.</span>
+A slip with a last line asks less, and a row of machines can pass
+it.</p>
+<h2 id="each-input-waits-for-its-own-time">Each input waits for its own
+time</h2>
+<p>Now Oliver put numbers into the row on the long shelf. He turned
+cranks until his arm hurt.</p>
+<table>
+<thead>
+<tr>
+<th>Machine</th>
+<th><span class="tex">x=0.5</span></th>
+<th><span class="tex">x=0.9</span></th>
+<th><span class="tex">x=0.99</span></th>
+<th><span class="tex">x=1</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">x</span></td>
+<td>0.500</td>
+<td>0.900</td>
+<td>0.990</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td><span class="tex">x^2</span></td>
+<td>0.250</td>
+<td>0.810</td>
+<td>0.980</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td><span class="tex">x^{10}</span></td>
+<td>0.001</td>
+<td>0.349</td>
+<td>0.904</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td><span class="tex">x^{100}</span></td>
+<td>0.000</td>
+<td>0.000</td>
+<td>0.366</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td><span class="tex">x^{1000}</span></td>
+<td>0.000</td>
+<td>0.000</td>
+<td>0.000</td>
+<td>1.000</td>
+</tr>
+</tbody>
+</table>
+<p>The answers in the first three columns go down to
+<span class="keep"><span class="tex">0</span>.</span>
+(The table shows three decimals. None of these answers is exactly
+<span class="keep"><span class="tex">0</span>.)</span>
+The last column does not move at all, because
+<span class="tex">1</span>
+times
+<span class="tex">1</span>
+is
+<span class="keep"><span class="tex">1</span>,</span>
+however often you do it. So we can write the label for the hook at the
+end. It has the answer
+<span class="tex">0</span>
+for each input below
+<span class="keep"><span class="tex">1</span>,</span>
+and the answer
+<span class="tex">1</span>
+for the input
+<span class="keep"><span class="tex">1</span>.</span></p>
+<figure>
+<img alt="Figure 4. Some machines of the row. Below 1 every curve sinks, but all of them end in the same corner." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe graphs of x, x squared, x cubed, x to the 10 and x to the 50 from 0 to 1%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cline x1='80' y1='310' x2='607' y2='310' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='614,310 606,313.6 606,306.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='80' y1='310' x2='80' y2='31' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='80,24 83.6,32 76.4,32' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='620' y='315' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ex%3C/text%3E%3Ctext x='70' y='328' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='70' y='55' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='580' y='330' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cpolyline points='80,310 81.67,309.13 83.33,308.27 85,307.4 86.67,306.53 88.33,305.67 90,304.8 91.67,303.93 93.33,303.07 95,302.2 96.67,301.33 98.33,300.47 100,299.6 101.67,298.73 103.33,297.87 105,297 106.67,296.13 108.33,295.27 110,294.4 111.67,293.53 113.33,292.67 115,291.8 116.67,290.93 118.33,290.07 120,289.2 121.67,288.33 123.33,287.47 125,286.6 126.67,285.73 128.33,284.87 130,284 131.67,283.13 133.33,282.27 135,281.4 136.67,280.53 138.33,279.67 140,278.8 141.67,277.93 143.33,277.07 145,276.2 146.67,275.33 148.33,274.47 150,273.6 151.67,272.73 153.33,271.87 155,271 156.67,270.13 158.33,269.27 160,268.4 161.67,267.53 163.33,266.67 165,265.8 166.67,264.93 168.33,264.07 170,263.2 171.67,262.33 173.33,261.47 175,260.6 176.67,259.73 178.33,258.87 180,258 181.67,257.13 183.33,256.27 185,255.4 186.67,254.53 188.33,253.67 190,252.8 191.67,251.93 193.33,251.07 195,250.2 196.67,249.33 198.33,248.47 200,247.6 201.67,246.73 203.33,245.87 205,245 206.67,244.13 208.33,243.27 210,242.4 211.67,241.53 213.33,240.67 215,239.8 216.67,238.93 218.33,238.07 220,237.2 221.67,236.33 223.33,235.47 225,234.6 226.67,233.73 228.33,232.87 230,232 231.67,231.13 233.33,230.27 235,229.4 236.67,228.53 238.33,227.67 240,226.8 241.67,225.93 243.33,225.07 245,224.2 246.67,223.33 248.33,222.47 250,221.6 251.67,220.73 253.33,219.87 255,219 256.67,218.13 258.33,217.27 260,216.4 261.67,215.53 263.33,214.67 265,213.8 266.67,212.93 268.33,212.07 270,211.2 271.67,210.33 273.33,209.47 275,208.6 276.67,207.73 278.33,206.87 280,206 281.67,205.13 283.33,204.27 285,203.4 286.67,202.53 288.33,201.67 290,200.8 291.67,199.93 293.33,199.07 295,198.2 296.67,197.33 298.33,196.47 300,195.6 301.67,194.73 303.33,193.87 305,193 306.67,192.13 308.33,191.27 310,190.4 311.67,189.53 313.33,188.67 315,187.8 316.67,186.93 318.33,186.07 320,185.2 321.67,184.33 323.33,183.47 325,182.6 326.67,181.73 328.33,180.87 330,180 331.67,179.13 333.33,178.27 335,177.4 336.67,176.53 338.33,175.67 340,174.8 341.67,173.93 343.33,173.07 345,172.2 346.67,171.33 348.33,170.47 350,169.6 351.67,168.73 353.33,167.87 355,167 356.67,166.13 358.33,165.27 360,164.4 361.67,163.53 363.33,162.67 365,161.8 366.67,160.93 368.33,160.07 370,159.2 371.67,158.33 373.33,157.47 375,156.6 376.67,155.73 378.33,154.87 380,154 381.67,153.13 383.33,152.27 385,151.4 386.67,150.53 388.33,149.67 390,148.8 391.67,147.93 393.33,147.07 395,146.2 396.67,145.33 398.33,144.47 400,143.6 401.67,142.73 403.33,141.87 405,141 406.67,140.13 408.33,139.27 410,138.4 411.67,137.53 413.33,136.67 415,135.8 416.67,134.93 418.33,134.07 420,133.2 421.67,132.33 423.33,131.47 425,130.6 426.67,129.73 428.33,128.87 430,128 431.67,127.13 433.33,126.27 435,125.4 436.67,124.53 438.33,123.67 440,122.8 441.67,121.93 443.33,121.07 445,120.2 446.67,119.33 448.33,118.47 450,117.6 451.67,116.73 453.33,115.87 455,115 456.67,114.13 458.33,113.27 460,112.4 461.67,111.53 463.33,110.67 465,109.8 466.67,108.93 468.33,108.07 470,107.2 471.67,106.33 473.33,105.47 475,104.6 476.67,103.73 478.33,102.87 480,102 481.67,101.13 483.33,100.27 485,99.4 486.67,98.53 488.33,97.67 490,96.8 491.67,95.93 493.33,95.07 495,94.2 496.67,93.33 498.33,92.47 500,91.6 501.67,90.73 503.33,89.87 505,89 506.67,88.13 508.33,87.27 510,86.4 511.67,85.53 513.33,84.67 515,83.8 516.67,82.93 518.33,82.07 520,81.2 521.67,80.33 523.33,79.47 525,78.6 526.67,77.73 528.33,76.87 530,76 531.67,75.13 533.33,74.27 535,73.4 536.67,72.53 538.33,71.67 540,70.8 541.67,69.93 543.33,69.07 545,68.2 546.67,67.33 548.33,66.47 550,65.6 551.67,64.73 553.33,63.87 555,63 556.67,62.13 558.33,61.27 560,60.4 561.67,59.53 563.33,58.67 565,57.8 566.67,56.93 568.33,56.07 570,55.2 571.67,54.33 573.33,53.47 575,52.6 576.67,51.73 578.33,50.87 580,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='300' y='173.8' width='30' height='25' rx='4' fill='%23fff' fill-opacity='0.94'/%3E%3Ctext x='315' y='191.8' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex%3C/text%3E%3Cpolyline points='80,310 81.67,310 83.33,309.99 85,309.97 86.67,309.95 88.33,309.93 90,309.9 91.67,309.86 93.33,309.82 95,309.77 96.67,309.71 98.33,309.65 100,309.58 101.67,309.51 103.33,309.43 105,309.35 106.67,309.26 108.33,309.17 110,309.06 111.67,308.96 113.33,308.84 115,308.73 116.67,308.6 118.33,308.47 120,308.34 121.67,308.19 123.33,308.05 125,307.89 126.67,307.74 128.33,307.57 130,307.4 131.67,307.22 133.33,307.04 135,306.85 136.67,306.66 138.33,306.46 140,306.26 141.67,306.05 143.33,305.83 145,305.61 146.67,305.38 148.33,305.14 150,304.9 151.67,304.66 153.33,304.41 155,304.15 156.67,303.89 158.33,303.62 160,303.34 161.67,303.06 163.33,302.78 165,302.49 166.67,302.19 168.33,301.89 170,301.58 171.67,301.26 173.33,300.94 175,300.61 176.67,300.28 178.33,299.94 180,299.6 181.67,299.25 183.33,298.9 185,298.53 186.67,298.17 188.33,297.79 190,297.42 191.67,297.03 193.33,296.64 195,296.25 196.67,295.84 198.33,295.44 200,295.02 201.67,294.61 203.33,294.18 205,293.75 206.67,293.31 208.33,292.87 210,292.42 211.67,291.97 213.33,291.51 215,291.05 216.67,290.58 218.33,290.1 220,289.62 221.67,289.13 223.33,288.63 225,288.13 226.67,287.63 228.33,287.12 230,286.6 231.67,286.08 233.33,285.55 235,285.01 236.67,284.47 238.33,283.93 240,283.38 241.67,282.82 243.33,282.26 245,281.69 246.67,281.11 248.33,280.53 250,279.94 251.67,279.35 253.33,278.75 255,278.15 256.67,277.54 258.33,276.93 260,276.3 261.67,275.68 263.33,275.04 265,274.41 266.67,273.76 268.33,273.11 270,272.46 271.67,271.79 273.33,271.13 275,270.45 276.67,269.78 278.33,269.09 280,268.4 281.67,267.7 283.33,267 285,266.29 286.67,265.58 288.33,264.86 290,264.14 291.67,263.41 293.33,262.67 295,261.93 296.67,261.18 298.33,260.42 300,259.66 301.67,258.9 303.33,258.13 305,257.35 306.67,256.57 308.33,255.78 310,254.98 311.67,254.18 313.33,253.38 315,252.57 316.67,251.75 318.33,250.93 320,250.1 321.67,249.26 323.33,248.42 325,247.57 326.67,246.72 328.33,245.86 330,245 331.67,244.13 333.33,243.26 335,242.37 336.67,241.49 338.33,240.59 340,239.7 341.67,238.79 343.33,237.88 345,236.97 346.67,236.04 348.33,235.12 350,234.18 351.67,233.25 353.33,232.3 355,231.35 356.67,230.39 358.33,229.43 360,228.46 361.67,227.49 363.33,226.51 365,225.53 366.67,224.54 368.33,223.54 370,222.54 371.67,221.53 373.33,220.51 375,219.49 376.67,218.47 378.33,217.44 380,216.4 381.67,215.36 383.33,214.31 385,213.25 386.67,212.19 388.33,211.13 390,210.06 391.67,208.98 393.33,207.9 395,206.81 396.67,205.71 398.33,204.61 400,203.5 401.67,202.39 403.33,201.27 405,200.15 406.67,199.02 408.33,197.89 410,196.74 411.67,195.6 413.33,194.44 415,193.29 416.67,192.12 418.33,190.95 420,189.78 421.67,188.59 423.33,187.41 425,186.21 426.67,185.02 428.33,183.81 430,182.6 431.67,181.38 433.33,180.16 435,178.93 436.67,177.7 438.33,176.46 440,175.22 441.67,173.97 443.33,172.71 445,171.45 446.67,170.18 448.33,168.9 450,167.62 451.67,166.34 453.33,165.05 455,163.75 456.67,162.45 458.33,161.14 460,159.82 461.67,158.5 463.33,157.18 465,155.85 466.67,154.51 468.33,153.17 470,151.82 471.67,150.46 473.33,149.1 475,147.73 476.67,146.36 478.33,144.98 480,143.6 481.67,142.21 483.33,140.82 485,139.41 486.67,138.01 488.33,136.59 490,135.18 491.67,133.75 493.33,132.32 495,130.89 496.67,129.44 498.33,128 500,126.54 501.67,125.09 503.33,123.62 505,122.15 506.67,120.67 508.33,119.19 510,117.7 511.67,116.21 513.33,114.71 515,113.21 516.67,111.7 518.33,110.18 520,108.66 521.67,107.13 523.33,105.59 525,104.05 526.67,102.51 528.33,100.96 530,99.4 531.67,97.84 533.33,96.27 535,94.69 536.67,93.11 538.33,91.53 540,89.94 541.67,88.34 543.33,86.74 545,85.13 546.67,83.51 548.33,81.89 550,80.26 551.67,78.63 553.33,76.99 555,75.35 556.67,73.7 558.33,72.05 560,70.38 561.67,68.72 563.33,67.04 565,65.37 566.67,63.68 568.33,61.99 570,60.3 571.67,58.59 573.33,56.89 575,55.17 576.67,53.46 578.33,51.73 580,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='365' y='202.4' width='30' height='25' rx='4' fill='%23fff' fill-opacity='0.94'/%3E%3Ctext x='380' y='220.4' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex%C2%B2%3C/text%3E%3Cpolyline points='80,310 81.67,310 83.33,310 85,310 86.67,310 88.33,310 90,310 91.67,310 93.33,310 95,309.99 96.67,309.99 98.33,309.99 100,309.98 101.67,309.98 103.33,309.97 105,309.97 106.67,309.96 108.33,309.95 110,309.94 111.67,309.93 113.33,309.92 115,309.91 116.67,309.9 118.33,309.88 120,309.87 121.67,309.85 123.33,309.83 125,309.81 126.67,309.79 128.33,309.77 130,309.74 131.67,309.71 133.33,309.68 135,309.65 136.67,309.62 138.33,309.59 140,309.55 141.67,309.51 143.33,309.47 145,309.43 146.67,309.38 148.33,309.34 150,309.29 151.67,309.23 153.33,309.18 155,309.12 156.67,309.06 158.33,309 160,308.94 161.67,308.87 163.33,308.8 165,308.72 166.67,308.65 168.33,308.57 170,308.48 171.67,308.4 173.33,308.31 175,308.22 176.67,308.12 178.33,308.02 180,307.92 181.67,307.81 183.33,307.7 185,307.59 186.67,307.48 188.33,307.36 190,307.23 191.67,307.1 193.33,306.97 195,306.84 196.67,306.7 198.33,306.55 200,306.41 201.67,306.25 203.33,306.1 205,305.94 206.67,305.77 208.33,305.6 210,305.43 211.67,305.25 213.33,305.07 215,304.88 216.67,304.69 218.33,304.49 220,304.29 221.67,304.09 223.33,303.88 225,303.66 226.67,303.44 228.33,303.21 230,302.98 231.67,302.74 233.33,302.5 235,302.25 236.67,302 238.33,301.74 240,301.48 241.67,301.21 243.33,300.94 245,300.66 246.67,300.37 248.33,300.08 250,299.78 251.67,299.48 253.33,299.17 255,298.85 256.67,298.53 258.33,298.2 260,297.87 261.67,297.53 263.33,297.18 265,296.83 266.67,296.47 268.33,296.11 270,295.73 271.67,295.35 273.33,294.97 275,294.58 276.67,294.18 278.33,293.77 280,293.36 281.67,292.94 283.33,292.51 285,292.08 286.67,291.64 288.33,291.19 290,290.74 291.67,290.27 293.33,289.81 295,289.33 296.67,288.84 298.33,288.35 300,287.85 301.67,287.34 303.33,286.83 305,286.31 306.67,285.78 308.33,285.24 310,284.69 311.67,284.14 313.33,283.58 315,283.01 316.67,282.43 318.33,281.84 320,281.25 321.67,280.64 323.33,280.03 325,279.41 326.67,278.78 328.33,278.15 330,277.5 331.67,276.85 333.33,276.18 335,275.51 336.67,274.83 338.33,274.14 340,273.44 341.67,272.73 343.33,272.02 345,271.29 346.67,270.56 348.33,269.81 350,269.06 351.67,268.3 353.33,267.52 355,266.74 356.67,265.95 358.33,265.15 360,264.34 361.67,263.52 363.33,262.69 365,261.85 366.67,261 368.33,260.14 370,259.27 371.67,258.39 373.33,257.5 375,256.6 376.67,255.69 378.33,254.77 380,253.84 381.67,252.9 383.33,251.95 385,250.98 386.67,250.01 388.33,249.03 390,248.03 391.67,247.03 393.33,246.01 395,244.99 396.67,243.95 398.33,242.9 400,241.84 401.67,240.77 403.33,239.69 405,238.6 406.67,237.49 408.33,236.38 410,235.25 411.67,234.11 413.33,232.96 415,231.8 416.67,230.63 418.33,229.44 420,228.25 421.67,227.04 423.33,225.82 425,224.59 426.67,223.34 428.33,222.09 430,220.82 431.67,219.54 433.33,218.25 435,216.94 436.67,215.63 438.33,214.3 440,212.96 441.67,211.6 443.33,210.23 445,208.86 446.67,207.46 448.33,206.06 450,204.64 451.67,203.21 453.33,201.77 455,200.31 456.67,198.84 458.33,197.36 460,195.87 461.67,194.36 463.33,192.84 465,191.3 466.67,189.75 468.33,188.19 470,186.62 471.67,185.03 473.33,183.43 475,181.81 476.67,180.18 478.33,178.54 480,176.88 481.67,175.21 483.33,173.52 485,171.83 486.67,170.11 488.33,168.39 490,166.64 491.67,164.89 493.33,163.12 495,161.34 496.67,159.54 498.33,157.72 500,155.9 501.67,154.06 503.33,152.2 505,150.33 506.67,148.44 508.33,146.54 510,144.63 511.67,142.7 513.33,140.75 515,138.79 516.67,136.81 518.33,134.82 520,132.82 521.67,130.8 523.33,128.76 525,126.71 526.67,124.64 528.33,122.56 530,120.46 531.67,118.35 533.33,116.22 535,114.07 536.67,111.91 538.33,109.73 540,107.54 541.67,105.33 543.33,103.11 545,100.87 546.67,98.61 548.33,96.34 550,94.05 551.67,91.74 553.33,89.42 555,87.08 556.67,84.73 558.33,82.36 560,79.97 561.67,77.56 563.33,75.14 565,72.71 566.67,70.25 568.33,67.78 570,65.29 571.67,62.78 573.33,60.26 575,57.72 576.67,55.17 578.33,52.59 580,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='420' y='202.94' width='30' height='25' rx='4' fill='%23fff' fill-opacity='0.94'/%3E%3Ctext x='435' y='220.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex%C2%B3%3C/text%3E%3Cpolyline points='80,310 81.67,310 83.33,310 85,310 86.67,310 88.33,310 90,310 91.67,310 93.33,310 95,310 96.67,310 98.33,310 100,310 101.67,310 103.33,310 105,310 106.67,310 108.33,310 110,310 111.67,310 113.33,310 115,310 116.67,310 118.33,310 120,310 121.67,310 123.33,310 125,310 126.67,310 128.33,310 130,310 131.67,310 133.33,310 135,310 136.67,310 138.33,310 140,310 141.67,310 143.33,310 145,310 146.67,310 148.33,310 150,310 151.67,310 153.33,310 155,310 156.67,310 158.33,310 160,310 161.67,310 163.33,310 165,310 166.67,310 168.33,310 170,310 171.67,310 173.33,310 175,310 176.67,310 178.33,310 180,310 181.67,310 183.33,310 185,310 186.67,310 188.33,310 190,310 191.67,310 193.33,310 195,310 196.67,310 198.33,310 200,310 201.67,310 203.33,310 205,310 206.67,310 208.33,310 210,310 211.67,310 213.33,310 215,310 216.67,310 218.33,310 220,310 221.67,310 223.33,310 225,310 226.67,310 228.33,310 230,310 231.67,310 233.33,310 235,310 236.67,310 238.33,310 240,310 241.67,310 243.33,310 245,310 246.67,310 248.33,310 250,309.99 251.67,309.99 253.33,309.99 255,309.99 256.67,309.99 258.33,309.99 260,309.99 261.67,309.99 263.33,309.99 265,309.99 266.67,309.99 268.33,309.99 270,309.98 271.67,309.98 273.33,309.98 275,309.98 276.67,309.98 278.33,309.97 280,309.97 281.67,309.97 283.33,309.97 285,309.97 286.67,309.96 288.33,309.96 290,309.96 291.67,309.95 293.33,309.95 295,309.94 296.67,309.94 298.33,309.93 300,309.93 301.67,309.92 303.33,309.92 305,309.91 306.67,309.9 308.33,309.9 310,309.89 311.67,309.88 313.33,309.87 315,309.86 316.67,309.85 318.33,309.84 320,309.83 321.67,309.82 323.33,309.81 325,309.79 326.67,309.78 328.33,309.76 330,309.75 331.67,309.73 333.33,309.71 335,309.69 336.67,309.67 338.33,309.65 340,309.62 341.67,309.6 343.33,309.57 345,309.55 346.67,309.52 348.33,309.48 350,309.45 351.67,309.42 353.33,309.38 355,309.34 356.67,309.3 358.33,309.26 360,309.21 361.67,309.16 363.33,309.11 365,309.06 366.67,309 368.33,308.94 370,308.88 371.67,308.81 373.33,308.74 375,308.67 376.67,308.59 378.33,308.51 380,308.43 381.67,308.34 383.33,308.24 385,308.15 386.67,308.04 388.33,307.93 390,307.82 391.67,307.7 393.33,307.57 395,307.44 396.67,307.3 398.33,307.15 400,307 401.67,306.84 403.33,306.68 405,306.5 406.67,306.32 408.33,306.12 410,305.92 411.67,305.71 413.33,305.49 415,305.26 416.67,305.02 418.33,304.77 420,304.5 421.67,304.23 423.33,303.94 425,303.64 426.67,303.33 428.33,303 430,302.66 431.67,302.3 433.33,301.93 435,301.54 436.67,301.13 438.33,300.71 440,300.27 441.67,299.81 443.33,299.33 445,298.83 446.67,298.31 448.33,297.76 450,297.2 451.67,296.61 453.33,296 455,295.36 456.67,294.69 458.33,294 460,293.28 461.67,292.54 463.33,291.76 465,290.95 466.67,290.11 468.33,289.24 470,288.33 471.67,287.38 473.33,286.4 475,285.38 476.67,284.32 478.33,283.22 480,282.08 481.67,280.9 483.33,279.67 485,278.39 486.67,277.06 488.33,275.69 490,274.26 491.67,272.78 493.33,271.25 495,269.66 496.67,268.01 498.33,266.3 500,264.53 501.67,262.69 503.33,260.78 505,258.81 506.67,256.77 508.33,254.65 510,252.46 511.67,250.19 513.33,247.84 515,245.41 516.67,242.89 518.33,240.29 520,237.59 521.67,234.8 523.33,231.91 525,228.93 526.67,225.84 528.33,222.65 530,219.34 531.67,215.93 533.33,212.4 535,208.75 536.67,204.98 538.33,201.08 540,197.06 541.67,192.9 543.33,188.6 545,184.16 546.67,179.58 548.33,174.85 550,169.96 551.67,164.91 553.33,159.71 555,154.33 556.67,148.78 558.33,143.05 560,137.14 561.67,131.05 563.33,124.76 565,118.27 566.67,111.58 568.33,104.68 570,97.56 571.67,90.22 573.33,82.66 575,74.86 576.67,66.82 578.33,58.54 580,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='487.5' y='247.75' width='30' height='25' rx='4' fill='%23fff' fill-opacity='0.94'/%3E%3Ctext x='502.5' y='265.75' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex%C2%B9%E2%81%B0%3C/text%3E%3Cpolyline points='80,310 81.67,310 83.33,310 85,310 86.67,310 88.33,310 90,310 91.67,310 93.33,310 95,310 96.67,310 98.33,310 100,310 101.67,310 103.33,310 105,310 106.67,310 108.33,310 110,310 111.67,310 113.33,310 115,310 116.67,310 118.33,310 120,310 121.67,310 123.33,310 125,310 126.67,310 128.33,310 130,310 131.67,310 133.33,310 135,310 136.67,310 138.33,310 140,310 141.67,310 143.33,310 145,310 146.67,310 148.33,310 150,310 151.67,310 153.33,310 155,310 156.67,310 158.33,310 160,310 161.67,310 163.33,310 165,310 166.67,310 168.33,310 170,310 171.67,310 173.33,310 175,310 176.67,310 178.33,310 180,310 181.67,310 183.33,310 185,310 186.67,310 188.33,310 190,310 191.67,310 193.33,310 195,310 196.67,310 198.33,310 200,310 201.67,310 203.33,310 205,310 206.67,310 208.33,310 210,310 211.67,310 213.33,310 215,310 216.67,310 218.33,310 220,310 221.67,310 223.33,310 225,310 226.67,310 228.33,310 230,310 231.67,310 233.33,310 235,310 236.67,310 238.33,310 240,310 241.67,310 243.33,310 245,310 246.67,310 248.33,310 250,310 251.67,310 253.33,310 255,310 256.67,310 258.33,310 260,310 261.67,310 263.33,310 265,310 266.67,310 268.33,310 270,310 271.67,310 273.33,310 275,310 276.67,310 278.33,310 280,310 281.67,310 283.33,310 285,310 286.67,310 288.33,310 290,310 291.67,310 293.33,310 295,310 296.67,310 298.33,310 300,310 301.67,310 303.33,310 305,310 306.67,310 308.33,310 310,310 311.67,310 313.33,310 315,310 316.67,310 318.33,310 320,310 321.67,310 323.33,310 325,310 326.67,310 328.33,310 330,310 331.67,310 333.33,310 335,310 336.67,310 338.33,310 340,310 341.67,310 343.33,310 345,310 346.67,310 348.33,310 350,310 351.67,310 353.33,310 355,310 356.67,310 358.33,310 360,310 361.67,310 363.33,310 365,310 366.67,310 368.33,310 370,310 371.67,310 373.33,310 375,310 376.67,310 378.33,310 380,310 381.67,310 383.33,310 385,310 386.67,310 388.33,310 390,310 391.67,310 393.33,310 395,310 396.67,310 398.33,310 400,310 401.67,310 403.33,310 405,310 406.67,310 408.33,310 410,310 411.67,310 413.33,310 415,310 416.67,310 418.33,310 420,310 421.67,310 423.33,310 425,310 426.67,310 428.33,310 430,310 431.67,310 433.33,310 435,310 436.67,310 438.33,310 440,310 441.67,310 443.33,310 445,310 446.67,310 448.33,310 450,310 451.67,310 453.33,310 455,310 456.67,310 458.33,310 460,310 461.67,310 463.33,310 465,310 466.67,310 468.33,310 470,310 471.67,310 473.33,310 475,310 476.67,310 478.33,310 480,310 481.67,310 483.33,309.99 485,309.99 486.67,309.99 488.33,309.99 490,309.99 491.67,309.98 493.33,309.98 495,309.98 496.67,309.97 498.33,309.97 500,309.96 501.67,309.95 503.33,309.94 505,309.92 506.67,309.91 508.33,309.89 510,309.86 511.67,309.83 513.33,309.8 515,309.75 516.67,309.7 518.33,309.64 520,309.56 521.67,309.47 523.33,309.36 525,309.23 526.67,309.08 528.33,308.89 530,308.66 531.67,308.39 533.33,308.06 535,307.67 536.67,307.2 538.33,306.65 540,305.98 541.67,305.18 543.33,304.23 545,303.1 546.67,301.74 548.33,300.13 550,298.21 551.67,295.93 553.33,293.22 555,289.99 556.67,286.17 558.33,281.62 560,276.23 561.67,269.84 563.33,262.27 565,253.3 566.67,242.69 568.33,230.15 570,215.32 571.67,197.8 573.33,177.11 575,152.7 576.67,123.91 578.33,89.98 580,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='543.5' y='267.12' width='30' height='25' rx='4' fill='%23fff' fill-opacity='0.94'/%3E%3Ctext x='558.5' y='285.12' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex%E2%81%B5%E2%81%B0%3C/text%3E%3Ccircle cx='580' cy='50' r='7' fill='%23d9730d'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Some machines of the row. Below
+1 every curve sinks, but all of them end in the same
+corner.</figcaption>
+</figure>
+<figure>
+<img alt="Figure 5. The machine on the hook. The empty circle says that the value 0 is not taken at the input 1. The value there is 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe limit: the value 0 below 1, an empty circle at (1, 0) and a full dot at (1, 1)%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Cline x1='80' y1='270' x2='607' y2='270' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='614,270 606,273.6 606,266.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='80' y1='270' x2='80' y2='51' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='80,44 83.6,52 76.4,52' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='620' y='275' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ex%3C/text%3E%3Ctext x='70' y='288' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='70' y='75' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='580' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='80' y1='270' x2='572' y2='270' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='580' y1='260' x2='580' y2='79' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cellipse cx='580' cy='270' rx='7' ry='7' fill='none' stroke='%232a6fbb' stroke-width='3'/%3E%3Ccircle cx='580' cy='70' r='8' fill='%232a6fbb'/%3E%3Ctext x='568' y='175' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ejump%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The machine on the hook. The
+empty circle says that the value 0 is not taken at the input 1. The
+value there is 1.</figcaption>
+</figure>
+<p>A row of functions
+<span class="keep"><span class="tex">f_1</span>,</span>
+<span class="keep"><span class="tex">f_2</span>,</span>
+<span class="tex">f_3</span>
+and so on <strong>converges pointwise</strong> to
+<span class="tex">f</span>
+if, for each single input
+<span class="keep"><span class="tex">x</span>,</span>
+the numbers
+<span class="keep"><span class="tex">f_1(x)</span>,</span>
+<span class="keep"><span class="tex">f_2(x)</span>,</span>
+<span class="tex">f_3(x)</span>
+and so on go to the number
+<span class="keep"><span class="tex">f(x)</span>.</span>
+This is the same as convergence with Ascoli’s slips. Take a slip that
+<span class="tex">f</span>
+passes. Each of its tests is passed by all machines from some number on.
+There are finitely many tests, so one of these numbers is the largest,
+and from there on every machine passes the whole slip.</p>
+<p>But different inputs keep us waiting for very different times. Alice
+counted how many machines go by until the answer is below
+<span class="keep"><span class="tex">\frac1{100}</span>.</span></p>
+<figure>
+<img alt="Figure 6. How long an input must wait until the answer is below one hundredth. The last bar is broken, because it would be ten times as long as the one above it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree bars with the lengths 7, 44 and 459, and a broken bar with the number 4603%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Ctext x='110' y='34' fill='%232b2b2b' text-anchor='start' font-size='16'%3Emachines to wait until the answer is below 1/100%3C/text%3E%3Ctext x='96' y='83' fill='%232b2b2b' text-anchor='end' font-size='15'%3Einput 0.5%3C/text%3E%3Cpath d='M110 66h4q3 0 3 3v18q0 3 -3 3h-4z' fill='%232a6fbb' fill-opacity='1' /%3E%3Ctext x='129' y='84' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E7%3C/text%3E%3Ctext x='96' y='133' fill='%232b2b2b' text-anchor='end' font-size='15'%3Einput 0.9%3C/text%3E%3Cpath d='M110 116h41q3 0 3 3v18q0 3 -3 3h-41z' fill='%232a6fbb' fill-opacity='1' /%3E%3Ctext x='166' y='134' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E44%3C/text%3E%3Ctext x='96' y='183' fill='%232b2b2b' text-anchor='end' font-size='15'%3Einput 0.99%3C/text%3E%3Cpath d='M110 166h456q3 0 3 3v18q0 3 -3 3h-456z' fill='%232a6fbb' fill-opacity='1' /%3E%3Ctext x='581' y='184' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E459%3C/text%3E%3Ctext x='96' y='233' fill='%232b2b2b' text-anchor='end' font-size='15'%3Einput 0.999%3C/text%3E%3Cpath d='M110 216h497q3 0 3 3v18q0 3 -3 3h-497z' fill='%232a6fbb' fill-opacity='1' /%3E%3Ctext x='622' y='234' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E4603%3C/text%3E%3Cpath d='M540 210l-10 18l10 18h12l-10 -18l10 -18z' fill='%23fff' fill-opacity='1' stroke='%23fff' stroke-width='2' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. How long an input must wait
+until the answer is below one hundredth. The last bar is broken, because
+it would be ten times as long as the one above it.</figcaption>
+</figure>
+<p>The input
+<span class="tex">0.5</span>
+is content with machine
+<span class="keep"><span class="tex">7</span>.</span>
+The input
+<span class="tex">0.9</span>
+waits for number
+<span class="keep"><span class="tex">44</span>,</span>
+<span class="tex">0.99</span>
+for number
+<span class="keep"><span class="tex">459</span>,</span>
+and
+<span class="tex">0.999</span>
+for number
+<span class="keep"><span class="tex">4603</span>.</span>
+The nearer to
+<span class="keep"><span class="tex">1</span>,</span>
+the longer the wait, and there is no longest one: machine number
+<span class="tex">n</span>
+gives
+<span class="tex">1</span>
+at the input
+<span class="tex">1</span>
+and does not jump, so inputs close enough to
+<span class="tex">1</span>
+still have an answer above
+<span class="tex">\frac1{100}</span>
+there. This is how the jump gets in. In each machine there is a steep
+but smooth climb from low to high. In the next machines the climb is
+squeezed into a narrower strip beside
+<span class="keep"><span class="tex">1</span>.</span>
+In the limit no strip is left for it.</p>
+<p>So a pointwise limit of continuous functions need not be continuous.
+A part of a place is closed if no limit of its members lies outside it.
+The continuous functions are such a part of
+<span class="keep"><span class="tex">Y^X</span>,</span>
+and it is not closed: a row can walk out of
+<span class="keep"><span class="tex">C(X,Y)</span>.</span></p>
+<h2 id="what-a-slip-cannot-see">What a slip cannot see</h2>
+<p>It is even worse. Oliver invented the most nervous machine that he
+could think of. For a fraction it says
+<span class="keep"><span class="tex">1</span>,</span>
+and for any other number it says
+<span class="keep"><span class="tex">0</span>.</span>
+Such another number is
+<span class="keep"><span class="tex">\sqrt2</span>,</span>
+the number that gives
+<span class="tex">2</span>
+when it is multiplied by itself, and so are its half and its fifth part.
+Between any two numbers there are numbers of both kinds. Fractions with
+a large denominator stand as close together as you like, and if you add
+a tiny piece of
+<span class="tex">\sqrt2</span>
+to a fraction, it is no longer a fraction. So this machine jumps
+everywhere.</p>
+<p>“That one I shall catch,” he said, and he wrote a slip with five
+tests.</p>
+<figure>
+<img alt="Figure 7. Five tests of the machine that knows the fractions. A smooth machine, drawn as a line through the five points, passes all of them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive points at the heights 1, 0, 1, 0, 1 and a line that joins them%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Cline x1='80' y1='260' x2='627' y2='260' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='634,260 626,263.6 626,256.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='80' y1='260' x2='80' y2='51' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='80,44 83.6,52 76.4,52' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='640' y='265' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ex%3C/text%3E%3Ctext x='70' y='278' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='70' y='75' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='600' y='280' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cpolyline points='80,70 227.08,260 340,70 447.7,260 600,70' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='70' r='8' fill='%23d9730d'/%3E%3Ccircle cx='227.08' cy='260' r='8' fill='%23d9730d'/%3E%3Cline x1='227.08' y1='255' x2='227.08' y2='266' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='227.08' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%9A2/5%3C/text%3E%3Ccircle cx='340' cy='70' r='8' fill='%23d9730d'/%3E%3Cline x1='340' y1='255' x2='340' y2='266' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='340' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/2%3C/text%3E%3Ccircle cx='447.7' cy='260' r='8' fill='%23d9730d'/%3E%3Cline x1='447.7' y1='255' x2='447.7' y2='266' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='447.7' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%9A2/2%3C/text%3E%3Ccircle cx='600' cy='70' r='8' fill='%23d9730d'/%3E%3Ctext x='340' y='54' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Efractions: 1%3C/text%3E%3Ctext x='340' y='308' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eothers: 0%3C/text%3E%3Ctext x='467.4' y='108' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Econtinuous machine%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. Five tests of the machine that
+knows the fractions. A smooth machine, drawn as a line through the five
+points, passes all of them.</figcaption>
+</figure>
+<p>Alice joined the five points with straight lines, and she had a
+continuous machine that passed. With a hundred tests she would only have
+to draw for longer. So in each neighbourhood of any function from
+<span class="tex">[0,1]</span>
+to the real numbers, however wild it is, there is a continuous one. A
+set that gets into every neighbourhood in this way is called
+<strong>dense</strong>. The slip knows a few points of the graph, and
+between them it knows nothing.</p>
+<p>People who make weather maps live with this. A model of the
+temperature is compared with the thermometers of finitely many stations.
+If it agrees with all of them, we know something about the stations.
+Whether the valley between two of them is warm, no station has said.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. From a machine to a limit with a jump." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: machine, one point, slip, row of machines, limit, question%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMachine%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eonly answers count%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne point%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea coordinate per input%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESlip%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efinitely many tests%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERow of machines%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eeach input waits alone%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELimit%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eit can have a jump%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EQuestion%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone hour for all?%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From a machine to a limit with
+a jump.</figcaption>
+</figure>
+<p>Ascoli wiped the oil from Oliver’s hands and hung a small sign on the
+long shelf, so that the next visitor would not have to turn so many
+cranks.</p>
+<div class="verse">
+<p><strong>The Sign on the Shelf</strong></p>
+<div class="line-block">One half is down in seven steps,<br>
+    Nine tenths in forty-four,<br>
+And numbers closer still to one<br>
+    Need hundreds, and then more.<br>
+<br>
+But one itself will never move,<br>
+    It stays at one for good,<br>
+And so the limit has a jump<br>
+    Where once a hillside stood.<br>
+<br>
+A slip can ask you here and there,<br>
+    However sharp its eye.<br>
+Between two questions on the slip<br>
+    A mountain can go by.</div>
+</div>
+<p>Oliver read the sign twice. A good row of machines, he thought,
+should not let each input wait for its own private hour. What would we
+win if one hour had to be enough for all of them?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Definition.</strong> Let
+<span class="tex">X</span>
+be a set and
+<span class="tex">Y</span>
+a space.
+<span class="tex">Y^X</span>
+is the set of all functions
+<span class="keep"><span class="tex">f\colon X\to Y</span>,</span>
+and
+<span class="tex">C(X,Y)</span>
+is the set of the continuous ones, if
+<span class="tex">X</span>
+is a space too.</p>
+<p>For
+<span class="tex">x\in X</span>
+and an open set
+<span class="tex">U\subseteq Y</span>
+let
+<span class="keep"><span class="tex">S(x,U)=\{f : f(x)\in U\}</span>.</span>
+The <strong>topology of pointwise convergence</strong> has the sets
+<span class="tex">S(x,U)</span>
+as a subbasis. Its basic open sets are the finite intersections
+<span class="keep"><span class="tex">S(x_1,U_1)\cap\dots\cap S(x_k,U_k)</span>.</span>
+It is the product topology on
+<span class="keep"><span class="tex">Y^X=\prod_{x\in X}Y</span>.</span></p>
+<p><strong>Proposition.</strong> A sequence, or a net,
+<span class="tex">f_i</span>
+converges to
+<span class="tex">f</span>
+in this topology exactly when
+<span class="tex">f_i(x)\to f(x)</span>
+for each
+<span class="keep"><span class="tex">x\in X</span>.</span></p>
+<p><strong>Example.</strong> On
+<span class="tex">[0,1]</span>
+the functions
+<span class="tex">f_n(x)=x^n</span>
+converge pointwise to
+<span class="tex">f</span>
+with
+<span class="tex">f(x)=0</span>
+for
+<span class="tex">x&lt;1</span>
+and
+<span class="keep"><span class="tex">f(1)=1</span>.</span>
+So
+<span class="tex">C([0,1],\mathbb R)</span>
+is not closed in
+<span class="keep"><span class="tex">\mathbb R^{[0,1]}</span>.</span>
+Its closure is all of
+<span class="keep"><span class="tex">\mathbb R^{[0,1]}</span>.</span></p>
+</blockquote>
+<p>How to read the signs: an open set is a set that is a neighbourhood
+of each of its points.
+<span class="tex">S(x,U)</span>
+is a slip with one test, “the answer at
+<span class="tex">x</span>
+lies in
+<span class="keep"><span class="tex">U</span>”.</span>
+The sign
+<span class="tex">\cap</span>
+joins several tests to one slip. A subbasis is the stock of single tests
+from which all slips are made. The closure of a set is the set together
+with all its limits, also the limits of nets. The sign
+<span class="tex">\prod</span>
+is the product of Chapter 9, here with one factor
+<span class="tex">Y</span>
+for each input. A net is a row that may be longer and more branched than
+<span class="tex">1,2,3</span>
+and so on (Chapter 8).</p>
+<p>There is one trap. The machine that knows the fractions has
+continuous functions in each of its neighbourhoods, and so some net of
+continuous functions converges to it. But no ordinary sequence of
+continuous functions does. This follows from a theorem of Baire, and we
+do not prove it here. It shows that sequences are not enough in this
+space.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Function</td>
+<td>One card for two machines with the same answers</td>
+<td>Say when two functions are equal</td>
+</tr>
+<tr>
+<td>Function as a point</td>
+<td>A dot whose coordinates are the answers</td>
+<td>Speak of near functions</td>
+</tr>
+<tr>
+<td>Pointwise topology</td>
+<td>A slip with a last line</td>
+<td>Test finitely many inputs</td>
+</tr>
+<tr>
+<td>Pointwise convergence</td>
+<td>Each input waits for its own time</td>
+<td>The weakest kind of limit in this chapter</td>
+</tr>
+<tr>
+<td>Limit with a jump</td>
+<td>All curves of the row end in one corner</td>
+<td>See that continuity can get lost</td>
+</tr>
+<tr>
+<td>Dense</td>
+<td>A line through five points</td>
+<td>Know what a slip cannot see</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Oliver takes the input
+<span class="tex">1</span>
+out of the library, so that
+<span class="tex">x^n</span>
+only gets numbers from
+<span class="tex">0</span>
+up to but not including
+<span class="keep"><span class="tex">1</span>.</span>
+Is the pointwise limit continuous now?</li>
+<li>A slip has a million tests with inputs below
+<span class="keep"><span class="tex">1</span>.</span>
+Is there a machine
+<span class="tex">x^n</span>
+in the row that passes the test “the answer is below
+<span class="keep"><span class="tex">\frac1{100}</span>”</span>
+at each of them?</li>
+<li>Take a library with finitely many inputs, each at a distance from
+the others, and with numbers as answers. Can a row of continuous
+machines have a pointwise limit that is not continuous?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Yes. The limit has the answer
+<span class="tex">0</span>
+for each input that is left, and a constant function is continuous. The
+inputs near
+<span class="tex">1</span>
+still have to wait for as long as before, so the limit alone does not
+tell us how the row arrives.</li>
+<li>Yes. Each of the million inputs has its own waiting number, and one
+of these numbers is the largest. For all inputs below
+<span class="tex">1</span>
+together there is no largest one.</li>
+<li>No. An input that stands apart has no other inputs near it, so there
+is nothing that could jump. Each function on such a library is
+continuous.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The boy who asked which limits there are.</strong> René Baire
+was the son of a tailor, and a scholarship sent him to school at twelve.
+In the oral part of a teaching examination he was asked about the
+continuity of a function, and the examiners did not like his answer,
+because it did not go back to the definition. As a young teacher at the
+lycée of Bar-le-Duc, far from any university, he worked on limits. He
+found out which functions are limits of a sequence of continuous
+functions. His thesis on discontinuous functions was examined on 24
+March 1899. Oliver’s nervous machine fails the test that Baire
+found.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “René-Louis Baire”,
+MacTutor History of Mathematics Archive.</p>
+</div>
+<p><strong>A function without a formula.</strong> For a long time many
+people thought of a function as a formula. In 1829, in a paper on
+Fourier’s series, Dirichlet described a function that has one value at
+the rational numbers, which are the fractions, and another value at all
+other numbers. It is not continuous at any point. No crank and no curve
+comes with it. There is only a rule that gives an answer for each input,
+and that is all that Ascoli writes on his cards.</p>
+<div class="source">
+<p>Sources: P. G. Lejeune Dirichlet, “Sur la convergence des séries
+trigonométriques”, Journal für die reine und angewandte Mathematik, 1829
+(arXiv:0806.1294); J. J. O’Connor and E. F. Robertson, “The function
+concept”, MacTutor History of Mathematics Archive.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/G1/11-06/">← 11.6 The Workshop in the Last Kitchen</a><a href="/tales/read/G1/">The tales of G1</a><a rel="next" href="/tales/read/G1/12-02/">12.2 The King&#x27;s Tide Table →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.5.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
