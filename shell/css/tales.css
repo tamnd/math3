@@ -15,23 +15,33 @@
 
 .site-nav a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 
-/* ------------------------------------------------------------ the list */
+/* ------------------------------------------------------------ the shelf and the page of a volume */
 
-.tales-index .opening { padding-bottom: clamp(1rem, 2vw, 2rem); }
-.opening .tale-draft { margin: 1rem 0 0; color: var(--ink-3); font-size: .95em; }
+.tales-index .opening { padding-block: clamp(1.5rem, 3.5vw, 3rem) clamp(1.5rem, 2.5vw, 2.25rem); }
+.tales-index .opening h1 { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.3rem); max-width: none; margin-bottom: .9rem; }
+.tales-index .opening .lede { font-size: 1.2em; max-width: 42em; }
+.opening .tale-draft { margin: .5rem 0 0; color: var(--ink-3); font-size: .95em; }
+/* The shelf of the books (math3.css) with smaller covers, so that more volumes stand in a row. */
+.tales-index .books { --gap-x: clamp(1rem, 2vw, 1.8rem); grid-template-columns: repeat(auto-fill, minmax(8.8rem, 1fr)); row-gap: 1.9rem; padding-bottom: 3rem; }
+.tales-index .book-text { padding-top: 1.2rem; }
+.tales-index .book-title { font-size: 1.1em; margin-bottom: .25rem; scroll-margin-top: 18rem; }
+.tales-index .book-status { margin-bottom: .2rem; font-size: .82em; }
+.tales-index .book-links { gap: .1rem .8em; }
+.tale-cover { display: block; width: 100%; height: auto; border-radius: 2px 4px 4px 2px; box-shadow: var(--cover-shadow); transition: transform .18s ease; }
+.book:hover .tale-cover, .book:focus-within .tale-cover { transform: translateY(-5px); }
+:root[data-theme="dark"] .tale-cover { filter: brightness(.86); }
 .tale-volume {
   display: grid;
   grid-template-columns: 14rem minmax(0, 1fr);
   gap: 1.5rem clamp(2rem, 4.5vw, 5rem);
   padding-block: clamp(2rem, 4vw, 3.5rem);
 }
-.tale-cover { display: block; }
-.tale-cover img { display: block; width: 100%; height: auto; border-radius: 2px 4px 4px 2px; box-shadow: 0 1px 2px rgb(0 0 0 / .2), 0 8px 20px rgb(0 0 0 / .14); }
-:root[data-theme="dark"] .tale-cover img { filter: brightness(.86); }
-.tale-volume h2 { font-size: 2.1rem; margin: 0 0 .6rem; scroll-margin-top: 1.5rem; }
-.tale-volume h3 { font-size: 1.1rem; font-weight: 700; margin: 1.6rem 0 .4rem; }
+.tale-front { align-self: start; }
+.tale-volume h1 { font-size: 2.6rem; font-weight: 400; margin: 0 0 .6rem; }
+.tale-volume h2 { font-size: 1.1rem; font-weight: 700; margin: 1.6rem 0 .4rem; }
 .tale-volume p { max-width: var(--measure); margin: 0 0 .7rem; }
 .tale-volume .tale-state { color: var(--ink-3); font-size: .95em; }
+.tale-volume .tale-back { margin-top: 2rem; }
 .tale-volume ul { list-style: none; margin: 0; padding: 0; columns: 20rem 2; column-gap: 2.5rem; }
 .tale-volume li { margin: 0; padding: .22rem 0; break-inside: avoid; }
 .tale-volume li a { display: flex; gap: .5rem; color: var(--ink); text-decoration: none; }
@@ -42,6 +52,10 @@
 .tale-links span a { margin-right: .4rem; }
 .tale-start { padding: .4rem 1rem; border: 1px solid var(--accent); border-radius: 3px; text-decoration: none; }
 .tale-start:hover { background: var(--accent-soft); }
+@media (prefers-reduced-motion: reduce) {
+  .tale-cover { transition: none; }
+  .book:hover .tale-cover, .book:focus-within .tale-cover { transform: none; }
+}
 
 /* ------------------------------------------------------------ a tale */
 
@@ -111,8 +125,9 @@
 
 @media (max-width: 48rem) {
   .tale-volume { grid-template-columns: minmax(0, 1fr); }
-  .tale-cover { width: 9rem; }
-  .tale-volume h2 { font-size: 1.75rem; }
+  .tales-index .books { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); row-gap: 1.75rem; }
+  .tale-front { width: 9rem; }
+  .tale-volume h1 { font-size: 2rem; }
 }
 @media (max-width: 30rem) {
   .tale.elementary { font-size: 1.2em; }
