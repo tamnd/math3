@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="/katex/katex.css">
 <link rel="stylesheet" href="/css/math3.css">
 <link rel="stylesheet" href="/css/tales.css">
-<script src="/tales/js/tales.js" defer></script>
-<script src="/tales/js/T1/08-03.js" defer></script>
+
 </head>
 <body class="tale-page">
 <a class="skip" href="#main">Skip to the content</a>
@@ -39,404 +38,659 @@
 <p class="kicker"><a href="/tales/read/T1/">T1 · The Secret Life of Numbers</a> · Chapter 8. The Field That Is Almost a Square</p>
 <h1>The Tower Knows It</h1>
 </header>
-<div class="sofar">
-<p><strong>The story so far.</strong> The farm on the eighth hill goes
-to the one who finds a square field that is one square metre larger than
-sixty-one equal square fields together. On the barn door Oliver and
-Alice have found the rule of the cross. It makes a third good pair out
-of two, and so it makes as many as one likes. But for 61 they have not
-got a single one to begin with. Today is Wednesday, day 52.</p>
+<div class="motto">
+<p>Please do not step on the denominators.</p>
+<p>Notice on the ladder to the hayloft</p>
 </div>
-<p>“There is one more thing,” said the notary at breakfast. “You were
-asked to bring a sketch.”</p>
-<p>They had forgotten all about it. Alice took it out of her bag and
-laid it on the milk crate. It was the paper from the box of the gear
-cutter, with a stain of oil in one corner, and on it stood a tower.</p>
-<div class="tex-d">\sqrt{61}=7+\dfrac{1}{1+\dfrac{1}{4+\dfrac{1}{3+\cdots}}}</div>
-<p>“The old man ordered a wheel for his field,” said the notary. “The
-order was never filled, comma, and so it belongs to the papers of the
-house. I have to put it with the others, full stop.”</p>
-<p>“May I look at it first?” asked Alice.</p>
-<p>“For how long?”</p>
-<p>“Until I’ve understood it.”</p>
-<p>The notary looked at her alarm clock and set it aside. “That is not a
-time that I can set,” she said.</p>
-<h2 id="what-a-wheel-has-to-do-with-a-field">What a wheel has to do with
-a field</h2>
-<p>Oliver was lying in the grass. “That’s a tower,” he said to the sky.
-“Out of it come pairs of wheels that turn almost right. What are we to
-do with wheels?”</p>
-<p>Alice did not answer at once. She had drawn a tower of her own beside
-the sketch, a small one. It was for the root of 7, because with 7 fields
-she knew the answer from Monday. The numbers in a tower are called
-floors, and one reads them from the top: 2, then 1, 1, 1, then 4, and
-then the three ones again, and so on for ever. And out of each floor
-comes a fraction. One takes the floor times the last fraction, plus the
-one before it, above and below.</p>
-<p>“What did we look for on Monday?” she said. “Seven small fields and a
-large one. And the large one’s <em>almost</em> the same as the seven
-together. Only one square metre more.”</p>
-<p>“Yes,” said Oliver.</p>
-<p>“So the large side divided by the small side is almost the root of
-seven. And not just roughly. It’s as near as it can be with such small
-numbers.”</p>
-<p>Oliver sat up. He had grass in his hair.</p>
-<p>“And if a fraction’s as good as that,” said Alice, “then there’s no
-room for it beside the tower. We know that from the calendar wheels. The
-best ones all stand <em>on</em> the tower. So it must be one of these.
-We don’t have to look anywhere else!”</p>
-<p>She wrote the fractions beside the floors. And beside each fraction
-she wrote how much it missed by, just as on Monday.</p>
+<p>The drawing began in the hayloft, came down the ladder, crossed the
+yard and ended under the pear tree. It was a tower, and it had been
+drawn on the back of old seed bills, one bill for each floor. Alice had
+learned to build such towers from the gear cutter. She had started with
+the number
+<span class="tex">\sqrt{61}</span>
+at breakfast, and by noon she had run out of barn.</p>
+<p>She was looking for a first pair. If one knows a single pair
+<span class="tex">(x,\ y)</span>
+with
+<span class="keep"><span class="tex">x^2-61y^2=1</span>,</span>
+one gets endlessly many by multiplying. But nobody had one. A thousand
+sides had been tried under the pear tree, and none of them would do.</p>
+<p>Oliver walked along the paper, floor by floor. To him it was a very
+long way of writing a number that is about
+<span class="keep"><span class="tex">7.8</span>.</span>
+What does a tower know about fields?</p>
+<h2 id="a-tower-for-seven">A tower for seven</h2>
+<p>They built a smaller one, to see how it stands up. A tower is a
+number that is written with whole numbers only. Take
+<span class="keep"><span class="tex">\sqrt7</span>,</span>
+which is about
+<span class="keep"><span class="tex">2.646</span>.</span>
+The whole part is
+<span class="keep"><span class="tex">2</span>,</span>
+and it goes on the ground floor. What is left is
+<span class="keep"><span class="tex">\sqrt7-2</span>,</span>
+about
+<span class="keep"><span class="tex">0.646</span>.</span>
+Turn that over, that is, take one divided by it. It becomes
+<span class="keep"><span class="tex">1.549</span>.</span>
+The whole part
+<span class="tex">1</span>
+goes on the next floor, and what is left is turned over again, and so on
+upwards. This is a <strong>continued fraction</strong>.</p>
+<p>If we stop at some floor and work out what we have so far, we get a
+fraction near
+<span class="keep"><span class="tex">\sqrt7</span>.</span>
+Such a fraction is a <strong>convergent</strong>. The first two are
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">2+\tfrac11=3</span>,</span>
+that is,
+<span class="tex">\tfrac21</span>
+and
+<span class="keep"><span class="tex">\tfrac31</span>.</span>
+For the next one nobody has to take the tower apart. Multiply the last
+fraction by the number on the new floor, above and below, and add the
+fraction before it, above and below. Floor
+<span class="tex">3</span>
+has the number
+<span class="keep"><span class="tex">1</span>,</span>
+so we get
+<span class="keep"><span class="tex">\frac{1\cdot3+2}{1\cdot1+1}=\tfrac52</span>.</span>
+Then comes
+<span class="keep"><span class="tex">\frac{1\cdot5+3}{1\cdot2+1}=\tfrac83</span>,</span>
+and with the
+<span class="tex">4</span>
+on floor
+<span class="tex">5</span>
+we get
+<span class="keep"><span class="tex">\frac{4\cdot8+5}{4\cdot3+2}=\tfrac{37}{14}</span>.</span></p>
+<figure>
+<img alt="Figure 1. The tower of the root of 7. On each floor stands a whole number, and beside it the fraction that one has when one stops there." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA tower of five floors with the whole numbers 2, 1, 1, 1, 4 from below, and the fractions 2/1, 3/1, 5/2, 8/3, 37/14 beside them.%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Crect x='190' y='330' width='170' height='56' rx='0' fill='%232a6fbb' fill-opacity='0.15' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='368' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E2%3C/text%3E%3Ctext x='172' y='365' fill='%232b2b2b' text-anchor='end' font-size='16'%3Efloor 1%3C/text%3E%3Cline x1='372' y1='359' x2='423' y2='359' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='430,359 422,362.6 422,355.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='446' y='365' fill='%232b2b2b' text-anchor='start' font-size='20'%3E2/1%3C/text%3E%3Crect x='190' y='268' width='170' height='56' rx='0' fill='%232a6fbb' fill-opacity='0.15' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='306' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E1%3C/text%3E%3Ctext x='172' y='303' fill='%232b2b2b' text-anchor='end' font-size='16'%3Efloor 2%3C/text%3E%3Cline x1='372' y1='297' x2='423' y2='297' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='430,297 422,300.6 422,293.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='446' y='303' fill='%232b2b2b' text-anchor='start' font-size='20'%3E3/1%3C/text%3E%3Crect x='190' y='206' width='170' height='56' rx='0' fill='%232a6fbb' fill-opacity='0.15' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='244' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E1%3C/text%3E%3Ctext x='172' y='241' fill='%232b2b2b' text-anchor='end' font-size='16'%3Efloor 3%3C/text%3E%3Cline x1='372' y1='235' x2='423' y2='235' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='430,235 422,238.6 422,231.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='446' y='241' fill='%232b2b2b' text-anchor='start' font-size='20'%3E5/2%3C/text%3E%3Crect x='190' y='144' width='170' height='56' rx='0' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='182' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E1%3C/text%3E%3Ctext x='172' y='179' fill='%232b2b2b' text-anchor='end' font-size='16'%3Efloor 4%3C/text%3E%3Cline x1='372' y1='173' x2='423' y2='173' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='430,173 422,176.6 422,169.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='446' y='179' fill='%232b2b2b' text-anchor='start' font-size='20' font-weight='600'%3E8/3%3C/text%3E%3Crect x='190' y='82' width='170' height='56' rx='0' fill='%232a6fbb' fill-opacity='0.15' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='120' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E4%3C/text%3E%3Ctext x='172' y='117' fill='%232b2b2b' text-anchor='end' font-size='16'%3Efloor 5%3C/text%3E%3Cline x1='372' y1='111' x2='423' y2='111' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='430,111 422,114.6 422,107.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='446' y='117' fill='%232b2b2b' text-anchor='start' font-size='20'%3E37/14%3C/text%3E%3Ctext x='275' y='66' fill='%238a8a8a' text-anchor='middle' font-size='26'%3E%E2%8B%AE%3C/text%3E%3Ctext x='275' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ewhole part%3C/text%3E%3Ctext x='446' y='32' fill='%232b2b2b' text-anchor='start' font-size='16'%3Efraction%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The tower of the root of 7. On
+each floor stands a whole number, and beside it the fraction that one
+has when one stops there.</figcaption>
+</figure>
+<p>Alice kept the root and wrote each number exactly. For example, one
+divided by
+<span class="tex">\sqrt7-2</span>
+is
+<span class="keep"><span class="tex">\frac{\sqrt7+2}3</span>,</span>
+because
+<span class="keep"><span class="tex">(\sqrt7-2)(\sqrt7+2)=7-4=3</span>.</span>
+And since she was there, she wrote the miss
+<span class="tex">x^2-7y^2</span>
+of each fraction
+<span class="tex">x/y</span>
+beside it.</p>
 <table>
 <thead>
 <tr>
 <th>Floor</th>
-<th>2</th>
-<th>1</th>
-<th>1</th>
-<th>1</th>
-<th>4</th>
+<th>Number on it</th>
+<th>Whole part</th>
+<th>Fraction so far</th>
+<th>Miss</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Large side</td>
+<td>1</td>
+<td><span class="tex">\sqrt7</span></td>
 <td>2</td>
+<td>2/1</td>
+<td>−3</td>
+</tr>
+<tr>
+<td>2</td>
+<td><span class="tex">(\sqrt7+2)/3</span></td>
+<td>1</td>
+<td>3/1</td>
+<td>2</td>
+</tr>
+<tr>
 <td>3</td>
+<td><span class="tex">(\sqrt7+1)/2</span></td>
+<td>1</td>
+<td>5/2</td>
+<td>−3</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span class="tex">(\sqrt7+1)/3</span></td>
+<td>1</td>
+<td>8/3</td>
+<td>1</td>
+</tr>
+<tr>
 <td>5</td>
-<td>8</td>
-<td>37</td>
-</tr>
-<tr>
-<td>Small side</td>
-<td>1</td>
-<td>1</td>
-<td>2</td>
-<td>3</td>
-<td>14</td>
-</tr>
-<tr>
-<td>Miss</td>
-<td>−3</td>
-<td>+2</td>
-<td>−3</td>
-<td><strong>+1</strong></td>
+<td><span class="tex">(\sqrt7+2)/1</span></td>
+<td>4</td>
+<td>37/14</td>
 <td>−3</td>
 </tr>
 </tbody>
 </table>
-<p>“Eight and three!” shouted Oliver. “There it is. Eight times eight is
-sixty-four, and seven times nine is sixty-three.”</p>
-<p>“And it stands just before the four,” said Alice. “The four’s twice
-the two on the roof. That’s the double number, and after that it starts
-again.”</p>
-<figure>
-<img alt="Figure 1. The tower for 7, read from the top. Beside each floor stands its fraction, and how much it misses by. The flag stands just before the double number." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 408' width='760' height='408' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA tower with five floors 2, 1, 1, 1 and 4, read from the top; beside them the pairs 2 and 1, 3 and 1, 5 and 2, 8 and 3, 37 and 14 with the misses minus 3, plus 2, minus 3, plus 1, minus 3; a flag at 8 and 3; Alice and Oliver point at it%3C/title%3E%3Crect width='760' height='408' fill='%23fffdf7'/%3E%3Cpath d='M206 86 L276 22 L346 86 Z' fill='%23b5533c' stroke='%233b3a36' stroke-width='2.4' stroke-linejoin='round'/%3E%3Crect x='220' y='86' width='112' height='60' fill='%23fff' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='276.0' y='128.0' font-size='36' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Ctext x='424.0' y='127.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E2 %7C 1%3C/text%3E%3Ctext x='570.0' y='127.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%923%3C/text%3E%3Crect x='220' y='146' width='112' height='60' fill='%23fff' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='276.0' y='188.0' font-size='36' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='424.0' y='187.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E3 %7C 1%3C/text%3E%3Ctext x='570.0' y='187.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E+2%3C/text%3E%3Cline x1='370.0' y1='146.0' x2='640.0' y2='146.0' stroke='%23e6e0d0' stroke-width='1.6' stroke-linecap='round' /%3E%3Crect x='220' y='206' width='112' height='60' fill='%23fff' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='276.0' y='248.0' font-size='36' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='424.0' y='247.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E5 %7C 2%3C/text%3E%3Ctext x='570.0' y='247.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%923%3C/text%3E%3Cline x1='370.0' y1='206.0' x2='640.0' y2='206.0' stroke='%23e6e0d0' stroke-width='1.6' stroke-linecap='round' /%3E%3Crect x='220' y='266' width='112' height='60' fill='%23fff' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='276.0' y='308.0' font-size='36' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='424.0' y='307.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E8 %7C 3%3C/text%3E%3Ctext x='570.0' y='307.0' font-size='32' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E+1%3C/text%3E%3Cline x1='370.0' y1='266.0' x2='640.0' y2='266.0' stroke='%23e6e0d0' stroke-width='1.6' stroke-linecap='round' /%3E%3Crect x='220' y='326' width='112' height='60' fill='%23f4d9a8' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='276.0' y='368.0' font-size='36' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E4%3C/text%3E%3Ctext x='424.0' y='367.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E37 %7C 14%3C/text%3E%3Ctext x='570.0' y='367.0' font-size='32' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%923%3C/text%3E%3Cline x1='370.0' y1='326.0' x2='640.0' y2='326.0' stroke='%23e6e0d0' stroke-width='1.6' stroke-linecap='round' /%3E%3Cpath d='M622 318 v-44.0 l30.0 11.0 l-30.0 11.0' fill='%23c2410c' stroke='%23c2410c' stroke-width='3.0' stroke-linejoin='round'/%3E%3Cpath d='M220 386 v14 M332 386 v14' stroke='%233b3a36' stroke-width='2.4' stroke-dasharray='4 4'/%3E%3Cg transform='translate(134 396) scale(1.2 1.2)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='40.8' y2='-65.6' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='40.8' y2='-65.6' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='40.8' cy='-65.6' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(700 396) scale(-1.16 1.16)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='40.0' y2='-84.2' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='40.0' y2='-84.2' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='40.0' cy='-84.2' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 1. The tower for 7, read from the
-top. Beside each floor stands its fraction, and how much it misses by.
-The flag stands just before the double number.</figcaption>
-</figure>
-<p>They tried it with 3 fields and with 8, and each time the flag stood
-on the floor before the double number. The middle cousin, who had come
-with her wheel to see why nobody was measuring, sat down in the grass as
-well.</p>
-<p>“So the tower knows it,” she said. “Nobody has asked it, that’s
-all.”</p>
-<h2 id="once-round">Once round</h2>
-<p>“Before we do sixty-one, we’ll do one that we don’t know,” said
-Alice. “Or else we’ll only believe it.”</p>
-<p>They took 13. On Monday they had given up on it at thirty. The floors
-were 3, then 1, 1, 1, 1, then 6. Six is twice three, so the answer had
-to stand on the fifth floor. Oliver worked it out, and he put down the
-pencil like somebody who has won.</p>
-<p>“Eighteen and five!” he said. “Eighteen times eighteen is three
-hundred and twenty-four. And thirteen times twenty-five is three hundred
-and twenty-five.”</p>
-<p>It was quiet for a moment.</p>
-<p>“That’s one too <em>few</em>,” said Alice.</p>
-<p>“One is one,” said Oliver.</p>
-<p>“The will says larger, comma, not smaller,” said the notary, who was
-sitting under her umbrella and could hear everything.</p>
-<p>Alice looked for a mistake, and there was none. She pushed the paper
-away. Perhaps the tower did not know it after all. Perhaps it only knew
-it for seven.</p>
-<p>But Oliver had pulled the paper over and was running his finger along
-the last row. “Too few, too many, too few, too many,” he murmured. “It
-always changes. Like the two brass figures. Too early, too late.” He
-counted. “The first floor’s too few. So the third one is, and the fifth
-one too. It <em>had</em> to be too few. It’s a floor with an odd
-number!”</p>
-<p>What would you do now? The tower does not stop at the 6. After it
-come 1, 1, 1, 1 and 6 again, and then the same once more.</p>
-<p>“Go on,” said Alice, and she was already writing. “We go round a
-second time. Then it’s floor ten, and ten is even.”</p>
-<p>It was a long way. After the 6 came 119 and 33. Then it was 137 and
-38, then 256 and 71, then 393 and 109. And on floor ten stood 649 and
-180.</p>
-<p>They did the sum one after the other, so that nobody could copy. Six
-hundred and forty-nine times itself is 421,201. A hundred and eighty
-times itself is 32,400, and thirteen of those are 421,200.</p>
-<p>“One too many,” said Oliver reverently. He thought of Monday. “If we
-had gone on trying side by side, we’d have been there at a hundred and
-eighty.”</p>
-<figure>
-<img alt="Figure 2. The tower for 13 goes too few, too many, too few, too many. On floor 5 it is one too few. On floor 10 it is one too many." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 340' width='760' height='340' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETen misses in a zigzag line below and above zero; the fifth is minus 1 with an empty ring, the tenth is plus 1 with a flag; under them the floors 3, 1, 1, 1, 1, 6, 1, 1, 1, 1, 6%3C/title%3E%3Crect width='760' height='340' fill='%23fffdf7'/%3E%3Cline x1='56.0' y1='254.0' x2='676.0' y2='254.0' stroke='%23e6e0d0' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='56.0' y1='202.0' x2='676.0' y2='202.0' stroke='%23e6e0d0' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='56.0' y1='150.0' x2='676.0' y2='150.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='56.0' y1='98.0' x2='676.0' y2='98.0' stroke='%23e6e0d0' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='56.0' y1='46.0' x2='676.0' y2='46.0' stroke='%23e6e0d0' stroke-width='1.4' stroke-linecap='round' /%3E%3Ctext x='44.0' y='262.0' font-size='24' fill='%233b3a36' text-anchor='end' %3E%E2%88%924%3C/text%3E%3Ctext x='44.0' y='158.0' font-size='24' fill='%233b3a36' text-anchor='end' %3E0%3C/text%3E%3Ctext x='44.0' y='54.0' font-size='24' fill='%233b3a36' text-anchor='end' %3E+4%3C/text%3E%3Cpath d='M84 254 L146 72 L208 228 L270 46 L332 176 L394 46 L456 228 L518 72 L580 254 L642 124' fill='none' stroke='%231d4ed8' stroke-width='3' stroke-dasharray='7 5'/%3E%3Ccircle cx='84' cy='254' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='146' cy='72' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='208' cy='228' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='270' cy='46' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='394' cy='46' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='456' cy='228' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='518' cy='72' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='580' cy='254' r='7' fill='%231d4ed8'/%3E%3Ccircle cx='332' cy='176' r='11' fill='%23fff' stroke='%23c2410c' stroke-width='4'/%3E%3Ctext x='332.0' y='220.0' font-size='28' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Cpath d='M642 124 v-44.0 l30.0 11.0 l-30.0 11.0' fill='%23c2410c' stroke='%23c2410c' stroke-width='3.0' stroke-linejoin='round'/%3E%3Ctext x='630.0' y='102.0' font-size='28' fill='%23c2410c' text-anchor='end' font-weight='700'%3E+1%3C/text%3E%3Ccircle cx='642' cy='124' r='9' fill='%23c2410c'/%3E%3Crect x='61' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='84.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E3%3C/text%3E%3Crect x='123' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='146.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='185' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='208.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='247' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='270.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='309' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='332.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='371' y='282' width='46' height='44' fill='%23f4d9a8' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='394.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E6%3C/text%3E%3Crect x='433' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='456.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='495' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='518.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='557' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='580.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='619' y='282' width='46' height='44' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='642.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='681' y='282' width='46' height='44' fill='%23f4d9a8' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='704.0' y='314.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E6%3C/text%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 2. The tower for 13 goes too few,
-too many, too few, too many. On floor 5 it is one too few. On floor 10
-it is one too many.</figcaption>
-</figure>
-<div id="tower-flag" class="play">
-<p><img alt="Five floors 2, 1, 1, 1 and 4 in a row, a flag before the 4, and the pair 8 and 3" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 196' width='360' height='196' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EFive floors 2, 1, 1, 1 and 4 in a row, a flag before the 4, and the pair 8 and 3%3C/title%3E%3Crect width='360' height='196' fill='%23fffdf7'/%3E%3Crect x='24' y='20' width='52' height='46' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='50.0' y='53.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Crect x='82' y='20' width='52' height='46' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='108.0' y='53.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='140' y='20' width='52' height='46' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='166.0' y='53.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='198' y='20' width='52' height='46' fill='%23fff' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='224.0' y='53.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='256' y='20' width='52' height='46' fill='%23f4d9a8' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='282.0' y='53.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E4%3C/text%3E%3Cpath d='M224 126 v-48.400000000000006 l33.0 12.100000000000001 l-33.0 12.100000000000001' fill='%23c2410c' stroke='%23c2410c' stroke-width='3.3000000000000003' stroke-linejoin='round'/%3E%3Ctext x='180.0' y='164.0' font-size='38' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E8 %7C 3%3C/text%3E%3Ctext x='300.0' y='126.0' font-size='28' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E+1%3C/text%3E%3C/svg%3E"></p>
-<p><strong>The flag on the tower.</strong> Go from floor to floor. You
-see the fraction and the number of the next floor, but the miss is
-hidden. Weigh only when you think that the flag stands here. Can you
-find it for each number with a single weighing? Then compare 60, 61 and
-62. On paper: write the floors in a row, and under them the fractions.
-Each new one is the floor times the last one plus the one before.</p>
-</div>
-<h2 id="twenty-two-floors">Twenty-two floors</h2>
-<p>For 61 the sketch has the floors 7; 1, 4, 3, 1, 2, 2, 1, 3, 4, 1, and
-then the 14. “That’s the double number,” said Alice. “It’s the twelfth
-floor. So before it is the eleventh, and that’s odd.”</p>
-<p>“So twice round,” said Oliver. “Floor twenty-two.”</p>
-<p>They looked at each other. Then they rolled up their sleeves.</p>
-<p>Alice did the large sides and Oliver the small ones. The middle
-cousin did each sum a second time, with her lips moving. After a while
-the youngest cousin came out of the brook and carried paper. To stay in
-step, they said a rhyme, and he said it too, although he only understood
-half of it.</p>
+<p>On floor
+<span class="tex">4</span>
+there is a miss of
+<span class="keep"><span class="tex">1</span>.</span>
+The pair is
+<span class="keep"><span class="tex">(8,\ 3)</span>,</span>
+and that is an answer for seven fields, since
+<span class="keep"><span class="tex">64=63+1</span>.</span>
+Oliver said that this was luck.</p>
+<p>But Alice held the column of the misses beside the column of the
+numbers. The misses, without their signs, are
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">1</span>.</span>
+The denominators, one floor further up, are
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">1</span>.</span></p>
 <div class="verse">
-<div class="line-block">Too few, too many, floor by floor,<br>
-and stop before the double door.<br>
-Is it too few? Then don’t despair:<br>
-go round once more, and you are there.</div>
+<p><strong>A Tower for Seven</strong></p>
+<div class="line-block">The ground has two. Then one, one, one<br>
+    Are stacked on it, then four.<br>
+You rub your knees and think it’s done.<br>
+    It’s one, one, one once more.<br>
+<br>
+What’s left on top, if you compare,<br>
+    Is what was left at two.<br>
+There is no last step on this stair,<br>
+    And not one step is new.</div>
 </div>
-<p>Eight and one. Thirty-nine and five. They knew those two from Monday,
-and it was like meeting friends on the stairs. A hundred and twenty-five
-and sixteen. At eleven o’clock they stood on floor eleven, and there
-they had 29,718 and 3,805.</p>
-<p>“One too few,” said the middle cousin. “As you said.”</p>
-<p>Somebody cleared his throat behind them. It was the eldest cousin. He
-wrote the two numbers on his cuff, in small neat figures. Then he put
-his jacket on over it and went away.</p>
-<p>“What does he want with those?” asked Oliver. “They’re wrong.”</p>
-<p>After the 14 the numbers grew in leaps. On floor fourteen they had
-millions. On floor eighteen the paper was too narrow, and they turned it
-on its side. Nobody lay in the grass any more. Oliver had chalk on his
-nose, or perhaps flour. The professor made cocoa and put down the cups
-without a word, and that is something that he can only do when it
-matters.</p>
-<p>At a quarter to six Alice wrote the last figure on floor
-twenty-two.</p>
-<div class="tex-d">\begin{aligned}x&amp;=\text{1,766}{,}\text{319,049}\\y&amp;=\text{226,153}{,}980\end{aligned}</div>
-<p>They checked it on two different sheets. The square of the large one
-has nineteen digits. Sixty-one times the square of the small one has
-nineteen as well. And from the front to the back they were the same,
-digit by digit, except for the very last. There stood a 1 on the one
-sheet and a 0 on the other.</p>
-<div class="tex-d">\begin{aligned}x^2&amp;=\text{3,119}{,}\text{882,982}{,}\text{860,264}{,}401\\61\,y^2&amp;=\text{3,119}{,}\text{882,982}{,}\text{860,264}{,}400\end{aligned}</div>
-<p>Oliver shouted so loudly that the blackbird flew off. The youngest
-cousin threw his hat into the pear tree, and it stayed there. The middle
-cousin shook hands with everybody, and with the cat as well. “One square
-metre!” she said again and again. “One single one!”</p>
-<p>Then the bell of the eleventh hill rang from far away. It was six
-o’clock.</p>
-<h2 id="where-is-it">Where is it?</h2>
-<p>The notary had stood up. She had her pen in her hand and a clean
-sheet on the crate.</p>
-<p>“Found on Wednesday, comma, at a quarter to six,” she wrote. “Side of
-the large field, colon.” Alice read the number to her, and she wrote it
-down in threes, and she did not make a face. “Metres. Full stop.” She
-turned the sheet round. “And here is the line for the place. Where is
-it?”</p>
-<p>“Where is what?” asked Oliver.</p>
-<p>“The field.”</p>
-<p>“There,” said Oliver, and he pointed at the number.</p>
-<p>“That is a number,” said the notary. “The will says that somebody
-<em>finds a field</em>. I have to go there, comma, and stand on it,
-comma, and put my stamp on it.”</p>
-<p>The middle cousin looked at the valley. She had walked round all of
-it with her wheel, and she knew that it was four kilometres long and one
-wide. Then she looked at the number. She put three fingers over the end
-of it, to make kilometres out of the metres. She did not say anything.
-She only sat down on the edge of the well.</p>
-<p>“How much is it?” asked Alice.</p>
-<p>“One million seven hundred thousand,” said the middle cousin. “And a
-bit.”</p>
-<p>“Is that far?”</p>
-<p>“From here to the moon it’s not quite four hundred thousand,” said
-the professor softly. “The sun is about one million four hundred
-thousand wide.”</p>
-<p>Nobody moved.</p>
-<p>“You could lay the sun in it,” said Oliver. “In the <em>middle.</em>”
-His voice had become quite small. “And there’d be room left round the
-edge.”</p>
-<figure>
-<img alt="Figure 3. The field, the sun in it, and in the corner at the bottom the way from the earth to the moon. The earth is the small dot at its left end." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 430' width='760' height='430' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA square field with a side of 1,766,319 kilometres on a dark sky; in it the sun with a width of 1,391,000 kilometres, and beside it the way from the earth to the moon with 384,400 kilometres%3C/title%3E%3Crect width='760' height='430' fill='%23fffdf7'/%3E%3Crect width='760' height='430' fill='%2326324a'/%3E%3Crect x='60' y='20' width='340' height='340' fill='%239dbb7d' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='230.0' cy='190.0' r='133.9' fill='%23f2c14e' stroke='%23fff' stroke-width='2'/%3E%3Cpath d='M60 384 H400 M60 374 V394 M400 374 V394' stroke='%23fff' stroke-width='2.6'/%3E%3Ctext x='230.0' y='418.0' font-size='28' fill='%23fff' text-anchor='middle' font-weight='700'%3E1 766 319%3C/text%3E%3Ctext x='230.0' y='200.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1 391 000%3C/text%3E%3Ccircle cx='470' cy='330' r='2' fill='%23fff'/%3E%3Cpath d='M474 330 H544.0' stroke='%23fff' stroke-width='2' stroke-dasharray='4 4'/%3E%3Ccircle cx='544.0' cy='330' r='1.4' fill='%23fff'/%3E%3Ctext x='560.0' y='339.0' font-size='28' fill='%23fff' text-anchor='start' font-weight='700'%3E384 400%3C/text%3E%3Ccircle cx='460' cy='60' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='520' cy='140' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='610' cy='40' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='700' cy='110' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='650' cy='210' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='560' cy='250' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='730' cy='260' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='24' cy='90' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='30' cy='300' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='720' cy='400' r='1.6' fill='%23fff' opacity='.7'/%3E%3Ccircle cx='500' cy='396' r='1.6' fill='%23fff' opacity='.7'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 3. The field, the sun in it, and
-in the corner at the bottom the way from the earth to the moon. The
-earth is the small dot at its left end.</figcaption>
-</figure>
-<p>“But it’s <em>right</em>,” said Alice.</p>
-<p>“It is right,” said the notary. She did not say comma, and she did
-not say full stop. She put the cap on her pen. The line for the place
-stayed empty.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
-<p>We look for whole numbers with
-<span class="keep"><span class="tex">x^2-dy^2=1</span>.</span>
-If we divide by
-<span class="keep"><span class="tex">y^2</span>,</span>
-it says that
-<span class="tex">x/y</span>
-is almost
-<span class="keep"><span class="tex">\sqrt d</span>.</span>
-How near is it?</p>
-<div class="tex-d">\frac xy-\sqrt d=\frac{1}{y\,(x+y\sqrt d)}&lt;\frac{1}{2y^2}</div>
-<p>The bottom of the fraction is larger than
-<span class="keep"><span class="tex">2y^2</span>,</span>
-because
+<h2 id="how-a-gap-fits-into-a-gap">How a gap fits into a gap</h2>
+<p>Four numbers that agree can still be an accident. So let us ask what
+the numbers on the floors count.</p>
+<p>For a pair
+<span class="tex">(x,\ y)</span>
+the large side
 <span class="tex">x</span>
+ought to be
+<span class="keep"><span class="tex">y\sqrt7</span>.</span>
+It never is. The distance between the two we call the gap. For
+<span class="tex">(3,\ 1)</span>
+it is
+<span class="keep"><span class="tex">3-\sqrt7</span>,</span>
+about
+<span class="keep"><span class="tex">0.3542</span>,</span>
+a little too much. For
+<span class="tex">(5,\ 2)</span>
+it is
+<span class="keep"><span class="tex">2\sqrt7-5</span>,</span>
+about
+<span class="keep"><span class="tex">0.2915</span>,</span>
+a little too little. The next pair is made by our rule: once
+<span class="keep"><span class="tex">(5,\ 2)</span>,</span>
 and
-<span class="tex">y\sqrt d</span>
-are both larger than
-<span class="keep"><span class="tex">y</span>.</span>
-And there is a law of Legendre about towers: <strong>a fraction that is
-nearer than
-<span class="tex">1/(2y^2)</span>
-is always one of the fractions of the tower.</strong> So each solution
-stands on the tower of
-<span class="keep"><span class="tex">\sqrt d</span>,</span>
-and one need not look anywhere else.</p>
-<p>On which floor? The tower of a square root repeats itself, and each
-round ends with the double number. <strong>The misses are
-<span class="tex">+1</span>
+<span class="tex">(3,\ 1)</span>
+added to it, gives
+<span class="keep"><span class="tex">(8,\ 3)</span>.</span>
+Too much and too little meet there, so the gaps are subtracted:
+<span class="keep"><span class="tex">0.3542-0.2915=0.0627</span>,</span>
+and this is the gap of
+<span class="keep"><span class="tex">(8,\ 3)</span>.</span>
+It works like this on each floor. The new gap is taken away from the old
+one as often as it will go, and what remains is the next gap.</p>
+<figure>
+<img alt="Figure 2. The gaps of the first pairs. Each number on a floor says how often the new gap fits into the one before it: 1.82, 1.22 and 4.65 times on the floors 3, 4 and 5." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour bars, each shorter than the one above: 0.646, 0.354, 0.292 and 0.063. Marks show how often a bar fits into the one before it.%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='24' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egap of (2, 1): 0.646%3C/text%3E%3Crect x='24' y='40' width='361.62' height='24' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Ctext x='24' y='108' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egap of (3, 1): 0.354%3C/text%3E%3Crect x='24' y='116' width='198.38' height='24' rx='0' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Cline x1='222.38' y1='40' x2='222.38' y2='70' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='399.62' y='57' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe next gap fits 1.82 times%3C/text%3E%3Ctext x='24' y='184' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egap of (5, 2): 0.292%3C/text%3E%3Crect x='24' y='192' width='163.24' height='24' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Cline x1='187.24' y1='116' x2='187.24' y2='146' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='236.38' y='133' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe next gap fits 1.22 times%3C/text%3E%3Ctext x='24' y='260' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egap of (8, 3): 0.063%3C/text%3E%3Crect x='24' y='268' width='35.14' height='24' rx='0' fill='%23d9730d' fill-opacity='0.8'/%3E%3Cline x1='59.14' y1='192' x2='59.14' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='94.28' y1='192' x2='94.28' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='129.41' y1='192' x2='129.41' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='164.55' y1='192' x2='164.55' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='201.24' y='209' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe next gap fits 4.65 times%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The gaps of the first pairs.
+Each number on a floor says how often the new gap fits into the one
+before it: 1.82, 1.22 and 4.65 times on the floors 3, 4 and
+5.</figcaption>
+</figure>
+<p>So the number on floor
+<span class="tex">4</span>
+is the gap of
+<span class="tex">(3,\ 1)</span>
+divided by the gap of
+<span class="keep"><span class="tex">(5,\ 2)</span>.</span>
+This fraction has a root below the line. We multiply above and below
+with the mirror picture, in which only the sign in the middle is
+changed:</p>
+<div class="tex-d">\frac{3-\sqrt7}{2\sqrt7-5}=\frac{(3-\sqrt7)(2\sqrt7+5)}{(2\sqrt7-5)(2\sqrt7+5)}=\frac{\sqrt7+1}{3}</div>
+<p>Look below the line. A number times its mirror picture is
+<span class="keep"><span class="tex">28-25=3</span>,</span>
+and this is the miss of
+<span class="keep"><span class="tex">(5,\ 2)</span>,</span>
+without its sign. On each floor the gap of the last pair stands below
+the line, and its mirror picture turns it into the miss. <strong>The
+denominator of the next number is the miss of the pair that we have
+now.</strong> The sign of the miss says only whether we are a little too
+low or a little too high.</p>
+<p>(That the upper part always becomes the root plus a whole number,
+with no factor before the root, is proved in the handbook. We take it on
+trust.)</p>
+<h2 id="where-the-one-lives">Where the one lives</h2>
+<p>Now we know what a miss of
+<span class="tex">1</span>
+looks like from inside the tower. It is a floor whose number has the
+denominator
+<span class="keep"><span class="tex">1</span>,</span>
+and so the number is the root plus a whole number. For seven it is
+<span class="keep"><span class="tex">\sqrt7+2</span>.</span>
+Take away its whole part, which is
+<span class="keep"><span class="tex">4</span>,</span>
+and what is left is
+<span class="keep"><span class="tex">\sqrt7-2</span>.</span>
+But that is exactly what was left on the ground floor. So from here on
+the tower repeats itself, and after floor
+<span class="tex">5</span>
+comes floor
+<span class="tex">2</span>
+again:
+<span class="tex">1,1,1,4,1,1,1,4</span>
+and so on for ever.</p>
+<figure>
+<img alt="Figure 3. The four denominators go round. The 1 stands where the tower begins again." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA ring with the denominators 3, 2, 3 and 1. An arrow leads from 1 back to 3.%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cpath d='M239.6 54.5A100 100 0 0 1 303.6 114.8' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cline x1='303.59' y1='114.77' x2='305.11' y2='119.53' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='306.64,124.29 302.24,119.4 307.38,117.76' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='210' cy='50' r='21' fill='%232a6fbb'/%3E%3Ctext x='210' y='58' fill='%23fff' text-anchor='middle' font-size='22' font-weight='600'%3E3%3C/text%3E%3Cpath d='M305.5 179.6A100 100 0 0 1 245.2 243.6' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cline x1='245.23' y1='243.59' x2='240.47' y2='245.11' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='235.71,246.64 240.6,242.24 242.24,247.38' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='310' cy='150' r='21' fill='%232a6fbb'/%3E%3Ctext x='310' y='158' fill='%23fff' text-anchor='middle' font-size='22' font-weight='600'%3E2%3C/text%3E%3Cpath d='M180.4 245.5A100 100 0 0 1 116.4 185.2' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cline x1='116.41' y1='185.23' x2='114.89' y2='180.47' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='113.36,175.71 117.76,180.6 112.62,182.24' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='210' cy='250' r='21' fill='%232a6fbb'/%3E%3Ctext x='210' y='258' fill='%23fff' text-anchor='middle' font-size='22' font-weight='600'%3E3%3C/text%3E%3Cpath d='M114.5 120.4A100 100 0 0 1 174.8 56.4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cline x1='174.77' y1='56.41' x2='179.53' y2='54.89' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='184.29,53.36 179.4,57.76 177.76,52.62' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='110' cy='150' r='21' fill='%23d9730d'/%3E%3Ctext x='110' y='158' fill='%23fff' text-anchor='middle' font-size='22' font-weight='600'%3E1%3C/text%3E%3Ctext x='400' y='118' fill='%232b2b2b' text-anchor='start' font-size='20' font-weight='600'%3E3, 2, 3, 1, 3, 2, 3, 1%3C/text%3E%3Ctext x='400' y='160' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E1:%3C/text%3E%3Ctext x='424' y='160' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ethe tower begins again here%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The four denominators go round.
+The 1 stands where the tower begins again.</figcaption>
+</figure>
+<p>The piece that repeats is the <strong>period</strong>. For seven it
+has the length
+<span class="keep"><span class="tex">4</span>:</span>
+it is the four floors from
+<span class="tex">2</span>
+to
+<span class="keep"><span class="tex">5</span>.</span>
+The denominator
+<span class="tex">1</span>
+stands on the last of them, on floor
+<span class="keep"><span class="tex">5</span>,</span>
+and nowhere else. The pair with this miss stands one floor lower, on
+floor
+<span class="keep"><span class="tex">4</span>.</span>
+In general, if the period has the length
+<span class="keep"><span class="tex">k</span>,</span>
+the first pair with the miss
+<span class="tex">1</span>
 or
 <span class="tex">-1</span>
-exactly on the floors just before a double number, and nowhere
-else.</strong> And the sign changes from floor to floor, beginning with
-too few. If the double number stands for the first time after an even
-number of floors, the first round gives
-<span class="keep"><span class="tex">+1</span>.</span>
-If it stands after an odd number, the first round gives
+stands on floor
+<span class="keep"><span class="tex">k</span>.</span></p>
+<p>Must such a
+<span class="tex">1</span>
+come for every
+<span class="tex">d</span>
+that is not a square? Only finitely many numbers can stand on the
+floors, so one of them must come back. The last chapter showed this,
+with visitors and too few chairs. But it could be some number from the
+middle. Here a second fact helps: the number on a floor also fixes the
+number on the floor below it. Chapter 7 of the handbook proves this, and
+we take it on trust. So if two floors have the same number, the floors
+below them have the same number too, and so on down to floor
+<span class="keep"><span class="tex">2</span>.</span>
+Therefore the number of floor
+<span class="tex">2</span>
+comes back. It is made by turning over what is left on the ground floor,
+<span class="tex">\sqrt d</span>
+without its whole part. So some higher floor leaves the same rest, and
+the number there is the root plus a whole number. Its denominator is
+<span class="keep"><span class="tex">1</span>.</span>
+<strong>There is always an answer.</strong></p>
+<p>Could there be answers that the tower does not show? A solution
+<span class="tex">x/y</span>
+is extremely close to
+<span class="keep"><span class="tex">\sqrt d</span>.</span>
+Its distance is less than
+<span class="tex">1</span>
+divided by
+<span class="keep"><span class="tex">2y^2</span>.</span>
+There is a law, proved in the same chapter, that a fraction as close as
+that must be one of the convergents. So each answer stands on some
+floor, and whoever climbs passes them all.</p>
+<h2 id="thirteen-goes-round-twice">Thirteen goes round twice</h2>
+<p>Oliver now took the pencil. He built the tower for thirteen. Its
+floors are
+<span class="tex">3</span>
+and then
+<span class="keep"><span class="tex">1,1,1,1,6</span>,</span>
+so the period has the length
+<span class="keep"><span class="tex">5</span>.</span>
+He climbed to floor
+<span class="keep"><span class="tex">5</span>,</span>
+found the pair
+<span class="keep"><span class="tex">(18,\ 5)</span>,</span>
+and called out that thirteen was done.</p>
+<p>He was right about the size of the miss. The square of
+<span class="tex">18</span>
+is
+<span class="keep"><span class="tex">324</span>,</span>
+and
+<span class="tex">13\cdot25</span>
+is
+<span class="keep"><span class="tex">325</span>.</span>
+The miss is
+<span class="keep"><span class="tex">-1</span>.</span>
+It is one square metre too few.</p>
+<p>The signs take turns, minus, plus, minus, plus. On floor
+<span class="keep"><span class="tex">4</span>,</span>
+as for seven, there is a plus, and on floor
+<span class="tex">5</span>
+there is a minus. If the length of the period is odd, one has to go
+round a second time. Ten is even, and on floor
+<span class="tex">10</span>
+stands
+<span class="keep"><span class="tex">(649,\ 180)</span>,</span>
+the pair that had gone through the ceiling of our page.</p>
+<figure>
+<img alt="Figure 4. The misses of 13. On floor 5 stands −1, and on floor 10, one round later, stands 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 296' width='700' height='296' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETen stems with the misses %E2%88%924, 3, %E2%88%923, 4, %E2%88%921, 4, %E2%88%923, 3, %E2%88%924 and 1. The fifth is %E2%88%921 and the tenth is 1.%3C/title%3E%3Crect width='700' height='296' fill='%23fff'/%3E%3Cline x1='50' y1='136' x2='658' y2='136' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='353' y1='20' x2='353' y2='260' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='74' y1='136' x2='74' y2='216' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='74' cy='216' r='5' fill='%232a6fbb'/%3E%3Ctext x='74' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%924%3C/text%3E%3Cline x1='136' y1='136' x2='136' y2='76' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='136' cy='76' r='5' fill='%232a6fbb'/%3E%3Ctext x='136' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='198' y1='136' x2='198' y2='196' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='198' cy='196' r='5' fill='%232a6fbb'/%3E%3Ctext x='198' y='220' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%923%3C/text%3E%3Cline x1='260' y1='136' x2='260' y2='56' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='260' cy='56' r='5' fill='%232a6fbb'/%3E%3Ctext x='260' y='44' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cline x1='322' y1='136' x2='322' y2='156' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='322' cy='156' r='6' fill='%23d9730d'/%3E%3Ctext x='322' y='180' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%921%3C/text%3E%3Cline x1='384' y1='136' x2='384' y2='56' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='384' cy='56' r='5' fill='%232a6fbb'/%3E%3Ctext x='384' y='44' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cline x1='446' y1='136' x2='446' y2='196' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='446' cy='196' r='5' fill='%232a6fbb'/%3E%3Ctext x='446' y='220' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%923%3C/text%3E%3Cline x1='508' y1='136' x2='508' y2='76' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='508' cy='76' r='5' fill='%232a6fbb'/%3E%3Ctext x='508' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='570' y1='136' x2='570' y2='216' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='570' cy='216' r='5' fill='%232a6fbb'/%3E%3Ctext x='570' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%924%3C/text%3E%3Cline x1='632' y1='136' x2='632' y2='116' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='632' cy='116' r='6' fill='%23d9730d'/%3E%3Ctext x='632' y='104' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='198' y='286' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Efirst round%3C/text%3E%3Ctext x='508' y='286' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Esecond round%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The misses of 13. On floor 5
+stands −1, and on floor 10, one round later, stands 1.</figcaption>
+</figure>
+<p>There is a shorter way for people with tired knees. The pair
+<span class="tex">(18,\ 5)</span>
+has the miss
+<span class="keep"><span class="tex">-1</span>,</span>
+so we multiply it by itself, and the miss becomes
+<span class="keep"><span class="tex">1</span>.</span>
+The new pair is
+<span class="keep"><span class="tex">(324+325,\ 90+90)=(649,\ 180)</span>.</span></p>
+<h2 id="floor-twenty-two">Floor twenty-two</h2>
+<p>After this they knew how to read the drawing. The tower of
+<span class="tex">\sqrt{61}</span>
+begins with
+<span class="keep"><span class="tex">7</span>,</span>
+and its period is
+<span class="keep"><span class="tex">1,4,3,1,2,2,1,3,4,1,14</span>.</span>
+That is eleven floors, an odd number. On floor
+<span class="keep"><span class="tex">11</span>,</span>
+somewhere near the henhouse, Alice found
+<span class="keep"><span class="tex">(\text{29,718},\ \text{3,805})</span>,</span>
+which she knew from an old map, and the miss was
+<span class="keep"><span class="tex">-1</span>.</span>
+On the twenty-second floor, under the pear tree, stood the other
+one:</p>
+<div class="tex-d">\text{1,766}{,}\text{319,049}^2-61\cdot\text{226,153}{,}980^2=1</div>
+<figure>
+<img alt="Figure 5. The misses of 61 on the 22 floors. They jump, but they never grow large, and at the end stands 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 308' width='700' height='308' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwenty-two stems with the misses of 61. The eleventh is %E2%88%921 and the last one is 1.%3C/title%3E%3Crect width='700' height='308' fill='%23fff'/%3E%3Cline x1='50' y1='142' x2='677.5' y2='142' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='362.75' y1='20' x2='362.75' y2='272' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='74' y1='142' x2='74' y2='233.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='74' cy='233.2' r='5' fill='%232a6fbb'/%3E%3Ctext x='74' y='257.2' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%9212%3C/text%3E%3Cline x1='101.5' y1='142' x2='101.5' y2='119.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='101.5' cy='119.2' r='5' fill='%232a6fbb'/%3E%3Ctext x='101.5' y='107.2' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='129' y1='142' x2='129' y2='172.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='129' cy='172.4' r='5' fill='%232a6fbb'/%3E%3Ctext x='129' y='196.4' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='156.5' y1='142' x2='156.5' y2='73.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='156.5' cy='73.6' r='5' fill='%232a6fbb'/%3E%3Ctext x='156.5' y='61.6' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E9%3C/text%3E%3Cline x1='184' y1='142' x2='184' y2='180' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='184' cy='180' r='5' fill='%232a6fbb'/%3E%3Ctext x='184' y='204' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%925%3C/text%3E%3Cline x1='211.5' y1='142' x2='211.5' y2='104' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='211.5' cy='104' r='5' fill='%232a6fbb'/%3E%3Ctext x='211.5' y='92' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='239' y1='142' x2='239' y2='210.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='239' cy='210.4' r='5' fill='%232a6fbb'/%3E%3Ctext x='239' y='234.4' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%929%3C/text%3E%3Cline x1='266.5' y1='142' x2='266.5' y2='111.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='266.5' cy='111.6' r='5' fill='%232a6fbb'/%3E%3Ctext x='266.5' y='99.6' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='294' y1='142' x2='294' y2='164.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='294' cy='164.8' r='5' fill='%232a6fbb'/%3E%3Ctext x='294' y='188.8' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Cline x1='321.5' y1='142' x2='321.5' y2='50.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='321.5' cy='50.8' r='5' fill='%232a6fbb'/%3E%3Ctext x='321.5' y='38.8' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E12%3C/text%3E%3Cline x1='349' y1='142' x2='349' y2='149.6' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='349' cy='149.6' r='6' fill='%23d9730d'/%3E%3Ctext x='349' y='173.6' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%921%3C/text%3E%3Cline x1='376.5' y1='142' x2='376.5' y2='50.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='376.5' cy='50.8' r='5' fill='%232a6fbb'/%3E%3Ctext x='376.5' y='38.8' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E12%3C/text%3E%3Cline x1='404' y1='142' x2='404' y2='164.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='404' cy='164.8' r='5' fill='%232a6fbb'/%3E%3Ctext x='404' y='188.8' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Cline x1='431.5' y1='142' x2='431.5' y2='111.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='431.5' cy='111.6' r='5' fill='%232a6fbb'/%3E%3Ctext x='431.5' y='99.6' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='459' y1='142' x2='459' y2='210.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='459' cy='210.4' r='5' fill='%232a6fbb'/%3E%3Ctext x='459' y='234.4' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%929%3C/text%3E%3Cline x1='486.5' y1='142' x2='486.5' y2='104' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='486.5' cy='104' r='5' fill='%232a6fbb'/%3E%3Ctext x='486.5' y='92' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='514' y1='142' x2='514' y2='180' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='514' cy='180' r='5' fill='%232a6fbb'/%3E%3Ctext x='514' y='204' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%925%3C/text%3E%3Cline x1='541.5' y1='142' x2='541.5' y2='73.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='541.5' cy='73.6' r='5' fill='%232a6fbb'/%3E%3Ctext x='541.5' y='61.6' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E9%3C/text%3E%3Cline x1='569' y1='142' x2='569' y2='172.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='569' cy='172.4' r='5' fill='%232a6fbb'/%3E%3Ctext x='569' y='196.4' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='596.5' y1='142' x2='596.5' y2='119.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='596.5' cy='119.2' r='5' fill='%232a6fbb'/%3E%3Ctext x='596.5' y='107.2' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='624' y1='142' x2='624' y2='233.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='624' cy='233.2' r='5' fill='%232a6fbb'/%3E%3Ctext x='624' y='257.2' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%9212%3C/text%3E%3Cline x1='651.5' y1='142' x2='651.5' y2='134.4' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='651.5' cy='134.4' r='6' fill='%23d9730d'/%3E%3Ctext x='651.5' y='122.4' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E1%3C/text%3E%3Ctext x='211.5' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Efirst round%3C/text%3E%3Ctext x='514' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Esecond round%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The misses of 61 on the 22
+floors. They jump, but they never grow large, and at the end stands
+1.</figcaption>
+</figure>
+<p>It is also the smallest answer, since there is no
+<span class="tex">1</span>
+on any floor below. Nobody could have found it by trying one side after
+the other: at one side a second, day and night, it takes seven
+years.</p>
+<p>Now one can also see why the neighbours were no help.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th><span class="tex">d</span></th>
+<th>Period</th>
+<th>Floors to climb</th>
+<th>Smallest answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60</td>
+<td>4</td>
+<td>4</td>
+<td><span class="tex">(31,\ 4)</span></td>
+</tr>
+<tr>
+<td>61</td>
+<td>11</td>
+<td>22</td>
+<td><span class="tex">(\text{1,766}{,}\text{319,049},\ \text{226,153}{,}980)</span></td>
+</tr>
+<tr>
+<td>62</td>
+<td>4</td>
+<td>4</td>
+<td><span class="tex">(63,\ 8)</span></td>
+</tr>
+</tbody>
+</table>
+<p>On each floor the fraction gets longer, as a rule by about half a
+digit. So a short period mostly gives a small answer, and a long one
+mostly gives a giant. And neighbours can have periods of quite different
+lengths.</p>
+<p>The cousins danced round the pear tree. When they were out of breath,
+the notary asked them where the field was.</p>
+<p>She had put on her spectacles and worked it out. The large field has
+a side of
+<span class="tex">\text{1,766}{,}319</span>
+kilometres. The sun is about
+<span class="tex">\text{1,391}{,}000</span>
+kilometres across, so one could lay it down on this field and still walk
+round it. Each of the small fields has a side of more than half the way
+to the moon, and there have to be sixty-one of them. The hill, she
+pointed out, is eight hundred metres long, and it has a brook.</p>
+<figure>
+<img alt="Figure 6. The large field and the sun, drawn to the same scale." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 380' width='700' height='380' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA large square with the sun in it as a circle. The circle is narrower than the square. Beside it a small square.%3C/title%3E%3Crect width='700' height='380' fill='%23fff'/%3E%3Crect x='60' y='30' width='300' height='300' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%232b2b2b' stroke-width='2'/%3E%3Cellipse cx='210' cy='180' rx='118.13' ry='118.13' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Ctext x='210' y='176' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe sun%3C/text%3E%3Ctext x='210' y='200' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1,391,000 km%3C/text%3E%3Cline x1='60' y1='346' x2='360' y2='346' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='60' y1='340' x2='60' y2='352' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='360' y1='340' x2='360' y2='352' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='210' y='370' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1,766,319 km%3C/text%3E%3Crect x='440' y='291.59' width='38.41' height='38.41' rx='0' fill='%232a6fbb' fill-opacity='0.4' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='440' y='277.59' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ea small field: 226,154 km%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The large field and the sun,
+drawn to the same scale.</figcaption>
+</figure>
+<p>It was quiet for some time. The youngest cousin sat down and pulled
+off his boots.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From the tower to the giant." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 208' width='700' height='208' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix boxes: a tower, gaps, denominators, the period, twice round, a giant.%3C/title%3E%3Crect width='700' height='208' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA tower%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efractions near the root%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe gap%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efits into the one before%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe denominator%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eis the miss%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEnd of the period%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethere stands the 1%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAn odd period%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eclimb two rounds%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA giant for 61%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eon floor 22%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From the tower to the
+giant.</figcaption>
+</figure>
+<p>The drawing was too long to roll up before dark, so it stayed where
+it was. On the last seed bill there had been a little space:</p>
+<div class="verse">
+<p><strong>Where Is the Field?</strong></p>
+<div class="line-block">Each floor has got a number, and<br>
+Below its line the misses stand.<br>
+When One stands there, a round is through.<br>
+If rounds are odd, you must climb two.<br>
+<br>
+So seven needs a stair of four,<br>
+And sixty-one needs eighteen more.<br>
+Each d that’s not a square has got<br>
+An answer, and in fact a lot.<br>
+<br>
+But when they told the notary,<br>
+She asked them where the field might be.<br>
+It’s wider than the sun, and still<br>
+They meant to lay it on their hill.</div>
+</div>
+<p>Alice was not thinking about the size. The tower goes on above floor
+twenty-two, round after round, and every twenty-two floors there stands
+another answer. From the giant itself one gets more answers too, by
+multiplying it by itself again and again. Are these the same answers, or
+does the one way find some that the other has missed?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Theorem.</strong> Let
+<span class="tex">d</span>
+be a positive whole number that is not a square. Let
+<span class="tex">k</span>
+be the length of the period of the continued fraction of
+<span class="keep"><span class="tex">\sqrt d</span>,</span>
+and let
+<span class="tex">p_0/q_0,\ p_1/q_1,\ p_2/q_2,\ \ldots</span>
+be its convergents.</p>
+<p><strong>1.</strong> Each solution of
+<span class="tex">x^2-d\,y^2=\pm1</span>
+with
+<span class="tex">x,y&gt;0</span>
+is one of the pairs
+<span class="keep"><span class="tex">(p_n,\ q_n)</span>.</span></p>
+<p><strong>2.</strong> The solutions are the pairs on the floors
+<span class="keep"><span class="tex">k,2k,3k,\ldots</span>:</span>
+<span class="tex">p_{jk-1}^2-d\,q_{jk-1}^2=(-1)^{jk}</span>
+for
+<span class="tex">j=1,2,3,\ldots</span></p>
+<p><strong>3.</strong> So
+<span class="tex">x^2-d\,y^2=1</span>
+always has a solution with
+<span class="keep"><span class="tex">y&gt;0</span>.</span>
+The smallest one is
+<span class="tex">(p_{k-1},\ q_{k-1})</span>
+if
+<span class="tex">k</span>
+is even, and
+<span class="tex">(p_{2k-1},\ q_{2k-1})</span>
+if
+<span class="tex">k</span>
+is odd.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">p_n/q_n</span>
+is the fraction that we have on floor
+<span class="keep"><span class="tex">n+1</span>,</span>
+because the convergents are counted from
+<span class="keep"><span class="tex">0</span>.</span>
+The number
+<span class="tex">j</span>
+says how many rounds we have climbed. The expression
+<span class="tex">(-1)^{jk}</span>
+is
+<span class="tex">1</span>
+if
+<span class="tex">jk</span>
+is even, and
 <span class="tex">-1</span>
-and the second one
-<span class="keep"><span class="tex">+1</span>.</span>
-So there is always a solution, for each
-<span class="tex">d</span>
-that is not a square. Joseph-Louis Lagrange was the first to prove
-it.</p>
-<p>And how large it becomes has little to do with how large
-<span class="tex">d</span>
-is. It depends on how long the tower takes to start again. For 60 a
-round is four floors long, for 62 also four, and for 61 it is
-eleven.</p>
-<h2 id="try-it-at-home-a-field-in-the-room">Try it at home: a field in
-the room</h2>
-<p>Take a scale at which the earth is a grain of sand, one millimetre
-wide. Then the moon is a speck of dust three centimetres away, and the
-sun is a ball eleven centimetres wide. Cut a square with a side of
-fourteen centimetres out of paper. That is the field. Lay a grapefruit
-on it. That is about the sun. And now try to show somebody where the
-eighth hill lies.</p>
-<h2 id="puzzles">Puzzles</h2>
+if it is odd.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The tower of
+<span class="tex">\sqrt d</span></td>
+<td>A stair that begins again</td>
+<td>Get all good fractions in order</td>
+</tr>
+<tr>
+<td>The gap</td>
+<td>One gap is laid into the one before it</td>
+<td>Understand what the floors count</td>
+</tr>
+<tr>
+<td>Denominator and miss</td>
+<td>The number below the line, one floor higher</td>
+<td>See the miss without squaring</td>
+</tr>
+<tr>
+<td>The end of the period</td>
+<td>The floor whose denominator is 1</td>
+<td>Find the smallest answer</td>
+</tr>
+<tr>
+<td>An odd period</td>
+<td>Go round twice</td>
+<td>Get from
+<span class="tex">-1</span>
+to
+<span class="tex">1</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
-<li>The tower for 19 has the floors 4, 2, 1, 3, 1, 2 and then 8. On
-which floor does the flag stand, and what are the two numbers?</li>
-<li>The tower for 29 has the floors 5, 2, 1, 1, 2 and then 10. On which
-floor does the flag stand, without a single sum?</li>
-<li>The middle cousin walks round one side of the field with her wheel,
-five kilometres in an hour, day and night. How many years does she take
-for this one side?</li>
+<li>The tower for
+<span class="tex">\sqrt{17}</span>
+has the floors
+<span class="keep"><span class="tex">4</span>,</span>
+and then
+<span class="tex">8,8,8</span>
+for ever. What do you know at once about the answers for
+<span class="tex">17</span>
+fields?</li>
+<li>Why does the tower tell us nothing for
+<span class="keep"><span class="tex">d=16</span>?</span></li>
+<li>Oliver finds a floor with the miss
+<span class="tex">-3</span>
+and would like to stop there, because the pair is small. What could he
+do with it, and what could he not do?</li>
 </ol>
 <div class="answers">
-<p><strong>1.</strong> On floor 6, because 8 is twice 4. The fractions
-are 4/1, 9/2, 13/3, 48/11, 61/14 and 170/39. And
-<span class="keep"><span class="tex">170^2=28900=19\cdot39^2+1</span>.</span>
-<strong>2.</strong> On floor 10. The double number is the sixth floor.
-Before it is the fifth, and that is odd. So one must go round twice.
-<strong>3.</strong> She takes about forty years. With pauses she takes a
-hundred and twenty.</p>
+<p><strong>Answers</strong></p>
+<ol>
+<li>The period has the length
+<span class="keep"><span class="tex">1</span>,</span>
+which is odd. So the ground floor already gives the miss
+<span class="keep"><span class="tex">-1</span>:</span>
+<span class="keep"><span class="tex">4^2-17\cdot1^2=-1</span>.</span>
+The second floor gives the miss
+<span class="keep"><span class="tex">1</span>,</span>
+and the pair is
+<span class="keep"><span class="tex">(33,\ 8)</span>,</span>
+since
+<span class="keep"><span class="tex">1089=17\cdot64+1</span>.</span></li>
+<li>The root is
+<span class="keep"><span class="tex">4</span>,</span>
+a whole number. The tower has only a ground floor, nothing is left over,
+and nothing can come back. This fits: for a square
+<span class="tex">d</span>
+there is no answer apart from the trivial one.</li>
+<li>He has a good fraction for the root, so it is useful for measuring.
+It is no answer. If he multiplies the pair by itself, the miss is
+<span class="keep"><span class="tex">9</span>,</span>
+and to get
+<span class="tex">1</span>
+he would have to divide both sides by
+<span class="keep"><span class="tex">3</span>,</span>
+which often does not work.</li>
+</ol>
 </div>
-<h2 id="where-the-story-is-not-quite-true">Where the story is not quite
-true</h2>
-<p>Two children and two cousins do not get through floor 22 in a day
-without a mistake. You may believe it of them all the same, because each
-sum was done twice. And nobody can lay the sun in a field. A square on
-the ground lies on the earth, and the earth is round and has only 40,000
-kilometres to go round it. The large field would not even be flat. But
-the notary did not need this argument.</p>
-<h2 id="on-the-landing">On the landing</h2>
-<p>They stayed outside until it was nearly dark. Nobody wanted any
-pudding. Oliver had in any case none coming to him until Saturday.</p>
-<p>“Where does the square metre lie?” asked the middle cousin after a
-long time. “In this one. It must lie somewhere.”</p>
-<p>Alice worked it out, only so as to have something to do. “It’s an
-edge,” she said. “Three and a half million kilometres long. And as wide
-as an atom.”</p>
-<p>“Well,” said the middle cousin. “Then I couldn’t have measured it
-anyway.”</p>
-<p>The low sun lay on the barn door once more. Oliver went there, with
-the number on a piece of paper, and he held it against the white place
-in the wood. He did not write anything. He only wanted to know. The
-first number, a line, the second number. It fitted from one end to the
-other.</p>
-<figure>
-<img alt="Figure 4. The paper with the two numbers is just as long as the white place on the door." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' width='760' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EOliver holds a strip of paper with two long numbers against the barn door, just under a pale smooth place that is equally long; Alice watches; behind them the eldest cousin measures the bell in the pear tree%3C/title%3E%3Crect width='760' height='420' fill='%23fffdf7'/%3E%3Crect width='760' height='420' fill='%23dcebf0'/%3E%3Cpath d='M0 190 C121.60000000000001 128 228.0 120 349.6 176 C456.0 104 623.1999999999999 86 760 156 V420 H0 Z' fill='%2386a868'/%3E%3Crect y='190' width='760' height='230' fill='%239dbb7d'/%3E%3Crect width='760' height='420' fill='%23f2a65a' opacity='.16'/%3E%3Cg transform='translate(640 344) scale(1.25)'%3E%3Cpath d='M-9 0 C-6 -50 -8 -80 -30 -110 M9 0 C6 -50 10 -84 36 -116 M0 -70 V-130' fill='none' stroke='%23b08a5b' stroke-width='13' stroke-linecap='round'/%3E%3Ccircle cx='-52' cy='-140' r='38' fill='%235f8f55'/%3E%3Ccircle cx='0' cy='-186' r='48' fill='%235f8f55'/%3E%3Ccircle cx='52' cy='-146' r='40' fill='%235f8f55'/%3E%3Ccircle cx='-24' cy='-160' r='38' fill='%235f8f55'/%3E%3Ccircle cx='28' cy='-168' r='36' fill='%235f8f55'/%3E%3Cpath d='M0 -150 V-112' stroke='%233b3a36' stroke-width='2'/%3E%3Cg transform='translate(0 -108) scale(1.0)'%3E%3Cpath d='M0 -8 V4' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-9 4 Q0 -4 9 4 L14 30 Q18 36 20 40 H-20 Q-18 36 -14 30 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='1.6'/%3E%3Ccircle cy='43' r='4.5' fill='%233b3a36'/%3E%3C/g%3E%3C/g%3E%3Crect x='0' y='0' width='476' height='372' fill='%23a9764a'/%3E%3Cpath d='M30 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M74 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M118 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M162 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M206 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M250 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M294 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M338 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M382 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M426 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M470 0 V372' stroke='%238a5d38' stroke-width='2'/%3E%3Cpath d='M476 0 V372' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='60' y='14' width='356' height='358' fill='%238f6137' stroke='%233b3a36' stroke-width='3'/%3E%3Ctext x='116.0' y='58.0' font-size='30' fill='%23fff' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Ctext x='156.0' y='58.0' font-size='30' fill='%23fff' text-anchor='start' font-weight='700'%3E3 %7C 2%3C/text%3E%3Ctext x='116.0' y='102.0' font-size='30' fill='%23fff' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Ctext x='156.0' y='102.0' font-size='30' fill='%23fff' text-anchor='start' font-weight='700'%3E17 %7C 12%3C/text%3E%3Ctext x='116.0' y='146.0' font-size='30' fill='%23fff' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Ctext x='156.0' y='146.0' font-size='30' fill='%23fff' text-anchor='start' font-weight='700'%3E99 %7C 70%3C/text%3E%3Ctext x='116.0' y='196.0' font-size='30' fill='%23fff' text-anchor='middle' font-weight='700'%3E61%3C/text%3E%3Crect x='148' y='170' width='250' height='34' rx='6' fill='%23f1e3c8'/%3E%3Crect x='148' y='212' width='250' height='34' fill='%23fff' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='273.0' y='237.0' font-size='19' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1766319049 %7C 226153980%3C/text%3E%3Cg transform='translate(200 398) scale(1.16 1.16)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='26.0' y2='-104.2' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='26.0' y2='-104.2' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.0' cy='-104.2' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(310 398) scale(-1.16 1.16)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='40.5' y2='-67.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='40.5' y2='-67.9' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='40.5' cy='-67.9' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(560 392) scale(1.0 1.0)'%3E%3Cpath d='M-6 -22.5 L-6 -3 L0 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.5 L7 -3 L13 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -96.0 L11 -96.0 L15 -18.5 L-15 -18.5 Z' fill='%2355604a' stroke='%2355604a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-90.0' x2='34.0' y2='-122.2' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-90.0' x2='34.0' y2='-122.2' stroke='%2355604a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='34.0' cy='-122.2' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-115.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -98.0 L11 -98.0 L14 -32.5 L-4 -32.5 Z' fill='%239b2f3f'/%3E%3Ccircle cx='6' cy='-86.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-72.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-58.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-15 -111.0 C-19 -118.0 -16 -124.0 -9 -125.0 C-8 -119.0 -10 -114.0 -15 -111.0 Z' fill='%233d332b'/%3E%3Cpath d='M-13 -123.0 L-10 -142.0 C-4 -146.0 8 -146.0 12 -141.0 L13 -123.0 Z' fill='%233d332b'/%3E%3Cpath d='M-13 -127.0 L13 -127.0' stroke='%23c79a2b' stroke-width='4'/%3E%3Cpath d='M-23 -123.0 L23 -123.0' stroke='%233d332b' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M0 -107.0 C3 -112.0 6 -111.0 8 -109.0 C10 -111.0 14 -112.0 18 -108.0' fill='none' stroke='%233d332b' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cpath d='M595 268 L624 216' stroke='%23c79a2b' stroke-width='4'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 4. The paper with the two numbers
-is just as long as the white place on the door.</figcaption>
-</figure>
-<p>“He knew it,” said Oliver. “He had it all the time. And then he
-rubbed it out.”</p>
-<p>“Why does one rub out something that’s right?” asked Alice.</p>
-<p>Behind them someone laughed. It was the eldest cousin, and he had a
-tape measure in his hand. With it he was measuring the pear tree, or
-rather what was hanging in it. “Because it was too <em>large</em>, of
-course,” he said cheerfully. “Nobody has said that it’s the only one.
-There will be a smaller one as well. And I’m going to find it before you
-do.”</p>
-<h2 id="two-cards-from-the-professors-drawer">Two cards from the
-professor’s drawer</h2>
-<p><em>Everything on a card is true. Everything else is a tale.</em></p>
-<div class="card">
-<p><strong>How it happened · An hour or two</strong></p>
-<p>After Fermat’s challenge of 1657 the Englishman William Brouncker
-said that he could solve every equation of this kind. The Frenchman
-Bernard Frenicle de Bessy did not quite believe him. He set him the
-number 313. Brouncker sent back two numbers: 32,188,120,829,134,849 for
-the large side and 1,819,380,158,564,160 for the small one. They are
-right, and nothing smaller will do. He had only needed “an hour or two”,
-he wrote. He had no calculating machine. His way of doing it is the same
-as climbing down a tower.</p>
-<p><em>Source: MacTutor History of Mathematics, “Pell’s
-equation”.</em></p>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>An hour or two.</strong> After Fermat’s challenge of 1657 the
+French mathematician Frenicle, who had made a long table of such
+answers, asked William Brouncker in England for the case of
+<span class="tex">313</span>
+fields. Brouncker found it. The large side is
+<span class="keep"><span class="tex">\text{32,188}{,}\text{120,829}{,}\text{134,849}</span>,</span>
+a number with seventeen digits, and he said that it had cost him “an
+hour or two”. He had a method that works like a tower, so he did not
+have to try one side after the other. For
+<span class="tex">313</span>
+there are thirty-four floors.</p>
+<div class="source">
+<p>Source: MacTutor, “Pell’s equation”.</p>
 </div>
-<div class="card">
-<p><strong>Somebody was wrong · He gave up after 240 floors</strong></p>
-<p>In 1867 the German mathematician C. F. Meyer set out to climb a very
-large tower. It belongs to an old puzzle about cattle, and the number
-under the root is 410,286,423,278,424. After 240 floors he had still not
-seen the pattern come back, and he gave up. He “may have been a little
-impatient”, writes Hendrik Lenstra. Today we know how long one round of
-this tower is. It has 203,254 floors. So Meyer had climbed about a
-thousandth of the way. Not much more is known about him.</p>
-<p><em>Source: H. W. Lenstra, “Solving the Pell equation”, in
-Algorithmic Number Theory, MSRI Publications 44 (2008).</em></p>
+<p><strong>From always to always.</strong> Brouncker’s method found an
+answer each time that somebody tried it. That there is an answer for
+every
+<span class="tex">d</span>
+is another matter, and at first no reason was given. Hendrik Lenstra
+writes that at that time all that was obvious was this: if there is a
+solution, the method will find one. Joseph-Louis Lagrange was the first
+to publish a proof that there always is one. It was printed in 1773,
+more than a hundred years after Brouncker, and it uses the fact that the
+tower comes back.</p>
+<div class="source">
+<p>Source: H. W. Lenstra, “Solving the Pell equation”, MSRI Publications
+44, 2008; MacTutor, “Joseph-Louis Lagrange”.</p>
 </div>
-<div class="links">
-<p><strong>Next tale:</strong> 8.4, <em>One Seed for the Whole
-Hill</em>, where the eldest cousin looks for a smaller field and a bag
-of hazelnuts opens the barn.</p>
-<p><strong>Look back:</strong> T1 7.4, <em>The Best Wheel in the
-Box</em>, for the reason why good fractions stand on the tower, and T1
-7.5, <em>The Pattern in the Roots</em>, for the double number.</p>
-<p><strong>A postcard from the station T8</strong> (Diophantine
-Approximation): <em>“Dear Alice, near is not enough for us. We ask: near
-for how small a number below? With that question one can catch whole
-numbers. Edmund &amp; Sons, Almost Branch.”</em></p>
-<p><strong>In the Math3 Handbook:</strong> T1, section 8.3, lemma
-<code>lem:pell-convergent</code> and theorem
-<code>thm:pell-from-cf</code>.</p>
-</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/T1/08-02/">← 8.2 Two Fields Make a Third</a><a href="/tales/read/T1/">The tales of T1</a><a rel="next" href="/tales/read/T1/08-04/">8.4 One Seed for the Whole Hill →</a></nav>
 </main>
@@ -445,7 +699,7 @@ numbers. Edmund &amp; Sons, Almost Branch.”</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.5.5, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.5.7, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

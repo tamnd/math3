@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Box with a Hundred and Twenty-Six Sugar Cubes: Math 3.0 Tales</title>
+<meta name="description" content="The Box with a Hundred and Twenty-Six Sugar Cubes, a tale of Math 3.0. The Secret Life of Numbers, chapter 6: The Floor of Two Squares.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/T1/06-07/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/T1/06-07/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/T1/06-07/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/T1/06-07/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+<script src="/tales/js/tales.js" defer></script>
+<script src="/tales/js/T1/06-07.js" defer></script>
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/T1/06-07/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/T1/">T1 · The Secret Life of Numbers</a> · Chapter 6. The Floor of Two Squares</p>
+<h1>The Box with a Hundred and Twenty-Six Sugar Cubes</h1>
+</header>
+<div class="motto">
+<p>He was walking backwards. I was standing still. Draw your own
+conclusions.</p>
+<p>The goose, about the old affair with Rennagrun</p>
+</div>
+<p>Rennagrun’s wife allowed tiles on the stairs, chalk on the wall and a
+cat in the bread basket, but she did not allow knees on the kitchen
+table.</p>
+<p>It was Sunday, and no village was waiting. On the table lay
+everything that had collected in the shed since the load of eleven: the
+tray for four, a box of windmills, a wheel that was not round, a parcel
+with an address on it, and three ropes. (The fourth one was in use.) In
+the middle she had put a box of sugar.</p>
+<p>“There are a hundred and twenty-six cubes in it,” she said. “I have
+counted them. I am only mentioning it.”</p>
+<p>A sugar cube has a square on each side, like a tile, and it costs
+less. So Alice, Oliver and Rennagrun sat down properly on chairs and
+tried everything once more. You can do it too. How much of the chapter
+fits on a kitchen table?</p>
+<section id="the-laboratory" class="part laboratory">
+<h2>The laboratory</h2>
+<h3 id="first-experiment-a-handful-of-sugar">First experiment: a handful
+of sugar</h3>
+<p>You need a box of sugar cubes, a second player, and a pencil for each
+of you. Dry beans will not do, because they do not lie in squares.</p>
+<ol>
+<li>One of you takes a good handful. Count the cubes together.</li>
+<li>Now each of you writes down in secret the smallest number of square
+floors that will hold this load:
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+or
+<span class="keep"><span class="tex">4</span>.</span></li>
+<li>Lay the floors. Whoever was right gets a point. Then the other one
+takes a handful.</li>
+</ol>
+<p>Oliver played against Rennagrun’s wife. On the map of tale 6.6,
+<span class="tex">42</span>
+of the first
+<span class="tex">100</span>
+loads need three floors, which is more than for any other number. So he
+wrote down
+<span class="tex">3</span>
+each time, and with that he had both hands free for the biscuits. She
+took her time and looked at the number.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Handful</th>
+<th>What she saw</th>
+<th>Floors</th>
+<th>One way to lay it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25</td>
+<td>a square</td>
+<td>1</td>
+<td><span class="tex">25</span></td>
+</tr>
+<tr>
+<td>26</td>
+<td><span class="keep"><span class="tex">2\cdot13</span>,</span>
+no prime that leaves
+<span class="tex">3</span></td>
+<td>2</td>
+<td><span class="tex">25+1</span></td>
+</tr>
+<tr>
+<td>27</td>
+<td><span class="keep"><span class="tex">3\cdot3\cdot3</span>,</span>
+one three is alone</td>
+<td>3</td>
+<td><span class="tex">25+1+1</span></td>
+</tr>
+<tr>
+<td>28</td>
+<td><span class="keep"><span class="tex">4\cdot7</span>,</span>
+and
+<span class="tex">7</span>
+needs four</td>
+<td>4</td>
+<td><span class="tex">25+1+1+1</span></td>
+</tr>
+<tr>
+<td>29</td>
+<td>a prime that leaves
+<span class="tex">1</span></td>
+<td>2</td>
+<td><span class="tex">25+4</span></td>
+</tr>
+<tr>
+<td>30</td>
+<td><span class="keep"><span class="tex">2\cdot3\cdot5</span>,</span>
+the three is alone</td>
+<td>3</td>
+<td><span class="tex">25+4+1</span></td>
+</tr>
+<tr>
+<td>31</td>
+<td>leaves
+<span class="tex">7</span>
+by
+<span class="tex">8</span></td>
+<td>4</td>
+<td><span class="tex">25+4+1+1</span></td>
+</tr>
+<tr>
+<td>32</td>
+<td><span class="keep"><span class="tex">2\cdot2\cdot2\cdot2\cdot2</span>,</span>
+no prime that leaves
+<span class="tex">3</span></td>
+<td>2</td>
+<td><span class="tex">16+16</span></td>
+</tr>
+</tbody>
+</table>
+<p>It was eight to two. She asks three questions, always in the same
+order, and she stops at the first <em>yes</em>. In the second question,
+zero times is an even number of times. So a load like
+<span class="keep"><span class="tex">32</span>,</span>
+with no prime that leaves
+<span class="keep"><span class="tex">3</span>,</span>
+gets a <em>yes</em>.</p>
+<figure>
+<img alt="Figure 1. Three questions decide how many floors a handful needs. The first yes counts." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 240' width='700' height='240' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree questions in a row. Yes to the first gives one floor, yes to the second two, yes to the third four, and no to all gives three%3C/title%3E%3Crect width='700' height='240' fill='%23fff'/%3E%3Crect x='14' y='24' width='136' height='92' rx='10' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='82' y='65' fill='%232b2b2b' text-anchor='middle' font-size='15'%3EIs it a%3C/text%3E%3Ctext x='82' y='85' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esquare?%3C/text%3E%3Cline x1='82' y1='118' x2='82' y2='166' stroke='%23398d76' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='82,176 77.05,165 86.95,165' fill='%23398d76' fill-opacity='1'/%3E%3Ctext x='92' y='150' fill='%23398d76' text-anchor='start' font-size='15'%3Eyes%3C/text%3E%3Crect x='34' y='180' width='96' height='36' rx='8' fill='%23398d76' fill-opacity='0.2'/%3E%3Ctext x='82' y='204' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 floor%3C/text%3E%3Crect x='205' y='24' width='180' height='92' rx='10' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='295' y='55' fill='%232b2b2b' text-anchor='middle' font-size='15'%3EDo primes that leave 3%3C/text%3E%3Ctext x='295' y='75' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ecome an even number%3C/text%3E%3Ctext x='295' y='95' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eof times?%3C/text%3E%3Cline x1='295' y1='118' x2='295' y2='166' stroke='%23398d76' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='295,176 290.05,165 299.95,165' fill='%23398d76' fill-opacity='1'/%3E%3Ctext x='305' y='150' fill='%23398d76' text-anchor='start' font-size='15'%3Eyes%3C/text%3E%3Crect x='247' y='180' width='96' height='36' rx='8' fill='%23398d76' fill-opacity='0.2'/%3E%3Ctext x='295' y='204' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2 floors%3C/text%3E%3Crect x='440' y='24' width='180' height='92' rx='10' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='530' y='55' fill='%232b2b2b' text-anchor='middle' font-size='15'%3EDivide by 4 as long as%3C/text%3E%3Ctext x='530' y='75' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eyou can. Does the rest%3C/text%3E%3Ctext x='530' y='95' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eleave 7 by 8?%3C/text%3E%3Cline x1='530' y1='118' x2='530' y2='166' stroke='%23398d76' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='530,176 525.05,165 534.95,165' fill='%23398d76' fill-opacity='1'/%3E%3Ctext x='540' y='150' fill='%23398d76' text-anchor='start' font-size='15'%3Eyes%3C/text%3E%3Crect x='482' y='180' width='96' height='36' rx='8' fill='%23398d76' fill-opacity='0.2'/%3E%3Ctext x='530' y='204' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4 floors%3C/text%3E%3Cline x1='152' y1='70' x2='193' y2='70' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='203,70 192,74.95 192,65.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='176' y='60' fill='%23d9730d' text-anchor='middle' font-size='14'%3Eno%3C/text%3E%3Cline x1='387' y1='70' x2='428' y2='70' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='438,70 427,74.95 427,65.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='411' y='60' fill='%23d9730d' text-anchor='middle' font-size='14'%3Eno%3C/text%3E%3Cpath d='M621 70H654V166' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Cline x1='654' y1='160' x2='654' y2='167.4' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='654,176 649.68,166.4 658.32,166.4' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='660' y='60' fill='%23d9730d' text-anchor='middle' font-size='14'%3Eno%3C/text%3E%3Crect x='608' y='180' width='88' height='36' rx='8' fill='%23398d76' fill-opacity='0.2'/%3E%3Ctext x='652' y='204' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 floors%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Three questions decide how many
+floors a handful needs. The first yes counts.</figcaption>
+</figure>
+<p>Watch out at
+<span class="keep"><span class="tex">32</span>.</span>
+Whoever puts down the largest floor first lays
+<span class="keep"><span class="tex">25+4+1+1+1</span>,</span>
+five floors instead of two. Among the first
+<span class="tex">100</span>
+loads, this habit costs too many floors
+<span class="tex">29</span>
+times.</p>
+<h3 id="second-experiment-the-walk-of-the-windmills">Second experiment:
+the walk of the windmills</h3>
+<p>For this you need squared paper, or
+<span class="tex">29</span>
+sugar cubes and a table that nobody bumps into. In tale 6.2 there were
+two dances for windmills. In the first one, each sail makes a quarter
+turn at its corner. In the second one, all tiles stay where they are,
+and you find the other mill with the same outline. Take care: in the new
+mill the sails sometimes go round the other way, as in a mirror. With
+<span class="tex">17</span>
+tiles this happens between
+<span class="tex">(3,2,1)</span>
+and
+<span class="keep"><span class="tex">(1,2,2)</span>,</span>
+as Figure 5 of tale 6.2 shows. A mill and its mirror image count as one
+mill, so this is allowed.</p>
+<p>Begin at the cross, the mill with the middle
+<span class="tex">1</span>
+and sails that are one tile wide. <em>Get from there to a mill with
+square sails.</em> Below there are eight loads. For two of them it
+cannot be done. Which two? Guess before you begin, and guess too how
+many dances you will need for
+<span class="keep"><span class="tex">41</span>.</span></p>
+<div id="cross-walk" class="play">
+<figure>
+<img alt="Figure 2. On the left, the cross with 29 tiles, where the walk begins. On the right, a second dance with 17 tiles: the outline is the same, but the sails go round the other way." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ELeft: a windmill in the form of a cross, one tile in the middle and four sails with seven tiles each. Right: the mills (3, 2, 1) and (1, 2, 2) with the same outline, the second with sails that go round the other way%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='150.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='150' y='155' width='20' height='20' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='150.4' y='135.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='115.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='95.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='75.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='55.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='35.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='15.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150' y='15' width='20' height='140' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='170.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='190.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='210.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='230.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='250.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='270.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='290.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='170' y='155' width='140' height='20' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='150.4' y='295.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='275.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='255.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='235.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='215.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='195.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150.4' y='175.4' width='19.2' height='19.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='150' y='175' width='20' height='140' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='10.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='30.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='50.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='70.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='110.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='130.4' y='155.4' width='19.2' height='19.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='10' y='155' width='140' height='20' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='182' y='230' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe cross (1, 1, 7)%3C/text%3E%3Ctext x='182' y='256' fill='%232b2b2b' text-anchor='start' font-size='16'%3E1 + 4 %C2%B7 7 = 29%3C/text%3E%3Ctext x='530' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E17 tiles, second dance%3C/text%3E%3Crect x='397.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='397.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='397.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='419.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='419.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='419.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='441.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='441.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='441.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='397' y='117' width='66' height='66' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='397.4' y='95.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='419.4' y='95.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='397' y='95' width='44' height='22' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='463.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='463.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='463' y='117' width='22' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='419.4' y='183.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='441.4' y='183.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='419' y='183' width='44' height='22' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='375.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='375.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='375' y='139' width='22' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='430' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(3, 2, 1)%3C/text%3E%3Crect x='619.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='619' y='139' width='22' height='22' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='597.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='597.4' y='95.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='619.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='619.4' y='95.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='597' y='95' width='44' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='575.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='575.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='597.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='597.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='575' y='139' width='44' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='619.4' y='183.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='619.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='641.4' y='183.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='641.4' y='161.4' width='21.2' height='21.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='619' y='161' width='44' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='641.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='663.4' y='139.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='663.4' y='117.4' width='21.2' height='21.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641' y='117' width='44' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='630' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(1, 2, 2)%3C/text%3E%3Cline x1='500' y1='150' x2='550' y2='150' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='560,150 549,154.95 549,145.05' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. On the left, the cross with 29
+tiles, where the walk begins. On the right, a second dance with 17
+tiles: the outline is the same, but the sails go round the other
+way.</figcaption>
+</figure>
+<p>On paper: write down the three numbers of the mill, middle, along and
+out, for
+<span class="tex">29</span>
+they are
+<span class="keep"><span class="tex">(1,1,7)</span>.</span>
+The first dance makes
+<span class="tex">(x,z,y)</span>
+from
+<span class="keep"><span class="tex">(x,y,z)</span>.</span>
+For the second dance, draw the outline and look for the other square in
+the middle, or use the table of tale 6.2. Dance the first, the second,
+the first, and so on:
+<span class="keep"><span class="tex">(1,1,7)</span>,</span>
+<span class="keep"><span class="tex">(1,7,1)</span>,</span>
+<span class="keep"><span class="tex">(3,1,5)</span>,</span>
+<span class="keep"><span class="tex">(3,5,1)</span>,</span>
+<span class="keep"><span class="tex">(5,1,1)</span>.</span>
+The sails are square, and
+<span class="keep"><span class="tex">29=5^2+2^2</span>.</span>
+The other loads are
+<span class="keep"><span class="tex">13</span>,</span>
+<span class="keep"><span class="tex">17</span>,</span>
+<span class="keep"><span class="tex">37</span>,</span>
+<span class="keep"><span class="tex">41</span>,</span>
+<span class="keep"><span class="tex">21</span>,</span>
+<span class="tex">33</span>
+and
+<span class="keep"><span class="tex">65</span>.</span></p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Load</th>
+<th>Mills</th>
+<th>Dances from the cross</th>
+<th>The walk stops at</th>
+<th>Floors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>13</td>
+<td>3</td>
+<td>2</td>
+<td><span class="tex">(3,1,1)</span></td>
+<td><span class="tex">9+4</span></td>
+</tr>
+<tr>
+<td>17</td>
+<td>5</td>
+<td>4</td>
+<td><span class="tex">(1,2,2)</span></td>
+<td><span class="tex">1+16</span></td>
+</tr>
+<tr>
+<td>29</td>
+<td>5</td>
+<td>4</td>
+<td><span class="tex">(5,1,1)</span></td>
+<td><span class="tex">25+4</span></td>
+</tr>
+<tr>
+<td>37</td>
+<td>7</td>
+<td>6</td>
+<td><span class="tex">(1,3,3)</span></td>
+<td><span class="tex">1+36</span></td>
+</tr>
+<tr>
+<td>41</td>
+<td>11</td>
+<td>10</td>
+<td><span class="tex">(5,2,2)</span></td>
+<td><span class="tex">25+16</span></td>
+</tr>
+<tr>
+<td>21</td>
+<td>4</td>
+<td>3</td>
+<td><span class="keep"><span class="tex">(3,3,1)</span>,</span>
+a cross</td>
+<td>none</td>
+</tr>
+<tr>
+<td>33</td>
+<td>10</td>
+<td>9</td>
+<td><span class="keep"><span class="tex">(3,3,2)</span>,</span>
+a cross</td>
+<td>none</td>
+</tr>
+<tr>
+<td>65</td>
+<td>16</td>
+<td>8</td>
+<td><span class="tex">(1,4,4)</span></td>
+<td><span class="tex">1+64</span></td>
+</tr>
+</tbody>
+</table>
+<p>The two are
+<span class="tex">21</span>
+and
+<span class="keep"><span class="tex">33</span>.</span>
+A walk stops when a mill is alone in the next dance. In the first dance
+this is a mill with square sails,
+<span class="keep"><span class="tex">y=z</span>.</span>
+In the second it is a cross,
+<span class="keep"><span class="tex">x=y</span>.</span>
+From
+<span class="tex">21</span>
+and
+<span class="tex">33</span>
+the walk only finds another cross. But look at
+<span class="keep"><span class="tex">65=5\cdot13</span>.</span>
+It is not a prime, it has two crosses just like
+<span class="keep"><span class="tex">21</span>,</span>
+and yet the walk comes to square sails. Alice started a second time,
+from the other cross.</p>
+<figure>
+<img alt="Figure 3. The sixteen mills with 65 tiles. Two walks begin at the two crosses, and each ends at square sails of its own." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo chains of mills with 65 tiles. Nine mills lead from the cross (1, 1, 16) to (1, 4, 4), seven from the cross (5, 5, 2) to (7, 2, 2)%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Crect x='78.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='77.9' y='87.9' width='4.2' height='4.2' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='78.3' y='84.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='79.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='75.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='71.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='67.3' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='63.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='58.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='54.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='50.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='46.3' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='42.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='37.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='33.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='29.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='25.3' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='21.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='77.9' y='20.7' width='4.2' height='67.2' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='82.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='86.7' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.9' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='95.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='99.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='103.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='107.7' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='111.9' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='116.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='120.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='124.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='128.7' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='132.9' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='137.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='141.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='145.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='82.1' y='87.9' width='67.2' height='4.2' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='78.3' y='155.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='151.3' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='147.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='142.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='138.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='134.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='130.3' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='126.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='121.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='117.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='113.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='109.3' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='105.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='100.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='96.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='92.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='77.9' y='92.1' width='4.2' height='67.2' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='11.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='15.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='19.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='23.7' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='27.9' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='32.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='36.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='40.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='44.7' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='48.9' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='53.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='57.3' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='61.5' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='65.7' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='69.9' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='74.1' y='88.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='10.7' y='87.9' width='67.2' height='4.2' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='617.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617' y='87' width='6' height='6' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='617.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='63.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='623.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='623.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='623.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='623.4' y='63.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='629.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='629.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='629.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='629.4' y='63.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='635.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='635.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='635.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='635.4' y='63.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617' y='63' width='24' height='24' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='623.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='623.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='623.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='629.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='629.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='629.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='629.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='635.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='635.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='635.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='635.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='623' y='87' width='24' height='24' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='599.4' y='111.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='599.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='599.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='599.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='605.4' y='111.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='605.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='605.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='605.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='611.4' y='111.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='611.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='611.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='611.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='111.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='105.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='99.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='617.4' y='93.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='599' y='93' width='24' height='24' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='593.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='593.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='593.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='593.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='599.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='599.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='599.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='599.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='605.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='605.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='605.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='605.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='611.4' y='87.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='611.4' y='81.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='611.4' y='75.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='611.4' y='69.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='593' y='69' width='24' height='24' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='80' y='174' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(1, 1, 16)%3C/text%3E%3Ctext x='80' y='192' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ecross%3C/text%3E%3Ctext x='620' y='174' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(1, 4, 4)%3C/text%3E%3Ctext x='620' y='192' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esquare sails%3C/text%3E%3Cline x1='168' y1='90' x2='213.5' y2='90' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='213.5' y1='90' x2='259' y2='90' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='259' y1='90' x2='304.5' y2='90' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='304.5' y1='90' x2='350' y2='90' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='350' y1='90' x2='395.5' y2='90' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='395.5' y1='90' x2='441' y2='90' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='441' y1='90' x2='486.5' y2='90' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='486.5' y1='90' x2='532' y2='90' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='213.5' cy='90' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='259' cy='90' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='304.5' cy='90' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='350' cy='90' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='395.5' cy='90' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='441' cy='90' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='486.5' cy='90' r='6' fill='%232b2b2b'/%3E%3Ctext x='350' y='124' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(1,16,1) %C2%B7 (3,1,14) %C2%B7 (3,14,1) %C2%B7 (5,1,10)%3C/text%3E%3Ctext x='350' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(5,10,1) %C2%B7 (7,1,4) %C2%B7 (7,4,1)%3C/text%3E%3Crect x='69.9' y='276.7' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='69.9' y='272.5' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='69.9' y='268.3' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='69.9' y='264.1' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='69.9' y='259.9' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='74.1' y='276.7' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='74.1' y='272.5' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='74.1' y='268.3' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='74.1' y='264.1' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='74.1' y='259.9' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='78.3' y='276.7' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='78.3' y='272.5' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='78.3' y='268.3' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='78.3' y='264.1' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='78.3' y='259.9' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='82.5' y='276.7' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='82.5' y='272.5' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='82.5' y='268.3' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='82.5' y='264.1' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='82.5' y='259.9' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='86.7' y='276.7' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='86.7' y='272.5' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='86.7' y='268.3' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='86.7' y='264.1' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='86.7' y='259.9' width='3.4' height='3.4' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='69.5' y='259.5' width='21' height='21' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='69.9' y='255.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='69.9' y='251.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='74.1' y='255.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='74.1' y='251.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='255.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='251.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='82.5' y='255.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='82.5' y='251.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='86.7' y='255.7' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='86.7' y='251.5' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='69.5' y='251.1' width='21' height='8.4' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='90.9' y='276.7' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.9' y='272.5' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.9' y='268.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.9' y='264.1' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.9' y='259.9' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='95.1' y='276.7' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='95.1' y='272.5' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='95.1' y='268.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='95.1' y='264.1' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='95.1' y='259.9' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='90.5' y='259.5' width='8.4' height='21' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='69.9' y='285.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='69.9' y='280.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='74.1' y='285.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='74.1' y='280.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='285.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='78.3' y='280.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='82.5' y='285.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='82.5' y='280.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='86.7' y='285.1' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='86.7' y='280.9' width='3.4' height='3.4' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='69.5' y='280.5' width='21' height='8.4' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='61.5' y='276.7' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='61.5' y='272.5' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='61.5' y='268.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='61.5' y='264.1' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='61.5' y='259.9' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='65.7' y='276.7' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='65.7' y='272.5' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='65.7' y='268.3' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='65.7' y='264.1' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='65.7' y='259.9' width='3.4' height='3.4' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='61.1' y='259.5' width='8.4' height='21' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='599.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='605.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='611.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='617.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='623.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='629.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='273.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='267.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='261.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='635.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%232a6fbb' fill-opacity='0.5' stroke='%232a6fbb' stroke-width='0.6'/%3E%3Crect x='599' y='249' width='42' height='42' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='599.4' y='243.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='599.4' y='237.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='605.4' y='243.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='605.4' y='237.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='599' y='237' width='12' height='12' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='641.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='647.4' y='255.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='647.4' y='249.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='641' y='249' width='12' height='12' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='629.4' y='297.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='629.4' y='291.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='635.4' y='297.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='635.4' y='291.4' width='5.2' height='5.2' rx='1' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='0.6'/%3E%3Crect x='629' y='291' width='12' height='12' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='587.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='587.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='593.4' y='285.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='593.4' y='279.4' width='5.2' height='5.2' rx='1' fill='%23398d76' fill-opacity='0.3' stroke='%23398d76' stroke-width='0.6'/%3E%3Crect x='587' y='279' width='12' height='12' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='80' y='336' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(5, 5, 2)%3C/text%3E%3Ctext x='80' y='354' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ecross%3C/text%3E%3Ctext x='620' y='336' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(7, 2, 2)%3C/text%3E%3Ctext x='620' y='354' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esquare sails%3C/text%3E%3Cline x1='168' y1='270' x2='228.67' y2='270' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='228.67' y1='270' x2='289.33' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='289.33' y1='270' x2='350' y2='270' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='350' y1='270' x2='410.67' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='410.67' y1='270' x2='471.33' y2='270' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='471.33' y1='270' x2='532' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='228.67' cy='270' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='289.33' cy='270' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='350' cy='270' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='410.67' cy='270' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='471.33' cy='270' r='6' fill='%232b2b2b'/%3E%3Ctext x='350' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(5,2,5) %C2%B7 (1,8,2) %C2%B7 (1,2,8)%3C/text%3E%3Ctext x='350' y='324' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(3,2,7) %C2%B7 (3,7,2)%3C/text%3E%3Cline x1='215' y1='24' x2='245' y2='24' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='252' y='29' fill='%232b2b2b' text-anchor='start' font-size='15'%3Efirst dance%3C/text%3E%3Cline x1='375' y1='24' x2='405' y2='24' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='412' y='29' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esecond dance%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The sixteen mills with 65
+tiles. Two walks begin at the two crosses, and each ends at square sails
+of its own.</figcaption>
+</figure>
+<p>There were the other two floors,
+<span class="keep"><span class="tex">49+16</span>.</span>
+Two crosses and two mills with square sails make four ends, and two
+walks. For
+<span class="tex">21</span>
+there are only the two crosses, so they are the two ends of one walk.
+The proof of tale 6.2 says nothing about
+<span class="keep"><span class="tex">65</span>,</span>
+because the number of mills is even.</p>
+<h3 id="third-experiment-a-parcel-for-the-goose">Third experiment: a
+parcel for the goose</h3>
+<p>You need squared paper and a pencil. This is the cart with the bent
+wheel. It starts at the well and looks along the street. One turn of the
+wheel takes it two crossings forward and one to the left. After that you
+may pull it round by a quarter turn, to the left or to the right, as
+often as you like. (A chess player will know this step. But the knight
+can also bend to the right, and that is why he gets everywhere.)</p>
+<p>Today there are four parcels: for the bakery at
+<span class="keep"><span class="tex">3+4i</span>,</span>
+for the school at
+<span class="keep"><span class="tex">1+3i</span>,</span>
+for the mayor at
+<span class="keep"><span class="tex">5</span>,</span>
+and for the goose, who lives at
+<span class="keep"><span class="tex">3+i</span>,</span>
+right beside the place where the cart arrives after its first turn.
+<em>One of the four will not get a parcel, however long you drive. Who
+is it?</em></p>
+<div id="bent-cart" class="play">
+<figure>
+<img alt="Figure 4. The yard with the well and the four houses. The arrow is the first turn of the wheel." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 430' width='700' height='430' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESquared paper with the well and four houses: the bakery at 3 and 4, the school at 1 and 3, the mayor at 5 and 0, the goose at 3 and 1%3C/title%3E%3Crect width='700' height='430' fill='%23fff'/%3E%3Cline x1='112' y1='398' x2='112' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='154' y1='398' x2='154' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='196' y1='398' x2='196' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='238' y1='398' x2='238' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='280' y1='398' x2='280' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='322' y1='398' x2='322' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='364' y1='398' x2='364' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='406' y1='398' x2='406' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='448' y1='398' x2='448' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='490' y1='398' x2='490' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='532' y1='398' x2='532' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='574' y1='398' x2='574' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='398' x2='574' y2='398' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='356' x2='574' y2='356' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='314' x2='574' y2='314' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='272' x2='574' y2='272' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='230' x2='574' y2='230' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='188' x2='574' y2='188' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='146' x2='574' y2='146' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='104' x2='574' y2='104' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='62' x2='574' y2='62' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='20' x2='574' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Ctext x='112' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Ctext x='154' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Ctext x='196' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Ctext x='238' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Ctext x='280' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='322' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='364' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='406' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='448' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='490' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='532' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Ctext x='574' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Ctext x='90' y='403' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Ctext x='90' y='361' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Ctext x='90' y='319' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Ctext x='90' y='277' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Ctext x='90' y='235' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='90' y='193' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='90' y='151' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='90' y='109' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='90' y='67' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='90' y='25' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='280' y1='230' x2='355.06' y2='192.47' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='364,188 356.38,197.35 351.95,188.49' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='257.6' y='243' width='44.8' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='280' y='258' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ewell%3C/text%3E%3Cpath d='M395 72v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='374.4' y='77' width='63.2' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='406' y='92' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Ebakery%3C/text%3E%3Cpath d='M311 114v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='290.4' y='119' width='63.2' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='322' y='134' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Eschool%3C/text%3E%3Cpath d='M479 240v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='463' y='245' width='54' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='490' y='260' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Emayor%3C/text%3E%3Cpath d='M395 198v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='379' y='203' width='54' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='406' y='218' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Egoose%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The yard with the well and the
+four houses. The arrow is the first turn of the wheel.</figcaption>
+</figure>
+<p>On paper: draw the crossings from
+<span class="tex">-4</span>
+to
+<span class="tex">7</span>
+along the street and from
+<span class="tex">-4</span>
+to
+<span class="tex">5</span>
+up the lane. For the school drive one turn, left, one turn. For the
+bakery drive two turns, left, one turn. For the mayor drive two turns,
+right, one turn.</p>
+</div>
+<p>It is the goose. Here is a way to know it without driving. For each
+crossing calculate <em>along minus twice up</em>. At the well this is
+<span class="keep"><span class="tex">0</span>.</span>
+A turn of the wheel in the first direction adds
+<span class="keep"><span class="tex">2-2=0</span>.</span>
+After a quarter turn to the left the step is one back and two up, and it
+adds
+<span class="keep"><span class="tex">-1-4=-5</span>.</span>
+The two other directions add
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">5</span>.</span>
+So the number is always a multiple of
+<span class="keep"><span class="tex">5</span>,</span>
+wherever the cart may stand. For the goose it is
+<span class="keep"><span class="tex">3-2=1</span>.</span></p>
+<p>And each crossing with a multiple of
+<span class="tex">5</span>
+can be reached. The way to the mayor (two turns, right, one turn) moves
+the cart five crossings along the street. So drive straight until you
+are as far up the lane as the house, or as far down. Then go along the
+street by fives. For the bakery at
+<span class="keep"><span class="tex">3+4i</span>,</span>
+four turns bring you to
+<span class="keep"><span class="tex">8+4i</span>,</span>
+and five crossings back is the door.</p>
+<p>The blue crossings in Figure 5 are the multiples of
+<span class="tex">2+i</span>
+from tale 6.4. They are the corners of a tilted grid whose tiles have
+area
+<span class="keep"><span class="tex">5</span>,</span>
+so the cart reaches one crossing in five.</p>
+<figure>
+<img alt="Figure 5. The blue crossings are the ones that the cart can reach. The goose lives between them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 430' width='700' height='430' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe same yard. One crossing in five is blue, and three of the houses are on blue ones. The goose is not%3C/title%3E%3Crect width='700' height='430' fill='%23fff'/%3E%3Cline x1='112' y1='398' x2='112' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='154' y1='398' x2='154' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='196' y1='398' x2='196' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='238' y1='398' x2='238' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='280' y1='398' x2='280' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='322' y1='398' x2='322' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='364' y1='398' x2='364' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='406' y1='398' x2='406' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='448' y1='398' x2='448' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='490' y1='398' x2='490' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='532' y1='398' x2='532' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='574' y1='398' x2='574' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='398' x2='574' y2='398' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='356' x2='574' y2='356' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='314' x2='574' y2='314' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='272' x2='574' y2='272' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='230' x2='574' y2='230' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='188' x2='574' y2='188' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='146' x2='574' y2='146' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='104' x2='574' y2='104' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='62' x2='574' y2='62' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Cline x1='112' y1='20' x2='574' y2='20' stroke='%238a8a8a' stroke-width='0.7' stroke-linecap='round'/%3E%3Ctext x='112' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Ctext x='154' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Ctext x='196' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Ctext x='238' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Ctext x='280' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='322' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='364' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='406' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='448' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='490' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='532' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Ctext x='574' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Ctext x='90' y='403' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Ctext x='90' y='361' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Ctext x='90' y='319' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Ctext x='90' y='277' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Ctext x='90' y='235' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='90' y='193' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='90' y='151' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='90' y='109' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='90' y='67' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='90' y='25' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ccircle cx='112' cy='314' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='112' cy='104' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='154' cy='398' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='154' cy='188' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='196' cy='272' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='196' cy='62' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='238' cy='356' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='238' cy='146' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='280' cy='230' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='280' cy='20' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='322' cy='314' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='322' cy='104' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='364' cy='398' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='364' cy='188' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='406' cy='272' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='406' cy='62' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='448' cy='356' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='448' cy='146' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='490' cy='230' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='490' cy='20' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='532' cy='314' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='532' cy='104' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='574' cy='398' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='574' cy='188' r='7' fill='%232a6fbb'/%3E%3Cline x1='280' y1='230' x2='355.06' y2='192.47' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='364,188 356.38,197.35 351.95,188.49' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='257.6' y='243' width='44.8' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='280' y='258' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ewell%3C/text%3E%3Cpath d='M395 72v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='374.4' y='77' width='63.2' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='406' y='92' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Ebakery%3C/text%3E%3Ccircle cx='406' cy='62' r='6' fill='%232a6fbb'/%3E%3Cpath d='M311 114v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='290.4' y='119' width='63.2' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='322' y='134' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Eschool%3C/text%3E%3Ccircle cx='322' cy='104' r='6' fill='%232a6fbb'/%3E%3Cpath d='M479 240v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23398d76' stroke-width='2.5' /%3E%3Crect x='463' y='245' width='54' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='490' y='260' fill='%23398d76' text-anchor='middle' font-size='15' font-weight='600'%3Emayor%3C/text%3E%3Ccircle cx='490' cy='230' r='6' fill='%232a6fbb'/%3E%3Cpath d='M395 198v-14l11 -10l11 10v14z' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Crect x='379' y='203' width='54' height='20' rx='4' fill='%23fff' fill-opacity='0.92'/%3E%3Ctext x='406' y='218' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Egoose%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The blue crossings are the ones
+that the cart can reach. The goose lives between them.</figcaption>
+</figure>
+<p>The norm of the goose’s house is
+<span class="keep"><span class="tex">3^2+1^2=10</span>,</span>
+and that <em>is</em> a multiple of
+<span class="keep"><span class="tex">5</span>.</span>
+So the norm alone does not show why she gets no parcel. The address
+does:
+<span class="keep"><span class="tex">3+i=(2-i)(1+i)</span>.</span>
+There is a piece of
+<span class="tex">5</span>
+in it, but it is the other one,
+<span class="keep"><span class="tex">2-i</span>.</span>
+It belongs to a cart whose wheel is bent to the right.</p>
+</section>
+<section id="puzzles" class="part puzzles">
+<h2>Puzzles</h2>
+<ol>
+<li>Three villages with
+<span class="keep"><span class="tex">74</span>,</span>
+<span class="tex">75</span>
+and
+<span class="tex">76</span>
+people have written on the same day. Which of them can have two floors?
+Does any of them need four?</li>
+<li>The mayor would like four villages with consecutive numbers, such as
+<span class="keep"><span class="tex">72</span>,</span>
+<span class="keep"><span class="tex">73</span>,</span>
+<span class="tex">74</span>
+and
+<span class="keep"><span class="tex">75</span>,</span>
+all of them with two floors. Can he find any? And what about three in a
+row?</li>
+<li>Rennagrun wants to lay
+<span class="tex">n</span>
+tiles as one full rectangle, and he writes down all the possible lengths
+of the front side. For
+<span class="tex">12</span>
+these are
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="keep"><span class="tex">6</span>,</span>
+<span class="keep"><span class="tex">12</span>.</span>
+For which
+<span class="tex">n</span>
+is the number of lengths odd? Think of the gloves.</li>
+<li>Find two different right triangles with whole sides whose long side
+is
+<span class="keep"><span class="tex">65</span>.</span>
+The rope from tale 6.1 and the crate from 6.3 will help.</li>
+<li>How many different pairs of floors does the load
+<span class="tex">1105=5\cdot13\cdot17</span>
+have?</li>
+<li>Break the house
+<span class="tex">7+i</span>
+into Gaussian primes. Begin with its norm. Can the cart with the bent
+wheel deliver there?</li>
+<li>Grandmother makes a condition: four floors, and none of them may be
+empty. With
+<span class="tex">7</span>
+it works. Show that it does not work with
+<span class="keep"><span class="tex">8</span>,</span>
+and also not with
+<span class="keep"><span class="tex">32</span>,</span>
+<span class="tex">128</span>
+and so on for ever.</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Only
+<span class="tex">74=2\cdot37</span>
+can, with
+<span class="keep"><span class="tex">49+25</span>.</span>
+In
+<span class="tex">75=3\cdot25</span>
+the three is alone, and in
+<span class="tex">76=4\cdot19</span>
+the nineteen. None needs four:
+<span class="tex">75</span>
+leaves
+<span class="tex">3</span>
+by
+<span class="keep"><span class="tex">8</span>,</span>
+and
+<span class="tex">76</span>
+divided by
+<span class="tex">4</span>
+is
+<span class="keep"><span class="tex">19</span>,</span>
+which leaves
+<span class="tex">3</span>
+as well. For example
+<span class="tex">75=49+25+1</span>
+and
+<span class="keep"><span class="tex">76=36+36+4</span>.</span></li>
+<li>Four in a row never work, because one of them leaves
+<span class="tex">3</span>
+when it is divided by
+<span class="keep"><span class="tex">4</span>.</span>
+Three in a row do occur, for example
+<span class="keep"><span class="tex">8=4+4</span>,</span>
+<span class="keep"><span class="tex">9=9+0</span>,</span>
+<span class="keep"><span class="tex">10=9+1</span>,</span>
+or
+<span class="keep"><span class="tex">72=36+36</span>,</span>
+<span class="keep"><span class="tex">73=64+9</span>,</span>
+<span class="keep"><span class="tex">74=49+25</span>.</span></li>
+<li>Exactly for the squares. The partner of a front side
+<span class="tex">d</span>
+is the other side,
+<span class="keep"><span class="tex">n/d</span>,</span>
+and the partner of the partner is
+<span class="tex">d</span>
+again. A length is alone only if
+<span class="keep"><span class="tex">d=n/d</span>,</span>
+that is
+<span class="keep"><span class="tex">n=d^2</span>.</span>
+So there is one lonely length if
+<span class="tex">n</span>
+is a square, and otherwise there is none.</li>
+<li>From
+<span class="tex">65=8^2+1^2</span>
+come the sides
+<span class="tex">8^2-1^2=63</span>
+and
+<span class="keep"><span class="tex">2\cdot8\cdot1=16</span>.</span>
+From
+<span class="tex">65=7^2+4^2</span>
+come
+<span class="tex">49-16=33</span>
+and
+<span class="keep"><span class="tex">2\cdot7\cdot4=56</span>.</span></li>
+<li>Four. All eight divisors leave
+<span class="keep"><span class="tex">1</span>,</span>
+so there are
+<span class="tex">4\cdot8=32</span>
+points on the circle, and each pair of floors takes eight of them. The
+pairs are
+<span class="keep"><span class="tex">33^2+4^2</span>,</span>
+<span class="keep"><span class="tex">32^2+9^2</span>,</span>
+<span class="tex">31^2+12^2</span>
+and
+<span class="keep"><span class="tex">24^2+23^2</span>.</span></li>
+<li>The norm is
+<span class="keep"><span class="tex">50=2\cdot5\cdot5</span>.</span>
+So one piece has norm
+<span class="tex">2</span>
+and two have norm
+<span class="keep"><span class="tex">5</span>:</span>
+<span class="keep"><span class="tex">7+i=(1-i)(2+i)(2+i)</span>.</span>
+The cart can deliver, because
+<span class="tex">2+i</span>
+is a factor. The test agrees:
+<span class="keep"><span class="tex">7-2\cdot1=5</span>.</span></li>
+<li>Suppose that four full floors hold a load that is a multiple of
+<span class="keep"><span class="tex">8</span>.</span>
+How many sides are odd? With one, two or three odd sides the load is not
+a multiple of
+<span class="keep"><span class="tex">4</span>.</span>
+With four odd sides it leaves
+<span class="tex">4</span>
+by
+<span class="keep"><span class="tex">8</span>.</span>
+So all four sides are even. Take half of each side. The four floors are
+still full, and the load is a quarter of what it was. In this way
+<span class="tex">128</span>
+leads to
+<span class="keep"><span class="tex">32</span>,</span>
+then to
+<span class="keep"><span class="tex">8</span>,</span>
+then to
+<span class="keep"><span class="tex">2</span>.</span>
+But four full floors need at least
+<span class="tex">4</span>
+tiles, and
+<span class="tex">2</span>
+is too few.</li>
+</ol>
+</div>
+</section>
+<section id="the-notebook-of-the-chapter" class="part notebook">
+<h2>The notebook of the chapter</h2>
+<p>After the washing-up (Oliver had lost another bet) Alice wrote the
+chapter on one page.</p>
+<table>
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Tale</th>
+<th>The question</th>
+<th>What one does</th>
+<th>What comes out</th>
+<th>Take care</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The load</td>
+<td>Can I lay a prime on two floors?</td>
+<td>Divide by
+<span class="keep"><span class="tex">4</span>,</span>
+then guests and chairs</td>
+<td>Yes, if it leaves
+<span class="tex">1</span></td>
+<td>A load that leaves
+<span class="tex">1</span>
+may still be bad:
+<span class="tex">21</span></td>
+</tr>
+<tr>
+<td>The windmills</td>
+<td>Can one see it?</td>
+<td>Two dances in pairs</td>
+<td>One lonely cross, so there are square sails</td>
+<td>It needs a prime</td>
+</tr>
+<tr>
+<td>The crate</td>
+<td>And if it is no prime?</td>
+<td>Look at the primes that leave
+<span class="tex">3</span></td>
+<td>Each must come an even number of times</td>
+<td>One must know the primes</td>
+</tr>
+<tr>
+<td>The address</td>
+<td>Why is it so?</td>
+<td>Multiply with a turn,
+<span class="tex">i^2=-1</span></td>
+<td><span class="tex">p=(x+yi)(x-yi)</span></td>
+<td>Unique factors need short remainders</td>
+</tr>
+<tr>
+<td>Four floors</td>
+<td>Is there a floor for everybody?</td>
+<td>Euler’s identity and a descent</td>
+<td>Four are always enough</td>
+<td>Three have no product rule</td>
+</tr>
+<tr>
+<td>The fourth rope</td>
+<td>When are three enough?</td>
+<td>Divide by
+<span class="keep"><span class="tex">4</span>,</span>
+then look by
+<span class="tex">8</span></td>
+<td>Always, but for
+<span class="tex">4^a(8b+7)</span></td>
+<td>The obstacle is proved here, the rest is not</td>
+</tr>
+</tbody>
+</table>
+<p>Under it she put a line for herself: a remainder is enough to prove a
+<em>no</em>. To prove a <em>yes</em>, we needed chairs, dances, a grid
+or a staircase.</p>
+<p>Rennagrun asked for the pencil. He held it as he holds a trowel, and
+it took him until supper.</p>
+<div class="verse">
+<p><strong>The Floor Layer’s Sunday</strong></p>
+<div class="line-block">A tray that tells me what’s no use,<br>
+    A mill with equal sails,<br>
+A crooked wheel that, once let loose,<br>
+    Will multiply its trails.<br>
+<br>
+A house whose number has an i,<br>
+    Four floors for one and all,<br>
+Three ropes, and then a fourth to dry<br>
+    The socks along the wall.<br>
+<br>
+My father told me: “Patience, son,<br>
+    And any load will lie.”<br>
+I’ve patience still, but now each one<br>
+    I count before I try.</div>
+</div>
+<p>Before they went, his wife looked into the sugar box. She did it
+slowly.</p>
+<p>“A hundred and twenty-six,” said Rennagrun. “That is twice
+sixty-three. There is a lonely seven in it, so two floors will not do.
+By eight it leaves six, so it needs no fourth. Three floors.”</p>
+<p>“A hundred and twenty-five,” said his wife.</p>
+<p>“Two floors!” cried Oliver, with his mouth full. “A hundred and
+twenty-one and four!”</p>
+</section>
+<section id="the-next-door" class="part door">
+<h2>The next door</h2>
+<p>The cart had not yet left the yard when the postman came with a
+letter from two villages. They have twenty-five people each and have
+always danced on two equal floors, five by five. Now there had been a
+wedding, and they wanted to be one village with one single square floor,
+and no band.</p>
+<p>Rennagrun laid it out in his head. Fifty tiles. A floor of seven by
+seven takes forty-nine. One person would be left on the cart, and at a
+wedding too.</p>
+<figure>
+<img alt="Figure 6. Two floors of five by five make one floor of seven by seven, and one tile is left over." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo floors of five by five tiles, an arrow, and one floor of seven by seven with a single tile beside it%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='30' y='166' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='30' y='142' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='30' y='118' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='30' y='94' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='30' y='70' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='54' y='166' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='54' y='142' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='54' y='118' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='54' y='94' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='54' y='70' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='78' y='166' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='78' y='142' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='78' y='118' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='78' y='94' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='78' y='70' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='102' y='166' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='102' y='142' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='102' y='118' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='102' y='94' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='102' y='70' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='126' y='166' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='126' y='142' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='126' y='118' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='126' y='94' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='126' y='70' width='22' height='22' rx='2' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Crect x='170' y='166' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='170' y='142' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='170' y='118' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='170' y='94' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='170' y='70' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='194' y='166' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='194' y='142' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='194' y='118' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='194' y='94' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='194' y='70' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='218' y='166' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='218' y='142' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='218' y='118' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='218' y='94' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='218' y='70' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='242' y='166' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='242' y='142' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='242' y='118' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='242' y='94' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='242' y='70' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='266' y='166' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='266' y='142' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='266' y='118' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='266' y='94' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Crect x='266' y='70' width='22' height='22' rx='2' fill='%23398d76' fill-opacity='0.38' stroke='%23398d76' stroke-width='1'/%3E%3Cline x1='310' y1='120' x2='365' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='375,120 364,124.95 364,115.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='405' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='405' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='405' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='405' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='405' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='405' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='405' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='429' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='453' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='477' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='501' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='525' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='142' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='118' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='94' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='70' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='46' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='549' y='22' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Crect x='602' y='166' width='22' height='22' rx='2' fill='%23d9730d' fill-opacity='0.7' stroke='%232b2b2b' stroke-width='2'/%3E%3Cg transform='translate(664 192) scale(-0.85 0.85)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='159' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E25 + 25 = 50%3C/text%3E%3Ctext x='488' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E49%3C/text%3E%3Ctext x='613' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 left over%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Two floors of five by five make
+one floor of seven by seven, and one tile is left over.</figcaption>
+</figure>
+<p>“Perhaps other numbers,” said Alice. Two villages of
+<span class="tex">144</span>
+have
+<span class="tex">288</span>
+tiles together, and seventeen by seventeen takes
+<span class="keep"><span class="tex">289</span>.</span>
+This time one was missing. Oliver wanted to go on until it fitted. But
+Alice thought of the primes in the crate. In a square each prime comes
+an even number of times. In two equal squares together there is one
+factor
+<span class="tex">2</span>
+more, so
+<span class="tex">2</span>
+comes an odd number of times. So it will never fit, for any two villages
+in the world.</p>
+<p>And yet
+<span class="tex">7</span>
+to
+<span class="tex">5</span>
+almost does it, and
+<span class="tex">17</span>
+to
+<span class="tex">12</span>
+does it even better. In the next valley, said the carter, there was a
+man who cut teeth into wheels and had the same trouble all day long: he
+was told a ratio that no two whole numbers have, and he had to deliver
+on Friday. Which fraction with a small denominator comes nearest to a
+number that is no fraction?</p>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/T1/06-06/">← 6.6 The Loads That Need a Fourth</a><a href="/tales/read/T1/">The tales of T1</a><a rel="next" href="/tales/read/T1/07-01/">7.1 What Is Left Over Is Divided Again →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.5.7, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
