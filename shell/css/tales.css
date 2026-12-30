@@ -5,10 +5,12 @@
   --tale-red: #c2410c;
   --tale-card: #faf8f2;
   --tale-paper: #fffdf7;      /* the ground of the pictures */
+  --tale-tint: #f3f6fb;       /* the ground of the secret and of the heads of a table */
 }
 :root[data-theme="dark"] {
   --tale-red: #ec8a5c;
   --tale-card: #1d1e22;
+  --tale-tint: #1b212b;
 }
 
 .site-nav a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
@@ -57,23 +59,40 @@
 .tale figcaption { font-size: .84em; line-height: 1.45; color: var(--ink-3); margin-top: .5rem; }
 /* The pictures keep their paper and their colours in the dark theme, because the text names the colours. They are only less bright. */
 :root[data-theme="dark"] .tale img, :root[data-theme="dark"] .play svg { filter: brightness(.86); }
-.tale blockquote { margin: 1.6rem 0; padding: .1rem 0 .1rem 1.1rem; border-left: 3px solid var(--accent); font-size: 1.1em; }
+.tale blockquote { margin: 1.4rem 0; padding: .5rem 1.4rem; border-radius: 8px; background: var(--tale-tint); }
 .tale table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.4rem 0; font-size: .9em; line-height: 1.4; }
-.tale th, .tale td { border-bottom: 1px solid var(--rule); padding: .4rem .7rem; text-align: left; vertical-align: top; }
+.tale th, .tale td { border-bottom: 1px solid var(--rule); padding: .5rem .8rem; text-align: left; vertical-align: top; }
+.tale thead th { background: var(--tale-tint); border-bottom: 2px solid var(--accent); font-weight: 700; vertical-align: bottom; }
+.tale ol { padding-left: 1.6rem; }
+.tale ol > li { margin: .5rem 0; padding-left: .2rem; }
+.tale ol > li::marker { color: var(--accent); font-weight: 700; }
+.tale .keep { white-space: nowrap; }      /* a formula and the full stop after it */
+
+/* The fixed parts at the end of a tale. The headings of the story keep the colour of the text. */
+.tale .part { display: block; margin-top: 2.8rem; padding: 0; border: 0; }      /* math3.css has a .part of its own, with two columns */
+.tale .part > h2 { color: var(--accent); margin-top: 0; }
+.tale .part.secret { margin-top: 3.4rem; }
+.tale .part.secret::before { content: ""; display: block; width: 7rem; height: 9px; margin: 0 auto 2.6rem; background: linear-gradient(var(--accent), var(--accent)) left center / 2.6rem 1px no-repeat, linear-gradient(var(--accent), var(--accent)) right center / 2.6rem 1px no-repeat, linear-gradient(var(--accent), var(--accent)) center / 6px 6px no-repeat; }
+.tale .part.notebook td:first-child { font-weight: 700; }
+.tale .source { margin: .3rem 0 1.8rem; font-size: .84em; line-height: 1.45; color: var(--ink-3); }
+.tale .source p { margin: 0; }
 .tale .math-d { margin: 1.1rem 0; overflow-x: auto; overflow-y: hidden; }
 .tale .riddle { margin: 0 0 1.8rem; text-align: center; color: var(--ink-3); }
 .tale .riddle .line-block { display: inline-block; text-align: left; font-style: italic; color: var(--ink); }
 .tale .riddle p { font-size: .9rem; margin: .7rem 0 0; }
 .tale .sofar { margin: 0 0 2rem; padding: .1rem 0 .1rem 1rem; border-left: 2px solid var(--rule); font-size: .93em; color: var(--ink-2); }
-.tale .verse { margin: 1.6rem 0 1.6rem 1.4rem; font-style: italic; }
+.tale .verse { margin: 1.8rem auto; width: fit-content; max-width: 100%; font-style: italic; }
+.tale .verse p { margin: 0 0 .6rem; font-style: normal; }
+.tale .verse p > strong:only-child { color: var(--accent); }
 .tale .card { margin: 1.6rem 0; padding: .8rem 1.2rem; background: var(--tale-card); border: 1px solid var(--rule); border-top: 4px solid var(--tale-red); border-radius: 4px; font-size: .95em; }
 .tale .card p { margin: 0 0 .6rem; }
 .tale .card p:last-child { font-size: .85em; color: var(--ink-3); margin: 0; }
-.tale .answers { margin: 1.5rem 0; padding: .3rem 0; border-block: 1px dashed var(--rule); font-size: .95em; color: var(--ink-2); }
+.tale .answers { margin: 1.6rem 0 0; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .92em; }
+.tale .answers p { margin: .4rem 0; }
 .tale .links { margin-top: 2rem; padding: .7rem 1.2rem; background: var(--tale-card); border-radius: 4px; font-size: .92em; overflow-wrap: anywhere; }
 
 /* A play: the still picture, or the moving one of its script. */
-.tale .play { margin: 2rem 0; padding: 1rem 1.1rem 1.1rem; background: var(--tale-card); border: 1px solid var(--ink-3); border-radius: 8px; }
+.tale .play { margin: 2rem 0; padding: 1rem 1.1rem 1.1rem; background: var(--tale-card); border: 1px solid var(--rule); border-radius: 8px; }
 .play img, .play svg { display: block; width: 100%; height: auto; max-width: 30rem; margin: 0 auto; border-radius: 6px; background: var(--tale-paper); touch-action: none; }
 .tale .play p { font-size: .88em; line-height: 1.45; }
 .tale .play .say { font-size: 1em; min-height: 3.1em; margin: .7rem 0 .2rem; }
