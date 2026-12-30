@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Each House a List of Greys: Math 3.0 Tales</title>
+<meta name="description" content="Each House a List of Greys, a tale of Math 3.0. The World That Would Not Tear, chapter 7: The Painter of Lands.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/G1/07-05/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/G1/07-05/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/G1/07-05/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/G1/07-05/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/G1/07-05/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/G1/">G1 · The World That Would Not Tear</a> · Chapter 7. The Painter of Lands</p>
+<h1>Each House a List of Greys</h1>
+</header>
+<p>“Return to sender” was not possible, for there was no sender on the
+envelope either. Edmund put the letter on Victor’s table and wiped his
+forehead. A hundred and four stairs, and in thirty years as a postmaster
+he had not had such a thing. Three painted squares: black, middle grey,
+white. Not a word besides.</p>
+<p>Professor Abel looked at the letter with great interest and said that
+in Topolia there were two paintings of Lake Road, both by Victor, and
+both in the post office. Perhaps one could begin there.</p>
+<p>Can a house be found from nothing but the shades it has in some
+paintings?</p>
+<h2 id="two-paintings-of-one-road">Two paintings of one road</h2>
+<p>Lake Road begins at the gatehouse, runs once round the lake and ends
+at a high wall. Behind the wall stands the gatehouse again, but nobody
+gets over the wall, and so the two ends of the road are as far from each
+other as two houses can be. We give each house a number
+<span class="keep"><span class="tex">t</span>:</span>
+the gatehouse has
+<span class="keep"><span class="tex">0</span>,</span>
+the middle of the road has
+<span class="keep"><span class="tex">\frac12</span>,</span>
+and the numbers go on up to the wall, which would be
+<span class="keep"><span class="tex">1</span>.</span>
+The place
+<span class="tex">1</span>
+itself does not belong to the road.</p>
+<p>A <strong>painting</strong> here is always a picture without an edge.
+It gives each place a <strong>shade</strong> from
+<span class="tex">0</span>
+for black to
+<span class="tex">1</span>
+for white, and places that are near on the road get shades that are
+near. In Victor’s first painting the gatehouse is white. Then the road
+grows darker, is black in the middle and becomes white again. In the
+second painting it starts in a middle grey, rises to white, sinks to
+black and comes back to grey. The numbers in the table are rounded to
+two places.</p>
+<table>
+<thead>
+<tr>
+<th>House</th>
+<th>0</th>
+<th>1/8</th>
+<th>1/4</th>
+<th>3/8</th>
+<th>1/2</th>
+<th>5/8</th>
+<th>3/4</th>
+<th>7/8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Painting 1</td>
+<td>1</td>
+<td>0.85</td>
+<td>0.5</td>
+<td>0.15</td>
+<td>0</td>
+<td>0.15</td>
+<td>0.5</td>
+<td>0.85</td>
+</tr>
+<tr>
+<td>Painting 2</td>
+<td>0.5</td>
+<td>0.85</td>
+<td>1</td>
+<td>0.85</td>
+<td>0.5</td>
+<td>0.15</td>
+<td>0</td>
+<td>0.15</td>
+</tr>
+</tbody>
+</table>
+<p>The first painting alone does not find a house. The houses
+<span class="tex">\frac18</span>
+and
+<span class="tex">\frac78</span>
+both have the shade
+<span class="keep"><span class="tex">0.85</span>.</span>
+But the second painting tells them apart, and in the same way it tells
+apart each pair that the first one leaves together. So each house has a
+list of two shades, and no two houses have the same list. We call this
+list the <strong>address</strong> of the house.</p>
+<figure>
+<img alt="Figure 1. Lake Road, pulled straight, in the two paintings. The ring at the right end is empty, because the wall does not belong to the road." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo strips of the road with the shades of the two paintings%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Crect x='110' y='20' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='112.65' y='20' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='115.3' y='20' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='117.95' y='20' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='120.6' y='20' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='123.25' y='20' width='3.25' height='44' rx='0' fill='%23fdfdfd' fill-opacity='1'/%3E%3Crect x='125.9' y='20' width='3.25' height='44' rx='0' fill='%23fcfcfc' fill-opacity='1'/%3E%3Crect x='128.55' y='20' width='3.25' height='44' rx='0' fill='%23fbfbfb' fill-opacity='1'/%3E%3Crect x='131.2' y='20' width='3.25' height='44' rx='0' fill='%23fafafa' fill-opacity='1'/%3E%3Crect x='133.85' y='20' width='3.25' height='44' rx='0' fill='%23f9f9f9' fill-opacity='1'/%3E%3Crect x='136.5' y='20' width='3.25' height='44' rx='0' fill='%23f8f8f8' fill-opacity='1'/%3E%3Crect x='139.15' y='20' width='3.25' height='44' rx='0' fill='%23f7f7f7' fill-opacity='1'/%3E%3Crect x='141.8' y='20' width='3.25' height='44' rx='0' fill='%23f5f5f5' fill-opacity='1'/%3E%3Crect x='144.45' y='20' width='3.25' height='44' rx='0' fill='%23f4f4f4' fill-opacity='1'/%3E%3Crect x='147.1' y='20' width='3.25' height='44' rx='0' fill='%23f2f2f2' fill-opacity='1'/%3E%3Crect x='149.75' y='20' width='3.25' height='44' rx='0' fill='%23f0f0f0' fill-opacity='1'/%3E%3Crect x='152.4' y='20' width='3.25' height='44' rx='0' fill='%23eeeeee' fill-opacity='1'/%3E%3Crect x='155.05' y='20' width='3.25' height='44' rx='0' fill='%23ececec' fill-opacity='1'/%3E%3Crect x='157.7' y='20' width='3.25' height='44' rx='0' fill='%23eaeaea' fill-opacity='1'/%3E%3Crect x='160.35' y='20' width='3.25' height='44' rx='0' fill='%23e8e8e8' fill-opacity='1'/%3E%3Crect x='163' y='20' width='3.25' height='44' rx='0' fill='%23e5e5e5' fill-opacity='1'/%3E%3Crect x='165.65' y='20' width='3.25' height='44' rx='0' fill='%23e3e3e3' fill-opacity='1'/%3E%3Crect x='168.3' y='20' width='3.25' height='44' rx='0' fill='%23e0e0e0' fill-opacity='1'/%3E%3Crect x='170.95' y='20' width='3.25' height='44' rx='0' fill='%23dedede' fill-opacity='1'/%3E%3Crect x='173.6' y='20' width='3.25' height='44' rx='0' fill='%23dbdbdb' fill-opacity='1'/%3E%3Crect x='176.25' y='20' width='3.25' height='44' rx='0' fill='%23d8d8d8' fill-opacity='1'/%3E%3Crect x='178.9' y='20' width='3.25' height='44' rx='0' fill='%23d5d5d5' fill-opacity='1'/%3E%3Crect x='181.55' y='20' width='3.25' height='44' rx='0' fill='%23d2d2d2' fill-opacity='1'/%3E%3Crect x='184.2' y='20' width='3.25' height='44' rx='0' fill='%23cfcfcf' fill-opacity='1'/%3E%3Crect x='186.85' y='20' width='3.25' height='44' rx='0' fill='%23cccccc' fill-opacity='1'/%3E%3Crect x='189.5' y='20' width='3.25' height='44' rx='0' fill='%23c9c9c9' fill-opacity='1'/%3E%3Crect x='192.15' y='20' width='3.25' height='44' rx='0' fill='%23c6c6c6' fill-opacity='1'/%3E%3Crect x='194.8' y='20' width='3.25' height='44' rx='0' fill='%23c2c2c2' fill-opacity='1'/%3E%3Crect x='197.45' y='20' width='3.25' height='44' rx='0' fill='%23bfbfbf' fill-opacity='1'/%3E%3Crect x='200.1' y='20' width='3.25' height='44' rx='0' fill='%23bbbbbb' fill-opacity='1'/%3E%3Crect x='202.75' y='20' width='3.25' height='44' rx='0' fill='%23b8b8b8' fill-opacity='1'/%3E%3Crect x='205.4' y='20' width='3.25' height='44' rx='0' fill='%23b4b4b4' fill-opacity='1'/%3E%3Crect x='208.05' y='20' width='3.25' height='44' rx='0' fill='%23b0b0b0' fill-opacity='1'/%3E%3Crect x='210.7' y='20' width='3.25' height='44' rx='0' fill='%23adadad' fill-opacity='1'/%3E%3Crect x='213.35' y='20' width='3.25' height='44' rx='0' fill='%23a9a9a9' fill-opacity='1'/%3E%3Crect x='216' y='20' width='3.25' height='44' rx='0' fill='%23a5a5a5' fill-opacity='1'/%3E%3Crect x='218.65' y='20' width='3.25' height='44' rx='0' fill='%23a1a1a1' fill-opacity='1'/%3E%3Crect x='221.3' y='20' width='3.25' height='44' rx='0' fill='%239d9d9d' fill-opacity='1'/%3E%3Crect x='223.95' y='20' width='3.25' height='44' rx='0' fill='%23999999' fill-opacity='1'/%3E%3Crect x='226.6' y='20' width='3.25' height='44' rx='0' fill='%23959595' fill-opacity='1'/%3E%3Crect x='229.25' y='20' width='3.25' height='44' rx='0' fill='%23919191' fill-opacity='1'/%3E%3Crect x='231.9' y='20' width='3.25' height='44' rx='0' fill='%238d8d8d' fill-opacity='1'/%3E%3Crect x='234.55' y='20' width='3.25' height='44' rx='0' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='237.2' y='20' width='3.25' height='44' rx='0' fill='%23868686' fill-opacity='1'/%3E%3Crect x='239.85' y='20' width='3.25' height='44' rx='0' fill='%23828282' fill-opacity='1'/%3E%3Crect x='242.5' y='20' width='3.25' height='44' rx='0' fill='%237d7d7d' fill-opacity='1'/%3E%3Crect x='245.15' y='20' width='3.25' height='44' rx='0' fill='%23797979' fill-opacity='1'/%3E%3Crect x='247.8' y='20' width='3.25' height='44' rx='0' fill='%23757575' fill-opacity='1'/%3E%3Crect x='250.45' y='20' width='3.25' height='44' rx='0' fill='%23727272' fill-opacity='1'/%3E%3Crect x='253.1' y='20' width='3.25' height='44' rx='0' fill='%236e6e6e' fill-opacity='1'/%3E%3Crect x='255.75' y='20' width='3.25' height='44' rx='0' fill='%236a6a6a' fill-opacity='1'/%3E%3Crect x='258.4' y='20' width='3.25' height='44' rx='0' fill='%23666666' fill-opacity='1'/%3E%3Crect x='261.05' y='20' width='3.25' height='44' rx='0' fill='%23626262' fill-opacity='1'/%3E%3Crect x='263.7' y='20' width='3.25' height='44' rx='0' fill='%235e5e5e' fill-opacity='1'/%3E%3Crect x='266.35' y='20' width='3.25' height='44' rx='0' fill='%235a5a5a' fill-opacity='1'/%3E%3Crect x='269' y='20' width='3.25' height='44' rx='0' fill='%23565656' fill-opacity='1'/%3E%3Crect x='271.65' y='20' width='3.25' height='44' rx='0' fill='%23525252' fill-opacity='1'/%3E%3Crect x='274.3' y='20' width='3.25' height='44' rx='0' fill='%234f4f4f' fill-opacity='1'/%3E%3Crect x='276.95' y='20' width='3.25' height='44' rx='0' fill='%234b4b4b' fill-opacity='1'/%3E%3Crect x='279.6' y='20' width='3.25' height='44' rx='0' fill='%23474747' fill-opacity='1'/%3E%3Crect x='282.25' y='20' width='3.25' height='44' rx='0' fill='%23444444' fill-opacity='1'/%3E%3Crect x='284.9' y='20' width='3.25' height='44' rx='0' fill='%23404040' fill-opacity='1'/%3E%3Crect x='287.55' y='20' width='3.25' height='44' rx='0' fill='%233d3d3d' fill-opacity='1'/%3E%3Crect x='290.2' y='20' width='3.25' height='44' rx='0' fill='%23393939' fill-opacity='1'/%3E%3Crect x='292.85' y='20' width='3.25' height='44' rx='0' fill='%23363636' fill-opacity='1'/%3E%3Crect x='295.5' y='20' width='3.25' height='44' rx='0' fill='%23333333' fill-opacity='1'/%3E%3Crect x='298.15' y='20' width='3.25' height='44' rx='0' fill='%23303030' fill-opacity='1'/%3E%3Crect x='300.8' y='20' width='3.25' height='44' rx='0' fill='%232d2d2d' fill-opacity='1'/%3E%3Crect x='303.45' y='20' width='3.25' height='44' rx='0' fill='%232a2a2a' fill-opacity='1'/%3E%3Crect x='306.1' y='20' width='3.25' height='44' rx='0' fill='%23272727' fill-opacity='1'/%3E%3Crect x='308.75' y='20' width='3.25' height='44' rx='0' fill='%23242424' fill-opacity='1'/%3E%3Crect x='311.4' y='20' width='3.25' height='44' rx='0' fill='%23212121' fill-opacity='1'/%3E%3Crect x='314.05' y='20' width='3.25' height='44' rx='0' fill='%231f1f1f' fill-opacity='1'/%3E%3Crect x='316.7' y='20' width='3.25' height='44' rx='0' fill='%231c1c1c' fill-opacity='1'/%3E%3Crect x='319.35' y='20' width='3.25' height='44' rx='0' fill='%231a1a1a' fill-opacity='1'/%3E%3Crect x='322' y='20' width='3.25' height='44' rx='0' fill='%23171717' fill-opacity='1'/%3E%3Crect x='324.65' y='20' width='3.25' height='44' rx='0' fill='%23151515' fill-opacity='1'/%3E%3Crect x='327.3' y='20' width='3.25' height='44' rx='0' fill='%23131313' fill-opacity='1'/%3E%3Crect x='329.95' y='20' width='3.25' height='44' rx='0' fill='%23111111' fill-opacity='1'/%3E%3Crect x='332.6' y='20' width='3.25' height='44' rx='0' fill='%230f0f0f' fill-opacity='1'/%3E%3Crect x='335.25' y='20' width='3.25' height='44' rx='0' fill='%230d0d0d' fill-opacity='1'/%3E%3Crect x='337.9' y='20' width='3.25' height='44' rx='0' fill='%230b0b0b' fill-opacity='1'/%3E%3Crect x='340.55' y='20' width='3.25' height='44' rx='0' fill='%230a0a0a' fill-opacity='1'/%3E%3Crect x='343.2' y='20' width='3.25' height='44' rx='0' fill='%23080808' fill-opacity='1'/%3E%3Crect x='345.85' y='20' width='3.25' height='44' rx='0' fill='%23070707' fill-opacity='1'/%3E%3Crect x='348.5' y='20' width='3.25' height='44' rx='0' fill='%23060606' fill-opacity='1'/%3E%3Crect x='351.15' y='20' width='3.25' height='44' rx='0' fill='%23050505' fill-opacity='1'/%3E%3Crect x='353.8' y='20' width='3.25' height='44' rx='0' fill='%23040404' fill-opacity='1'/%3E%3Crect x='356.45' y='20' width='3.25' height='44' rx='0' fill='%23030303' fill-opacity='1'/%3E%3Crect x='359.1' y='20' width='3.25' height='44' rx='0' fill='%23020202' fill-opacity='1'/%3E%3Crect x='361.75' y='20' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='364.4' y='20' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='367.05' y='20' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='369.7' y='20' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='372.35' y='20' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='375' y='20' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='377.65' y='20' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='380.3' y='20' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='382.95' y='20' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='385.6' y='20' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='388.25' y='20' width='3.25' height='44' rx='0' fill='%23020202' fill-opacity='1'/%3E%3Crect x='390.9' y='20' width='3.25' height='44' rx='0' fill='%23030303' fill-opacity='1'/%3E%3Crect x='393.55' y='20' width='3.25' height='44' rx='0' fill='%23040404' fill-opacity='1'/%3E%3Crect x='396.2' y='20' width='3.25' height='44' rx='0' fill='%23050505' fill-opacity='1'/%3E%3Crect x='398.85' y='20' width='3.25' height='44' rx='0' fill='%23060606' fill-opacity='1'/%3E%3Crect x='401.5' y='20' width='3.25' height='44' rx='0' fill='%23070707' fill-opacity='1'/%3E%3Crect x='404.15' y='20' width='3.25' height='44' rx='0' fill='%23080808' fill-opacity='1'/%3E%3Crect x='406.8' y='20' width='3.25' height='44' rx='0' fill='%230a0a0a' fill-opacity='1'/%3E%3Crect x='409.45' y='20' width='3.25' height='44' rx='0' fill='%230b0b0b' fill-opacity='1'/%3E%3Crect x='412.1' y='20' width='3.25' height='44' rx='0' fill='%230d0d0d' fill-opacity='1'/%3E%3Crect x='414.75' y='20' width='3.25' height='44' rx='0' fill='%230f0f0f' fill-opacity='1'/%3E%3Crect x='417.4' y='20' width='3.25' height='44' rx='0' fill='%23111111' fill-opacity='1'/%3E%3Crect x='420.05' y='20' width='3.25' height='44' rx='0' fill='%23131313' fill-opacity='1'/%3E%3Crect x='422.7' y='20' width='3.25' height='44' rx='0' fill='%23151515' fill-opacity='1'/%3E%3Crect x='425.35' y='20' width='3.25' height='44' rx='0' fill='%23171717' fill-opacity='1'/%3E%3Crect x='428' y='20' width='3.25' height='44' rx='0' fill='%231a1a1a' fill-opacity='1'/%3E%3Crect x='430.65' y='20' width='3.25' height='44' rx='0' fill='%231c1c1c' fill-opacity='1'/%3E%3Crect x='433.3' y='20' width='3.25' height='44' rx='0' fill='%231f1f1f' fill-opacity='1'/%3E%3Crect x='435.95' y='20' width='3.25' height='44' rx='0' fill='%23212121' fill-opacity='1'/%3E%3Crect x='438.6' y='20' width='3.25' height='44' rx='0' fill='%23242424' fill-opacity='1'/%3E%3Crect x='441.25' y='20' width='3.25' height='44' rx='0' fill='%23272727' fill-opacity='1'/%3E%3Crect x='443.9' y='20' width='3.25' height='44' rx='0' fill='%232a2a2a' fill-opacity='1'/%3E%3Crect x='446.55' y='20' width='3.25' height='44' rx='0' fill='%232d2d2d' fill-opacity='1'/%3E%3Crect x='449.2' y='20' width='3.25' height='44' rx='0' fill='%23303030' fill-opacity='1'/%3E%3Crect x='451.85' y='20' width='3.25' height='44' rx='0' fill='%23333333' fill-opacity='1'/%3E%3Crect x='454.5' y='20' width='3.25' height='44' rx='0' fill='%23363636' fill-opacity='1'/%3E%3Crect x='457.15' y='20' width='3.25' height='44' rx='0' fill='%23393939' fill-opacity='1'/%3E%3Crect x='459.8' y='20' width='3.25' height='44' rx='0' fill='%233d3d3d' fill-opacity='1'/%3E%3Crect x='462.45' y='20' width='3.25' height='44' rx='0' fill='%23404040' fill-opacity='1'/%3E%3Crect x='465.1' y='20' width='3.25' height='44' rx='0' fill='%23444444' fill-opacity='1'/%3E%3Crect x='467.75' y='20' width='3.25' height='44' rx='0' fill='%23474747' fill-opacity='1'/%3E%3Crect x='470.4' y='20' width='3.25' height='44' rx='0' fill='%234b4b4b' fill-opacity='1'/%3E%3Crect x='473.05' y='20' width='3.25' height='44' rx='0' fill='%234f4f4f' fill-opacity='1'/%3E%3Crect x='475.7' y='20' width='3.25' height='44' rx='0' fill='%23525252' fill-opacity='1'/%3E%3Crect x='478.35' y='20' width='3.25' height='44' rx='0' fill='%23565656' fill-opacity='1'/%3E%3Crect x='481' y='20' width='3.25' height='44' rx='0' fill='%235a5a5a' fill-opacity='1'/%3E%3Crect x='483.65' y='20' width='3.25' height='44' rx='0' fill='%235e5e5e' fill-opacity='1'/%3E%3Crect x='486.3' y='20' width='3.25' height='44' rx='0' fill='%23626262' fill-opacity='1'/%3E%3Crect x='488.95' y='20' width='3.25' height='44' rx='0' fill='%23666666' fill-opacity='1'/%3E%3Crect x='491.6' y='20' width='3.25' height='44' rx='0' fill='%236a6a6a' fill-opacity='1'/%3E%3Crect x='494.25' y='20' width='3.25' height='44' rx='0' fill='%236e6e6e' fill-opacity='1'/%3E%3Crect x='496.9' y='20' width='3.25' height='44' rx='0' fill='%23727272' fill-opacity='1'/%3E%3Crect x='499.55' y='20' width='3.25' height='44' rx='0' fill='%23757575' fill-opacity='1'/%3E%3Crect x='502.2' y='20' width='3.25' height='44' rx='0' fill='%23797979' fill-opacity='1'/%3E%3Crect x='504.85' y='20' width='3.25' height='44' rx='0' fill='%237d7d7d' fill-opacity='1'/%3E%3Crect x='507.5' y='20' width='3.25' height='44' rx='0' fill='%23828282' fill-opacity='1'/%3E%3Crect x='510.15' y='20' width='3.25' height='44' rx='0' fill='%23868686' fill-opacity='1'/%3E%3Crect x='512.8' y='20' width='3.25' height='44' rx='0' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='515.45' y='20' width='3.25' height='44' rx='0' fill='%238d8d8d' fill-opacity='1'/%3E%3Crect x='518.1' y='20' width='3.25' height='44' rx='0' fill='%23919191' fill-opacity='1'/%3E%3Crect x='520.75' y='20' width='3.25' height='44' rx='0' fill='%23959595' fill-opacity='1'/%3E%3Crect x='523.4' y='20' width='3.25' height='44' rx='0' fill='%23999999' fill-opacity='1'/%3E%3Crect x='526.05' y='20' width='3.25' height='44' rx='0' fill='%239d9d9d' fill-opacity='1'/%3E%3Crect x='528.7' y='20' width='3.25' height='44' rx='0' fill='%23a1a1a1' fill-opacity='1'/%3E%3Crect x='531.35' y='20' width='3.25' height='44' rx='0' fill='%23a5a5a5' fill-opacity='1'/%3E%3Crect x='534' y='20' width='3.25' height='44' rx='0' fill='%23a9a9a9' fill-opacity='1'/%3E%3Crect x='536.65' y='20' width='3.25' height='44' rx='0' fill='%23adadad' fill-opacity='1'/%3E%3Crect x='539.3' y='20' width='3.25' height='44' rx='0' fill='%23b0b0b0' fill-opacity='1'/%3E%3Crect x='541.95' y='20' width='3.25' height='44' rx='0' fill='%23b4b4b4' fill-opacity='1'/%3E%3Crect x='544.6' y='20' width='3.25' height='44' rx='0' fill='%23b8b8b8' fill-opacity='1'/%3E%3Crect x='547.25' y='20' width='3.25' height='44' rx='0' fill='%23bbbbbb' fill-opacity='1'/%3E%3Crect x='549.9' y='20' width='3.25' height='44' rx='0' fill='%23bfbfbf' fill-opacity='1'/%3E%3Crect x='552.55' y='20' width='3.25' height='44' rx='0' fill='%23c2c2c2' fill-opacity='1'/%3E%3Crect x='555.2' y='20' width='3.25' height='44' rx='0' fill='%23c6c6c6' fill-opacity='1'/%3E%3Crect x='557.85' y='20' width='3.25' height='44' rx='0' fill='%23c9c9c9' fill-opacity='1'/%3E%3Crect x='560.5' y='20' width='3.25' height='44' rx='0' fill='%23cccccc' fill-opacity='1'/%3E%3Crect x='563.15' y='20' width='3.25' height='44' rx='0' fill='%23cfcfcf' fill-opacity='1'/%3E%3Crect x='565.8' y='20' width='3.25' height='44' rx='0' fill='%23d2d2d2' fill-opacity='1'/%3E%3Crect x='568.45' y='20' width='3.25' height='44' rx='0' fill='%23d5d5d5' fill-opacity='1'/%3E%3Crect x='571.1' y='20' width='3.25' height='44' rx='0' fill='%23d8d8d8' fill-opacity='1'/%3E%3Crect x='573.75' y='20' width='3.25' height='44' rx='0' fill='%23dbdbdb' fill-opacity='1'/%3E%3Crect x='576.4' y='20' width='3.25' height='44' rx='0' fill='%23dedede' fill-opacity='1'/%3E%3Crect x='579.05' y='20' width='3.25' height='44' rx='0' fill='%23e0e0e0' fill-opacity='1'/%3E%3Crect x='581.7' y='20' width='3.25' height='44' rx='0' fill='%23e3e3e3' fill-opacity='1'/%3E%3Crect x='584.35' y='20' width='3.25' height='44' rx='0' fill='%23e5e5e5' fill-opacity='1'/%3E%3Crect x='587' y='20' width='3.25' height='44' rx='0' fill='%23e8e8e8' fill-opacity='1'/%3E%3Crect x='589.65' y='20' width='3.25' height='44' rx='0' fill='%23eaeaea' fill-opacity='1'/%3E%3Crect x='592.3' y='20' width='3.25' height='44' rx='0' fill='%23ececec' fill-opacity='1'/%3E%3Crect x='594.95' y='20' width='3.25' height='44' rx='0' fill='%23eeeeee' fill-opacity='1'/%3E%3Crect x='597.6' y='20' width='3.25' height='44' rx='0' fill='%23f0f0f0' fill-opacity='1'/%3E%3Crect x='600.25' y='20' width='3.25' height='44' rx='0' fill='%23f2f2f2' fill-opacity='1'/%3E%3Crect x='602.9' y='20' width='3.25' height='44' rx='0' fill='%23f4f4f4' fill-opacity='1'/%3E%3Crect x='605.55' y='20' width='3.25' height='44' rx='0' fill='%23f5f5f5' fill-opacity='1'/%3E%3Crect x='608.2' y='20' width='3.25' height='44' rx='0' fill='%23f7f7f7' fill-opacity='1'/%3E%3Crect x='610.85' y='20' width='3.25' height='44' rx='0' fill='%23f8f8f8' fill-opacity='1'/%3E%3Crect x='613.5' y='20' width='3.25' height='44' rx='0' fill='%23f9f9f9' fill-opacity='1'/%3E%3Crect x='616.15' y='20' width='3.25' height='44' rx='0' fill='%23fafafa' fill-opacity='1'/%3E%3Crect x='618.8' y='20' width='3.25' height='44' rx='0' fill='%23fbfbfb' fill-opacity='1'/%3E%3Crect x='621.45' y='20' width='3.25' height='44' rx='0' fill='%23fcfcfc' fill-opacity='1'/%3E%3Crect x='624.1' y='20' width='3.25' height='44' rx='0' fill='%23fdfdfd' fill-opacity='1'/%3E%3Crect x='626.75' y='20' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='629.4' y='20' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='632.05' y='20' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='634.7' y='20' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='637.35' y='20' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='110' y='20' width='530' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='98' y='48' fill='%232b2b2b' text-anchor='end' font-size='15'%3Epainting 1%3C/text%3E%3Crect x='110' y='82' width='3.25' height='44' rx='0' fill='%23828282' fill-opacity='1'/%3E%3Crect x='112.65' y='82' width='3.25' height='44' rx='0' fill='%23868686' fill-opacity='1'/%3E%3Crect x='115.3' y='82' width='3.25' height='44' rx='0' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='117.95' y='82' width='3.25' height='44' rx='0' fill='%238d8d8d' fill-opacity='1'/%3E%3Crect x='120.6' y='82' width='3.25' height='44' rx='0' fill='%23919191' fill-opacity='1'/%3E%3Crect x='123.25' y='82' width='3.25' height='44' rx='0' fill='%23959595' fill-opacity='1'/%3E%3Crect x='125.9' y='82' width='3.25' height='44' rx='0' fill='%23999999' fill-opacity='1'/%3E%3Crect x='128.55' y='82' width='3.25' height='44' rx='0' fill='%239d9d9d' fill-opacity='1'/%3E%3Crect x='131.2' y='82' width='3.25' height='44' rx='0' fill='%23a1a1a1' fill-opacity='1'/%3E%3Crect x='133.85' y='82' width='3.25' height='44' rx='0' fill='%23a5a5a5' fill-opacity='1'/%3E%3Crect x='136.5' y='82' width='3.25' height='44' rx='0' fill='%23a9a9a9' fill-opacity='1'/%3E%3Crect x='139.15' y='82' width='3.25' height='44' rx='0' fill='%23adadad' fill-opacity='1'/%3E%3Crect x='141.8' y='82' width='3.25' height='44' rx='0' fill='%23b0b0b0' fill-opacity='1'/%3E%3Crect x='144.45' y='82' width='3.25' height='44' rx='0' fill='%23b4b4b4' fill-opacity='1'/%3E%3Crect x='147.1' y='82' width='3.25' height='44' rx='0' fill='%23b8b8b8' fill-opacity='1'/%3E%3Crect x='149.75' y='82' width='3.25' height='44' rx='0' fill='%23bbbbbb' fill-opacity='1'/%3E%3Crect x='152.4' y='82' width='3.25' height='44' rx='0' fill='%23bfbfbf' fill-opacity='1'/%3E%3Crect x='155.05' y='82' width='3.25' height='44' rx='0' fill='%23c2c2c2' fill-opacity='1'/%3E%3Crect x='157.7' y='82' width='3.25' height='44' rx='0' fill='%23c6c6c6' fill-opacity='1'/%3E%3Crect x='160.35' y='82' width='3.25' height='44' rx='0' fill='%23c9c9c9' fill-opacity='1'/%3E%3Crect x='163' y='82' width='3.25' height='44' rx='0' fill='%23cccccc' fill-opacity='1'/%3E%3Crect x='165.65' y='82' width='3.25' height='44' rx='0' fill='%23cfcfcf' fill-opacity='1'/%3E%3Crect x='168.3' y='82' width='3.25' height='44' rx='0' fill='%23d2d2d2' fill-opacity='1'/%3E%3Crect x='170.95' y='82' width='3.25' height='44' rx='0' fill='%23d5d5d5' fill-opacity='1'/%3E%3Crect x='173.6' y='82' width='3.25' height='44' rx='0' fill='%23d8d8d8' fill-opacity='1'/%3E%3Crect x='176.25' y='82' width='3.25' height='44' rx='0' fill='%23dbdbdb' fill-opacity='1'/%3E%3Crect x='178.9' y='82' width='3.25' height='44' rx='0' fill='%23dedede' fill-opacity='1'/%3E%3Crect x='181.55' y='82' width='3.25' height='44' rx='0' fill='%23e0e0e0' fill-opacity='1'/%3E%3Crect x='184.2' y='82' width='3.25' height='44' rx='0' fill='%23e3e3e3' fill-opacity='1'/%3E%3Crect x='186.85' y='82' width='3.25' height='44' rx='0' fill='%23e5e5e5' fill-opacity='1'/%3E%3Crect x='189.5' y='82' width='3.25' height='44' rx='0' fill='%23e8e8e8' fill-opacity='1'/%3E%3Crect x='192.15' y='82' width='3.25' height='44' rx='0' fill='%23eaeaea' fill-opacity='1'/%3E%3Crect x='194.8' y='82' width='3.25' height='44' rx='0' fill='%23ececec' fill-opacity='1'/%3E%3Crect x='197.45' y='82' width='3.25' height='44' rx='0' fill='%23eeeeee' fill-opacity='1'/%3E%3Crect x='200.1' y='82' width='3.25' height='44' rx='0' fill='%23f0f0f0' fill-opacity='1'/%3E%3Crect x='202.75' y='82' width='3.25' height='44' rx='0' fill='%23f2f2f2' fill-opacity='1'/%3E%3Crect x='205.4' y='82' width='3.25' height='44' rx='0' fill='%23f4f4f4' fill-opacity='1'/%3E%3Crect x='208.05' y='82' width='3.25' height='44' rx='0' fill='%23f5f5f5' fill-opacity='1'/%3E%3Crect x='210.7' y='82' width='3.25' height='44' rx='0' fill='%23f7f7f7' fill-opacity='1'/%3E%3Crect x='213.35' y='82' width='3.25' height='44' rx='0' fill='%23f8f8f8' fill-opacity='1'/%3E%3Crect x='216' y='82' width='3.25' height='44' rx='0' fill='%23f9f9f9' fill-opacity='1'/%3E%3Crect x='218.65' y='82' width='3.25' height='44' rx='0' fill='%23fafafa' fill-opacity='1'/%3E%3Crect x='221.3' y='82' width='3.25' height='44' rx='0' fill='%23fbfbfb' fill-opacity='1'/%3E%3Crect x='223.95' y='82' width='3.25' height='44' rx='0' fill='%23fcfcfc' fill-opacity='1'/%3E%3Crect x='226.6' y='82' width='3.25' height='44' rx='0' fill='%23fdfdfd' fill-opacity='1'/%3E%3Crect x='229.25' y='82' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='231.9' y='82' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='234.55' y='82' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='237.2' y='82' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='239.85' y='82' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='242.5' y='82' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='245.15' y='82' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='247.8' y='82' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='250.45' y='82' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='253.1' y='82' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='255.75' y='82' width='3.25' height='44' rx='0' fill='%23fdfdfd' fill-opacity='1'/%3E%3Crect x='258.4' y='82' width='3.25' height='44' rx='0' fill='%23fcfcfc' fill-opacity='1'/%3E%3Crect x='261.05' y='82' width='3.25' height='44' rx='0' fill='%23fbfbfb' fill-opacity='1'/%3E%3Crect x='263.7' y='82' width='3.25' height='44' rx='0' fill='%23fafafa' fill-opacity='1'/%3E%3Crect x='266.35' y='82' width='3.25' height='44' rx='0' fill='%23f9f9f9' fill-opacity='1'/%3E%3Crect x='269' y='82' width='3.25' height='44' rx='0' fill='%23f8f8f8' fill-opacity='1'/%3E%3Crect x='271.65' y='82' width='3.25' height='44' rx='0' fill='%23f7f7f7' fill-opacity='1'/%3E%3Crect x='274.3' y='82' width='3.25' height='44' rx='0' fill='%23f5f5f5' fill-opacity='1'/%3E%3Crect x='276.95' y='82' width='3.25' height='44' rx='0' fill='%23f4f4f4' fill-opacity='1'/%3E%3Crect x='279.6' y='82' width='3.25' height='44' rx='0' fill='%23f2f2f2' fill-opacity='1'/%3E%3Crect x='282.25' y='82' width='3.25' height='44' rx='0' fill='%23f0f0f0' fill-opacity='1'/%3E%3Crect x='284.9' y='82' width='3.25' height='44' rx='0' fill='%23eeeeee' fill-opacity='1'/%3E%3Crect x='287.55' y='82' width='3.25' height='44' rx='0' fill='%23ececec' fill-opacity='1'/%3E%3Crect x='290.2' y='82' width='3.25' height='44' rx='0' fill='%23eaeaea' fill-opacity='1'/%3E%3Crect x='292.85' y='82' width='3.25' height='44' rx='0' fill='%23e8e8e8' fill-opacity='1'/%3E%3Crect x='295.5' y='82' width='3.25' height='44' rx='0' fill='%23e5e5e5' fill-opacity='1'/%3E%3Crect x='298.15' y='82' width='3.25' height='44' rx='0' fill='%23e3e3e3' fill-opacity='1'/%3E%3Crect x='300.8' y='82' width='3.25' height='44' rx='0' fill='%23e0e0e0' fill-opacity='1'/%3E%3Crect x='303.45' y='82' width='3.25' height='44' rx='0' fill='%23dedede' fill-opacity='1'/%3E%3Crect x='306.1' y='82' width='3.25' height='44' rx='0' fill='%23dbdbdb' fill-opacity='1'/%3E%3Crect x='308.75' y='82' width='3.25' height='44' rx='0' fill='%23d8d8d8' fill-opacity='1'/%3E%3Crect x='311.4' y='82' width='3.25' height='44' rx='0' fill='%23d5d5d5' fill-opacity='1'/%3E%3Crect x='314.05' y='82' width='3.25' height='44' rx='0' fill='%23d2d2d2' fill-opacity='1'/%3E%3Crect x='316.7' y='82' width='3.25' height='44' rx='0' fill='%23cfcfcf' fill-opacity='1'/%3E%3Crect x='319.35' y='82' width='3.25' height='44' rx='0' fill='%23cccccc' fill-opacity='1'/%3E%3Crect x='322' y='82' width='3.25' height='44' rx='0' fill='%23c9c9c9' fill-opacity='1'/%3E%3Crect x='324.65' y='82' width='3.25' height='44' rx='0' fill='%23c6c6c6' fill-opacity='1'/%3E%3Crect x='327.3' y='82' width='3.25' height='44' rx='0' fill='%23c2c2c2' fill-opacity='1'/%3E%3Crect x='329.95' y='82' width='3.25' height='44' rx='0' fill='%23bfbfbf' fill-opacity='1'/%3E%3Crect x='332.6' y='82' width='3.25' height='44' rx='0' fill='%23bbbbbb' fill-opacity='1'/%3E%3Crect x='335.25' y='82' width='3.25' height='44' rx='0' fill='%23b8b8b8' fill-opacity='1'/%3E%3Crect x='337.9' y='82' width='3.25' height='44' rx='0' fill='%23b4b4b4' fill-opacity='1'/%3E%3Crect x='340.55' y='82' width='3.25' height='44' rx='0' fill='%23b0b0b0' fill-opacity='1'/%3E%3Crect x='343.2' y='82' width='3.25' height='44' rx='0' fill='%23adadad' fill-opacity='1'/%3E%3Crect x='345.85' y='82' width='3.25' height='44' rx='0' fill='%23a9a9a9' fill-opacity='1'/%3E%3Crect x='348.5' y='82' width='3.25' height='44' rx='0' fill='%23a5a5a5' fill-opacity='1'/%3E%3Crect x='351.15' y='82' width='3.25' height='44' rx='0' fill='%23a1a1a1' fill-opacity='1'/%3E%3Crect x='353.8' y='82' width='3.25' height='44' rx='0' fill='%239d9d9d' fill-opacity='1'/%3E%3Crect x='356.45' y='82' width='3.25' height='44' rx='0' fill='%23999999' fill-opacity='1'/%3E%3Crect x='359.1' y='82' width='3.25' height='44' rx='0' fill='%23959595' fill-opacity='1'/%3E%3Crect x='361.75' y='82' width='3.25' height='44' rx='0' fill='%23919191' fill-opacity='1'/%3E%3Crect x='364.4' y='82' width='3.25' height='44' rx='0' fill='%238d8d8d' fill-opacity='1'/%3E%3Crect x='367.05' y='82' width='3.25' height='44' rx='0' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='369.7' y='82' width='3.25' height='44' rx='0' fill='%23868686' fill-opacity='1'/%3E%3Crect x='372.35' y='82' width='3.25' height='44' rx='0' fill='%23828282' fill-opacity='1'/%3E%3Crect x='375' y='82' width='3.25' height='44' rx='0' fill='%237d7d7d' fill-opacity='1'/%3E%3Crect x='377.65' y='82' width='3.25' height='44' rx='0' fill='%23797979' fill-opacity='1'/%3E%3Crect x='380.3' y='82' width='3.25' height='44' rx='0' fill='%23757575' fill-opacity='1'/%3E%3Crect x='382.95' y='82' width='3.25' height='44' rx='0' fill='%23727272' fill-opacity='1'/%3E%3Crect x='385.6' y='82' width='3.25' height='44' rx='0' fill='%236e6e6e' fill-opacity='1'/%3E%3Crect x='388.25' y='82' width='3.25' height='44' rx='0' fill='%236a6a6a' fill-opacity='1'/%3E%3Crect x='390.9' y='82' width='3.25' height='44' rx='0' fill='%23666666' fill-opacity='1'/%3E%3Crect x='393.55' y='82' width='3.25' height='44' rx='0' fill='%23626262' fill-opacity='1'/%3E%3Crect x='396.2' y='82' width='3.25' height='44' rx='0' fill='%235e5e5e' fill-opacity='1'/%3E%3Crect x='398.85' y='82' width='3.25' height='44' rx='0' fill='%235a5a5a' fill-opacity='1'/%3E%3Crect x='401.5' y='82' width='3.25' height='44' rx='0' fill='%23565656' fill-opacity='1'/%3E%3Crect x='404.15' y='82' width='3.25' height='44' rx='0' fill='%23525252' fill-opacity='1'/%3E%3Crect x='406.8' y='82' width='3.25' height='44' rx='0' fill='%234f4f4f' fill-opacity='1'/%3E%3Crect x='409.45' y='82' width='3.25' height='44' rx='0' fill='%234b4b4b' fill-opacity='1'/%3E%3Crect x='412.1' y='82' width='3.25' height='44' rx='0' fill='%23474747' fill-opacity='1'/%3E%3Crect x='414.75' y='82' width='3.25' height='44' rx='0' fill='%23444444' fill-opacity='1'/%3E%3Crect x='417.4' y='82' width='3.25' height='44' rx='0' fill='%23404040' fill-opacity='1'/%3E%3Crect x='420.05' y='82' width='3.25' height='44' rx='0' fill='%233d3d3d' fill-opacity='1'/%3E%3Crect x='422.7' y='82' width='3.25' height='44' rx='0' fill='%23393939' fill-opacity='1'/%3E%3Crect x='425.35' y='82' width='3.25' height='44' rx='0' fill='%23363636' fill-opacity='1'/%3E%3Crect x='428' y='82' width='3.25' height='44' rx='0' fill='%23333333' fill-opacity='1'/%3E%3Crect x='430.65' y='82' width='3.25' height='44' rx='0' fill='%23303030' fill-opacity='1'/%3E%3Crect x='433.3' y='82' width='3.25' height='44' rx='0' fill='%232d2d2d' fill-opacity='1'/%3E%3Crect x='435.95' y='82' width='3.25' height='44' rx='0' fill='%232a2a2a' fill-opacity='1'/%3E%3Crect x='438.6' y='82' width='3.25' height='44' rx='0' fill='%23272727' fill-opacity='1'/%3E%3Crect x='441.25' y='82' width='3.25' height='44' rx='0' fill='%23242424' fill-opacity='1'/%3E%3Crect x='443.9' y='82' width='3.25' height='44' rx='0' fill='%23212121' fill-opacity='1'/%3E%3Crect x='446.55' y='82' width='3.25' height='44' rx='0' fill='%231f1f1f' fill-opacity='1'/%3E%3Crect x='449.2' y='82' width='3.25' height='44' rx='0' fill='%231c1c1c' fill-opacity='1'/%3E%3Crect x='451.85' y='82' width='3.25' height='44' rx='0' fill='%231a1a1a' fill-opacity='1'/%3E%3Crect x='454.5' y='82' width='3.25' height='44' rx='0' fill='%23171717' fill-opacity='1'/%3E%3Crect x='457.15' y='82' width='3.25' height='44' rx='0' fill='%23151515' fill-opacity='1'/%3E%3Crect x='459.8' y='82' width='3.25' height='44' rx='0' fill='%23131313' fill-opacity='1'/%3E%3Crect x='462.45' y='82' width='3.25' height='44' rx='0' fill='%23111111' fill-opacity='1'/%3E%3Crect x='465.1' y='82' width='3.25' height='44' rx='0' fill='%230f0f0f' fill-opacity='1'/%3E%3Crect x='467.75' y='82' width='3.25' height='44' rx='0' fill='%230d0d0d' fill-opacity='1'/%3E%3Crect x='470.4' y='82' width='3.25' height='44' rx='0' fill='%230b0b0b' fill-opacity='1'/%3E%3Crect x='473.05' y='82' width='3.25' height='44' rx='0' fill='%230a0a0a' fill-opacity='1'/%3E%3Crect x='475.7' y='82' width='3.25' height='44' rx='0' fill='%23080808' fill-opacity='1'/%3E%3Crect x='478.35' y='82' width='3.25' height='44' rx='0' fill='%23070707' fill-opacity='1'/%3E%3Crect x='481' y='82' width='3.25' height='44' rx='0' fill='%23060606' fill-opacity='1'/%3E%3Crect x='483.65' y='82' width='3.25' height='44' rx='0' fill='%23050505' fill-opacity='1'/%3E%3Crect x='486.3' y='82' width='3.25' height='44' rx='0' fill='%23040404' fill-opacity='1'/%3E%3Crect x='488.95' y='82' width='3.25' height='44' rx='0' fill='%23030303' fill-opacity='1'/%3E%3Crect x='491.6' y='82' width='3.25' height='44' rx='0' fill='%23020202' fill-opacity='1'/%3E%3Crect x='494.25' y='82' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='496.9' y='82' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='499.55' y='82' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='502.2' y='82' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='504.85' y='82' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='507.5' y='82' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='510.15' y='82' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='512.8' y='82' width='3.25' height='44' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='515.45' y='82' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='518.1' y='82' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='520.75' y='82' width='3.25' height='44' rx='0' fill='%23020202' fill-opacity='1'/%3E%3Crect x='523.4' y='82' width='3.25' height='44' rx='0' fill='%23030303' fill-opacity='1'/%3E%3Crect x='526.05' y='82' width='3.25' height='44' rx='0' fill='%23040404' fill-opacity='1'/%3E%3Crect x='528.7' y='82' width='3.25' height='44' rx='0' fill='%23050505' fill-opacity='1'/%3E%3Crect x='531.35' y='82' width='3.25' height='44' rx='0' fill='%23060606' fill-opacity='1'/%3E%3Crect x='534' y='82' width='3.25' height='44' rx='0' fill='%23070707' fill-opacity='1'/%3E%3Crect x='536.65' y='82' width='3.25' height='44' rx='0' fill='%23080808' fill-opacity='1'/%3E%3Crect x='539.3' y='82' width='3.25' height='44' rx='0' fill='%230a0a0a' fill-opacity='1'/%3E%3Crect x='541.95' y='82' width='3.25' height='44' rx='0' fill='%230b0b0b' fill-opacity='1'/%3E%3Crect x='544.6' y='82' width='3.25' height='44' rx='0' fill='%230d0d0d' fill-opacity='1'/%3E%3Crect x='547.25' y='82' width='3.25' height='44' rx='0' fill='%230f0f0f' fill-opacity='1'/%3E%3Crect x='549.9' y='82' width='3.25' height='44' rx='0' fill='%23111111' fill-opacity='1'/%3E%3Crect x='552.55' y='82' width='3.25' height='44' rx='0' fill='%23131313' fill-opacity='1'/%3E%3Crect x='555.2' y='82' width='3.25' height='44' rx='0' fill='%23151515' fill-opacity='1'/%3E%3Crect x='557.85' y='82' width='3.25' height='44' rx='0' fill='%23171717' fill-opacity='1'/%3E%3Crect x='560.5' y='82' width='3.25' height='44' rx='0' fill='%231a1a1a' fill-opacity='1'/%3E%3Crect x='563.15' y='82' width='3.25' height='44' rx='0' fill='%231c1c1c' fill-opacity='1'/%3E%3Crect x='565.8' y='82' width='3.25' height='44' rx='0' fill='%231f1f1f' fill-opacity='1'/%3E%3Crect x='568.45' y='82' width='3.25' height='44' rx='0' fill='%23212121' fill-opacity='1'/%3E%3Crect x='571.1' y='82' width='3.25' height='44' rx='0' fill='%23242424' fill-opacity='1'/%3E%3Crect x='573.75' y='82' width='3.25' height='44' rx='0' fill='%23272727' fill-opacity='1'/%3E%3Crect x='576.4' y='82' width='3.25' height='44' rx='0' fill='%232a2a2a' fill-opacity='1'/%3E%3Crect x='579.05' y='82' width='3.25' height='44' rx='0' fill='%232d2d2d' fill-opacity='1'/%3E%3Crect x='581.7' y='82' width='3.25' height='44' rx='0' fill='%23303030' fill-opacity='1'/%3E%3Crect x='584.35' y='82' width='3.25' height='44' rx='0' fill='%23333333' fill-opacity='1'/%3E%3Crect x='587' y='82' width='3.25' height='44' rx='0' fill='%23363636' fill-opacity='1'/%3E%3Crect x='589.65' y='82' width='3.25' height='44' rx='0' fill='%23393939' fill-opacity='1'/%3E%3Crect x='592.3' y='82' width='3.25' height='44' rx='0' fill='%233d3d3d' fill-opacity='1'/%3E%3Crect x='594.95' y='82' width='3.25' height='44' rx='0' fill='%23404040' fill-opacity='1'/%3E%3Crect x='597.6' y='82' width='3.25' height='44' rx='0' fill='%23444444' fill-opacity='1'/%3E%3Crect x='600.25' y='82' width='3.25' height='44' rx='0' fill='%23474747' fill-opacity='1'/%3E%3Crect x='602.9' y='82' width='3.25' height='44' rx='0' fill='%234b4b4b' fill-opacity='1'/%3E%3Crect x='605.55' y='82' width='3.25' height='44' rx='0' fill='%234f4f4f' fill-opacity='1'/%3E%3Crect x='608.2' y='82' width='3.25' height='44' rx='0' fill='%23525252' fill-opacity='1'/%3E%3Crect x='610.85' y='82' width='3.25' height='44' rx='0' fill='%23565656' fill-opacity='1'/%3E%3Crect x='613.5' y='82' width='3.25' height='44' rx='0' fill='%235a5a5a' fill-opacity='1'/%3E%3Crect x='616.15' y='82' width='3.25' height='44' rx='0' fill='%235e5e5e' fill-opacity='1'/%3E%3Crect x='618.8' y='82' width='3.25' height='44' rx='0' fill='%23626262' fill-opacity='1'/%3E%3Crect x='621.45' y='82' width='3.25' height='44' rx='0' fill='%23666666' fill-opacity='1'/%3E%3Crect x='624.1' y='82' width='3.25' height='44' rx='0' fill='%236a6a6a' fill-opacity='1'/%3E%3Crect x='626.75' y='82' width='3.25' height='44' rx='0' fill='%236e6e6e' fill-opacity='1'/%3E%3Crect x='629.4' y='82' width='3.25' height='44' rx='0' fill='%23727272' fill-opacity='1'/%3E%3Crect x='632.05' y='82' width='3.25' height='44' rx='0' fill='%23757575' fill-opacity='1'/%3E%3Crect x='634.7' y='82' width='3.25' height='44' rx='0' fill='%23797979' fill-opacity='1'/%3E%3Crect x='637.35' y='82' width='3.25' height='44' rx='0' fill='%237d7d7d' fill-opacity='1'/%3E%3Crect x='110' y='82' width='530' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='98' y='110' fill='%232b2b2b' text-anchor='end' font-size='15'%3Epainting 2%3C/text%3E%3Cline x1='110' y1='156' x2='634' y2='156' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='110' cy='156' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='640.0' cy='156.0' r='6' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Cline x1='110' y1='156' x2='110' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='110' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='176.25' y1='156' x2='176.25' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='176.25' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/8%3C/text%3E%3Cline x1='242.5' y1='156' x2='242.5' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='242.5' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/4%3C/text%3E%3Cline x1='308.75' y1='156' x2='308.75' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='308.75' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3/8%3C/text%3E%3Cline x1='375' y1='156' x2='375' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='375' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/2%3C/text%3E%3Cline x1='441.25' y1='156' x2='441.25' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='441.25' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5/8%3C/text%3E%3Cline x1='507.5' y1='156' x2='507.5' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='507.5' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3/4%3C/text%3E%3Cline x1='573.75' y1='156' x2='573.75' y2='162' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='573.75' y='180' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7/8%3C/text%3E%3Ctext x='110' y='202' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Egatehouse%3C/text%3E%3Ctext x='640' y='202' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewall%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Lake Road, pulled straight, in
+the two paintings. The ring at the right end is empty, because the wall
+does not belong to the road.</figcaption>
+</figure>
+<p>Oliver was satisfied. Different houses, different lists, and with
+that the post was saved. The third square on the envelope was a mistake,
+or an ornament.</p>
+<h2 id="two-postmen-in-one-doorway">Two postmen in one doorway</h2>
+<p>Edmund is a careful man, and he wanted a test. He wrote two letters.
+The first had the address
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">0.5</span>,</span>
+which is the gatehouse. The second had
+<span class="tex">0.999</span>
+and
+<span class="keep"><span class="tex">0.469</span>,</span>
+which is a house close to the wall, at
+<span class="keep"><span class="tex">t=0.99</span>.</span>
+Two postmen went off at the same time, each with a letter in the one
+hand and a small copy of the paintings in the other. A quarter of an
+hour later both of them stood in the doorway of the gatehouse and lifted
+their caps to each other.</p>
+<p>“Did they read badly?” Edmund asked.</p>
+<p>“They read well,” said the professor. “The list is bad.”</p>
+<p>No eye can tell the shade
+<span class="tex">1</span>
+from the shade
+<span class="keep"><span class="tex">0.999</span>,</span>
+and on a small envelope
+<span class="tex">0.5</span>
+and
+<span class="tex">0.469</span>
+look alike too. The greys were nearly the same, but the houses were the
+whole length of the road apart.</p>
+<p>It gets worse near the wall. Take the houses
+<span class="keep"><span class="tex">0.9</span>,</span>
+then
+<span class="keep"><span class="tex">0.99</span>,</span>
+then
+<span class="keep"><span class="tex">0.999</span>.</span>
+They move away from the gatehouse, along the road, as far as they can.
+Their lists come nearer and nearer to the list of the gatehouse.</p>
+<table>
+<thead>
+<tr>
+<th>House</th>
+<th>Painting 1</th>
+<th>Painting 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>0.9</td>
+<td>0.905</td>
+<td>0.206</td>
+</tr>
+<tr>
+<td>0.99</td>
+<td>0.999</td>
+<td>0.469</td>
+</tr>
+<tr>
+<td>0.999</td>
+<td>1.000</td>
+<td>0.497</td>
+</tr>
+</tbody>
+</table>
+<p>Put the first shade on one axis and the second on another, and each
+house becomes a point. The road lies there as a ring. The two paintings
+have bent it until its end nearly touches its beginning, and the wall is
+gone. All lists are different, and still the lists tell something false
+about what is near.</p>
+<figure>
+<img alt="Figure 2. Each house as a point with two shades. The end of the road comes up to the gatehouse. The empty ring marks the missing place." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 390' width='700' height='390' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road as a ring in the square of two shades%3C/title%3E%3Crect width='700' height='390' fill='%23fff'/%3E%3Cline x1='210' y1='330' x2='210' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='210' y1='330' x2='490' y2='330' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='350' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='200' y='335' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='350' y1='330' x2='350' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='210' y1='190' x2='490' y2='190' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='350' y='350' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Ctext x='200' y='195' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.5%3C/text%3E%3Cline x1='490' y1='330' x2='490' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='210' y1='50' x2='490' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='490' y='350' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='200' y='55' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='210' y1='330' x2='490' y2='330' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='210' y1='330' x2='210' y2='50' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='372' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eshade in painting 1%3C/text%3E%3Ctext x='204' y='36' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eshade in painting 2%3C/text%3E%3Cpolyline points='490,190 489.93,185.69 489.73,181.38 489.4,177.09 488.94,172.8 488.34,168.53 487.62,164.29 486.76,160.06 485.77,155.87 484.66,151.7 483.42,147.58 482.05,143.49 480.55,139.45 478.94,135.45 477.2,131.51 475.33,127.62 473.35,123.79 471.26,120.03 469.05,116.33 466.72,112.7 464.29,109.14 461.74,105.66 459.1,102.26 456.34,98.94 453.49,95.71 450.54,92.57 447.49,89.52 444.35,86.57 441.12,83.71 437.81,80.96 434.41,78.31 430.93,75.76 427.38,73.33 423.75,71 420.05,68.79 416.29,66.69 412.46,64.7 408.57,62.84 404.63,61.1 400.64,59.48 396.59,57.98 392.51,56.61 388.38,55.36 384.22,54.25 380.02,53.26 375.8,52.4 371.55,51.67 367.28,51.07 363,50.6 358.7,50.27 354.4,50.07 350.09,50 345.78,50.06 341.47,50.26 337.18,50.59 332.89,51.05 328.62,51.64 324.37,52.37 320.15,53.22 315.95,54.2 311.79,55.32 307.66,56.56 303.57,57.92 299.53,59.41 295.53,61.03 291.59,62.77 287.7,64.63 283.87,66.6 280.1,68.7 276.4,70.91 272.77,73.23 269.21,75.66 265.73,78.2 262.33,80.85 259.01,83.6 255.78,86.45 252.64,89.4 249.58,92.45 246.63,95.58 243.77,98.81 241.02,102.12 238.36,105.52 235.81,109 233.37,112.55 231.05,116.18 228.83,119.87 226.73,123.64 224.74,127.46 222.88,131.35 221.13,135.29 219.51,139.28 218.01,143.32 216.64,147.41 215.39,151.53 214.27,155.69 213.28,159.89 212.41,164.11 211.68,168.36 211.08,172.63 210.61,176.91 210.28,181.21 210.07,185.51 210,189.82 210.06,194.13 210.25,198.44 210.58,202.74 211.04,207.02 211.63,211.29 212.35,215.54 213.2,219.77 214.18,223.96 215.29,228.13 216.53,232.26 217.89,236.35 219.38,240.39 221,244.39 222.73,248.33 224.59,252.22 226.56,256.05 228.65,259.82 230.86,263.52 233.18,267.16 235.61,270.72 238.15,274.2 240.79,277.6 243.54,280.92 246.39,284.16 249.34,287.3 252.38,290.35 255.52,293.31 258.74,296.17 262.05,298.93 265.45,301.59 268.92,304.13 272.48,306.58 276.1,308.91 279.8,311.13 283.56,313.23 287.38,315.22 291.27,317.08 295.21,318.83 299.2,320.46 303.24,321.96 307.32,323.34 311.45,324.59 315.61,325.71 319.8,326.7 324.03,327.57 328.27,328.3 332.54,328.91 336.82,329.38 341.12,329.72 345.43,329.93 349.74,330 354.05,329.94 358.35,329.75 362.65,329.43 366.94,328.97 371.21,328.38 375.46,327.67 379.68,326.82 383.88,325.84 388.04,324.73 392.17,323.5 396.26,322.14 400.31,320.65 404.31,319.04 408.25,317.31 412.14,315.45 415.98,313.48 419.75,311.39 423.45,309.19 427.08,306.87 430.64,304.44 434.13,301.9 437.53,299.26 440.86,296.51 444.09,293.67 447.24,290.72 450.29,287.68 453.25,284.55 456.11,281.32 458.87,278.01 461.53,274.62 464.08,271.15 466.53,267.6 468.86,263.97 471.08,260.28 473.19,256.52 475.18,252.7 477.05,248.81 478.8,244.87 480.43,240.88 481.93,236.84 483.31,232.76 484.56,228.64 485.69,224.48 486.69,220.28 487.55,216.06 488.29,211.81 488.9,207.55' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='448.99' cy='91.01' r='5' fill='%232a6fbb'/%3E%3Ctext x='433.44' y='112.56' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/8%3C/text%3E%3Ccircle cx='350' cy='50' r='5' fill='%232a6fbb'/%3E%3Ctext x='350' y='78' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/4%3C/text%3E%3Ccircle cx='251.01' cy='91.01' r='5' fill='%232a6fbb'/%3E%3Ctext x='266.56' y='112.56' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3/8%3C/text%3E%3Ccircle cx='210' cy='190' r='5' fill='%232a6fbb'/%3E%3Ctext x='232' y='196' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/2%3C/text%3E%3Ccircle cx='251.01' cy='288.99' r='5' fill='%232a6fbb'/%3E%3Ctext x='266.56' y='279.44' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5/8%3C/text%3E%3Ccircle cx='350' cy='330' r='5' fill='%232a6fbb'/%3E%3Ctext x='350' y='314' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3/4%3C/text%3E%3Ccircle cx='448.99' cy='288.99' r='5' fill='%232a6fbb'/%3E%3Ctext x='433.44' y='279.44' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7/8%3C/text%3E%3Ccircle cx='489.1' cy='205.8' r='6' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ccircle cx='490' cy='190' r='8' fill='%23d9730d'/%3E%3Ctext x='508' y='191' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egatehouse%3C/text%3E%3Ctext x='508' y='216' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe end of the road%3C/text%3E%3Cg transform='translate(90 330) scale(0.9 0.9)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Each house as a point with two
+shades. The end of the road comes up to the gatehouse. The empty ring
+marks the missing place.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Two Postmen</strong></p>
+<div class="line-block">Two postmen stood at one front door,<br>
+Each sure that he was right.<br>
+They laid the lists down on the floor,<br>
+Four greys in morning light.<br>
+<br>
+One road, one lake, one way to run,<br>
+One long way round for all.<br>
+The lists had made two houses one.<br>
+Between them stood the wall.</div>
+</div>
+<h2 id="the-third-painting">The third painting</h2>
+<p>Professor Abel asked Victor for one more painting. It should be black
+at the gatehouse and white on the whole half of the road that lies
+towards the wall, and on the way from the one to the other it should
+have no edge. Victor needed five minutes. In numbers: the shade of the
+house
+<span class="tex">t</span>
+is
+<span class="tex">2t</span>
+up to the middle of the road, and
+<span class="tex">1</span>
+from there on.</p>
+<p>Now the gatehouse has
+<span class="keep"><span class="tex">0</span>,</span>
+and the houses
+<span class="keep"><span class="tex">0.9</span>,</span>
+<span class="tex">0.99</span>
+and
+<span class="tex">0.999</span>
+all have
+<span class="keep"><span class="tex">1</span>.</span>
+If somebody reads a third shade below
+<span class="keep"><span class="tex">\frac12</span>,</span>
+he can only be on the first quarter of the road, however badly he reads
+the other two. The new painting has cut the ring open.</p>
+<figure>
+<img alt="Figure 3. The third painting along the road. A shade below 1/2 is found only on the first quarter." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe third shade rises from 0 to 1 on the first half of the road%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Crect x='110' y='44' width='132.5' height='126' rx='0' fill='%23d9730d' fill-opacity='0.14'/%3E%3Cline x1='110' y1='170' x2='640' y2='170' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='100' y='175' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='110' y1='110' x2='640' y2='110' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='100' y='115' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.5%3C/text%3E%3Cline x1='110' y1='50' x2='640' y2='50' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='100' y='55' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cpolyline points='110,170 375,50 634,50' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='640.0' cy='50.0' r='6' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ccircle cx='110' cy='170' r='6' fill='%23d9730d'/%3E%3Ctext x='110' y='28' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eshade in painting 3%3C/text%3E%3Cline x1='242.5' y1='44' x2='242.5' y2='232' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='176.25' y='80' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebelow 1/2%3C/text%3E%3Crect x='110' y='190' width='3.25' height='44' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='112.65' y='190' width='3.25' height='44' rx='0' fill='%23040404' fill-opacity='1'/%3E%3Crect x='115.3' y='190' width='3.25' height='44' rx='0' fill='%23060606' fill-opacity='1'/%3E%3Crect x='117.95' y='190' width='3.25' height='44' rx='0' fill='%23090909' fill-opacity='1'/%3E%3Crect x='120.6' y='190' width='3.25' height='44' rx='0' fill='%230b0b0b' fill-opacity='1'/%3E%3Crect x='123.25' y='190' width='3.25' height='44' rx='0' fill='%230e0e0e' fill-opacity='1'/%3E%3Crect x='125.9' y='190' width='3.25' height='44' rx='0' fill='%23111111' fill-opacity='1'/%3E%3Crect x='128.55' y='190' width='3.25' height='44' rx='0' fill='%23131313' fill-opacity='1'/%3E%3Crect x='131.2' y='190' width='3.25' height='44' rx='0' fill='%23161616' fill-opacity='1'/%3E%3Crect x='133.85' y='190' width='3.25' height='44' rx='0' fill='%23181818' fill-opacity='1'/%3E%3Crect x='136.5' y='190' width='3.25' height='44' rx='0' fill='%231b1b1b' fill-opacity='1'/%3E%3Crect x='139.15' y='190' width='3.25' height='44' rx='0' fill='%231d1d1d' fill-opacity='1'/%3E%3Crect x='141.8' y='190' width='3.25' height='44' rx='0' fill='%23202020' fill-opacity='1'/%3E%3Crect x='144.45' y='190' width='3.25' height='44' rx='0' fill='%23222222' fill-opacity='1'/%3E%3Crect x='147.1' y='190' width='3.25' height='44' rx='0' fill='%23252525' fill-opacity='1'/%3E%3Crect x='149.75' y='190' width='3.25' height='44' rx='0' fill='%23282828' fill-opacity='1'/%3E%3Crect x='152.4' y='190' width='3.25' height='44' rx='0' fill='%232a2a2a' fill-opacity='1'/%3E%3Crect x='155.05' y='190' width='3.25' height='44' rx='0' fill='%232d2d2d' fill-opacity='1'/%3E%3Crect x='157.7' y='190' width='3.25' height='44' rx='0' fill='%232f2f2f' fill-opacity='1'/%3E%3Crect x='160.35' y='190' width='3.25' height='44' rx='0' fill='%23323232' fill-opacity='1'/%3E%3Crect x='163' y='190' width='3.25' height='44' rx='0' fill='%23343434' fill-opacity='1'/%3E%3Crect x='165.65' y='190' width='3.25' height='44' rx='0' fill='%23373737' fill-opacity='1'/%3E%3Crect x='168.3' y='190' width='3.25' height='44' rx='0' fill='%23393939' fill-opacity='1'/%3E%3Crect x='170.95' y='190' width='3.25' height='44' rx='0' fill='%233c3c3c' fill-opacity='1'/%3E%3Crect x='173.6' y='190' width='3.25' height='44' rx='0' fill='%233e3e3e' fill-opacity='1'/%3E%3Crect x='176.25' y='190' width='3.25' height='44' rx='0' fill='%23414141' fill-opacity='1'/%3E%3Crect x='178.9' y='190' width='3.25' height='44' rx='0' fill='%23444444' fill-opacity='1'/%3E%3Crect x='181.55' y='190' width='3.25' height='44' rx='0' fill='%23464646' fill-opacity='1'/%3E%3Crect x='184.2' y='190' width='3.25' height='44' rx='0' fill='%23494949' fill-opacity='1'/%3E%3Crect x='186.85' y='190' width='3.25' height='44' rx='0' fill='%234b4b4b' fill-opacity='1'/%3E%3Crect x='189.5' y='190' width='3.25' height='44' rx='0' fill='%234e4e4e' fill-opacity='1'/%3E%3Crect x='192.15' y='190' width='3.25' height='44' rx='0' fill='%23505050' fill-opacity='1'/%3E%3Crect x='194.8' y='190' width='3.25' height='44' rx='0' fill='%23535353' fill-opacity='1'/%3E%3Crect x='197.45' y='190' width='3.25' height='44' rx='0' fill='%23555555' fill-opacity='1'/%3E%3Crect x='200.1' y='190' width='3.25' height='44' rx='0' fill='%23585858' fill-opacity='1'/%3E%3Crect x='202.75' y='190' width='3.25' height='44' rx='0' fill='%235b5b5b' fill-opacity='1'/%3E%3Crect x='205.4' y='190' width='3.25' height='44' rx='0' fill='%235d5d5d' fill-opacity='1'/%3E%3Crect x='208.05' y='190' width='3.25' height='44' rx='0' fill='%23606060' fill-opacity='1'/%3E%3Crect x='210.7' y='190' width='3.25' height='44' rx='0' fill='%23626262' fill-opacity='1'/%3E%3Crect x='213.35' y='190' width='3.25' height='44' rx='0' fill='%23656565' fill-opacity='1'/%3E%3Crect x='216' y='190' width='3.25' height='44' rx='0' fill='%23676767' fill-opacity='1'/%3E%3Crect x='218.65' y='190' width='3.25' height='44' rx='0' fill='%236a6a6a' fill-opacity='1'/%3E%3Crect x='221.3' y='190' width='3.25' height='44' rx='0' fill='%236c6c6c' fill-opacity='1'/%3E%3Crect x='223.95' y='190' width='3.25' height='44' rx='0' fill='%236f6f6f' fill-opacity='1'/%3E%3Crect x='226.6' y='190' width='3.25' height='44' rx='0' fill='%23717171' fill-opacity='1'/%3E%3Crect x='229.25' y='190' width='3.25' height='44' rx='0' fill='%23747474' fill-opacity='1'/%3E%3Crect x='231.9' y='190' width='3.25' height='44' rx='0' fill='%23777777' fill-opacity='1'/%3E%3Crect x='234.55' y='190' width='3.25' height='44' rx='0' fill='%23797979' fill-opacity='1'/%3E%3Crect x='237.2' y='190' width='3.25' height='44' rx='0' fill='%237c7c7c' fill-opacity='1'/%3E%3Crect x='239.85' y='190' width='3.25' height='44' rx='0' fill='%237e7e7e' fill-opacity='1'/%3E%3Crect x='242.5' y='190' width='3.25' height='44' rx='0' fill='%23818181' fill-opacity='1'/%3E%3Crect x='245.15' y='190' width='3.25' height='44' rx='0' fill='%23838383' fill-opacity='1'/%3E%3Crect x='247.8' y='190' width='3.25' height='44' rx='0' fill='%23868686' fill-opacity='1'/%3E%3Crect x='250.45' y='190' width='3.25' height='44' rx='0' fill='%23888888' fill-opacity='1'/%3E%3Crect x='253.1' y='190' width='3.25' height='44' rx='0' fill='%238b8b8b' fill-opacity='1'/%3E%3Crect x='255.75' y='190' width='3.25' height='44' rx='0' fill='%238e8e8e' fill-opacity='1'/%3E%3Crect x='258.4' y='190' width='3.25' height='44' rx='0' fill='%23909090' fill-opacity='1'/%3E%3Crect x='261.05' y='190' width='3.25' height='44' rx='0' fill='%23939393' fill-opacity='1'/%3E%3Crect x='263.7' y='190' width='3.25' height='44' rx='0' fill='%23959595' fill-opacity='1'/%3E%3Crect x='266.35' y='190' width='3.25' height='44' rx='0' fill='%23989898' fill-opacity='1'/%3E%3Crect x='269' y='190' width='3.25' height='44' rx='0' fill='%239a9a9a' fill-opacity='1'/%3E%3Crect x='271.65' y='190' width='3.25' height='44' rx='0' fill='%239d9d9d' fill-opacity='1'/%3E%3Crect x='274.3' y='190' width='3.25' height='44' rx='0' fill='%239f9f9f' fill-opacity='1'/%3E%3Crect x='276.95' y='190' width='3.25' height='44' rx='0' fill='%23a2a2a2' fill-opacity='1'/%3E%3Crect x='279.6' y='190' width='3.25' height='44' rx='0' fill='%23a4a4a4' fill-opacity='1'/%3E%3Crect x='282.25' y='190' width='3.25' height='44' rx='0' fill='%23a7a7a7' fill-opacity='1'/%3E%3Crect x='284.9' y='190' width='3.25' height='44' rx='0' fill='%23aaaaaa' fill-opacity='1'/%3E%3Crect x='287.55' y='190' width='3.25' height='44' rx='0' fill='%23acacac' fill-opacity='1'/%3E%3Crect x='290.2' y='190' width='3.25' height='44' rx='0' fill='%23afafaf' fill-opacity='1'/%3E%3Crect x='292.85' y='190' width='3.25' height='44' rx='0' fill='%23b1b1b1' fill-opacity='1'/%3E%3Crect x='295.5' y='190' width='3.25' height='44' rx='0' fill='%23b4b4b4' fill-opacity='1'/%3E%3Crect x='298.15' y='190' width='3.25' height='44' rx='0' fill='%23b6b6b6' fill-opacity='1'/%3E%3Crect x='300.8' y='190' width='3.25' height='44' rx='0' fill='%23b9b9b9' fill-opacity='1'/%3E%3Crect x='303.45' y='190' width='3.25' height='44' rx='0' fill='%23bbbbbb' fill-opacity='1'/%3E%3Crect x='306.1' y='190' width='3.25' height='44' rx='0' fill='%23bebebe' fill-opacity='1'/%3E%3Crect x='308.75' y='190' width='3.25' height='44' rx='0' fill='%23c1c1c1' fill-opacity='1'/%3E%3Crect x='311.4' y='190' width='3.25' height='44' rx='0' fill='%23c3c3c3' fill-opacity='1'/%3E%3Crect x='314.05' y='190' width='3.25' height='44' rx='0' fill='%23c6c6c6' fill-opacity='1'/%3E%3Crect x='316.7' y='190' width='3.25' height='44' rx='0' fill='%23c8c8c8' fill-opacity='1'/%3E%3Crect x='319.35' y='190' width='3.25' height='44' rx='0' fill='%23cbcbcb' fill-opacity='1'/%3E%3Crect x='322' y='190' width='3.25' height='44' rx='0' fill='%23cdcdcd' fill-opacity='1'/%3E%3Crect x='324.65' y='190' width='3.25' height='44' rx='0' fill='%23d0d0d0' fill-opacity='1'/%3E%3Crect x='327.3' y='190' width='3.25' height='44' rx='0' fill='%23d2d2d2' fill-opacity='1'/%3E%3Crect x='329.95' y='190' width='3.25' height='44' rx='0' fill='%23d5d5d5' fill-opacity='1'/%3E%3Crect x='332.6' y='190' width='3.25' height='44' rx='0' fill='%23d7d7d7' fill-opacity='1'/%3E%3Crect x='335.25' y='190' width='3.25' height='44' rx='0' fill='%23dadada' fill-opacity='1'/%3E%3Crect x='337.9' y='190' width='3.25' height='44' rx='0' fill='%23dddddd' fill-opacity='1'/%3E%3Crect x='340.55' y='190' width='3.25' height='44' rx='0' fill='%23dfdfdf' fill-opacity='1'/%3E%3Crect x='343.2' y='190' width='3.25' height='44' rx='0' fill='%23e2e2e2' fill-opacity='1'/%3E%3Crect x='345.85' y='190' width='3.25' height='44' rx='0' fill='%23e4e4e4' fill-opacity='1'/%3E%3Crect x='348.5' y='190' width='3.25' height='44' rx='0' fill='%23e7e7e7' fill-opacity='1'/%3E%3Crect x='351.15' y='190' width='3.25' height='44' rx='0' fill='%23e9e9e9' fill-opacity='1'/%3E%3Crect x='353.8' y='190' width='3.25' height='44' rx='0' fill='%23ececec' fill-opacity='1'/%3E%3Crect x='356.45' y='190' width='3.25' height='44' rx='0' fill='%23eeeeee' fill-opacity='1'/%3E%3Crect x='359.1' y='190' width='3.25' height='44' rx='0' fill='%23f1f1f1' fill-opacity='1'/%3E%3Crect x='361.75' y='190' width='3.25' height='44' rx='0' fill='%23f4f4f4' fill-opacity='1'/%3E%3Crect x='364.4' y='190' width='3.25' height='44' rx='0' fill='%23f6f6f6' fill-opacity='1'/%3E%3Crect x='367.05' y='190' width='3.25' height='44' rx='0' fill='%23f9f9f9' fill-opacity='1'/%3E%3Crect x='369.7' y='190' width='3.25' height='44' rx='0' fill='%23fbfbfb' fill-opacity='1'/%3E%3Crect x='372.35' y='190' width='3.25' height='44' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='375' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='377.65' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='380.3' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='382.95' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='385.6' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='388.25' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='390.9' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='393.55' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='396.2' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='398.85' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='401.5' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='404.15' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='406.8' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='409.45' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='412.1' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='414.75' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='417.4' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='420.05' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='422.7' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='425.35' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='428' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='430.65' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='433.3' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='435.95' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='438.6' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='441.25' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='443.9' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='446.55' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='449.2' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='451.85' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='454.5' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='457.15' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='459.8' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='462.45' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='465.1' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='467.75' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='470.4' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='473.05' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='475.7' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='478.35' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='481' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='483.65' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='486.3' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='488.95' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='491.6' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='494.25' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='496.9' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='499.55' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='502.2' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='504.85' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='507.5' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='510.15' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='512.8' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='515.45' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='518.1' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='520.75' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='523.4' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='526.05' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='528.7' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='531.35' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='534' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='536.65' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='539.3' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='541.95' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='544.6' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='547.25' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='549.9' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='552.55' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='555.2' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='557.85' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='560.5' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='563.15' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='565.8' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='568.45' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='571.1' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='573.75' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='576.4' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='579.05' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='581.7' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='584.35' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='587' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='589.65' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='592.3' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='594.95' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='597.6' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='600.25' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='602.9' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='605.55' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='608.2' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='610.85' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='613.5' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='616.15' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='618.8' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='621.45' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='624.1' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='626.75' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='629.4' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='632.05' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='634.7' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='637.35' y='190' width='3.25' height='44' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='110' y='190' width='530' height='44' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='98' y='217' fill='%232b2b2b' text-anchor='end' font-size='15'%3Epainting 3%3C/text%3E%3Cline x1='110' y1='264' x2='634' y2='264' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='110' cy='264' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='640.0' cy='264.0' r='6' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Cline x1='110' y1='264' x2='110' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='110' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='176.25' y1='264' x2='176.25' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='176.25' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/8%3C/text%3E%3Cline x1='242.5' y1='264' x2='242.5' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='242.5' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/4%3C/text%3E%3Cline x1='308.75' y1='264' x2='308.75' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='308.75' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3/8%3C/text%3E%3Cline x1='375' y1='264' x2='375' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='375' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/2%3C/text%3E%3Cline x1='441.25' y1='264' x2='441.25' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='441.25' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5/8%3C/text%3E%3Cline x1='507.5' y1='264' x2='507.5' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='507.5' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3/4%3C/text%3E%3Cline x1='573.75' y1='264' x2='573.75' y2='270' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='573.75' y='288' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7/8%3C/text%3E%3Ctext x='110' y='310' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Egatehouse%3C/text%3E%3Ctext x='640' y='310' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewall%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The third painting along the
+road. A shade below 1/2 is found only on the first quarter.</figcaption>
+</figure>
+<p>And the letter? Black, middle grey, white is the list
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">0.5</span>,</span>
+<span class="keep"><span class="tex">1</span>.</span>
+Black in the first painting is found only in the middle of the road, and
+the two other shades fit. Edmund looked out of the window, then at the
+staircase, and sat down. The house in the middle of Lake Road was the
+house in which they were sitting. He had carried the letter up to the
+very man it was meant for.</p>
+<p>Inside was the key to a drawer. It had been lying on this table for
+days, and nobody had wanted it. So the professor had sent it by post.
+“It had the right address,” he said.</p>
+<h2 id="what-the-third-painting-can-do">What the third painting can
+do</h2>
+<p>What is it that makes a painting helpful? It is black at one place
+<span class="keep"><span class="tex">x</span>,</span>
+and it is white on a whole set
+<span class="tex">F</span>
+of places that must not be mixed up with
+<span class="keep"><span class="tex">x</span>.</span>
+The set
+<span class="tex">F</span>
+has to be <strong>closed</strong>, which means that it contains each
+place to which it comes arbitrarily near. Otherwise
+<span class="tex">x</span>
+itself could be such a place, and then the painting would have to leap
+there.</p>
+<p>Let us ask for this in general. Take a world in which each single
+point is closed, and in which for each closed set
+<span class="tex">F</span>
+and each point
+<span class="tex">x</span>
+outside it there is a painting with the shade
+<span class="tex">0</span>
+at
+<span class="tex">x</span>
+and the shade
+<span class="tex">1</span>
+on all of
+<span class="keep"><span class="tex">F</span>.</span>
+Such a world is called <strong>completely regular</strong>.</p>
+<p>There are worlds with too few paintings. In the street of Ann, Ben
+and Cora each open set that has a house in it also has Ben in it, and so
+each painting has only one grey. All three houses get the same address.
+The postman might as well stay at home.</p>
+<p>But each <strong>normal</strong> world, where two closed sets without
+a common point always lie in two open sets without a common point, has
+enough of them. A single point is a closed set, and Urysohn’s lemma
+gives a painting between two closed sets. In the other direction, a
+painting gives open sets. All places darker than
+<span class="tex">\frac13</span>
+make one open set round
+<span class="keep"><span class="tex">x</span>,</span>
+all places paler than
+<span class="tex">\frac23</span>
+make another one round
+<span class="keep"><span class="tex">F</span>,</span>
+and no place is in both.</p>
+<figure>
+<img alt="Figure 4. From a painting to two open sets: darker than 1/3 and paler than 2/3." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA painting with a black point and a white set, and the two open sets that it gives%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='60' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='62.9' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='65.8' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='68.7' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='71.6' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='74.5' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='77.4' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='80.3' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='83.2' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='86.1' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='89' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='91.9' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='94.8' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='97.7' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='100.6' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='103.5' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='106.4' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='109.3' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='112.2' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='115.1' y='60' width='3.5' height='90' rx='0' fill='%23000000' fill-opacity='1'/%3E%3Crect x='118' y='60' width='3.5' height='90' rx='0' fill='%23010101' fill-opacity='1'/%3E%3Crect x='120.9' y='60' width='3.5' height='90' rx='0' fill='%23030303' fill-opacity='1'/%3E%3Crect x='123.8' y='60' width='3.5' height='90' rx='0' fill='%23050505' fill-opacity='1'/%3E%3Crect x='126.7' y='60' width='3.5' height='90' rx='0' fill='%23060606' fill-opacity='1'/%3E%3Crect x='129.6' y='60' width='3.5' height='90' rx='0' fill='%23080808' fill-opacity='1'/%3E%3Crect x='132.5' y='60' width='3.5' height='90' rx='0' fill='%230a0a0a' fill-opacity='1'/%3E%3Crect x='135.4' y='60' width='3.5' height='90' rx='0' fill='%230c0c0c' fill-opacity='1'/%3E%3Crect x='138.3' y='60' width='3.5' height='90' rx='0' fill='%230e0e0e' fill-opacity='1'/%3E%3Crect x='141.2' y='60' width='3.5' height='90' rx='0' fill='%230f0f0f' fill-opacity='1'/%3E%3Crect x='144.1' y='60' width='3.5' height='90' rx='0' fill='%23111111' fill-opacity='1'/%3E%3Crect x='147' y='60' width='3.5' height='90' rx='0' fill='%23131313' fill-opacity='1'/%3E%3Crect x='149.9' y='60' width='3.5' height='90' rx='0' fill='%23151515' fill-opacity='1'/%3E%3Crect x='152.8' y='60' width='3.5' height='90' rx='0' fill='%23171717' fill-opacity='1'/%3E%3Crect x='155.7' y='60' width='3.5' height='90' rx='0' fill='%23191919' fill-opacity='1'/%3E%3Crect x='158.6' y='60' width='3.5' height='90' rx='0' fill='%231a1a1a' fill-opacity='1'/%3E%3Crect x='161.5' y='60' width='3.5' height='90' rx='0' fill='%231c1c1c' fill-opacity='1'/%3E%3Crect x='164.4' y='60' width='3.5' height='90' rx='0' fill='%231e1e1e' fill-opacity='1'/%3E%3Crect x='167.3' y='60' width='3.5' height='90' rx='0' fill='%23202020' fill-opacity='1'/%3E%3Crect x='170.2' y='60' width='3.5' height='90' rx='0' fill='%23222222' fill-opacity='1'/%3E%3Crect x='173.1' y='60' width='3.5' height='90' rx='0' fill='%23242424' fill-opacity='1'/%3E%3Crect x='176' y='60' width='3.5' height='90' rx='0' fill='%23252525' fill-opacity='1'/%3E%3Crect x='178.9' y='60' width='3.5' height='90' rx='0' fill='%23272727' fill-opacity='1'/%3E%3Crect x='181.8' y='60' width='3.5' height='90' rx='0' fill='%23292929' fill-opacity='1'/%3E%3Crect x='184.7' y='60' width='3.5' height='90' rx='0' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='187.6' y='60' width='3.5' height='90' rx='0' fill='%232d2d2d' fill-opacity='1'/%3E%3Crect x='190.5' y='60' width='3.5' height='90' rx='0' fill='%232e2e2e' fill-opacity='1'/%3E%3Crect x='193.4' y='60' width='3.5' height='90' rx='0' fill='%23303030' fill-opacity='1'/%3E%3Crect x='196.3' y='60' width='3.5' height='90' rx='0' fill='%23323232' fill-opacity='1'/%3E%3Crect x='199.2' y='60' width='3.5' height='90' rx='0' fill='%23343434' fill-opacity='1'/%3E%3Crect x='202.1' y='60' width='3.5' height='90' rx='0' fill='%23363636' fill-opacity='1'/%3E%3Crect x='205' y='60' width='3.5' height='90' rx='0' fill='%23383838' fill-opacity='1'/%3E%3Crect x='207.9' y='60' width='3.5' height='90' rx='0' fill='%23393939' fill-opacity='1'/%3E%3Crect x='210.8' y='60' width='3.5' height='90' rx='0' fill='%233b3b3b' fill-opacity='1'/%3E%3Crect x='213.7' y='60' width='3.5' height='90' rx='0' fill='%233d3d3d' fill-opacity='1'/%3E%3Crect x='216.6' y='60' width='3.5' height='90' rx='0' fill='%233f3f3f' fill-opacity='1'/%3E%3Crect x='219.5' y='60' width='3.5' height='90' rx='0' fill='%23414141' fill-opacity='1'/%3E%3Crect x='222.4' y='60' width='3.5' height='90' rx='0' fill='%23424242' fill-opacity='1'/%3E%3Crect x='225.3' y='60' width='3.5' height='90' rx='0' fill='%23444444' fill-opacity='1'/%3E%3Crect x='228.2' y='60' width='3.5' height='90' rx='0' fill='%23464646' fill-opacity='1'/%3E%3Crect x='231.1' y='60' width='3.5' height='90' rx='0' fill='%23484848' fill-opacity='1'/%3E%3Crect x='234' y='60' width='3.5' height='90' rx='0' fill='%234a4a4a' fill-opacity='1'/%3E%3Crect x='236.9' y='60' width='3.5' height='90' rx='0' fill='%234c4c4c' fill-opacity='1'/%3E%3Crect x='239.8' y='60' width='3.5' height='90' rx='0' fill='%234d4d4d' fill-opacity='1'/%3E%3Crect x='242.7' y='60' width='3.5' height='90' rx='0' fill='%234f4f4f' fill-opacity='1'/%3E%3Crect x='245.6' y='60' width='3.5' height='90' rx='0' fill='%23515151' fill-opacity='1'/%3E%3Crect x='248.5' y='60' width='3.5' height='90' rx='0' fill='%23535353' fill-opacity='1'/%3E%3Crect x='251.4' y='60' width='3.5' height='90' rx='0' fill='%23555555' fill-opacity='1'/%3E%3Crect x='254.3' y='60' width='3.5' height='90' rx='0' fill='%23575757' fill-opacity='1'/%3E%3Crect x='257.2' y='60' width='3.5' height='90' rx='0' fill='%23585858' fill-opacity='1'/%3E%3Crect x='260.1' y='60' width='3.5' height='90' rx='0' fill='%235a5a5a' fill-opacity='1'/%3E%3Crect x='263' y='60' width='3.5' height='90' rx='0' fill='%235c5c5c' fill-opacity='1'/%3E%3Crect x='265.9' y='60' width='3.5' height='90' rx='0' fill='%235e5e5e' fill-opacity='1'/%3E%3Crect x='268.8' y='60' width='3.5' height='90' rx='0' fill='%23606060' fill-opacity='1'/%3E%3Crect x='271.7' y='60' width='3.5' height='90' rx='0' fill='%23616161' fill-opacity='1'/%3E%3Crect x='274.6' y='60' width='3.5' height='90' rx='0' fill='%23636363' fill-opacity='1'/%3E%3Crect x='277.5' y='60' width='3.5' height='90' rx='0' fill='%23656565' fill-opacity='1'/%3E%3Crect x='280.4' y='60' width='3.5' height='90' rx='0' fill='%23676767' fill-opacity='1'/%3E%3Crect x='283.3' y='60' width='3.5' height='90' rx='0' fill='%23696969' fill-opacity='1'/%3E%3Crect x='286.2' y='60' width='3.5' height='90' rx='0' fill='%236b6b6b' fill-opacity='1'/%3E%3Crect x='289.1' y='60' width='3.5' height='90' rx='0' fill='%236c6c6c' fill-opacity='1'/%3E%3Crect x='292' y='60' width='3.5' height='90' rx='0' fill='%236e6e6e' fill-opacity='1'/%3E%3Crect x='294.9' y='60' width='3.5' height='90' rx='0' fill='%23707070' fill-opacity='1'/%3E%3Crect x='297.8' y='60' width='3.5' height='90' rx='0' fill='%23727272' fill-opacity='1'/%3E%3Crect x='300.7' y='60' width='3.5' height='90' rx='0' fill='%23747474' fill-opacity='1'/%3E%3Crect x='303.6' y='60' width='3.5' height='90' rx='0' fill='%23757575' fill-opacity='1'/%3E%3Crect x='306.5' y='60' width='3.5' height='90' rx='0' fill='%23777777' fill-opacity='1'/%3E%3Crect x='309.4' y='60' width='3.5' height='90' rx='0' fill='%23797979' fill-opacity='1'/%3E%3Crect x='312.3' y='60' width='3.5' height='90' rx='0' fill='%237b7b7b' fill-opacity='1'/%3E%3Crect x='315.2' y='60' width='3.5' height='90' rx='0' fill='%237d7d7d' fill-opacity='1'/%3E%3Crect x='318.1' y='60' width='3.5' height='90' rx='0' fill='%237f7f7f' fill-opacity='1'/%3E%3Crect x='321' y='60' width='3.5' height='90' rx='0' fill='%23808080' fill-opacity='1'/%3E%3Crect x='323.9' y='60' width='3.5' height='90' rx='0' fill='%23828282' fill-opacity='1'/%3E%3Crect x='326.8' y='60' width='3.5' height='90' rx='0' fill='%23848484' fill-opacity='1'/%3E%3Crect x='329.7' y='60' width='3.5' height='90' rx='0' fill='%23868686' fill-opacity='1'/%3E%3Crect x='332.6' y='60' width='3.5' height='90' rx='0' fill='%23888888' fill-opacity='1'/%3E%3Crect x='335.5' y='60' width='3.5' height='90' rx='0' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='338.4' y='60' width='3.5' height='90' rx='0' fill='%238b8b8b' fill-opacity='1'/%3E%3Crect x='341.3' y='60' width='3.5' height='90' rx='0' fill='%238d8d8d' fill-opacity='1'/%3E%3Crect x='344.2' y='60' width='3.5' height='90' rx='0' fill='%238f8f8f' fill-opacity='1'/%3E%3Crect x='347.1' y='60' width='3.5' height='90' rx='0' fill='%23919191' fill-opacity='1'/%3E%3Crect x='350' y='60' width='3.5' height='90' rx='0' fill='%23939393' fill-opacity='1'/%3E%3Crect x='352.9' y='60' width='3.5' height='90' rx='0' fill='%23949494' fill-opacity='1'/%3E%3Crect x='355.8' y='60' width='3.5' height='90' rx='0' fill='%23969696' fill-opacity='1'/%3E%3Crect x='358.7' y='60' width='3.5' height='90' rx='0' fill='%23989898' fill-opacity='1'/%3E%3Crect x='361.6' y='60' width='3.5' height='90' rx='0' fill='%239a9a9a' fill-opacity='1'/%3E%3Crect x='364.5' y='60' width='3.5' height='90' rx='0' fill='%239c9c9c' fill-opacity='1'/%3E%3Crect x='367.4' y='60' width='3.5' height='90' rx='0' fill='%239e9e9e' fill-opacity='1'/%3E%3Crect x='370.3' y='60' width='3.5' height='90' rx='0' fill='%239f9f9f' fill-opacity='1'/%3E%3Crect x='373.2' y='60' width='3.5' height='90' rx='0' fill='%23a1a1a1' fill-opacity='1'/%3E%3Crect x='376.1' y='60' width='3.5' height='90' rx='0' fill='%23a3a3a3' fill-opacity='1'/%3E%3Crect x='379' y='60' width='3.5' height='90' rx='0' fill='%23a5a5a5' fill-opacity='1'/%3E%3Crect x='381.9' y='60' width='3.5' height='90' rx='0' fill='%23a7a7a7' fill-opacity='1'/%3E%3Crect x='384.8' y='60' width='3.5' height='90' rx='0' fill='%23a8a8a8' fill-opacity='1'/%3E%3Crect x='387.7' y='60' width='3.5' height='90' rx='0' fill='%23aaaaaa' fill-opacity='1'/%3E%3Crect x='390.6' y='60' width='3.5' height='90' rx='0' fill='%23acacac' fill-opacity='1'/%3E%3Crect x='393.5' y='60' width='3.5' height='90' rx='0' fill='%23aeaeae' fill-opacity='1'/%3E%3Crect x='396.4' y='60' width='3.5' height='90' rx='0' fill='%23b0b0b0' fill-opacity='1'/%3E%3Crect x='399.3' y='60' width='3.5' height='90' rx='0' fill='%23b2b2b2' fill-opacity='1'/%3E%3Crect x='402.2' y='60' width='3.5' height='90' rx='0' fill='%23b3b3b3' fill-opacity='1'/%3E%3Crect x='405.1' y='60' width='3.5' height='90' rx='0' fill='%23b5b5b5' fill-opacity='1'/%3E%3Crect x='408' y='60' width='3.5' height='90' rx='0' fill='%23b7b7b7' fill-opacity='1'/%3E%3Crect x='410.9' y='60' width='3.5' height='90' rx='0' fill='%23b9b9b9' fill-opacity='1'/%3E%3Crect x='413.8' y='60' width='3.5' height='90' rx='0' fill='%23bbbbbb' fill-opacity='1'/%3E%3Crect x='416.7' y='60' width='3.5' height='90' rx='0' fill='%23bdbdbd' fill-opacity='1'/%3E%3Crect x='419.6' y='60' width='3.5' height='90' rx='0' fill='%23bebebe' fill-opacity='1'/%3E%3Crect x='422.5' y='60' width='3.5' height='90' rx='0' fill='%23c0c0c0' fill-opacity='1'/%3E%3Crect x='425.4' y='60' width='3.5' height='90' rx='0' fill='%23c2c2c2' fill-opacity='1'/%3E%3Crect x='428.3' y='60' width='3.5' height='90' rx='0' fill='%23c4c4c4' fill-opacity='1'/%3E%3Crect x='431.2' y='60' width='3.5' height='90' rx='0' fill='%23c6c6c6' fill-opacity='1'/%3E%3Crect x='434.1' y='60' width='3.5' height='90' rx='0' fill='%23c7c7c7' fill-opacity='1'/%3E%3Crect x='437' y='60' width='3.5' height='90' rx='0' fill='%23c9c9c9' fill-opacity='1'/%3E%3Crect x='439.9' y='60' width='3.5' height='90' rx='0' fill='%23cbcbcb' fill-opacity='1'/%3E%3Crect x='442.8' y='60' width='3.5' height='90' rx='0' fill='%23cdcdcd' fill-opacity='1'/%3E%3Crect x='445.7' y='60' width='3.5' height='90' rx='0' fill='%23cfcfcf' fill-opacity='1'/%3E%3Crect x='448.6' y='60' width='3.5' height='90' rx='0' fill='%23d1d1d1' fill-opacity='1'/%3E%3Crect x='451.5' y='60' width='3.5' height='90' rx='0' fill='%23d2d2d2' fill-opacity='1'/%3E%3Crect x='454.4' y='60' width='3.5' height='90' rx='0' fill='%23d4d4d4' fill-opacity='1'/%3E%3Crect x='457.3' y='60' width='3.5' height='90' rx='0' fill='%23d6d6d6' fill-opacity='1'/%3E%3Crect x='460.2' y='60' width='3.5' height='90' rx='0' fill='%23d8d8d8' fill-opacity='1'/%3E%3Crect x='463.1' y='60' width='3.5' height='90' rx='0' fill='%23dadada' fill-opacity='1'/%3E%3Crect x='466' y='60' width='3.5' height='90' rx='0' fill='%23dbdbdb' fill-opacity='1'/%3E%3Crect x='468.9' y='60' width='3.5' height='90' rx='0' fill='%23dddddd' fill-opacity='1'/%3E%3Crect x='471.8' y='60' width='3.5' height='90' rx='0' fill='%23dfdfdf' fill-opacity='1'/%3E%3Crect x='474.7' y='60' width='3.5' height='90' rx='0' fill='%23e1e1e1' fill-opacity='1'/%3E%3Crect x='477.6' y='60' width='3.5' height='90' rx='0' fill='%23e3e3e3' fill-opacity='1'/%3E%3Crect x='480.5' y='60' width='3.5' height='90' rx='0' fill='%23e5e5e5' fill-opacity='1'/%3E%3Crect x='483.4' y='60' width='3.5' height='90' rx='0' fill='%23e6e6e6' fill-opacity='1'/%3E%3Crect x='486.3' y='60' width='3.5' height='90' rx='0' fill='%23e8e8e8' fill-opacity='1'/%3E%3Crect x='489.2' y='60' width='3.5' height='90' rx='0' fill='%23eaeaea' fill-opacity='1'/%3E%3Crect x='492.1' y='60' width='3.5' height='90' rx='0' fill='%23ececec' fill-opacity='1'/%3E%3Crect x='495' y='60' width='3.5' height='90' rx='0' fill='%23eeeeee' fill-opacity='1'/%3E%3Crect x='497.9' y='60' width='3.5' height='90' rx='0' fill='%23f0f0f0' fill-opacity='1'/%3E%3Crect x='500.8' y='60' width='3.5' height='90' rx='0' fill='%23f1f1f1' fill-opacity='1'/%3E%3Crect x='503.7' y='60' width='3.5' height='90' rx='0' fill='%23f3f3f3' fill-opacity='1'/%3E%3Crect x='506.6' y='60' width='3.5' height='90' rx='0' fill='%23f5f5f5' fill-opacity='1'/%3E%3Crect x='509.5' y='60' width='3.5' height='90' rx='0' fill='%23f7f7f7' fill-opacity='1'/%3E%3Crect x='512.4' y='60' width='3.5' height='90' rx='0' fill='%23f9f9f9' fill-opacity='1'/%3E%3Crect x='515.3' y='60' width='3.5' height='90' rx='0' fill='%23fafafa' fill-opacity='1'/%3E%3Crect x='518.2' y='60' width='3.5' height='90' rx='0' fill='%23fcfcfc' fill-opacity='1'/%3E%3Crect x='521.1' y='60' width='3.5' height='90' rx='0' fill='%23fefefe' fill-opacity='1'/%3E%3Crect x='524' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='526.9' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='529.8' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='532.7' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='535.6' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='538.5' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='541.4' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='544.3' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='547.2' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='550.1' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='553' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='555.9' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='558.8' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='561.7' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='564.6' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='567.5' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='570.4' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='573.3' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='576.2' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='579.1' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='582' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='584.9' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='587.8' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='590.7' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='593.6' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='596.5' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='599.4' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='602.3' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='605.2' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='608.1' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='611' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='613.9' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='616.8' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='619.7' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='622.6' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='625.5' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='628.4' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='631.3' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='634.2' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='637.1' y='60' width='3.5' height='90' rx='0' fill='%23ffffff' fill-opacity='1'/%3E%3Crect x='60' y='60' width='580' height='90' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='89' cy='105' r='8' fill='%23d9730d'/%3E%3Ctext x='89' y='46' fill='%232b2b2b' text-anchor='middle' font-size='16' font-style='italic'%3Ex%3C/text%3E%3Crect x='524' y='60' width='116' height='90' rx='0' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4'/%3E%3Ctext x='582' y='46' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe closed set F%3C/text%3E%3Cline x1='60' y1='176' x2='253.33' y2='176' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='156.67' y='204' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Edarker than 1/3%3C/text%3E%3Cline x1='388.67' y1='176' x2='640' y2='176' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='514.33' y='204' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Epaler than 2/3%3C/text%3E%3Cline x1='253.33' y1='60' x2='253.33' y2='176' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Ccircle cx='253.3' cy='176.0' r='6' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='253.33' y='46' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/3%3C/text%3E%3Cline x1='388.67' y1='60' x2='388.67' y2='176' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Ccircle cx='388.7' cy='176.0' r='6' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ctext x='388.67' y='46' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2/3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. From a painting to two open
+sets: darker than 1/3 and paler than 2/3.</figcaption>
+</figure>
+<p>So there is a ladder. In a <strong>Hausdorff</strong> world any two
+points lie in two open sets without a common point. In a
+<strong>regular</strong> world this holds for a point and a closed set.
+In each row single points are closed, and each row gives all rows above
+it.</p>
+<table>
+<thead>
+<tr>
+<th>World</th>
+<th>What is kept apart</th>
+<th>By what</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hausdorff</td>
+<td>two points</td>
+<td>two open sets</td>
+</tr>
+<tr>
+<td>Regular</td>
+<td>a point and a closed set</td>
+<td>two open sets</td>
+</tr>
+<tr>
+<td>Completely regular</td>
+<td>a point and a closed set</td>
+<td>a painting</td>
+</tr>
+<tr>
+<td>Normal</td>
+<td>two closed sets</td>
+<td>two open sets, and so also a painting</td>
+</tr>
+</tbody>
+</table>
+<p>These steps used to be numbered. Regular was
+<span class="keep"><span class="tex">T_3</span>,</span>
+normal was
+<span class="keep"><span class="tex">T_4</span>,</span>
+and then something was found in between. It is really called
+<span class="keep"><span class="tex">T_{3\frac12}</span>.</span></p>
+<p>Are these really different steps? They are, but the examples are odd
+worlds. There is a regular one in which each painting has one single
+grey, and it is so hard to build that we leave it out. For a world that
+is completely regular and not normal, walk down to the sea.</p>
+<h2 id="a-beach-with-narrow-rooms">A beach with narrow rooms</h2>
+<p>Take the beach as a straight line and the land above it. For a house
+on the land the small rooms are the usual ones, small discs round it.
+But a house on the beach has only rooms of an odd kind: the house
+itself, together with the inside of a disc that touches the beach
+exactly there. So each beach house is the only one in its rooms. This
+world is not normal, but we don’t prove that here. Still, each beach
+house has its painting.</p>
+<p>Through each place on the land goes exactly one circle that touches
+the beach at the house. The shade of the place is the radius
+<span class="tex">r</span>
+of this circle, but at most
+<span class="keep"><span class="tex">1</span>.</span>
+The house gets
+<span class="keep"><span class="tex">0</span>,</span>
+and all other places of the beach get
+<span class="keep"><span class="tex">1</span>,</span>
+since no such circle goes through them. For a house at
+<span class="keep"><span class="tex">0</span>,</span>
+a place
+<span class="tex">0.3</span>
+to the side and
+<span class="tex">0.1</span>
+above the beach has</p>
+<div class="tex-d">r=\frac{0.3^2+0.1^2}{2\cdot0.1}=0.5.</div>
+<figure>
+<img alt="Figure 5. The rooms of one beach house are the outlines of its painting. All other houses on the beach are white." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ECircles that touch the beach at one house%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ccircle cx='350' cy='152.0' r='118.0' fill='%23cccccc' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 4'/%3E%3Ctext x='350' y='52' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ccircle cx='350' cy='181.5' r='88.5' fill='%239e9e9e' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 4'/%3E%3Ctext x='350' y='111' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Ccircle cx='350' cy='211.0' r='59.0' fill='%236b6b6b' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 4'/%3E%3Ctext x='350' y='170' fill='%23fff' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Ccircle cx='350' cy='240.5' r='29.5' fill='%23333333' stroke='%23fff' stroke-width='1.8' stroke-dasharray='6 4'/%3E%3Ctext x='350' y='229' fill='%23fff' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='30' y1='270' x2='670' y2='270' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='270' r='8' fill='%232b2b2b'/%3E%3Ctext x='350' y='298' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe house: 0%3C/text%3E%3Ctext x='90' y='298' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebeach%3C/text%3E%3Ccircle cx='150.0' cy='270.0' r='5' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ccircle cx='230.0' cy='270.0' r='5' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ccircle cx='470.0' cy='270.0' r='5' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ccircle cx='550.0' cy='270.0' r='5' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ccircle cx='630.0' cy='270.0' r='5' fill='%23fff' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='550' y='298' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ewhite: 1%3C/text%3E%3Ctext x='500' y='60' fill='%232b2b2b' text-anchor='start' font-size='15'%3Er = 1/4, 1/2, 3/4, 1%3C/text%3E%3Ccircle cx='385.4' cy='258.2' r='6' fill='%23d9730d'/%3E%3Cline x1='393.4' y1='254.2' x2='520' y2='190' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='526' y='190' fill='%232b2b2b' text-anchor='start' font-size='15'%3E(0.3, 0.1): r = 0.5%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The rooms of one beach house
+are the outlines of its painting. All other houses on the beach are
+white.</figcaption>
+</figure>
+<p>So the outlines of the painting are the rooms of the house. Why no
+edge is left stands at the end, after the signs.</p>
+<h2 id="all-paintings-at-once">All paintings at once</h2>
+<p>How many paintings does a good address need? On Lake Road three were
+enough. In general we don’t choose. We take all of them. The address of
+<span class="tex">x</span>
+is then the list of its shades in every painting of this world. This
+list is infinite, for even the paintings with one grey everywhere are in
+it.</p>
+<p>An address with one shade is a point on a line from
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">1</span>.</span>
+With two shades it is a point in a square, with three a point in a cube,
+and we go on saying <strong>cube</strong> if there are infinitely many
+shades. Two addresses count as near when they are near in finitely many
+shades that somebody has chosen, however he has chosen them.</p>
+<p>In a completely regular world this address keeps everything.
+Different points
+<span class="tex">x</span>
+and
+<span class="tex">y</span>
+have different lists, because
+<span class="tex">\{y\}</span>
+is a closed set and some painting is
+<span class="tex">0</span>
+at
+<span class="tex">x</span>
+and
+<span class="tex">1</span>
+at
+<span class="keep"><span class="tex">y</span>.</span>
+And nearness is kept too. Let
+<span class="tex">U</span>
+be an open set round
+<span class="keep"><span class="tex">x</span>.</span>
+Everything outside
+<span class="tex">U</span>
+is closed, so some painting is
+<span class="tex">0</span>
+at
+<span class="tex">x</span>
+and
+<span class="tex">1</span>
+outside
+<span class="keep"><span class="tex">U</span>.</span>
+Whoever reads less than
+<span class="tex">\frac12</span>
+in this one painting is in
+<span class="tex">U</span>
+for certain. That was the trick on Lake Road. There
+<span class="tex">U</span>
+was the first half of the road, and a shade below
+<span class="tex">\frac12</span>
+put the postman even into the first quarter.</p>
+<figure>
+<img alt="Figure 6. Lake Road in a cube with three shades. The third shade lifts the end of the road away from the gatehouse. The grey ring on the floor is the road with the first two shades only." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road as a curve in a cube, with its end above its beginning%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cpolygon points='225,325 415,325 500,263 310,263' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='225' y1='325' x2='225' y2='115' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='415' y1='325' x2='415' y2='115' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='500' y1='263' x2='500' y2='53' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='310' y1='263' x2='310' y2='53' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='225,115 415,115 500,53 310,53' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpolyline points='457.5,294 458.77,293.04 459.95,292.08 461.03,291.13 462.02,290.17 462.91,289.22 463.71,288.28 464.41,287.34 465.02,286.4 465.52,285.48 465.93,284.56 466.24,283.65 466.45,282.75 466.56,281.86 466.57,280.99 466.47,280.12 466.28,279.27 466,278.43 465.61,277.61 465.12,276.81 464.54,276.02 463.85,275.24 463.07,274.49 462.2,273.75 461.22,273.04 460.16,272.34 459,271.66 457.75,271.01 456.4,270.38 454.97,269.77 453.45,269.18 451.84,268.62 450.14,268.08 448.37,267.57 446.5,267.08 444.56,266.61 442.54,266.18 440.45,265.77 438.28,265.39 436.03,265.03 433.72,264.7 431.34,264.4 428.89,264.13 426.38,263.89 423.81,263.68 421.17,263.49 418.49,263.34 415.75,263.21 412.95,263.11 410.11,263.05 407.23,263.01 404.3,263 401.33,263.02 398.32,263.07 395.28,263.16 392.21,263.27 389.11,263.41 385.98,263.58 382.84,263.77 379.67,264 376.48,264.26 373.29,264.54 370.08,264.86 366.86,265.2 363.64,265.57 360.42,265.96 357.21,266.38 353.99,266.83 350.79,267.31 347.59,267.81 344.41,268.33 341.25,268.88 338.11,269.46 334.99,270.06 331.9,270.68 328.84,271.32 325.8,271.98 322.81,272.67 319.85,273.38 316.93,274.1 314.06,274.85 311.23,275.61 308.46,276.39 305.73,277.19 303.06,278 300.44,278.83 297.89,279.68 295.4,280.53 292.97,281.4 290.6,282.29 288.31,283.18 286.09,284.08 283.94,285 281.86,285.92 279.87,286.85 277.95,287.79 276.11,288.73 274.36,289.68 272.69,290.63 271.1,291.58 269.61,292.54 268.2,293.5 266.88,294.46 265.66,295.42 264.52,296.37 263.49,297.33 262.54,298.28 261.69,299.23 260.94,300.17 260.29,301.11 259.73,302.04 259.27,302.96 258.91,303.88 258.65,304.78 258.49,305.67 258.43,306.56 258.47,307.43 258.6,308.29 258.84,309.13 259.18,309.96 259.61,310.77 260.15,311.57 260.78,312.36 261.51,313.12 262.33,313.87 263.26,314.59 264.27,315.3 265.38,315.99 266.59,316.65 267.88,317.3 269.27,317.92 270.75,318.52 272.31,319.09 273.96,319.64 275.69,320.17 277.51,320.67 279.41,321.15 281.39,321.6 283.45,322.02 285.58,322.42 287.78,322.79 290.06,323.13 292.41,323.44 294.82,323.73 297.3,323.99 299.84,324.22 302.44,324.42 305.1,324.59 307.82,324.73 310.58,324.84 313.4,324.92 316.26,324.98 319.17,325 322.11,324.99 325.1,324.96 328.12,324.89 331.18,324.8 334.27,324.67 337.38,324.52 340.52,324.33 343.67,324.12 346.85,323.88 350.04,323.61 353.24,323.31 356.45,322.98 359.67,322.63 362.89,322.25 366.11,321.84 369.33,321.41 372.54,320.94 375.74,320.46 378.93,319.94 382.1,319.41 385.25,318.85 388.38,318.26 391.49,317.65 394.57,317.02 397.61,316.37 400.63,315.69 403.61,315 406.55,314.28 409.44,313.55 412.29,312.79 415.1,312.02 417.85,311.23 420.55,310.43 423.2,309.6 425.78,308.77 428.31,307.92 430.77,307.05 433.17,306.18 435.5,305.29 437.76,304.39 439.95,303.48 442.06,302.56 444.1,301.64 446.06,300.71 447.94,299.77 449.74,298.82 451.45,297.87 453.08,296.92' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='466.53' y1='282.14' x2='466.53' y2='255.89' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='459.73' y1='272.08' x2='459.73' y2='219.58' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='438.12' y1='265.36' x2='438.12' y2='186.61' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='405' y1='263' x2='405' y2='158' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='365.41' y1='265.36' x2='365.41' y2='134.11' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='325.38' y1='272.08' x2='325.38' y2='114.58' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='291' y1='282.14' x2='291' y2='98.39' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='267.5' y1='294' x2='267.5' y2='84' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='258.47' y1='305.86' x2='258.47' y2='95.86' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='265.27' y1='315.92' x2='265.27' y2='105.92' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='286.88' y1='322.64' x2='286.88' y2='112.64' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='320' y1='325' x2='320' y2='115' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='359.59' y1='322.64' x2='359.59' y2='112.64' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='399.62' y1='315.92' x2='399.62' y2='105.92' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='434' y1='305.86' x2='434' y2='95.86' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolyline points='457.5,294 458.77,290.97 459.95,287.95 461.03,284.92 462.02,281.9 462.91,278.88 463.71,275.87 464.41,272.86 465.02,269.86 465.52,266.86 465.93,263.87 466.24,260.9 466.45,257.93 466.56,254.97 466.57,252.03 466.47,249.09 466.28,246.17 466,243.27 465.61,240.38 465.12,237.5 464.54,234.65 463.85,231.8 463.07,228.98 462.2,226.18 461.22,223.39 460.16,220.63 459,217.88 457.75,215.16 456.4,212.46 454.97,209.78 453.45,207.13 451.84,204.49 450.14,201.89 448.37,199.31 446.5,196.75 444.56,194.22 442.54,191.71 440.45,189.23 438.28,186.78 436.03,184.36 433.72,181.96 431.34,179.6 428.89,177.26 426.38,174.94 423.81,172.66 421.17,170.41 418.49,168.18 415.75,165.99 412.95,163.83 410.11,161.69 407.23,159.58 404.3,157.51 401.33,155.46 398.32,153.44 395.28,151.46 392.21,149.5 389.11,147.57 385.98,145.67 382.84,143.8 379.67,141.96 376.48,140.15 373.29,138.36 370.08,136.61 366.86,134.88 363.64,133.18 360.42,131.51 357.21,129.86 353.99,128.24 350.79,126.65 347.59,125.08 344.41,123.54 341.25,122.02 338.11,120.53 334.99,119.05 331.9,117.61 328.84,116.18 325.8,114.78 322.81,113.39 319.85,112.03 316.93,110.69 314.06,109.37 311.23,108.06 308.46,106.77 305.73,105.5 303.06,104.25 300.44,103.01 297.89,101.78 295.4,100.57 292.97,99.38 290.6,98.19 288.31,97.01 286.09,95.85 283.94,94.69 281.86,93.55 279.87,92.41 277.95,91.28 276.11,90.15 274.36,89.03 272.69,87.91 271.1,86.8 269.61,85.69 268.2,84.58 266.88,84.46 265.66,85.42 264.52,86.37 263.49,87.33 262.54,88.28 261.69,89.23 260.94,90.17 260.29,91.11 259.73,92.04 259.27,92.96 258.91,93.88 258.65,94.78 258.49,95.67 258.43,96.56 258.47,97.43 258.6,98.29 258.84,99.13 259.18,99.96 259.61,100.77 260.15,101.57 260.78,102.36 261.51,103.12 262.33,103.87 263.26,104.59 264.27,105.3 265.38,105.99 266.59,106.65 267.88,107.3 269.27,107.92 270.75,108.52 272.31,109.09 273.96,109.64 275.69,110.17 277.51,110.67 279.41,111.15 281.39,111.6 283.45,112.02 285.58,112.42 287.78,112.79 290.06,113.13 292.41,113.44 294.82,113.73 297.3,113.99 299.84,114.22 302.44,114.42 305.1,114.59 307.82,114.73 310.58,114.84 313.4,114.92 316.26,114.98 319.17,115 322.11,114.99 325.1,114.96 328.12,114.89 331.18,114.8 334.27,114.67 337.38,114.52 340.52,114.33 343.67,114.12 346.85,113.88 350.04,113.61 353.24,113.31 356.45,112.98 359.67,112.63 362.89,112.25 366.11,111.84 369.33,111.41 372.54,110.94 375.74,110.46 378.93,109.94 382.1,109.41 385.25,108.85 388.38,108.26 391.49,107.65 394.57,107.02 397.61,106.37 400.63,105.69 403.61,105 406.55,104.28 409.44,103.55 412.29,102.79 415.1,102.02 417.85,101.23 420.55,100.43 423.2,99.6 425.78,98.77 428.31,97.92 430.77,97.05 433.17,96.18 435.5,95.29 437.76,94.39 439.95,93.48 442.06,92.56 444.1,91.64 446.06,90.71 447.94,89.77 449.74,88.82 451.45,87.87 453.08,86.92' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cline x1='457.5' y1='294' x2='457.5' y2='84' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Ccircle cx='457.5' cy='294' r='8' fill='%23d9730d'/%3E%3Ccircle cx='454.0' cy='86.3' r='6' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ccircle cx='267.5' cy='84' r='8' fill='%232a6fbb'/%3E%3Ctext x='519.5' y='300' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egatehouse%3C/text%3E%3Cline x1='467.5' y1='294' x2='515.5' y2='294' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='519.5' y='60' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe end of the road%3C/text%3E%3Cline x1='466.5' y1='81' x2='515.5' y2='58' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='201.5' y='64' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ethe letter%3C/text%3E%3Cline x1='258.5' y1='81' x2='205.5' y2='61' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='320' y='349' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eshade 1%3C/text%3E%3Ctext x='437.5' y='334.8' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eshade 2%3C/text%3E%3Ctext x='215' y='220' fill='%232b2b2b' text-anchor='end' font-size='14'%3Eshade 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Lake Road in a cube with three
+shades. The third shade lifts the end of the road away from the
+gatehouse. The grey ring on the floor is the road with the first two
+shades only.</figcaption>
+</figure>
+<p>So such a world lies in a cube as an exact copy of itself, and only
+the names of the points have changed. It also works backwards: each part
+of a cube is completely regular. For the shades in the lists are
+paintings already, and a few of them can be put together into the one
+that is needed.</p>
+<p>Phones find their way through large buildings with this idea. A
+satellite is hard to hear indoors, but the phone hears many radio
+transmitters, each one strong or weak. The phone compares this list with
+the lists that somebody has written down before, place by place. If two
+far places have nearly the same list, it ends up in the doorway of the
+gatehouse. One more transmitter helps, if it is strong at the one place
+and weak at the other.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The road from two paintings to a world in a cube." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 208' width='700' height='208' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps of the tale%3C/title%3E%3Crect width='700' height='208' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo paintings%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eall lists differ%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo postmen%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enear lists, far houses%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA third painting%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0 here, 1 over there%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEnough paintings%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecompletely regular%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETake them all%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ean infinite list%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA part of a cube%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ean exact copy%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The road from two paintings to
+a world in a cube.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>An Address</strong></p>
+<div class="line-block">There is no number on my gate,<br>
+The road has lost its name.<br>
+But hang the paintings, hang them straight,<br>
+And look in every frame.<br>
+<br>
+In this one I am black as coal,<br>
+In that one I am white.<br>
+The list of greys, if it is whole,<br>
+Will bring you here tonight.</div>
+</div>
+<p>Victor turned the key in the drawer. There lay Oliver’s ruler, wiped
+clean. He took it out, looked at it, and used it to stir his tea. Then
+he pushed everything together on the big table: the clear sheets, the
+coats of the mountain picture, the six brushes, the envelope. Alice
+pulled a stool nearer. What does one find on a table after five tales,
+if one is allowed to touch everything?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Completely regular spaces.</strong> A space
+<span class="tex">X</span>
+is completely regular if each set
+<span class="tex">\{x\}</span>
+is closed and if for each closed set
+<span class="tex">F</span>
+and each point
+<span class="tex">x\notin F</span>
+there is a continuous function
+<span class="tex">f:X\to[0,1]</span>
+with</p>
+<div class="tex-d">f(x)=0\qquad\text{and}\qquad f(y)=1\ \text{ for all }y\in F.</div>
+<p>Each normal space is completely regular, and each completely regular
+space is regular.</p>
+<p><strong>Embedding in a cube.</strong> A space is completely regular
+exactly when it is homeomorphic to a subspace of a cube
+<span class="keep"><span class="tex">[0,1]^J</span>.</span></p>
+</blockquote>
+<p>How to read the signs.
+<span class="tex">x\notin F</span>
+means that the point
+<span class="tex">x</span>
+is not in the set
+<span class="keep"><span class="tex">F</span>,</span>
+and
+<span class="tex">y\in F</span>
+means that
+<span class="tex">y</span>
+is in it.
+<span class="tex">f:X\to[0,1]</span>
+is a function that gives each point of
+<span class="tex">X</span>
+a number from
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">1</span>,</span>
+a painting.
+<span class="tex">J</span>
+is a set of names, one for each shade in the list, and
+<span class="tex">[0,1]^J</span>
+is the set of all lists that have a number from
+<span class="tex">0</span>
+to
+<span class="tex">1</span>
+for each name in
+<span class="keep"><span class="tex">J</span>.</span>
+For the proof one takes all paintings of
+<span class="tex">X</span>
+as
+<span class="keep"><span class="tex">J</span>.</span>
+“Homeomorphic” means that the points can be matched one to one so that
+open sets go to open sets in both directions. A subspace is a part of a
+space. Its open sets are the open sets of the whole space, cut down to
+this part.</p>
+<p><em>The beach.</em> A place lies
+<span class="tex">u</span>
+to the side of the house and
+<span class="tex">v</span>
+above the beach. The centre of its circle lies
+<span class="tex">r</span>
+above the house, so
+<span class="keep"><span class="tex">u^2+(v-r)^2=r^2</span>,</span>
+and this gives
+<span class="keep"><span class="tex">r=\frac{u^2+v^2}{2v}</span>.</span>
+On the land nothing in this formula leaps. In a room of radius
+<span class="tex">\frac1{100}</span>
+the house has only shades below
+<span class="tex">\frac1{100}</span>
+around it, and so on for each smaller demand. And another beach house?
+All places in a very small room of its own lie so low, and so far to the
+side, that their circles are larger than
+<span class="keep"><span class="tex">1</span>.</span>
+So the shade is
+<span class="tex">1</span>
+in this whole room. If one wants
+<span class="tex">1</span>
+already outside a small room of radius
+<span class="keep"><span class="tex">0.1</span>,</span>
+one divides
+<span class="tex">r</span>
+by
+<span class="tex">0.1</span>
+first.</p>
+<p><em>Back from the cube.</em> Let
+<span class="tex">x</span>
+be a list in a part of a cube, and let
+<span class="tex">F</span>
+be a closed set of this part without
+<span class="keep"><span class="tex">x</span>.</span>
+Then there are finitely many names and a number
+<span class="tex">d&gt;0</span>
+so that each list in
+<span class="tex">F</span>
+differs from
+<span class="tex">x</span>
+by at least
+<span class="tex">d</span>
+in one of these names. For a list
+<span class="tex">y</span>
+take the largest of these finitely many differences, divide it by
+<span class="keep"><span class="tex">d</span>,</span>
+and take
+<span class="tex">1</span>
+if the result is above
+<span class="keep"><span class="tex">1</span>.</span>
+This is a painting with
+<span class="tex">0</span>
+at
+<span class="tex">x</span>
+and
+<span class="tex">1</span>
+on
+<span class="keep"><span class="tex">F</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The address is a list of shades</td>
+<td>Black, middle grey, white on an envelope</td>
+<td>A point is found through functions</td>
+</tr>
+<tr>
+<td>Different lists are not enough</td>
+<td>Two postmen in one doorway</td>
+<td>Nearness can get lost</td>
+</tr>
+<tr>
+<td><span class="tex">0</span>
+at
+<span class="tex">x</span>
+and
+<span class="tex">1</span>
+on
+<span class="tex">F</span></td>
+<td>The third painting cuts the ring open</td>
+<td>One shade shows that we are in the right room</td>
+</tr>
+<tr>
+<td>Completely regular lies between regular and normal</td>
+<td>A ladder with the step
+<span class="tex">T_{3\frac12}</span></td>
+<td>One knows what one may use</td>
+</tr>
+<tr>
+<td>Each such world is a part of a cube</td>
+<td>The road in the cube</td>
+<td>Strange worlds can be studied in one place</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>In the third painting, which houses are darker than
+<span class="tex">\frac13</span>
+and which are paler than
+<span class="keep"><span class="tex">\frac23</span>?</span>
+Why is there no house that is both?</li>
+<li>Oliver wants to save a painting. As a third one he takes the mixture
+of the first two, half and half. Would this have helped the two
+postmen?</li>
+<li>A world has two points, and its only open sets are the empty set and
+the whole world. What do the addresses look like there? Which condition
+of the definition is broken?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Darker than
+<span class="tex">\frac13</span>
+means
+<span class="keep"><span class="tex">2t&lt;\frac13</span>,</span>
+so
+<span class="keep"><span class="tex">t&lt;\frac16</span>.</span>
+Paler than
+<span class="tex">\frac23</span>
+means
+<span class="keep"><span class="tex">t&gt;\frac13</span>.</span>
+No number is both below
+<span class="tex">\frac16</span>
+and above
+<span class="keep"><span class="tex">\frac13</span>.</span></li>
+<li>No. The gatehouse gets
+<span class="keep"><span class="tex">\frac12(1+0.5)=0.75</span>,</span>
+and the house
+<span class="tex">0.99</span>
+gets about
+<span class="keep"><span class="tex">0.73</span>.</span>
+A mixture is near wherever both paintings are near, so it can’t tell
+more than they do.</li>
+<li>If a painting gave the two points different shades, the places
+darker than some shade between them would be an open set with only one
+point in it. There is no such set. So both points have the same shade in
+each painting and the same address. The first condition is broken: a
+single point is not closed here, since the other point alone is not an
+open set.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A proposal met with mistrust.</strong> Andrei Tikhonov was
+still a student in Moscow when he found, by 1926, what nearness should
+mean for lists with infinitely many entries: near in finitely many of
+them, whichever one chooses. Pavel Aleksandrov, a great topologist,
+remembered later how little he had believed in this proposal, because
+rooms that ask for so little seemed far too large. Tikhonov was right.
+In a paper of 1930 he used the cubes and showed which worlds fit into
+them. They are the completely regular ones, and many books call them
+Tikhonov spaces.</p>
+<div class="source">
+<p>Source: J J O’Connor and E F Robertson, Andrei Nikolaevich Tikhonov,
+MacTutor History of Mathematics Archive, University of St Andrews. A.
+Tychonoff, Über die topologische Erweiterung von Räumen, Mathematische
+Annalen 102 (1930), 544-561.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/G1/07-04/">← 7.4 Six Painters and One Wall</a><a href="/tales/read/G1/">The tales of G1</a><a rel="next" href="/tales/read/G1/07-06/">7.6 The Workshop under the Roof →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

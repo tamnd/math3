@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Small Fire and All the Fire Brigades: Math 3.0 Tales</title>
+<meta name="description" content="A Small Fire and All the Fire Brigades, a tale of Math 3.0. The World That Would Not Tear, chapter 10: The Search for the Perfect Ruler.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/G1/10-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/G1/10-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/G1/10-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/G1/10-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/G1/10-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/G1/">G1 · The World That Would Not Tear</a> · Chapter 10. The Search for the Perfect Ruler</p>
+<h1>A Small Fire and All the Fire Brigades</h1>
+</header>
+<p>The fire was about as large as a tea cake. It burned in a waste-paper
+basket, in a room of the palace that looks out on Long Street at house
+number
+<span class="keep"><span class="tex">0</span>.</span>
+A child could have blown it out, if a child had been able to reach
+it.</p>
+<p>But the fire brigades of the kingdom had heard the bell. They have
+the numbers
+<span class="keep"><span class="tex">1,2,3,\dots</span>,</span>
+and each of them has a district in Long Street. A whole kingdom of
+helmets stood on the stairs, and more came round the corner without end.
+Everybody shouted that this was his district, and that was true each
+time.</p>
+<p>Alice crept through under the ladders with the teapot from the
+kitchen and poured it into the basket. The fire was out, and the crowd
+was still growing. How can one share out a street so that help comes to
+every house, and at each door there are only a few helpers?</p>
+<h2 id="three-decrees">Three decrees</h2>
+<p>On the next morning three decrees of the king hung in Nagata’s shop
+window, because more people look into it than into the law book.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Decree</th>
+<th>What it says</th>
+<th>What a mathematician calls it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td>Each house lies in at least one district, and the edge of a district
+does not belong to it</td>
+<td>An <strong>open cover</strong></td>
+</tr>
+<tr>
+<td>Second</td>
+<td>Each house has a neighbourhood, that is, some room around it, which
+only finitely many districts enter</td>
+<td>The districts are <strong>locally finite</strong></td>
+</tr>
+<tr>
+<td>Third</td>
+<td>Whoever draws new districts draws each of them inside an old
+one</td>
+<td>A <strong>refinement</strong> of the old cover</td>
+</tr>
+</tbody>
+</table>
+<p>A city is called <strong>paracompact</strong> if one can always do
+this: whatever open cover the king begins with, there is a new open
+cover that keeps the second and the third decree. So whatever the king
+decrees, no crowd is necessary.</p>
+<p>Long Street has no beginning and no end, and there is a house at each
+number, not only at the whole ones. Brigade
+<span class="tex">n</span>
+was responsible from house
+<span class="tex">-n</span>
+to house
+<span class="keep"><span class="tex">n</span>,</span>
+without these two themselves. So its district was the open set
+<span class="keep"><span class="tex">(-n,n)</span>.</span>
+The first decree was kept, because each house lies in
+<span class="tex">(-n,n)</span>
+as soon as
+<span class="tex">n</span>
+is large enough. But house
+<span class="tex">0</span>
+lies in
+<span class="keep"><span class="tex">(-1,1)</span>,</span>
+in
+<span class="keep"><span class="tex">(-2,2)</span>,</span>
+in
+<span class="tex">(-3,3)</span>
+and in all the others too. That was the reason for the crowd.</p>
+<figure>
+<img alt="Figure 1. The old districts in Long Street. House 0 lies in each of them. The dashed ends do not belong to the district." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA street from -5 to 5 with four pieces around 0, one above the other, and four people with helmets at the fire%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cg transform='translate(190 150) scale(0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%232a6fbb' stroke='%232a6fbb' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%232a6fbb' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%232a6fbb' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M173 55C175 32 205 32 207 55Z' fill='%23c0392b'/%3E%3Crect x='169' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='190' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 1%3C/text%3E%3Cg transform='translate(262 150) scale(0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%232f7d6b' stroke='%232f7d6b' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%232f7d6b' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%232f7d6b' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M245 55C247 32 277 32 279 55Z' fill='%23c0392b'/%3E%3Crect x='241' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='262' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 2%3C/text%3E%3Cg transform='translate(438 150) scale(-0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%236b5b8c' stroke='%236b5b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%236b5b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%236b5b8c' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M421 55C423 32 453 32 455 55Z' fill='%23c0392b'/%3E%3Crect x='417' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='438' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 3%3C/text%3E%3Cg transform='translate(510 150) scale(-0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%238a5a2b' stroke='%238a5a2b' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%238a5a2b' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%238a5a2b' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M493 55C495 32 525 32 527 55Z' fill='%23c0392b'/%3E%3Crect x='489' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='510' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 4%3C/text%3E%3Cpath d='M330 118L370 118L364 150L336 150Z' fill='%23f5f1e8' stroke='%232b2b2b' stroke-width='2'/%3E%3Cg transform='translate(350 120) scale(1.0)'%3E%3Cpath d='M0 0C-16 -4 -14 -20 -6 -28C-5 -20 0 -20 1 -38C14 -26 18 -6 0 0Z' fill='%23d9730d'/%3E%3Cpath d='M0 -1C-7 -4 -6 -12 -1 -17C2 -12 8 -8 0 -1Z' fill='%23f2b632'/%3E%3C/g%3E%3Ctext x='350' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Efire at 0%3C/text%3E%3Cline x1='296' y1='224' x2='404' y2='224' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='288.0' cy='224' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='412.0' cy='224' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='428' y='229' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E1%3C/text%3E%3Cline x1='234' y1='252' x2='466' y2='252' stroke='%232f7d6b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='226.0' cy='252' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='474.0' cy='252' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='490' y='257' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E2%3C/text%3E%3Cline x1='172' y1='280' x2='528' y2='280' stroke='%236b5b8c' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='164.0' cy='280' r='7' fill='%23fff' stroke='%236b5b8c' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='536.0' cy='280' r='7' fill='%23fff' stroke='%236b5b8c' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='552' y='285' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E3%3C/text%3E%3Cline x1='110' y1='308' x2='590' y2='308' stroke='%238a5a2b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='102.0' cy='308' r='7' fill='%23fff' stroke='%238a5a2b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='598.0' cy='308' r='7' fill='%23fff' stroke='%238a5a2b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='614' y='313' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E4%3C/text%3E%3Cline x1='350' y1='186' x2='350' y2='326' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cline x1='20' y1='336' x2='680' y2='336' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='40' y1='331' x2='40' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='40' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%925%3C/text%3E%3Cline x1='102' y1='331' x2='102' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='102' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%924%3C/text%3E%3Cline x1='164' y1='331' x2='164' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='164' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%923%3C/text%3E%3Cline x1='226' y1='331' x2='226' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='226' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%922%3C/text%3E%3Cline x1='288' y1='331' x2='288' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='288' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%921%3C/text%3E%3Cline x1='350' y1='331' x2='350' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='412' y1='331' x2='412' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='412' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='474' y1='331' x2='474' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='474' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='536' y1='331' x2='536' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='536' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Cline x1='598' y1='331' x2='598' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='598' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Cline x1='660' y1='331' x2='660' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='660' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The old districts in Long
+Street. House 0 lies in each of them. The dashed ends do not belong to
+the district.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>All of Them</strong></p>
+<div class="line-block">The first brigade had brought a hose,<br>
+    The second brought one more.<br>
+The third one stood on someone’s toes,<br>
+    The fourth one blocked the door.<br>
+<br>
+The fifth and all that came behind<br>
+    Filled up the street and square,<br>
+And none of all of them could find<br>
+    The reason they were there.</div>
+</div>
+<h2 id="some-room-around-the-house">Some room around the house</h2>
+<p>Why does the second decree speak of <em>room around the house</em>,
+and not of the house itself? Oliver thought that this was the love of
+kings for long sentences. It would be enough, he said, if each house lay
+in only finitely many districts.</p>
+<p>Nagata drew him other districts in which this is so. A head brigade
+has the whole street. Brigade
+<span class="tex">1</span>
+has the houses from
+<span class="tex">\frac12</span>
+to
+<span class="keep"><span class="tex">1</span>,</span>
+brigade
+<span class="tex">2</span>
+those from
+<span class="tex">\frac13</span>
+to
+<span class="keep"><span class="tex">\frac12</span>,</span>
+brigade
+<span class="tex">3</span>
+those from
+<span class="tex">\frac14</span>
+to
+<span class="keep"><span class="tex">\frac13</span>,</span>
+and so on, always without the ends. No house is forgotten, and no house
+lies in more than two districts. House
+<span class="tex">0</span>
+lies only in that of the head brigade. But a fire does not stay at a
+number. If it spreads from house
+<span class="tex">0</span>
+to the right, by however little, it runs at once into infinitely many
+districts, and the stairs are full again.</p>
+<figure>
+<img alt="Figure 2. Districts that crowd at 0. Besides the whole street, each house lies in at most one of them, and still infinitely many enter each room around 0." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 266' width='700' height='266' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe street from 0 to 1 with pieces that get shorter and shorter towards 0, a long piece that is the whole street, and a small room around 0%3C/title%3E%3Crect width='700' height='266' fill='%23fff'/%3E%3Crect x='56' y='66' width='68' height='130' rx='0' fill='%23d9730d' fill-opacity='0.2'/%3E%3Cline x1='378' y1='100' x2='642' y2='100' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='370.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='650.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='510' y='86' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 1%3C/text%3E%3Cline x1='284.67' y1='126' x2='362' y2='126' stroke='%232f7d6b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='276.7' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='370.0' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='323.33' y='152' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 2%3C/text%3E%3Cline x1='238' y1='100' x2='268.67' y2='100' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='230.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='276.7' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='253.33' y='86' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebrigade 3%3C/text%3E%3Cline x1='210' y1='126' x2='222' y2='126' stroke='%232f7d6b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='202.0' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='230.0' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Cline x1='191.33' y1='100' x2='194' y2='100' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='183.3' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='202.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Crect x='170.0' y='122' width='13.3' height='8' fill='%232f7d6b'/%3E%3Crect x='160.0' y='96' width='10.0' height='8' fill='%232a6fbb'/%3E%3Crect x='152.2' y='122' width='7.8' height='8' fill='%232f7d6b'/%3E%3Crect x='146.0' y='96' width='6.2' height='8' fill='%232a6fbb'/%3E%3Crect x='140.9' y='122' width='5.1' height='8' fill='%232f7d6b'/%3E%3Crect x='136.7' y='96' width='4.2' height='8' fill='%232a6fbb'/%3E%3Crect x='133.1' y='122' width='3.6' height='8' fill='%232f7d6b'/%3E%3Ccircle cx='100' cy='113' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='108' cy='113' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='116' cy='113' r='1.8' fill='%232b2b2b'/%3E%3Cline x1='30' y1='166' x2='684' y2='166' stroke='%238a8a8a' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='510' y='190' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehead brigade: the whole street%3C/text%3E%3Cline x1='30' y1='216' x2='684' y2='216' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='90' y1='211' x2='90' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='90' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='230' y1='211' x2='230' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='230' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/4%3C/text%3E%3Cline x1='276.67' y1='211' x2='276.67' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='276.67' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/3%3C/text%3E%3Cline x1='370' y1='211' x2='370' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='370' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/2%3C/text%3E%3Cline x1='650' y1='211' x2='650' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='650' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='24' y='28' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eany room around 0%3C/text%3E%3Ctext x='24' y='50' fill='%232b2b2b' text-anchor='start' font-size='15'%3Einfinitely many districts enter here%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Districts that crowd at 0.
+Besides the whole street, each house lies in at most one of them, and
+still infinitely many enter each room around 0.</figcaption>
+</figure>
+<p>“Locally finite” does not mean either that there are finitely many
+districts. If each district ends on both sides, a street without end
+needs infinitely many, because finitely many of them stop somewhere. It
+means that from no house does one <em>see</em> infinitely many, if one
+looks around closely enough. What is good for a street is good for sums
+as well: where only finitely many numbers are not
+<span class="keep"><span class="tex">0</span>,</span>
+one can add in peace.</p>
+<h2 id="crossing-out-does-not-help">Crossing out does not help</h2>
+<p>Oliver now wanted to send brigades home. He took a red pencil and
+crossed out districts, first each second one, then nine of ten. If only
+finitely many are left, the largest ends somewhere, and the houses
+behind it burn. If infinitely many are left, house
+<span class="tex">0</span>
+lies in all of them. So with crossing out one can never keep both the
+first and the second decree here.</p>
+<p>This is why the third decree allows something else: one may cut the
+districts smaller. Give each whole number
+<span class="keep"><span class="tex">n</span>,</span>
+also the negative ones, a brigade with the district from
+<span class="tex">n-1</span>
+to
+<span class="keep"><span class="tex">n+1</span>.</span>
+House
+<span class="tex">2.3</span>
+now lies in the districts around
+<span class="tex">2</span>
+and around
+<span class="keep"><span class="tex">3</span>.</span>
+If one takes a room of
+<span class="tex">0.5</span>
+on both sides, from
+<span class="tex">1.8</span>
+to
+<span class="keep"><span class="tex">2.8</span>,</span>
+the district around
+<span class="tex">1</span>
+also enters, and no other. More than three never enter such a room. And
+each new district lies in an old one, for example
+<span class="tex">(1,3)</span>
+in
+<span class="keep"><span class="tex">(-3,3)</span>.</span></p>
+<figure>
+<img alt="Figure 3. The new districts. The room around house 2.3 is entered by three of them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOverlapping pieces from n-1 to n+1 around 0, 1, 2, 3 and 4. The room from 1.8 to 2.8 is entered by those around 1, 2 and 3%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='285.8' y='46' width='91' height='172' rx='0' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='331.3' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eroom around 2.3%3C/text%3E%3Cline x1='39' y1='92' x2='205' y2='92' stroke='%238a8a8a' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='31.0' cy='92' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='213.0' cy='92' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='122' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Earound 0%3C/text%3E%3Cline x1='130' y1='142' x2='296' y2='142' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='122.0' cy='142' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='304.0' cy='142' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='213' y='128' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Earound 1%3C/text%3E%3Cline x1='221' y1='192' x2='387' y2='192' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='213.0' cy='192' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='395.0' cy='192' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='304' y='178' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Earound 2%3C/text%3E%3Cline x1='312' y1='92' x2='478' y2='92' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='304.0' cy='92' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='486.0' cy='92' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='395' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Earound 3%3C/text%3E%3Cline x1='403' y1='142' x2='569' y2='142' stroke='%238a8a8a' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='395.0' cy='142' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='577.0' cy='142' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='486' y='128' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Earound 4%3C/text%3E%3Cline x1='11' y1='222' x2='597' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='31' y1='217' x2='31' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='31' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%921%3C/text%3E%3Cline x1='122' y1='217' x2='122' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='122' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='213' y1='217' x2='213' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='213' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='304' y1='217' x2='304' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='304' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='395' y1='217' x2='395' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='395' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Cline x1='486' y1='217' x2='486' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='486' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Cline x1='577' y1='217' x2='577' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='577' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Ccircle cx='331.3' cy='222' r='6' fill='%23d9730d'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The new districts. The room
+around house 2.3 is entered by three of them.</figcaption>
+</figure>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Districts</th>
+<th>How many contain house 0?</th>
+<th>How many enter a small room around 0?</th>
+<th>Second decree</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(-n,n)</span>
+for
+<span class="tex">n=1,2,3,\dots</span></td>
+<td>all</td>
+<td>all</td>
+<td>broken</td>
+</tr>
+<tr>
+<td>the whole street, and
+<span class="tex">(\frac1{n+1},\frac1n)</span>
+for
+<span class="tex">n=1,2,3,\dots</span></td>
+<td>one</td>
+<td>infinitely many</td>
+<td>broken</td>
+</tr>
+<tr>
+<td><span class="tex">(n-1,n+1)</span>
+for each whole number
+<span class="tex">n</span></td>
+<td>one</td>
+<td>three</td>
+<td>kept</td>
+</tr>
+</tbody>
+</table>
+<p>This was one cover. But Long Street keeps the decrees for each cover
+that a king can think of. Take the piece from
+<span class="tex">n</span>
+to
+<span class="tex">n+1</span>
+with both ends. It is compact, and we know from the chapter on suitcases
+what this means: finitely many of the old districts are enough for it.
+Cut these few so that they do not reach beyond
+<span class="tex">n-1</span>
+and
+<span class="keep"><span class="tex">n+2</span>.</span>
+Do this for each piece. Then each house has a room that is entered from
+only a few pieces, and from each piece come only finitely many
+districts. So Long Street is paracompact, and it is not compact. In a
+compact city it is even shorter: there one may cross out until finitely
+many are left.</p>
+<h2 id="who-does-the-work-at-house-2.3">Who does the work at house
+2.3?</h2>
+<p>Two brigades are responsible for house
+<span class="keep"><span class="tex">2.3</span>,</span>
+and each waited politely for the other. So Nagata wrote a duty list.
+Brigade
+<span class="tex">n</span>
+does all the work at house
+<span class="keep"><span class="tex">n</span>,</span>
+and its share gets smaller evenly to both sides, until it is
+<span class="tex">0</span>
+at
+<span class="tex">n-1</span>
+and at
+<span class="keep"><span class="tex">n+1</span>.</span>
+At house
+<span class="tex">2.3</span>
+brigade
+<span class="tex">2</span>
+has the share
+<span class="tex">0.7</span>
+and brigade
+<span class="tex">3</span>
+the share
+<span class="keep"><span class="tex">0.3</span>,</span>
+and all others have
+<span class="keep"><span class="tex">0</span>.</span>
+Everywhere the shares add up to
+<span class="keep"><span class="tex">1</span>.</span></p>
+<figure>
+<img alt="Figure 4. The shares of the brigades 1, 2, 3 and 4. At house 2.3 they are 0.7 and 0.3, and together 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour triangles with the height 1 over 1, 2, 3 and 4. A line at 2.3 meets two of them at 0.7 and 0.3%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Ctext x='172' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='284' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='396' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='508' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='620' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='50' y='85' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='60' y1='250' x2='631' y2='250' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='638,250 630,253.6 630,246.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='60' y1='250' x2='60' y2='69' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='60,62 63.6,70 56.4,70' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='50' y='270' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='644' y='255' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ehouse%3C/text%3E%3Ctext x='60' y='54' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eshare%3C/text%3E%3Cpolygon points='60,250 71.2,233 82.4,216 93.6,199 104.8,182 116,165 127.2,148 138.4,131 149.6,114 160.8,97 172,80 183.2,97 194.4,114 205.6,131 216.8,148 228,165 239.2,182 250.4,199 261.6,216 272.8,233 284,250' fill='%238a8a8a' fill-opacity='0.13'/%3E%3Cpolyline points='60,250 71.2,233 82.4,216 93.6,199 104.8,182 116,165 127.2,148 138.4,131 149.6,114 160.8,97 172,80 183.2,97 194.4,114 205.6,131 216.8,148 228,165 239.2,182 250.4,199 261.6,216 272.8,233 284,250' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='172' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ebrigade 1%3C/text%3E%3Cpolygon points='172,250 183.2,233 194.4,216 205.6,199 216.8,182 228,165 239.2,148 250.4,131 261.6,114 272.8,97 284,80 295.2,97 306.4,114 317.6,131 328.8,148 340,165 351.2,182 362.4,199 373.6,216 384.8,233 396,250' fill='%232a6fbb' fill-opacity='0.13'/%3E%3Cpolyline points='172,250 183.2,233 194.4,216 205.6,199 216.8,182 228,165 239.2,148 250.4,131 261.6,114 272.8,97 284,80 295.2,97 306.4,114 317.6,131 328.8,148 340,165 351.2,182 362.4,199 373.6,216 384.8,233 396,250' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='284' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebrigade 2%3C/text%3E%3Cpolygon points='284,250 295.2,233 306.4,216 317.6,199 328.8,182 340,165 351.2,148 362.4,131 373.6,114 384.8,97 396,80 407.2,97 418.4,114 429.6,131 440.8,148 452,165 463.2,182 474.4,199 485.6,216 496.8,233 508,250' fill='%232f7d6b' fill-opacity='0.13'/%3E%3Cpolyline points='284,250 295.2,233 306.4,216 317.6,199 328.8,182 340,165 351.2,148 362.4,131 373.6,114 384.8,97 396,80 407.2,97 418.4,114 429.6,131 440.8,148 452,165 463.2,182 474.4,199 485.6,216 496.8,233 508,250' fill='none' fill-opacity='1' stroke='%232f7d6b' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='396' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebrigade 3%3C/text%3E%3Cpolygon points='396,250 407.2,233 418.4,216 429.6,199 440.8,182 452,165 463.2,148 474.4,131 485.6,114 496.8,97 508,80 519.2,97 530.4,114 541.6,131 552.8,148 564,165 575.2,182 586.4,199 597.6,216 608.8,233 620,250' fill='%238a8a8a' fill-opacity='0.13'/%3E%3Cpolyline points='396,250 407.2,233 418.4,216 429.6,199 440.8,182 452,165 463.2,148 474.4,131 485.6,114 496.8,97 508,80 519.2,97 530.4,114 541.6,131 552.8,148 564,165 575.2,182 586.4,199 597.6,216 608.8,233 620,250' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='508' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ebrigade 4%3C/text%3E%3Cline x1='317.6' y1='250' x2='317.6' y2='131' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='317.6' cy='131' r='6.5' fill='%23d9730d'/%3E%3Ctext x='327.6' y='123' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E0.7%3C/text%3E%3Ccircle cx='317.6' cy='199' r='6.5' fill='%23d9730d'/%3E%3Ctext x='307.6' y='201' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E0.3%3C/text%3E%3Ctext x='317.6' y='288' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eat 2.3: 0.7 + 0.3 = 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The shares of the brigades 1,
+2, 3 and 4. At house 2.3 they are 0.7 and 0.3, and together
+1.</figcaption>
+</figure>
+<p>Such a list is a <strong>partition of unity</strong>. Each share is a
+painting, that is, a continuous function to
+<span class="keep"><span class="tex">[0,1]</span>.</span>
+There are infinitely many of them, and still nobody needs weights such
+as
+<span class="tex">\frac12,\frac14,\frac18</span>
+this time. In some room around each house only finitely many are not
+<span class="keep"><span class="tex">0</span>,</span>
+so there it is a sum as in school. And what is the list good for? Let
+brigade
+<span class="tex">2</span>
+demand ten buckets of water at each door of its district, and brigade
+<span class="tex">3</span>
+twenty. At house
+<span class="tex">2.3</span>
+there will then be
+<span class="tex">0.7\cdot10+0.3\cdot20=13</span>
+buckets, and along the street the number changes without a jump. So one
+rule for each district becomes one rule for the whole city. In a
+paracompact Hausdorff city each open cover has such a list.</p>
+<h2 id="the-queue-at-the-town-hall">The queue at the town hall</h2>
+<p>Long Street is an orderly street. What about a city in which the old
+districts lie across each other in a wild way, and are perhaps so many
+that no list has them all? Professor Abel read out a sentence that is
+short for what it says: each city with a ruler is paracompact. This is
+the <strong>theorem of Stone</strong>. Then he asked the brigades to
+stand in a queue.</p>
+<p>In this queue each group of brigades must have a first one. (That any
+crowd, however large, can stand like this follows from the axiom of
+choice. It says: out of any family of boxes, none of them empty, one can
+take one thing each, also if no rule says which.) A house belongs to the
+brigade that is the first in the queue among all those with this house
+in their old district. Now they work in rounds. In round
+<span class="tex">1</span>
+a step has the length
+<span class="keep"><span class="tex">\frac12</span>,</span>
+in round
+<span class="tex">2</span>
+the length
+<span class="keep"><span class="tex">\frac14</span>,</span>
+and in each round half the length of the round before. In round
+<span class="tex">n</span>
+a brigade looks for houses that belong to it, that no earlier round has
+served, and that have <em>three steps</em> of room on all sides inside
+its old district. Around each such house it takes the ball with a radius
+of <em>one</em> step. All its balls of this round together are one new
+district.</p>
+<p>On Long Street we can watch this. The old districts are
+<span class="tex">(-n,n)</span>
+again, and the queue is
+<span class="keep"><span class="tex">1,2,3,\dots</span>.</span>
+So the houses between
+<span class="tex">-1</span>
+and
+<span class="tex">1</span>
+belong to brigade
+<span class="keep"><span class="tex">1</span>.</span>
+To brigade
+<span class="tex">2</span>
+belong the houses from
+<span class="tex">1</span>
+to just below
+<span class="keep"><span class="tex">2</span>,</span>
+and the same on the left. In the first round three steps are
+<span class="keep"><span class="tex">1.5</span>,</span>
+and no house has so much room in the district of its own brigade. In
+round
+<span class="tex">2</span>
+three steps are
+<span class="keep"><span class="tex">0.75</span>.</span>
+So much room inside
+<span class="tex">(-1,1)</span>
+have only the houses from
+<span class="tex">-0.25</span>
+to
+<span class="keep"><span class="tex">0.25</span>.</span>
+Brigade
+<span class="tex">1</span>
+chooses these, takes a ball of
+<span class="tex">0.25</span>
+around each, and so serves from
+<span class="tex">-0.5</span>
+to
+<span class="keep"><span class="tex">0.5</span>.</span>
+In round
+<span class="tex">3</span>
+three steps are
+<span class="keep"><span class="tex">0.375</span>,</span>
+and the houses up to
+<span class="tex">0.625</span>
+have this room. The new ones among them go from
+<span class="tex">0.5</span>
+to
+<span class="keep"><span class="tex">0.625</span>,</span>
+and with a ball of
+<span class="tex">0.125</span>
+around each the brigade serves from
+<span class="tex">0.375</span>
+to
+<span class="keep"><span class="tex">0.75</span>.</span>
+The table shows it all:</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Round</th>
+<th>Step</th>
+<th>Brigade 1 serves</th>
+<th>Brigade 2 serves, on the right side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1/4</td>
+<td>from
+<span class="tex">-0.5</span>
+to
+<span class="tex">0.5</span></td>
+<td>from
+<span class="tex">0.75</span>
+to
+<span class="tex">1.5</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>1/8</td>
+<td>from
+<span class="tex">0.375</span>
+to
+<span class="keep"><span class="tex">0.75</span>,</span>
+and the same on the left</td>
+<td>from
+<span class="tex">1.375</span>
+to
+<span class="tex">1.75</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td>1/16</td>
+<td>around
+<span class="keep"><span class="tex">0.75</span>,</span>
+and the same on the left</td>
+<td>around
+<span class="tex">1.75</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 5. The rounds on the right half of Long Street. In each round there is a gap between the districts of different brigades. After round 4 no house is left over." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree rows for the rounds 2, 3 and 4 above the street from 0 to 3. In each row the pieces of brigades 1, 2 and 3 have gaps between them%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='16' y='68' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eround 2%3C/text%3E%3Ctext x='16' y='88' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 1/4%3C/text%3E%3Cline x1='170' y1='96' x2='674' y2='96' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='170' y='57' width='84' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Cline x1='254' y1='57' x2='254' y2='83' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='212' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='296' y='57' width='126' height='26' rx='0' fill='%23d9730d' fill-opacity='0.3'/%3E%3Cline x1='296' y1='57' x2='296' y2='83' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='422' y1='57' x2='422' y2='83' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='359' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='464' y='57' width='126' height='26' rx='0' fill='%232f7d6b' fill-opacity='0.3'/%3E%3Cline x1='464' y1='57' x2='464' y2='83' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='590' y1='57' x2='590' y2='83' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='527' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='16' y='126' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eround 3%3C/text%3E%3Ctext x='16' y='146' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 1/8%3C/text%3E%3Cline x1='170' y1='154' x2='674' y2='154' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='233' y='115' width='63' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Cline x1='233' y1='115' x2='233' y2='141' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='296' y1='115' x2='296' y2='141' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='264.5' y='110' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E1%3C/text%3E%3Crect x='401' y='115' width='63' height='26' rx='0' fill='%23d9730d' fill-opacity='0.3'/%3E%3Cline x1='401' y1='115' x2='401' y2='141' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='464' y1='115' x2='464' y2='141' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='432.5' y='110' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Crect x='569' y='115' width='63' height='26' rx='0' fill='%232f7d6b' fill-opacity='0.3'/%3E%3Cline x1='569' y1='115' x2='569' y2='141' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='632' y1='115' x2='632' y2='141' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='600.5' y='110' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Ctext x='16' y='184' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eround 4%3C/text%3E%3Ctext x='16' y='204' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 1/16%3C/text%3E%3Cline x1='170' y1='212' x2='674' y2='212' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='285.5' y='173' width='21' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Cline x1='285.5' y1='173' x2='285.5' y2='199' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='306.5' y1='173' x2='306.5' y2='199' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='296' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E1%3C/text%3E%3Crect x='453.5' y='173' width='21' height='26' rx='0' fill='%23d9730d' fill-opacity='0.3'/%3E%3Cline x1='453.5' y1='173' x2='453.5' y2='199' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='474.5' y1='173' x2='474.5' y2='199' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='464' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Crect x='621.5' y='173' width='21' height='26' rx='0' fill='%232f7d6b' fill-opacity='0.3'/%3E%3Cline x1='621.5' y1='173' x2='621.5' y2='199' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='642.5' y1='173' x2='642.5' y2='199' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='632' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Crect x='190' y='18' width='20' height='16' rx='3' fill='%232a6fbb' fill-opacity='0.3' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='218' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ebrigade 1%3C/text%3E%3Crect x='340' y='18' width='20' height='16' rx='3' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='2'/%3E%3Ctext x='368' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ebrigade 2%3C/text%3E%3Crect x='490' y='18' width='20' height='16' rx='3' fill='%232f7d6b' fill-opacity='0.3' stroke='%232f7d6b' stroke-width='2'/%3E%3Ctext x='518' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ebrigade 3%3C/text%3E%3Cline x1='150' y1='238' x2='694' y2='238' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='170' y1='233' x2='170' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='170' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='254' y1='233' x2='254' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='254' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.5%3C/text%3E%3Cline x1='338' y1='233' x2='338' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='338' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='422' y1='233' x2='422' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='422' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1.5%3C/text%3E%3Cline x1='506' y1='233' x2='506' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='506' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='590' y1='233' x2='590' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='590' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2.5%3C/text%3E%3Cline x1='674' y1='233' x2='674' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='674' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='16' y='243' fill='%232b2b2b' text-anchor='start' font-size='15'%3ELong Street%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The rounds on the right half of
+Long Street. In each round there is a gap between the districts of
+different brigades. After round 4 no house is left over.</figcaption>
+</figure>
+<p>That each new district lies in an old one is part of the rule. No
+house is forgotten either: it has some room in the old district of its
+own brigade, and in some round three steps are smaller than this room.
+Then it gets its ball, if it has not been served before.</p>
+<p>And why does no crowd appear? Let
+<span class="tex">c</span>
+be a house of one brigade and
+<span class="tex">c'</span>
+a house of a brigade farther back in the queue, both chosen in the same
+round. All that is nearer to
+<span class="tex">c</span>
+than three steps lies in the old district of the first brigade. But
+<span class="tex">c'</span>
+does not lie there, or else it would belong to this first brigade. So
+<span class="tex">c</span>
+and
+<span class="tex">c'</span>
+are at least three steps apart. Each ball takes only one step away from
+this, and at least one step remains between them. So a room around a
+house that is small enough for a round meets at most one new district of
+this round.</p>
+<figure>
+<img alt="Figure 6. Two houses of different brigades in the same round. They are three steps apart, and the balls take one step each." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo small balls with the centres c and c prime. The dotted large ball of three steps around c does not contain c prime%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cpath d='M30 176C20 60 130 8 260 10C360 12 402 90 402 166C402 262 350 324 250 324C120 324 38 290 30 176Z' fill='%232a6fbb' fill-opacity='.09' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='6 5'/%3E%3Cellipse cx='250' cy='166' rx='144' ry='144' fill='none' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='3 5'/%3E%3Ccircle cx='250' cy='166' r='48' fill='%232a6fbb' fill-opacity='.28' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='6 5'/%3E%3Ccircle cx='413.2' cy='166' r='48' fill='%23d9730d' fill-opacity='.28' stroke='%23d9730d' stroke-width='2.5' stroke-dasharray='6 5'/%3E%3Cline x1='250' y1='166' x2='413.2' y2='166' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='250' cy='166' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='413.2' cy='166' r='5' fill='%232b2b2b'/%3E%3Ctext x='250' y='154' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ec%3C/text%3E%3Ctext x='427.2' y='156' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ec%E2%80%B2%3C/text%3E%3Ctext x='250' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1 step%3C/text%3E%3Cline x1='332' y1='166' x2='332' y2='250' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='332' y1='250' x2='486' y2='250' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='494' y='255' fill='%232b2b2b' text-anchor='start' font-size='15'%3Egap: at least 1 step%3C/text%3E%3Cline x1='386' y1='90' x2='486' y2='60' stroke='%232a6fbb' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='494' y='58' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eold district of%3C/text%3E%3Ctext x='494' y='78' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe first brigade%3C/text%3E%3Ctext x='494' y='160' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ec: first brigade%3C/text%3E%3Ctext x='494' y='182' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ec%E2%80%B2: brigade behind it%3C/text%3E%3Cline x1='250' y1='214' x2='250' y2='338' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cline x1='413.2' y1='214' x2='413.2' y2='338' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cline x1='250' y1='338' x2='413.2' y2='338' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='250' y1='332' x2='250' y2='344' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='413.2' y1='332' x2='413.2' y2='344' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='331.6' y='358' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eat least 3 steps%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Two houses of different
+brigades in the same round. They are three steps apart, and the balls
+take one step each.</figcaption>
+</figure>
+<p>There are still infinitely many rounds. But each house
+<span class="tex">x</span>
+is served in some round, so a small ball around
+<span class="tex">x</span>
+is served too. Later rounds choose only houses outside of it, and their
+steps get shorter and shorter. From some round on they do not reach the
+neighbourhood of
+<span class="tex">x</span>
+any more. So finitely many rounds remain. For each of them we make the
+room around
+<span class="tex">x</span>
+small enough, and in the end it meets at most one district of each. All
+three decrees are kept.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From a crowd to an order that each city with a ruler has." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 220' width='700' height='220' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: open cover, locally finite, refinement, shares, queue and rounds, theorem of Stone%3C/title%3E%3Crect width='700' height='220' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOpen cover%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eeach house is served%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELocally finite%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno crowd near a house%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERefinement%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enew ones inside old ones%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EShares%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.7 and 0.3%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EQueue and rounds%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethree steps, one step%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETheorem of Stone%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea ruler gives this order%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From a crowd to an order that
+each city with a ruler has.</figcaption>
+</figure>
+<p>The king was so pleased with the new districts that he had his
+decrees set in verse:</p>
+<div class="verse">
+<p><strong>The Decrees, to Be Sung</strong></p>
+<div class="line-block">No house shall be without a crew,<br>
+    No door shall see them all.<br>
+If districts crowd, then draw them new,<br>
+    Each in an old one, small.<br>
+<br>
+The first in line may have its say:<br>
+    Three steps of room, draw one.<br>
+The next in line keeps well away,<br>
+    And no door’s overrun.</div>
+</div>
+<p>Oliver took the decrees out of the window and put them into the box.
+A city that keeps them, he said, must have a ruler, because a city with
+a ruler keeps them. Nagata said nothing and opened the matchbox. The two
+stones that share all their open sets are a compact city, and so they
+are paracompact. But as we have seen, there is no ruler for them. The
+arrow goes in one direction only.</p>
+<p>But Alice thought about the porter with his weights. He had to have a
+numbered list of paintings, or else he could not carry them. Here there
+were perhaps more districts than any list can hold, and still at each
+door there were only a few. If a ruler puts the districts in order, what
+must one add so that districts in order make a ruler?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Locally finite:</strong> a family
+<span class="tex">(A_i)_{i\in I}</span>
+of sets in
+<span class="tex">X</span>
+is locally finite if each point has a neighbourhood that meets
+<span class="tex">A_i</span>
+for only finitely many
+<span class="keep"><span class="tex">i</span>.</span></p>
+<p><strong>Paracompact:</strong>
+<span class="tex">X</span>
+is paracompact if each open cover
+<span class="tex">\mathcal U</span>
+of
+<span class="tex">X</span>
+has a locally finite open refinement
+<span class="keep"><span class="tex">\mathcal V</span>.</span>
+Here
+<span class="tex">\mathcal V</span>
+is again a cover, and each
+<span class="tex">V\in\mathcal V</span>
+lies in some
+<span class="keep"><span class="tex">U\in\mathcal U</span>.</span></p>
+<p><strong>Partition of unity:</strong> in a paracompact Hausdorff space
+there are for each open cover
+<span class="tex">(U_i)_{i\in I}</span>
+continuous functions
+<span class="tex">\varphi_i\colon X\to[0,1]</span>
+with
+<span class="keep"><span class="tex">\sum_i\varphi_i=1</span>.</span>
+The closed sets
+<span class="tex">\overline{\{\varphi_i\ne0\}}</span>
+are locally finite, and each lies in its
+<span class="keep"><span class="tex">U_i</span>.</span></p>
+<p><strong>Theorem of Stone:</strong> each metrizable space is
+paracompact.</p>
+<p><strong>What else is known:</strong> each compact space is
+paracompact, and each paracompact Hausdorff space is normal (Dieudonné).
+Paracompact alone does not give a metric.</p>
+</blockquote>
+<p>The set
+<span class="tex">\{\varphi_i\ne0\}</span>
+has all the points at which the function
+<span class="tex">\varphi_i</span>
+is not
+<span class="keep"><span class="tex">0</span>,</span>
+and the bar takes its edge with it. A family can have the same set
+twice, so each set has a name
+<span class="tex">i</span>
+from a set
+<span class="tex">I</span>
+of names. In some books a paracompact space has to be Hausdorff as
+well.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open cover</td>
+<td>Each house lies in a district</td>
+<td>Be sure that nobody is forgotten</td>
+</tr>
+<tr>
+<td>Locally finite</td>
+<td>From no house does one see a crowd, if one looks closely</td>
+<td>Add and join infinitely many things without danger</td>
+</tr>
+<tr>
+<td>Refinement</td>
+<td>A new district inside an old one</td>
+<td>Get order where crossing out does not help</td>
+</tr>
+<tr>
+<td>Paracompact</td>
+<td>A street that keeps the decrees for each cover</td>
+<td>Work in infinitely many districts as if they were few</td>
+</tr>
+<tr>
+<td>Partition of unity</td>
+<td>0.7 of the work for one, 0.3 for the other</td>
+<td>Make one rule for the city out of rules for the districts</td>
+</tr>
+<tr>
+<td>Theorem of Stone</td>
+<td>Three steps of room, a ball of one step</td>
+<td>Know that each city with a ruler is paracompact</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Give each house of Long Street with a whole number
+<span class="tex">n</span>
+the district from
+<span class="tex">n-2</span>
+to
+<span class="keep"><span class="tex">n+2</span>.</span>
+How many of these districts contain house
+<span class="keep"><span class="tex">0</span>,</span>
+and how many contain house
+<span class="keep"><span class="tex">0.5</span>?</span>
+Is the family locally finite?</li>
+<li>In a city each place lives alone in an open set, and there are very
+many places. Why is this city paracompact?</li>
+<li>In the rounds of the brigades, let the balls have a radius of two
+steps, while the room stays at three steps. Which part of the argument
+breaks?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>House
+<span class="tex">0</span>
+lies in the districts with
+<span class="keep"><span class="tex">n=-1,0,1</span>,</span>
+so in three. House
+<span class="tex">0.5</span>
+lies in those with
+<span class="keep"><span class="tex">n=-1,0,1,2</span>,</span>
+so in four. The family is locally finite, because a room of
+<span class="tex">0.5</span>
+on both sides of a house is entered by at most five of them.</li>
+<li>Give each place a district of its own that contains only this place.
+Each lies in some old district, and the room that contains only the
+place itself is entered by exactly one.</li>
+<li>Two houses of different brigades are at least three steps apart, and
+two balls take away four. So the balls can meet, and there is no gap
+left between the districts of one round.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>From a long proof to one page.</strong> Arthur Stone showed
+in 1948 that each metric space is paracompact, in a paper of six pages.
+In 1969 Mary Ellen Rudin published a new proof, and it fills one page.
+These are the rounds that the brigades went. Rudin came from Leakey in
+Texas. She had a post as a lecturer until 1971, and then she became a
+full professor in one step. About her way of working she said that she
+never minded doing mathematics lying on the sofa in the middle of the
+living room, with the children climbing all over her.</p>
+<p><strong>The queue is not free.</strong> The proofs of Stone and of
+Rudin put the districts into a queue, and for this they use the axiom of
+choice. Can one do without it? Good, Tree and Watson showed in 1998 that
+one cannot. They left the axiom of choice out of the usual axioms of set
+theory. Then the theorem of Stone does not follow, not even if one adds
+a weaker form that allows one choice after the other. In 2020 Samuel
+Corson showed the same for another weaker axiom. So the remark in
+brackets at the queue was about something that the theorem needs.</p>
+<div class="source">
+<p>Source: A. H. Stone, “Paracompactness and product spaces”, Bulletin
+of the AMS 54 (1948). M. E. Rudin, “A new proof that metric spaces are
+paracompact”, Proceedings of the AMS 20 (1969). J. J. O’Connor and E. F.
+Robertson, “Mary Ellen Rudin”, MacTutor. C. Good, I. J. Tree and W. S.
+Watson, “On Stone’s theorem and the axiom of choice”, Proceedings of the
+AMS 126 (1998), as reported by S. M. Corson, “The independence of
+Stone’s theorem from the Boolean prime ideal theorem”, arXiv:2001.06513
+(2020).</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/G1/10-03/">← 10.3 Midnight in the Palace</a><a href="/tales/read/G1/">The tales of G1</a><a rel="next" href="/tales/read/G1/10-05/">10.5 A Postcard from the City of Hermits →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

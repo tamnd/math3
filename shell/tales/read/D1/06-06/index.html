@@ -291,11 +291,11 @@ rule. But there are three things that are worth a try.</p>
 with
 <span class="tex">a_0 = 2</span>
 one counts the twos, as Alice did. If
-<span class="tex">a_n = 2^{e_n}</span>,
+<span class="keep"><span class="tex">a_n = 2^{e_n}</span>,</span>
 then
 <span class="tex">e_{n+1} = 2e_n</span>
 and
-<span class="tex">e_0 = 1</span>.
+<span class="keep"><span class="tex">e_0 = 1</span>.</span>
 That is Monday’s rule, and so</p>
 <div class="tex-d">a_n = 2^{2^n}.</div>
 <p>For the rule
@@ -303,9 +303,9 @@ That is Monday’s rule, and so</p>
 with
 <span class="tex">a_0 = 1</span>
 one turns the fractions upside down. Then
-<span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 1</span>,
+<span class="keep"><span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 1</span>,</span>
 and so
-<span class="tex">a_n = \frac{1}{n+1}</span>.</p>
+<span class="keep"><span class="tex">a_n = \frac{1}{n+1}</span>.</span></p>
 <p><strong>Change what you count.</strong> Brennisk’s rule goes from a
 beam to one of twice the length. So one counts the foldings and not the
 steps. With
@@ -319,13 +319,13 @@ steps, and</p>
 things by sorting each half and then merging the two. That needs
 <span class="tex">M(n) = 2M(n/2) + n</span>
 steps with
-<span class="tex">M(1) = 0</span>.
+<span class="keep"><span class="tex">M(1) = 0</span>.</span>
 If
-<span class="tex">n = 2^k</span>,
+<span class="keep"><span class="tex">n = 2^k</span>,</span>
 it is a linear rule in
-<span class="tex">k</span>,
+<span class="keep"><span class="tex">k</span>,</span>
 and the answer is
-<span class="tex">n \cdot k</span>.</p>
+<span class="keep"><span class="tex">n \cdot k</span>.</span></p>
 <p><strong>Put it between two others.</strong> The <em>one more</em>
 spoils the formula, but one still knows how fast the numbers grow. For
 all
@@ -349,17 +349,17 @@ left half stays whole.</em></p>
 <li>Solve two rules by a change of the sequence. First
 <span class="tex">a_{n+1} = a_n^3</span>
 with
-<span class="tex">a_0 = 2</span>.
+<span class="keep"><span class="tex">a_0 = 2</span>.</span>
 Then
 <span class="tex">a_{n+1} = \frac{a_n}{1 + 2a_n}</span>
 with
-<span class="tex">a_0 = 1</span>.</li>
+<span class="keep"><span class="tex">a_0 = 1</span>.</span></li>
 <li>Brennisk wants only planks of one step. For a beam of
 <span class="tex">n</span>
 steps she needs one cut, and then the same again for each half, so
 <span class="tex">M(n) = 2M(n/2) + 1</span>
 with
-<span class="tex">M(1) = 0</span>.
+<span class="keep"><span class="tex">M(1) = 0</span>.</span>
 How many cuts are needed for 32 steps, and how many for
 <span class="tex">n</span>
 steps, if
@@ -373,13 +373,13 @@ many are there with six posts? Draw it before you answer.</li>
 <div class="answers">
 <p><strong>1.</strong> Count the twos. They become three times as many
 each time, so
-<span class="tex">a_n = 2^{3^n}</span>.
+<span class="keep"><span class="tex">a_n = 2^{3^n}</span>.</span>
 For the second rule turn the fractions upside down:
-<span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 2</span>,
+<span class="keep"><span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 2</span>,</span>
 so
-<span class="tex">a_n = \frac{1}{2n+1}</span>.
+<span class="keep"><span class="tex">a_n = \frac{1}{2n+1}</span>.</span>
 <strong>2.</strong> 31 cuts, and in general
-<span class="tex">n - 1</span>.
+<span class="keep"><span class="tex">n - 1</span>.</span>
 Each cut makes one plank into two, so there is one plank more each time,
 and from 1 to
 <span class="tex">n</span>
@@ -388,7 +388,7 @@ planks it takes
 cuts, in whatever order. <strong>3.</strong> 31, and not 32. One starts
 with one piece. Each line gives one more, and each crossing gives one
 more. With six posts there are 15 lines and 15 crossings. So it is
-<span class="tex">1 + \binom{n}{2} + \binom{n}{4}</span>,
+<span class="keep"><span class="tex">1 + \binom{n}{2} + \binom{n}{4}</span>,</span>
 and that agrees with the doubling only up to five.</p>
 </div>
 <h2 id="where-the-story-is-not-quite-true">Where the story is not quite
@@ -436,13 +436,13 @@ Stones”.</em></p>
 <p>In 1973 Alfred Aho and Neil Sloane of Bell Laboratories wrote about
 rules like <em>times itself and one more</em>. They showed that
 Brennisk’s numbers do have a formula. There is a number
-<span class="tex">c = 1.502837\ldots</span>,
+<span class="keep"><span class="tex">c = 1.502837\ldots</span>,</span>
 and
 <span class="tex">b_k</span>
 is the whole number part of
 <span class="tex">c</span>
 to the power
-<span class="tex">2^k</span>.
+<span class="keep"><span class="tex">2^k</span>.</span>
 For four foldings one gets 677.00074. So is there a trick after all? The
 two authors say it themselves: one can work out
 <span class="tex">c</span>
@@ -479,7 +479,7 @@ with the posts around the yard. The first two puzzles are from
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

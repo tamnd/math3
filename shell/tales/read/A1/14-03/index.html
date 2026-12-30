@@ -103,7 +103,7 @@ wider and how much longer than average each leaf is.</p>
 <p>Suppose that there is room for only one number on the label of each
 leaf. Oliver would write the width. Alice would write the length. Both
 have the variance
-<span class="tex">5</span>,
+<span class="keep"><span class="tex">5</span>,</span>
 so neither is better at telling the leaves apart.</p>
 <p>There are many more choices. Draw any line through the origin, and go
 from each point to the line at a right angle. The place where you arrive
@@ -119,16 +119,16 @@ apart.</figcaption>
 <p>To calculate a score, describe the line by an arrow
 <span class="tex">\mathbf w</span>
 of length
-<span class="tex">1</span>.
+<span class="keep"><span class="tex">1</span>.</span>
 We met this shadow in Chapter 10: multiply each number of the leaf by
 the number of the arrow that belongs to it, and add. For the arrow
-<span class="tex">(0.6,\ 0.8)</span>,
+<span class="keep"><span class="tex">(0.6,\ 0.8)</span>,</span>
 leaf 4 has the score
-<span class="tex">1\cdot0.6+3\cdot0.8=3</span>.
+<span class="keep"><span class="tex">1\cdot0.6+3\cdot0.8=3</span>.</span>
 So a score is a mixture of the features, like the size and the shape in
 the last tale, and the two numbers of the arrow are its weights.</p>
 <p>Why must the length be
-<span class="tex">1</span>?
+<span class="keep"><span class="tex">1</span>?</span>
 An arrow twice as long would double every score, and the variance would
 be four times as large, though the leaves are no farther apart. With
 arrows of any length, the best one would always be a longer one. Length
@@ -142,7 +142,7 @@ little by little. At each angle she calculated the variance of the five
 scores. The arrow for 0° is
 <span class="tex">(1,\ 0)</span>
 and the arrow for 90° is
-<span class="tex">(0,\ 1)</span>.
+<span class="keep"><span class="tex">(0,\ 1)</span>.</span>
 At 45° an arrow goes equally far in width and in length. The arrow
 <span class="tex">(1,\ 1)</span>
 does so, but it is
@@ -150,7 +150,7 @@ does so, but it is
 long, and so the arrow of length
 <span class="tex">1</span>
 is
-<span class="tex">(1,\ 1)/\sqrt2\approx(0.71,\ 0.71)</span>.</p>
+<span class="keep"><span class="tex">(1,\ 1)/\sqrt2\approx(0.71,\ 0.71)</span>.</span></p>
 <figure>
 <img alt="Figure 3. The variance of the scores when the line turns. The angle is counted from the axis of the width." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe variance along a line that turns from 0 to 180 degrees. It is 9 at 45 degrees and 1 at 135 degrees%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='90' y1='247' x2='630' y2='247' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='252' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='90' y1='201' x2='630' y2='201' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='206' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='90' y1='155' x2='630' y2='155' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='160' fill='%238a8a8a' text-anchor='end' font-size='14'%3E5%3C/text%3E%3Cline x1='90' y1='109' x2='630' y2='109' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='114' fill='%238a8a8a' text-anchor='end' font-size='14'%3E7%3C/text%3E%3Cline x1='90' y1='63' x2='630' y2='63' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='68' fill='%238a8a8a' text-anchor='end' font-size='14'%3E9%3C/text%3E%3Cline x1='90' y1='270' x2='90' y2='275' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='90' y='292' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%C2%B0%3C/text%3E%3Cline x1='225' y1='270' x2='225' y2='275' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='225' y='292' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E45%C2%B0%3C/text%3E%3Cline x1='360' y1='270' x2='360' y2='275' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='360' y='292' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E90%C2%B0%3C/text%3E%3Cline x1='495' y1='270' x2='495' y2='275' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='495' y='292' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E135%C2%B0%3C/text%3E%3Cline x1='630' y1='270' x2='630' y2='275' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='630' y='292' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E180%C2%B0%3C/text%3E%3Cline x1='90' y1='270' x2='641' y2='270' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='648,270 640,273.6 640,266.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='90' y1='270' x2='90' y2='37.8' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='90,30.8 93.6,38.8 86.4,38.8' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='90' y='22.8' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Evariance%3C/text%3E%3Ctext x='360' y='316' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eangle of the line%3C/text%3E%3Cpolyline points='90,155 96,148.58 102,142.2 108,135.87 114,129.64 120,123.53 126,117.58 132,111.81 138,106.25 144,100.92 150,95.86 156,91.09 162,86.63 168,82.5 174,78.73 180,75.33 186,72.31 192,69.7 198,67.5 204,65.73 210,64.4 216,63.5 222,63.06 228,63.06 234,63.5 240,64.4 246,65.73 252,67.5 258,69.7 264,72.31 270,75.33 276,78.73 282,82.5 288,86.63 294,91.09 300,95.86 306,100.92 312,106.25 318,111.81 324,117.58 330,123.53 336,129.64 342,135.87 348,142.2 354,148.58 360,155 366,161.42 372,167.8 378,174.13 384,180.36 390,186.47 396,192.42 402,198.19 408,203.75 414,209.08 420,214.14 426,218.91 432,223.37 438,227.5 444,231.27 450,234.67 456,237.69 462,240.3 468,242.5 474,244.27 480,245.6 486,246.5 492,246.94 498,246.94 504,246.5 510,245.6 516,244.27 522,242.5 528,240.3 534,237.69 540,234.67 546,231.27 552,227.5 558,223.37 564,218.91 570,214.14 576,209.08 582,203.75 588,198.19 594,192.42 600,186.47 606,180.36 612,174.13 618,167.8 624,161.42 630,155' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='225' cy='63' r='7' fill='%23d9730d'/%3E%3Ctext x='225' y='49' fill='%23d9730d' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Ccircle cx='495' cy='247' r='7' fill='%23d9730d'/%3E%3Ctext x='495' y='233' fill='%23d9730d' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='90' cy='155' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='360' cy='155' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='630' cy='155' r='5' fill='%238a8a8a'/%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 3. The variance of the scores when
@@ -188,14 +188,14 @@ and in a space with four dimensions there is no end to the ways in which
 one can turn. We need a better method than trying.</p>
 <h2 id="arrows-that-will-not-turn">Arrows that will not turn</h2>
 <p>It lies in the covariance matrix
-<span class="tex">S</span>.
+<span class="keep"><span class="tex">S</span>.</span>
 We can multiply an arrow by
-<span class="tex">S</span>,
+<span class="keep"><span class="tex">S</span>,</span>
 and usually the arrow that comes out points in another direction. The
 arrow
 <span class="tex">(1,\ 0)</span>
 becomes
-<span class="tex">(5,\ 4)</span>.
+<span class="keep"><span class="tex">(5,\ 4)</span>.</span>
 But the two arrows that Alice met at 45° and at 135° keep their
 line:</p>
 <div class="tex-d">\begin{bmatrix}5&amp;4\\4&amp;5\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}9\\9\end{bmatrix}=9\begin{bmatrix}1\\1\end{bmatrix},\qquad\begin{bmatrix}5&amp;4\\4&amp;5\end{bmatrix}\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\1\end{bmatrix}.</div>
@@ -210,16 +210,16 @@ are.</figcaption>
 the <strong>eigenvalue</strong>. We know them from Chapter 8, which also
 shows how to find them without a ruler. Here the first arrow lies at 45°
 and its eigenvalue is
-<span class="tex">9</span>.
+<span class="keep"><span class="tex">9</span>.</span>
 The second lies at 135° and its eigenvalue is
-<span class="tex">1</span>.
+<span class="keep"><span class="tex">1</span>.</span>
 The two eigenvalues are the two variances that she found with her
 ruler.</p>
 <p>It was no accident. To see why, take another arrow, the
 <span class="tex">(0.6,\ 0.8)</span>
 from before. The formula of the last tale gives the variance of its
 scores:
-<span class="tex">5\cdot0.6^2+5\cdot0.8^2+2\cdot0.6\cdot0.8\cdot4=8.84</span>.
+<span class="keep"><span class="tex">5\cdot0.6^2+5\cdot0.8^2+2\cdot0.6\cdot0.8\cdot4=8.84</span>.</span>
 There is a second way to the same number. The matrix
 <span class="tex">S</span>
 makes
@@ -238,40 +238,40 @@ along the second. Their lengths are the shadows of the arrow on the two
 lines:
 <span class="tex">c=(0.6+0.8)/\sqrt2\approx0.99</span>
 and
-<span class="tex">s=(0.8-0.6)/\sqrt2\approx0.14</span>.
+<span class="keep"><span class="tex">s=(0.8-0.6)/\sqrt2\approx0.14</span>.</span>
 The squares are
 <span class="tex">c^2=1.96/2=0.98</span>
 and
-<span class="tex">s^2=0.04/2=0.02</span>.
+<span class="keep"><span class="tex">s^2=0.04/2=0.02</span>.</span>
 Together they make
-<span class="tex">1</span>,
+<span class="keep"><span class="tex">1</span>,</span>
 as Pythagoras wants it, because the steps are at a right angle and the
 arrow has the length
-<span class="tex">1</span>.</p>
+<span class="keep"><span class="tex">1</span>.</span></p>
 <p>The matrix makes the first step
 <span class="tex">9</span>
 times as long and leaves the second as it is. In the dot product, steps
 at a right angle to each other give
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 So the first step
 <span class="tex">c</span>
 is multiplied only by
-<span class="tex">9c</span>,
+<span class="keep"><span class="tex">9c</span>,</span>
 the second step
 <span class="tex">s</span>
 only by
-<span class="tex">1s</span>,
+<span class="keep"><span class="tex">1s</span>,</span>
 and the variance along any arrow of length
 <span class="tex">1</span>
 is</p>
 <div class="tex-d">9c^2+1s^2,\qquad\text{with}\qquad c^2+s^2=1.</div>
 <p>For our arrow this is
-<span class="tex">9\cdot0.98+1\cdot0.02=8.82+0.02=8.84</span>,
+<span class="keep"><span class="tex">9\cdot0.98+1\cdot0.02=8.82+0.02=8.84</span>,</span>
 for the third time.</p>
 <p>The formula is an average of
 <span class="tex">9</span>
 and
-<span class="tex">1</span>,
+<span class="keep"><span class="tex">1</span>,</span>
 in which
 <span class="tex">c^2</span>
 and
@@ -280,12 +280,12 @@ say how much each of them counts. An average is never larger than the
 larger number. To reach
 <span class="tex">9</span>
 you must put all the weight on it, and that means
-<span class="tex">c^2=1</span>:
+<span class="keep"><span class="tex">c^2=1</span>:</span>
 the arrow must lie along the first eigenvector itself. The axis of the
 width is halfway between the two, so
-<span class="tex">c^2=s^2=\tfrac12</span>,
+<span class="keep"><span class="tex">c^2=s^2=\tfrac12</span>,</span>
 and the average is
-<span class="tex">5</span>,
+<span class="keep"><span class="tex">5</span>,</span>
 as in the table.</p>
 <p>The argument needs only that the eigenvectors stand at right angles
 to each other and that there are enough of them. Chapter 12 promised
@@ -315,7 +315,7 @@ one answer. Here they come out of the cloud by themselves. Only the
 variance of the size is
 <span class="tex">9</span>
 and not
-<span class="tex">18</span>.
+<span class="keep"><span class="tex">18</span>.</span>
 The weights
 <span class="tex">(1,\ 1)</span>
 of the last tale make an arrow that is
@@ -324,30 +324,30 @@ long, so each score was
 <span class="tex">\sqrt2</span>
 times as large as here, and its square twice as large.</p>
 <p>Width and length went together, with the covariance
-<span class="tex">4</span>.
+<span class="keep"><span class="tex">4</span>.</span>
 The two new scores have the covariance
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 For leaves 1, 2 and 3 the second score is
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 Leaves 4 and 5 have the same first score,
-<span class="tex">2.83</span>,
+<span class="keep"><span class="tex">2.83</span>,</span>
 and the second scores
 <span class="tex">1.41</span>
 and
-<span class="tex">-1.41</span>.
+<span class="keep"><span class="tex">-1.41</span>.</span>
 Their products are
 <span class="tex">4</span>
 and
-<span class="tex">-4</span>,
+<span class="keep"><span class="tex">-4</span>,</span>
 and the sum is
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 As far as straight trends go, the second number repeats nothing that the
 first has said.</p>
 <p>Has the new pair made more spread than there was? No. Before, the
 variances were
-<span class="tex">5+5=10</span>,
+<span class="keep"><span class="tex">5+5=10</span>,</span>
 and now they are
-<span class="tex">9+1=10</span>.
+<span class="keep"><span class="tex">9+1=10</span>.</span>
 The total measures how far the points lie from the middle, and for that
 it does not matter how the axes are turned. Only the shares are
 different.</p>
@@ -366,11 +366,11 @@ another until the sum of the shares is large enough for your work.</p>
 <p>Alice did the same with the five irises. Their matrix
 <span class="tex">S</span>
 has four eigenvalues:
-<span class="tex">5.844</span>,
-<span class="tex">0.070</span>,
+<span class="keep"><span class="tex">5.844</span>,</span>
+<span class="keep"><span class="tex">0.070</span>,</span>
 <span class="tex">0.013</span>
 and
-<span class="tex">0.001</span>.
+<span class="keep"><span class="tex">0.001</span>.</span>
 The first alone holds 98.6 per cent of the total, so one number for each
 flower keeps nearly all of the spread in the four measurements.</p>
 <figure>
@@ -438,7 +438,8 @@ most important. The method can say in which direction things differ
 most, but not which difference you were looking for.</p>
 <p>The method also inherits the trouble with units. If the features have
 different units, first standardize the columns.</p>
-<h2 id="the-road-so-far">The road so far</h2>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 9. How to find the principal directions. The last step is for the eyes." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: centre, matrix S, eigenvectors, order, scores, look%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECentre%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eaverage at the origin%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMatrix S%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Evariances, covariances%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEigenvectors%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Earrows that do not turn%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOrder%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Elargest variance first%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EScores%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enew numbers%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELook%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ering? slip? small gap?%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 9. How to find the principal
@@ -473,11 +474,13 @@ that
 <span class="tex">S</span>
 stretches most, and one need not walk round to find it. But this road
 goes by way of
-<span class="tex">S</span>:
+<span class="keep"><span class="tex">S</span>:</span>
 first one makes a table of all the pairs of features, and only then
 looks for its arrows. Can the centred table itself give the directions,
 and tell at the same time where each leaf stands?</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p>Let
 <span class="tex">Z</span>
@@ -486,14 +489,14 @@ be a centred data matrix with
 rows and
 <span class="tex">d</span>
 columns, and
-<span class="tex">S=\frac1{n-1}Z^{\mathsf T}Z</span>.</p>
+<span class="keep"><span class="tex">S=\frac1{n-1}Z^{\mathsf T}Z</span>.</span></p>
 <p><strong>Scores along a unit vector
-<span class="tex">\mathbf w</span>:</strong>
-<span class="tex">Z\mathbf w</span>.
+<span class="keep"><span class="tex">\mathbf w</span>:</span></strong>
+<span class="keep"><span class="tex">Z\mathbf w</span>.</span>
 Their average is
 <span class="tex">0</span>
 and their variance is
-<span class="tex">\mathbf w^{\mathsf T}S\mathbf w</span>.</p>
+<span class="keep"><span class="tex">\mathbf w^{\mathsf T}S\mathbf w</span>.</span></p>
 <p><strong>Eigenvectors:</strong> since
 <span class="tex">S</span>
 is symmetric, there are unit vectors
@@ -501,33 +504,33 @@ is symmetric, there are unit vectors
 at right angles to each other with
 <span class="tex">S\mathbf w_k=\lambda_k\mathbf w_k</span>
 and
-<span class="tex">\lambda_1\ge\lambda_2\ge\dots\ge\lambda_d\ge0</span>.</p>
+<span class="keep"><span class="tex">\lambda_1\ge\lambda_2\ge\dots\ge\lambda_d\ge0</span>.</span></p>
 <p><strong>Principal directions:</strong> the largest variance along any
 unit vector is
-<span class="tex">\lambda_1</span>,
+<span class="keep"><span class="tex">\lambda_1</span>,</span>
 along
-<span class="tex">\mathbf w_1</span>.
+<span class="keep"><span class="tex">\mathbf w_1</span>.</span>
 Among the unit vectors at right angles to
-<span class="tex">\mathbf w_1,\dots,\mathbf w_{k-1}</span>,
+<span class="keep"><span class="tex">\mathbf w_1,\dots,\mathbf w_{k-1}</span>,</span>
 the largest is
-<span class="tex">\lambda_k</span>,
+<span class="keep"><span class="tex">\lambda_k</span>,</span>
 along
-<span class="tex">\mathbf w_k</span>.</p>
+<span class="keep"><span class="tex">\mathbf w_k</span>.</span></p>
 <p><strong>Shares:</strong>
 <span class="tex">\lambda_1+\dots+\lambda_d</span>
 is the total variance. If it is not
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 direction
 <span class="tex">k</span>
 explains the share
-<span class="tex">\lambda_k/(\lambda_1+\dots+\lambda_d)</span>.
+<span class="keep"><span class="tex">\lambda_k/(\lambda_1+\dots+\lambda_d)</span>.</span>
 Scores along different
 <span class="tex">\mathbf w_k</span>
 have covariance
-<span class="tex">0</span>.</p>
+<span class="keep"><span class="tex">0</span>.</span></p>
 </blockquote>
 <p>The letter
-<span class="tex">\lambda</span>,
+<span class="keep"><span class="tex">\lambda</span>,</span>
 a Greek l, is called lambda. The sign
 <span class="tex">\lambda_1\ge\lambda_2</span>
 says that the first is larger than the second or equal to it. If two
@@ -536,15 +539,17 @@ fixed, and any pair at a right angle in the same plane will do. For the
 leaves,
 <span class="tex">\mathbf w_1=(1,\ 1)/\sqrt2</span>
 and
-<span class="tex">\mathbf w_2=(-1,\ 1)/\sqrt2</span>.</p>
+<span class="keep"><span class="tex">\mathbf w_2=(-1,\ 1)/\sqrt2</span>.</span></p>
 <p>Why is the covariance of two scores
-<span class="tex">0</span>?
+<span class="keep"><span class="tex">0</span>?</span>
 It is
-<span class="tex">\mathbf w_1^{\mathsf T}S\mathbf w_2=\lambda_2\,\mathbf w_1^{\mathsf T}\mathbf w_2</span>,
+<span class="keep"><span class="tex">\mathbf w_1^{\mathsf T}S\mathbf w_2=\lambda_2\,\mathbf w_1^{\mathsf T}\mathbf w_2</span>,</span>
 and the last product is
 <span class="tex">0</span>
 because the arrows are at a right angle.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -592,10 +597,12 @@ because the arrows are at a right angle.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>In another garden the leaves have
-<span class="tex">S=\begin{bmatrix}3&amp;0\\0&amp;7\end{bmatrix}</span>,
+<span class="keep"><span class="tex">S=\begin{bmatrix}3&amp;0\\0&amp;7\end{bmatrix}</span>,</span>
 with the width first. Which one number would you put on the label, and
 what share does it hold?</li>
 <li>A new pumpkin leaf is
@@ -605,37 +612,43 @@ centimetres wide and
 centimetres long. Use the old averages
 <span class="tex">4</span>
 and
-<span class="tex">5</span>,
+<span class="keep"><span class="tex">5</span>,</span>
 and find its two scores. Is it large? Is it long for its width?</li>
 <li>All the points of a cloud lie on one slanting line. What are the
 eigenvalues when there are two features?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1. The length. The matrix stretches
+<p><strong>Answers</strong></p>
+<ol>
+<li>The length. The matrix stretches
 <span class="tex">(1,\ 0)</span>
 by
 <span class="tex">3</span>
 and
 <span class="tex">(0,\ 1)</span>
 by
-<span class="tex">7</span>,
+<span class="keep"><span class="tex">7</span>,</span>
 so the axes themselves are the principal directions. The share is
-<span class="tex">7/10</span>.
-2. The differences are
+<span class="keep"><span class="tex">7/10</span>.</span></li>
+<li>The differences are
 <span class="tex">2</span>
 and
-<span class="tex">4</span>.
+<span class="keep"><span class="tex">4</span>.</span>
 The first score is
 <span class="tex">(2+4)/\sqrt2\approx4.24</span>
 and the second is
-<span class="tex">(4-2)/\sqrt2\approx1.41</span>.
-It is larger than all five leaves, and as long for its width as leaf 4.
-3. The second is
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">(4-2)/\sqrt2\approx1.41</span>.</span>
+It is larger than all five leaves, and as long for its width as leaf
+4.</li>
+<li>The second is
+<span class="keep"><span class="tex">0</span>,</span>
 because there is no spread across the line. The first is the total
-variance.</p>
+variance.</li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>The mule called Dynamite.</strong> Harold Hotelling gave this
 method its name in 1933, in a paper about many measurements that hang
 together. In it he wrote: “This we shall call the method of principal
@@ -643,9 +656,11 @@ components.” Years before, in the First World War, the army had decided
 that he was best suited to look after mules. One of them, a mule called
 Dynamite, kicked him and broke his leg, so he was not sent on active
 service, and in February 1919 he left the army.</p>
-<p><em>Source: “Harold Hotelling”, MacTutor History of Mathematics
-Archive; J. Miller, “Earliest Known Uses of Some of the Words of
-Mathematics”, letter P.</em></p>
+<div class="source">
+<p>Source: “Harold Hotelling”, MacTutor History of Mathematics Archive;
+J. Miller, “Earliest Known Uses of Some of the Words of Mathematics”,
+letter P.</p>
+</div>
 <p><strong>When some numbers are wrong.</strong> A few slips of the pen
 can turn the principal directions round. In 2009 Emmanuel Candès,
 Xiaodong Li, Yi Ma and John Wright asked whether a table can be repaired
@@ -656,9 +671,11 @@ two tables: one that needs only a few directions, and one that is
 nearly everywhere and holds the errors. One of their examples is a film
 from a camera that watches a place. The background goes into the first
 table, and what moves in front of it goes into the second.</p>
-<p><em>Source: E. J. Candès, X. Li, Y. Ma and J. Wright, paper on
-principal components of a table with wrong entries, arXiv 0912.3599,
-2009.</em></p>
+<div class="source">
+<p>Source: E. J. Candès, X. Li, Y. Ma and J. Wright, paper on principal
+components of a table with wrong entries, arXiv 0912.3599, 2009.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/14-02/">← 14.2 Features That Walk Together</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/14-04/">14.4 Alice Meets the Three Machines Again →</a></nav>
 </main>
@@ -667,7 +684,7 @@ principal components of a table with wrong entries, arXiv 0912.3599,
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

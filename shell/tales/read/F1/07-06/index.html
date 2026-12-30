@@ -187,7 +187,7 @@ again.”</p>
 <p>They looked at each other. Then they both ran to the crank.</p>
 <h2 id="the-mathematical-secret">The mathematical secret</h2>
 <p>Oliver’s plan was the formula
-<span class="tex">(a+b)^3=a^3+b^3</span>.
+<span class="keep"><span class="tex">(a+b)^3=a^3+b^3</span>.</span>
 It is wrong, and it is probably the most popular wrong formula in the
 world. What is right is what lay on the landing:</p>
 <div class="tex-d">(a+b)^3=a^3+3a^2b+3ab^2+b^3 .</div>
@@ -196,7 +196,7 @@ world. What is right is what lay on the landing:</p>
 and
 <span class="tex">b=4</span>
 that is
-<span class="tex">216+432+288+64=1000</span>.</p>
+<span class="keep"><span class="tex">216+432+288+64=1000</span>.</span></p>
 <p>Whoever multiplies out
 <span class="tex">(a+b)(a+b)\cdots(a+b)</span>
 with
@@ -204,7 +204,7 @@ with
 brackets takes one letter out of each bracket, either
 <span class="tex">a</span>
 or
-<span class="tex">b</span>,
+<span class="keep"><span class="tex">b</span>,</span>
 and does this in all possible ways. So there are
 <span class="tex">2^n</span>
 words of
@@ -214,16 +214,16 @@ letters. All words in which
 stands
 <span class="tex">k</span>
 times give the same product
-<span class="tex">a^{n-k}b^k</span>.
+<span class="keep"><span class="tex">a^{n-k}b^k</span>.</span>
 The number of these words is called
-<span class="tex">\binom nk</span>,
+<span class="keep"><span class="tex">\binom nk</span>,</span>
 “<span class="tex">n</span>
 <strong>choose</strong>
-<span class="tex">k</span>”,
+<span class="keep"><span class="tex">k</span>”,</span>
 for one chooses the
 <span class="tex">k</span>
 brackets that give a
-<span class="tex">b</span>.
+<span class="keep"><span class="tex">b</span>.</span>
 So</p>
 <div class="tex-d">(a+b)^n=\sum_{k=0}^{n}\binom nk\,a^{n-k}b^k .</div>
 <p>This is the <strong>binomial theorem</strong>. And how does one get
@@ -235,39 +235,39 @@ letters and
 times
 <span class="tex">b</span>
 ends with
-<span class="tex">b</span>,
+<span class="keep"><span class="tex">b</span>,</span>
 and then there were
 <span class="tex">k</span>
 of them before. Or it ends with
-<span class="tex">a</span>,
+<span class="keep"><span class="tex">a</span>,</span>
 and then all
 <span class="tex">k+1</span>
 were there before:</p>
 <div class="tex-d">\binom{n+1}{k+1}=\binom nk+\binom n{k+1}.</div>
 <p>At the edge there is always a
-<span class="tex">1</span>.
+<span class="keep"><span class="tex">1</span>.</span>
 That is a rule that calls itself, as in 7.5, and each row is made from
 the one before it. So the proof of the theorem is a staircase, too. For
 <span class="tex">n=0</span>
 there is
 <span class="tex">1</span>
 on both sides. If the formula is true for
-<span class="tex">n</span>,
+<span class="keep"><span class="tex">n</span>,</span>
 one multiplies it by
-<span class="tex">a+b</span>.
+<span class="keep"><span class="tex">a+b</span>.</span>
 Each term is there twice then, once with one more
 <span class="tex">a</span>
 and once with one more
-<span class="tex">b</span>,
+<span class="keep"><span class="tex">b</span>,</span>
 and where two of them meet, their numbers are added. That gives the row
 for
-<span class="tex">n+1</span>.</p>
+<span class="keep"><span class="tex">n+1</span>.</span></p>
 <p>Alice’s sixteen is the case
-<span class="tex">a=b=1</span>:
+<span class="keep"><span class="tex">a=b=1</span>:</span>
 the numbers of row
 <span class="tex">n</span>
 add up to
-<span class="tex">2^n</span>.</p>
+<span class="keep"><span class="tex">2^n</span>.</span></p>
 <figure>
 <img alt="Figure 4. From row three to row four. Each word gets one more letter, a or b." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 470' width='760' height='470' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EAbove, four boxes with the words of three letters: 1, 3, 3, 1. From each box a blue line goes down to the left, where an a is added, and a red line to the right, where a b is added. Below, five boxes with the words of four letters: 1, 4, 6, 4, 1%3C/title%3E%3Crect width='760' height='470' fill='%23fffdf7'/%3E%3Crect width='760' height='470' fill='%23fffdf7'/%3E%3Cline x1='152.0' y1='160.0' x2='84.0' y2='224.0' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='152.0' y1='160.0' x2='220.0' y2='224.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3Crect x='104' y='54' width='96' height='104' rx='8' fill='%23cdeaf6' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='152.0' y='40.0' font-size='30' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='152.0' y='112.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaaa%3C/text%3E%3Cline x1='304.0' y1='160.0' x2='236.0' y2='224.0' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='304.0' y1='160.0' x2='372.0' y2='224.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3Crect x='256' y='54' width='96' height='104' rx='8' fill='%23d5ecc9' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='304.0' y='40.0' font-size='30' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3Ctext x='304.0' y='84.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaab%3C/text%3E%3Ctext x='304.0' y='112.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaba%3C/text%3E%3Ctext x='304.0' y='140.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebaa%3C/text%3E%3Cline x1='456.0' y1='160.0' x2='388.0' y2='224.0' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='456.0' y1='160.0' x2='524.0' y2='224.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3Crect x='408' y='54' width='96' height='104' rx='8' fill='%23fbe6ae' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='456.0' y='40.0' font-size='30' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3Ctext x='456.0' y='84.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eabb%3C/text%3E%3Ctext x='456.0' y='112.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebab%3C/text%3E%3Ctext x='456.0' y='140.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebba%3C/text%3E%3Cline x1='608.0' y1='160.0' x2='540.0' y2='224.0' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='608.0' y1='160.0' x2='676.0' y2='224.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3Crect x='560' y='54' width='96' height='104' rx='8' fill='%23f7cdbc' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='608.0' y='40.0' font-size='30' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='608.0' y='112.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebbb%3C/text%3E%3Crect x='24' y='226' width='104' height='186' rx='8' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='76.0' y='446.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='76.0' y='326.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaaa%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Crect x='176' y='226' width='104' height='186' rx='8' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='228.0' y='446.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E4%3C/text%3E%3Ctext x='228.0' y='284.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaab%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='228.0' y='312.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaba%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='228.0' y='340.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebaa%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='228.0' y='368.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaaa%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Crect x='328' y='226' width='104' height='186' rx='8' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='380.0' y='446.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E6%3C/text%3E%3Ctext x='380.0' y='256.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eabb%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='380.0' y='284.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebab%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='380.0' y='312.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebba%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='380.0' y='340.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaab%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Ctext x='380.0' y='368.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eaba%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Ctext x='380.0' y='396.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebaa%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Crect x='480' y='226' width='104' height='186' rx='8' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='532.0' y='446.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E4%3C/text%3E%3Ctext x='532.0' y='284.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebbb%3Ctspan fill='%231d4ed8' font-weight='700'%3Ea%3C/tspan%3E%3C/text%3E%3Ctext x='532.0' y='312.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Eabb%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Ctext x='532.0' y='340.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebab%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Ctext x='532.0' y='368.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebba%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3Crect x='632' y='226' width='104' height='186' rx='8' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='684.0' y='446.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='684.0' y='326.0' font-size='24' fill='%233b3a36' text-anchor='middle' %3Ebbb%3Ctspan fill='%23c2410c' font-weight='700'%3Eb%3C/tspan%3E%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 4. From row three to row four.
@@ -277,15 +277,15 @@ Each word gets one more letter, a or b.</figcaption>
 <p><img alt="Four brackets, each with a switch between a and b; they stand at a, b, b, a, and below them is the word abba" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 260' width='420' height='260' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EFour brackets, each with a switch between a and b; they stand at a, b, b, a, and below them is the word abba%3C/title%3E%3Crect width='420' height='260' fill='%23fffdf7'/%3E%3Crect width='420' height='260' fill='%23fffdf7'/%3E%3Crect x='28' y='46' width='76' height='112' rx='10' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Crect x='34' y='54' width='64' height='46' rx='6' fill='%2393c9e2'/%3E%3Ctext x='66.0' y='88.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Ea%3C/text%3E%3Ctext x='66.0' y='138.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Eb%3C/text%3E%3Crect x='124' y='46' width='76' height='112' rx='10' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Crect x='130' y='104' width='64' height='46' rx='6' fill='%23e79a7e'/%3E%3Ctext x='162.0' y='88.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Ea%3C/text%3E%3Ctext x='162.0' y='138.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Eb%3C/text%3E%3Crect x='220' y='46' width='76' height='112' rx='10' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Crect x='226' y='104' width='64' height='46' rx='6' fill='%23e79a7e'/%3E%3Ctext x='258.0' y='88.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Ea%3C/text%3E%3Ctext x='258.0' y='138.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Eb%3C/text%3E%3Crect x='316' y='46' width='76' height='112' rx='10' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Crect x='322' y='54' width='64' height='46' rx='6' fill='%2393c9e2'/%3E%3Ctext x='354.0' y='88.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Ea%3C/text%3E%3Ctext x='354.0' y='138.0' font-size='32' fill='%233b3a36' text-anchor='middle' %3Eb%3C/text%3E%3Ctext x='210.0' y='226.0' font-size='40' fill='%233b3a36' text-anchor='middle' %3Eabba%3C/text%3E%3Cg transform='translate(372 246) scale(-0.8 0.8)' fill='%231f2024'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%231f2024' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3C/svg%3E"></p>
 <p><strong>One letter from each bracket.</strong> Choose the number of
 brackets and guess how many different words have exactly two
-<span class="tex">b</span>.
+<span class="keep"><span class="tex">b</span>.</span>
 Then set the switches and collect the words. Each new word falls into
 its column. With three brackets it shows you the piece of ice, and with
 four it cannot. On paper, write all the words with four letters
 <span class="tex">a</span>
 and
-<span class="tex">b</span>,
+<span class="keep"><span class="tex">b</span>,</span>
 and sort them by the number of
-<span class="tex">b</span>.</p>
+<span class="keep"><span class="tex">b</span>.</span></p>
 </div>
 <h2 id="try-it-at-home-sawing-a-potato">Try it at home: sawing a
 potato</h2>
@@ -304,13 +304,13 @@ gone?</p>
 <h2 id="puzzles">Puzzles</h2>
 <ol>
 <li>Work out
-<span class="tex">11^2</span>,
+<span class="keep"><span class="tex">11^2</span>,</span>
 <span class="tex">11^3</span>
 and
-<span class="tex">11^4</span>.
+<span class="keep"><span class="tex">11^4</span>.</span>
 Where have you seen these numbers today? What does the next row of the
 triangle look like, and why can it not be read directly in
-<span class="tex">11^5=161051</span>?</li>
+<span class="keep"><span class="tex">11^5=161051</span>?</span></li>
 <li>Oliver: “But sometimes
 <span class="tex">(a+b)^2=a^2+b^2</span>
 is right!” For which real numbers
@@ -323,38 +323,38 @@ is it?</li>
 letters
 <span class="tex">a</span>
 and
-<span class="tex">b</span>,
+<span class="keep"><span class="tex">b</span>,</span>
 with
-<span class="tex">n\ge1</span>.
+<span class="keep"><span class="tex">n\ge1</span>.</span>
 Show that there are just as many with an even number of
 <span class="tex">b</span>
 as with an odd number. What does the binomial theorem say about this for
 <span class="tex">a=1</span>
 and
-<span class="tex">b=-1</span>?</li>
+<span class="keep"><span class="tex">b=-1</span>?</span></li>
 </ol>
 <div class="answers">
 <p><strong>1.</strong>
-<span class="tex">121</span>,
+<span class="keep"><span class="tex">121</span>,</span>
 <span class="tex">1331</span>
 and
 <span class="tex">14641</span>
 are the rows of the floor, for
-<span class="tex">11=10+1</span>,
+<span class="keep"><span class="tex">11=10+1</span>,</span>
 and with
-<span class="tex">a=10</span>,
+<span class="keep"><span class="tex">a=10</span>,</span>
 <span class="tex">b=1</span>
 the numbers of the row stand in the places for ones, tens, hundreds and
 so on. The next row is
-<span class="tex">1, 5, 10, 10, 5, 1</span>.
+<span class="keep"><span class="tex">1, 5, 10, 10, 5, 1</span>.</span>
 The tens do not fit into one place, so something is carried:
-<span class="tex">100000+50000+10000+1000+50+1=161051</span>.
+<span class="keep"><span class="tex">100000+50000+10000+1000+50+1=161051</span>.</span>
 <strong>2.</strong> The difference is
-<span class="tex">2ab</span>.
+<span class="keep"><span class="tex">2ab</span>.</span>
 So it is right exactly when
 <span class="tex">a=0</span>
 or
-<span class="tex">b=0</span>,
+<span class="keep"><span class="tex">b=0</span>,</span>
 that is when there was nothing to add. <strong>3.</strong> Change the
 last letter of each word:
 <span class="tex">a</span>
@@ -363,15 +363,15 @@ into
 and
 <span class="tex">b</span>
 into
-<span class="tex">a</span>.
+<span class="keep"><span class="tex">a</span>.</span>
 Then an even number becomes an odd one and the other way round, and if
 one does it twice, everything is as before. So the words go in pairs,
 one even and one odd. The theorem says
-<span class="tex">0=(1-1)^n=\binom n0-\binom n1+\binom n2-\dots</span>,
+<span class="keep"><span class="tex">0=(1-1)^n=\binom n0-\binom n1+\binom n2-\dots</span>,</span>
 and that is the same thing. For
 <span class="tex">n=4</span>
 it is
-<span class="tex">1+6+1=4+4</span>.</p>
+<span class="keep"><span class="tex">1+6+1=4+4</span>.</span></p>
 </div>
 <h2 id="where-the-story-is-not-quite-true">Where the story is not quite
 true</h2>
@@ -382,7 +382,7 @@ even in two pairs of gloves. And the row
 does belong to a block in four directions. One can calculate with such a
 block without any trouble: it has sixteen pieces, their contents can be
 added up, and they give
-<span class="tex">(a+b)^4</span>.
+<span class="keep"><span class="tex">(a+b)^4</span>.</span>
 Only nobody can put it on a sledge.</p>
 <h2 id="on-the-landing">On the landing</h2>
 <p>At the sixteenth turn there was a click. The chain gave a jerk. Then
@@ -488,7 +488,7 @@ square has two holes. Edmund &amp; Sons.”</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

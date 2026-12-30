@@ -81,7 +81,7 @@ small thing to them.</p>
 <tr>
 <td>The second</td>
 <td>One row is multiplied by a number
-<span class="tex">c</span>,
+<span class="keep"><span class="tex">c</span>,</span>
 but not by 0</td>
 <td><span class="tex">\begin{pmatrix}\frac12&amp;0\\0&amp;1\end{pmatrix}</span></td>
 <td>The second tool with
@@ -106,7 +106,7 @@ differs from the identity matrix only a little.</figcaption>
 </figure>
 <p>How does one get such a matrix? Edmund shows it in this way. He takes
 the machine that does nothing, the identity matrix
-<span class="tex">I</span>,
+<span class="keep"><span class="tex">I</span>,</span>
 and uses the tool on <em>that</em>. If the third tool takes row 1 away
 from row 2, then the rows
 <span class="tex">(1,0)</span>
@@ -115,7 +115,7 @@ and
 become
 <span class="tex">(1,0)</span>
 and
-<span class="tex">(-1,1)</span>.
+<span class="keep"><span class="tex">(-1,1)</span>.</span>
 What you see now is the tool.</p>
 <p>And why does it do the same to every other machine? Multiply it from
 the left, and look at row 2 of the result:</p>
@@ -125,7 +125,7 @@ the left, and look at row 2 of the result:</p>
 of the tool is a recipe: take
 <span class="tex">-1</span>
 times the first row of the machine and 1 time the second row. That gives
-<span class="tex">(-2+2,\,-1+2)=(0,1)</span>.
+<span class="keep"><span class="tex">(-2+2,\,-1+2)=(0,1)</span>.</span>
 The row
 <span class="tex">(1,0)</span>
 says: take the first row and leave it alone. Each row of the left matrix
@@ -150,16 +150,16 @@ And adds it to that one. The box holds no more.</div>
 <h2 id="a-zero-and-then-the-wrong-side">A zero, and then the wrong
 side</h2>
 <p>The second tool has a dial for the number
-<span class="tex">c</span>,
+<span class="keep"><span class="tex">c</span>,</span>
 and between 1 and
 <span class="tex">-1</span>
 there is a pin, so that the dial cannot stand on 0. Oliver thought that
 this was a fault, and he had a file with him. When the pin was gone he
 set 0 and tried it on the first row of an old machine that nobody
 needed. The row became
-<span class="tex">(0,0)</span>.
+<span class="keep"><span class="tex">(0,0)</span>.</span>
 He turned the dial to 2, to 5, to 1000. The row stayed
-<span class="tex">(0,0)</span>.</p>
+<span class="keep"><span class="tex">(0,0)</span>.</span></p>
 <p>The pin was no fault. Two times nothing is nothing, and so is a
 thousand times nothing. All three tools have a way back, and that is the
 reason why they are in the box. With
@@ -231,7 +231,7 @@ to the machine, and the whole work is one line:</p>
 <div class="tex-d">E_3E_2E_1A=I</div>
 <p>Read this line slowly, because it gives a present. The three tools
 together, multiplied to one matrix, undo
-<span class="tex">A</span>.
+<span class="keep"><span class="tex">A</span>.</span>
 So they <em>are</em> the way back:</p>
 <div class="tex-d">A^{-1}=E_3E_2E_1=\begin{pmatrix}1&amp;-\frac12\\-1&amp;1\end{pmatrix}</div>
 <p>This also tells us why the double table
@@ -239,16 +239,16 @@ So they <em>are</em> the way back:</p>
 works, which we used for the inverse. On the left half the tools turn
 <span class="tex">A</span>
 into
-<span class="tex">I</span>.
+<span class="keep"><span class="tex">I</span>.</span>
 On the right half the same tools work on
-<span class="tex">I</span>,
+<span class="keep"><span class="tex">I</span>,</span>
 and what they leave there is
-<span class="tex">E_3E_2E_1I</span>,
+<span class="keep"><span class="tex">E_3E_2E_1I</span>,</span>
 which is
-<span class="tex">E_3E_2E_1</span>.
+<span class="keep"><span class="tex">E_3E_2E_1</span>.</span>
 The right half has only kept a list of the tools.</p>
 <p>(If there is a 0 in the corner, as in
-<span class="tex">\begin{pmatrix}0&amp;1\\1&amp;1\end{pmatrix}</span>,
+<span class="keep"><span class="tex">\begin{pmatrix}0&amp;1\\1&amp;1\end{pmatrix}</span>,</span>
 nothing can be taken away with it. Then the quickest way is to use the
 first tool and let the two rows change places. Here it was not
 needed.)</p>
@@ -273,7 +273,7 @@ pulled it, very gently, and a large house went in and a small one came
 out.</p>
 <p>Alice took the same machine apart on paper, in another order. She
 began with half of row 1, which gave
-<span class="tex">\begin{pmatrix}1&amp;\frac12\\2&amp;2\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;\frac12\\2&amp;2\end{pmatrix}</span>.</span>
 Then she took 2 times row 1 away from row 2, and at the end half of row
 2 away from row 1. That was the identity again, after three tools, but
 not the same three. So a machine can have more than one set of
@@ -293,20 +293,20 @@ and for each column, and the 1s must stand on the main diagonal. Below
 them are only zeros. The numbers above them can be cleared with the
 third tool, as Edmund cleared the 1 beside the corner. Then we have
 reached
-<span class="tex">I</span>.</p>
+<span class="keep"><span class="tex">I</span>.</span></p>
 <p>The only other end is a row of zeros. A machine with such a row gives
 out 0 in that place, whatever goes in. So there are arrows that it can
 never give out, for example each arrow with a 1 in that place. But a
 machine with a way back can give out every arrow
-<span class="tex">\mathbf b</span>:
+<span class="keep"><span class="tex">\mathbf b</span>:</span>
 put in
-<span class="tex">A^{-1}\mathbf b</span>,
+<span class="keep"><span class="tex">A^{-1}\mathbf b</span>,</span>
 and
 <span class="tex">A</span>
 makes
 <span class="tex">\mathbf b</span>
 of it, because
-<span class="tex">AA^{-1}=I</span>.
+<span class="keep"><span class="tex">AA^{-1}=I</span>.</span>
 So a machine with a row of zeros has no way back. Our tools cannot be
 the reason, because each of them can be undone. The fault was in the
 machine from the beginning. This is just what happens to the press in
@@ -340,11 +340,12 @@ second one multiplies each area by
 (without its sign). The third one is a shear, and a shear changes no
 area, just as a pile of cards has as much paper when you push it to one
 side. So
-<span class="tex">A</span>,
+<span class="keep"><span class="tex">A</span>,</span>
 which is made of two shears and one doubling, makes each area twice as
 large. And in fact
-<span class="tex">ad-bc=2\cdot2-1\cdot2=2</span>.</p>
-<h2 id="the-road-so-far">The road so far</h2>
+<span class="keep"><span class="tex">ad-bc=2\cdot2-1\cdot2=2</span>.</span></p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 8. From three tools to every machine with a way back." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: three tools, a tool is a matrix, left and right, come apart, build again, every machine with a way back%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThree tools%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eswap, multiply, add%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA tool is a matrix%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Euse it on I%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELeft and right%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Erows or columns%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECome apart%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe tools give I%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBuild again%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Elast tool first%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEvery machine%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewith a way back%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 8. From three tools to every
@@ -371,15 +372,17 @@ pieces side by side, the shear to the right and the shear upwards. They
 had the same numbers, and only the rows of one were the columns of the
 other. What does it mean when rows and columns change places? In
 Edmund’s shop two clerks were quarrelling about this at that moment.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p>An <strong>elementary matrix</strong>
 <span class="tex">E</span>
 is what one row step makes of the identity matrix
-<span class="tex">I</span>.
+<span class="keep"><span class="tex">I</span>.</span>
 The three kinds of row step are: two rows change places, one row is
 multiplied by a number
-<span class="tex">c\ne0</span>,
+<span class="keep"><span class="tex">c\ne0</span>,</span>
 a multiple of one row is added to another row.</p>
 <p><strong>Left and right:</strong>
 <span class="tex">EA</span>
@@ -393,11 +396,11 @@ after the matching column step.</p>
 <p><strong>The way back:</strong> each elementary matrix has an inverse,
 and it is an elementary matrix of the same kind.</p>
 <p><strong>Taking apart:</strong> if
-<span class="tex">E_k\cdots E_2E_1A=I</span>,
+<span class="keep"><span class="tex">E_k\cdots E_2E_1A=I</span>,</span>
 then
 <span class="tex">A^{-1}=E_k\cdots E_2E_1</span>
 and
-<span class="tex">A=E_1^{-1}E_2^{-1}\cdots E_k^{-1}</span>.</p>
+<span class="keep"><span class="tex">A=E_1^{-1}E_2^{-1}\cdots E_k^{-1}</span>.</span></p>
 <p><strong>Which matrices:</strong> a square matrix is invertible
 exactly if it is a product of elementary matrices. If row steps lead to
 a row of zeros, it is singular.</p>
@@ -412,7 +415,9 @@ the last one. The three dots stand for the tools between them. A
 singular matrix is one without an inverse, and
 <span class="tex">\ne</span>
 means “is not equal to”.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -461,7 +466,9 @@ as a product</td>
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>Take the machine
 <span class="tex">\begin{pmatrix}0&amp;2\\1&amp;3\end{pmatrix}</span>
@@ -469,43 +476,49 @@ apart. Which tool do you take first?</li>
 <li>What do you get if you use
 <span class="tex">\begin{pmatrix}1&amp;0\\3&amp;1\end{pmatrix}</span>
 and then
-<span class="tex">\begin{pmatrix}1&amp;0\\2&amp;1\end{pmatrix}</span>?
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;0\\2&amp;1\end{pmatrix}</span>?</span>
 Guess first and then multiply.</li>
 <li>Oliver says: “Two rows can change places without the first tool. The
 other two tools are enough.” Try it with the rows
 <span class="tex">u</span>
 and
-<span class="tex">v</span>:
+<span class="keep"><span class="tex">v</span>:</span>
 add row 2 to row 1, then take row 1 away from row 2, then add row 2 to
 row 1. What is still missing?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1. The corner is 0, so the quickest way is
-to let the rows change places first. That gives
-<span class="tex">\begin{pmatrix}1&amp;3\\0&amp;2\end{pmatrix}</span>.
-Then take half of row 2, and then subtract 3 times row 2 from row 1. 2.
-Both add multiples of row 1 to row 2, first 3 and then 2. Together that
-is 5:
-<span class="tex">\begin{pmatrix}1&amp;0\\5&amp;1\end{pmatrix}</span>.
-3. The rows go from
-<span class="tex">u</span>,
+<p><strong>Answers</strong></p>
+<ol>
+<li>The corner is 0, so the quickest way is to let the rows change
+places first. That gives
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;3\\0&amp;2\end{pmatrix}</span>.</span>
+Then take half of row 2, and then subtract 3 times row 2 from row
+1.</li>
+<li>Both add multiples of row 1 to row 2, first 3 and then 2. Together
+that is 5:
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;0\\5&amp;1\end{pmatrix}</span>.</span></li>
+<li>The rows go from
+<span class="keep"><span class="tex">u</span>,</span>
 <span class="tex">v</span>
 to
-<span class="tex">u+v</span>,
-<span class="tex">v</span>,
+<span class="keep"><span class="tex">u+v</span>,</span>
+<span class="keep"><span class="tex">v</span>,</span>
 then to
-<span class="tex">u+v</span>,
-<span class="tex">-u</span>,
+<span class="keep"><span class="tex">u+v</span>,</span>
+<span class="keep"><span class="tex">-u</span>,</span>
 and then to
-<span class="tex">v</span>,
-<span class="tex">-u</span>.
+<span class="keep"><span class="tex">v</span>,</span>
+<span class="keep"><span class="tex">-u</span>.</span>
 They have changed places, but one of them has the wrong sign. Multiply
 row 2 by
 <span class="tex">-1</span>
 with the second tool, and it is done. Oliver is right, but the first
-tool is quicker.</p>
+tool is quicker.</li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>A turn made of three shears.</strong> How does a computer
 turn a picture? One way uses only the third tool. A shear is easy for a
 picture made of small dots, because each row of dots is only pushed to
@@ -513,9 +526,12 @@ the side. Three shears, sideways, up and down, and sideways again, can
 turn a picture. Alan Paeth wrote about this in the book <em>Graphics
 Gems</em> of 1990. If the dots were infinitely small, the turn would be
 perfect. Real dots have a size, so the edges become a little jagged.</p>
-<p><em>Source: “Rotation by Sampling and Shear”, course notes on image
+<div class="source">
+<p>Source: “Rotation by Sampling and Shear”, course notes on image
 processing, which refer to A. W. Paeth, “A Fast Algorithm for General
-Raster Rotation”, Graphics Gems, 1990.</em></p>
+Raster Rotation”, Graphics Gems, 1990.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/03-03/">← 3.3 The Giraffe and the Hedgehog</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/03-05/">3.5 The Two Clerks →</a></nav>
 </main>
@@ -524,7 +540,7 @@ Raster Rotation”, Graphics Gems, 1990.</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

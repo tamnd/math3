@@ -280,23 +280,23 @@ tuyến. Nhưng có ba việc đáng thử.</p>
 <p><strong>Đổi dãy.</strong> Với
 <span class="tex">a_{n+1} = a_n^2</span>
 và
-<span class="tex">a_0 = 2</span>,
+<span class="keep"><span class="tex">a_0 = 2</span>,</span>
 ta đếm các số hai như Alice đã làm. Nếu
 <span class="tex">a_n = 2^{e_n}</span>
 thì
 <span class="tex">e_{n+1} = 2e_n</span>
 và
-<span class="tex">e_0 = 1</span>.
+<span class="keep"><span class="tex">e_0 = 1</span>.</span>
 Đó là quy tắc hôm thứ Hai, vậy</p>
 <div class="tex-d">a_n = 2^{2^n}.</div>
 <p>Với quy tắc
 <span class="tex">a_{n+1} = \frac{a_n}{1 + a_n}</span>
 và
-<span class="tex">a_0 = 1</span>,
+<span class="keep"><span class="tex">a_0 = 1</span>,</span>
 ta lật ngược các phân số. Khi ấy
-<span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 1</span>,
+<span class="keep"><span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 1</span>,</span>
 vậy
-<span class="tex">a_n = \frac{1}{n+1}</span>.</p>
+<span class="keep"><span class="tex">a_n = \frac{1}{n+1}</span>.</span></p>
 <p><strong>Đổi cái ta đếm.</strong> Quy tắc của bà Brennisk đi từ một
 cái dầm đến cái dầm dài gấp đôi. Vậy ta đếm số lần gấp thừng, không đếm
 bước. Gấp
@@ -311,13 +311,13 @@ thứ cũng theo lối ấy: sắp xếp từng nửa, rồi trộn hai nửa l�
 cần
 <span class="tex">M(n) = 2M(n/2) + n</span>
 bước, với
-<span class="tex">M(1) = 0</span>.
+<span class="keep"><span class="tex">M(1) = 0</span>.</span>
 Nếu
 <span class="tex">n = 2^k</span>
 thì đây là một quy tắc tuyến tính theo
-<span class="tex">k</span>,
+<span class="keep"><span class="tex">k</span>,</span>
 và đáp số là
-<span class="tex">n \cdot k</span>.</p>
+<span class="keep"><span class="tex">n \cdot k</span>.</span></p>
 <p><strong>Kẹp nó giữa hai dãy khác.</strong> Cái <em>thêm một</em> làm
 hỏng công thức, nhưng ta vẫn biết các số lớn nhanh đến đâu. Với mọi
 <span class="tex">k \ge 1</span></p>
@@ -340,17 +340,17 @@ trái để nguyên.</em></p>
 <li>Hãy giải hai quy tắc bằng cách đổi dãy. Trước hết là
 <span class="tex">a_{n+1} = a_n^3</span>
 với
-<span class="tex">a_0 = 2</span>.
+<span class="keep"><span class="tex">a_0 = 2</span>.</span>
 Rồi
 <span class="tex">a_{n+1} = \frac{a_n}{1 + 2a_n}</span>
 với
-<span class="tex">a_0 = 1</span>.</li>
+<span class="keep"><span class="tex">a_0 = 1</span>.</span></li>
 <li>Bà Brennisk chỉ muốn toàn ván một bước. Với dầm
 <span class="tex">n</span>
 bước, bà cần một nhát cưa, rồi làm lại như thế cho từng nửa, vậy
 <span class="tex">M(n) = 2M(n/2) + 1</span>
 với
-<span class="tex">M(1) = 0</span>.
+<span class="keep"><span class="tex">M(1) = 0</span>.</span>
 Dầm 32 bước cần bao nhiêu nhát? Dầm
 <span class="tex">n</span>
 bước cần bao nhiêu, nếu
@@ -364,13 +364,13 @@ căng đến mọi cọc khác. Không bao giờ có ba dây gặp nhau ở mộ
 </ol>
 <div class="answers">
 <p><strong>1.</strong> Đếm các số hai. Mỗi lần chúng nhiều gấp ba, nên
-<span class="tex">a_n = 2^{3^n}</span>.
+<span class="keep"><span class="tex">a_n = 2^{3^n}</span>.</span>
 Với quy tắc thứ hai thì lật ngược phân số:
-<span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 2</span>,
+<span class="keep"><span class="tex">\frac{1}{a_{n+1}} = \frac{1}{a_n} + 2</span>,</span>
 nên
-<span class="tex">a_n = \frac{1}{2n+1}</span>.
+<span class="keep"><span class="tex">a_n = \frac{1}{2n+1}</span>.</span>
 <strong>2.</strong> 31 nhát, và nói chung là
-<span class="tex">n - 1</span>.
+<span class="keep"><span class="tex">n - 1</span>.</span>
 Mỗi nhát biến một tấm thành hai, tức là thêm được một tấm, nên từ 1 đến
 <span class="tex">n</span>
 tấm phải mất
@@ -378,7 +378,7 @@ tấm phải mất
 nhát, cưa theo thứ tự nào cũng thế. <strong>3.</strong> 31, không phải
 32. Lúc đầu có một mảnh. Mỗi dây thêm một mảnh, và mỗi chỗ hai dây cắt
 nhau thêm một mảnh. Sáu cọc thì có 15 dây và 15 chỗ cắt. Vậy số mảnh là
-<span class="tex">1 + \binom{n}{2} + \binom{n}{4}</span>,
+<span class="keep"><span class="tex">1 + \binom{n}{2} + \binom{n}{4}</span>,</span>
 và nó chỉ trùng với dãy gấp đôi đến năm cọc.</p>
 </div>
 <h2 id="chỗ-câu-chuyện-nói-chưa-thật">Chỗ câu chuyện nói chưa thật</h2>
@@ -425,13 +425,13 @@ Stones”.</em></p>
 <p>Năm 1973 Alfred Aho và Neil Sloane ở Bell Laboratories viết về những
 quy tắc kiểu <em>nhân với chính nó rồi thêm một</em>. Họ chỉ ra rằng các
 con số của bà Brennisk có công thức. Có một số
-<span class="tex">c = \text{1,502837}\ldots</span>,
+<span class="keep"><span class="tex">c = \text{1,502837}\ldots</span>,</span>
 và
 <span class="tex">b_k</span>
 là phần nguyên của
 <span class="tex">c</span>
 lũy thừa
-<span class="tex">2^k</span>.
+<span class="keep"><span class="tex">2^k</span>.</span>
 Với bốn lần gấp ta được 677,00074. Vậy là có mẹo ư? Chính hai tác giả
 nói rõ: muốn tính
 <span class="tex">c</span>
@@ -468,7 +468,7 @@ về những cây cọc quanh sân. Hai câu đố đầu lấy từ
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.3.6, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.4.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
   </div>
 </footer>
 </body>

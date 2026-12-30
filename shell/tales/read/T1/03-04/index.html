@@ -251,20 +251,20 @@ place six.</p>
 <p>You look for
 <span class="tex">x</span>
 with
-<span class="tex">x^2\equiv a\pmod p</span>,
+<span class="keep"><span class="tex">x^2\equiv a\pmod p</span>,</span>
 where
 <span class="tex">p</span>
 is an odd prime and
 <span class="tex">a</span>
 a quadratic residue.</p>
 <p><strong>The short cut.</strong> If
-<span class="tex">p\equiv 3\pmod 4</span>,
+<span class="keep"><span class="tex">p\equiv 3\pmod 4</span>,</span>
 then
 <span class="tex">x=a^{(p+1)/4}</span>
 is a root. By Euler’s criterion</p>
 <div class="tex-d">x^2=a^{\frac{p+1}{2}}=a\cdot a^{\frac{p-1}{2}}\equiv a.</div>
 <p>If
-<span class="tex">p\equiv 1\pmod 4</span>,
+<span class="keep"><span class="tex">p\equiv 1\pmod 4</span>,</span>
 then
 <span class="tex">\frac{p+1}{4}</span>
 is not an integer, and you need the way back.</p>
@@ -273,54 +273,54 @@ is not an integer, and you need the way back.</p>
 with
 <span class="tex">q</span>
 odd. The first call is
-<span class="tex">x=a^{(q+1)/2}</span>,
+<span class="keep"><span class="tex">x=a^{(q+1)/2}</span>,</span>
 and its mistake is
-<span class="tex">t=a^q</span>,
+<span class="keep"><span class="tex">t=a^q</span>,</span>
 because</p>
 <div class="tex-d">x^2=a^{q+1}=a\cdot t.</div>
 <p>Take a quadratic nonresidue
 <span class="tex">z</span>
 and
-<span class="tex">c=z^q</span>.
+<span class="keep"><span class="tex">c=z^q</span>.</span>
 The order of
 <span class="tex">c</span>
 is exactly
-<span class="tex">2^s</span>,
+<span class="keep"><span class="tex">2^s</span>,</span>
 since
-<span class="tex">c^{2^{s-1}}=z^{(p-1)/2}\equiv-1</span>.
+<span class="keep"><span class="tex">c^{2^{s-1}}=z^{(p-1)/2}\equiv-1</span>.</span>
 The powers of
 <span class="tex">c</span>
 are the small dial. The mistake
 <span class="tex">t</span>
 is on it, because
-<span class="tex">t^{2^s}\equiv 1</span>,
+<span class="keep"><span class="tex">t^{2^s}\equiv 1</span>,</span>
 and by the theorem on the cyclic group of units there are no other
 solutions of this equation than the
 <span class="tex">2^s</span>
 powers of
-<span class="tex">c</span>.
+<span class="keep"><span class="tex">c</span>.</span>
 So
-<span class="tex">t\equiv c^k</span>.
+<span class="keep"><span class="tex">t\equiv c^k</span>.</span>
 Here
 <span class="tex">k</span>
 is even, because
-<span class="tex">t^{2^{s-1}}=a^{(p-1)/2}\equiv 1</span>.
+<span class="keep"><span class="tex">t^{2^{s-1}}=a^{(p-1)/2}\equiv 1</span>.</span>
 If you multiply
 <span class="tex">x</span>
 by
-<span class="tex">c^{(2^s-k)/2}</span>,
+<span class="keep"><span class="tex">c^{(2^s-k)/2}</span>,</span>
 then
 <span class="tex">x^2</span>
 is multiplied by
-<span class="tex">c^{2^s-k}</span>,
+<span class="keep"><span class="tex">c^{2^s-k}</span>,</span>
 and the mistake becomes 1.</p>
 <table>
 <thead>
 <tr>
 <th></th>
-<th><span class="tex">p=41</span>,
+<th><span class="keep"><span class="tex">p=41</span>,</span>
 <span class="tex">a=5</span></th>
-<th><span class="tex">p=281</span>,
+<th><span class="keep"><span class="tex">p=281</span>,</span>
 <span class="tex">a=5</span></th>
 </tr>
 </thead>
@@ -393,7 +393,7 @@ at 7, and see why nobody can do it.</p>
 machine.</li>
 <li>In the hall of 41 find a call for gate 2 with the small dial. The
 first call is
-<span class="tex">2^3=8</span>.</li>
+<span class="keep"><span class="tex">2^3=8</span>.</span></li>
 <li>Somebody builds the small dial with the 5 instead of the 3, thus
 with a gate that opens. What goes wrong?</li>
 </ol>
@@ -494,7 +494,7 @@ back hangs above the counter. Edmund &amp; Sons, Curve Branch.”</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

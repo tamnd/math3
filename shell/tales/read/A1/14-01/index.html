@@ -152,7 +152,7 @@ columns is one <strong>feature</strong>, which is something that was
 measured in the same way on every flower. A table of numbers with rows
 and columns is a <strong>matrix</strong>, and this one is the
 <strong>data matrix</strong>, and its name is
-<span class="tex">X</span>.</p>
+<span class="keep"><span class="tex">X</span>.</span></p>
 <figure>
 <img alt="Figure 3. The data matrix of the five flowers. Read along a row to meet one flower. Read down a column to meet one feature." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe data matrix with five rows and four columns. One row and one column have a frame%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Ctext x='152' y='80' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ESepal length%3C/text%3E%3Ctext x='262' y='80' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ESepal width%3C/text%3E%3Ctext x='372' y='80' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EPetal length%3C/text%3E%3Ctext x='482' y='80' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EPetal width%3C/text%3E%3Ctext x='86' y='117' fill='%232b2b2b' text-anchor='end' font-size='14'%3EFlower 1%3C/text%3E%3Crect x='100' y='92' width='104' height='38' rx='4' fill='%23487da6' fill-opacity='0.24'/%3E%3Ctext x='152' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5.1%3C/text%3E%3Crect x='210' y='92' width='104' height='38' rx='4' fill='%23398d76' fill-opacity='0.24'/%3E%3Ctext x='262' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3.5%3C/text%3E%3Crect x='320' y='92' width='104' height='38' rx='4' fill='%23b58b45' fill-opacity='0.24'/%3E%3Ctext x='372' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1.4%3C/text%3E%3Crect x='430' y='92' width='104' height='38' rx='4' fill='%239670b5' fill-opacity='0.24'/%3E%3Ctext x='482' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0.2%3C/text%3E%3Ctext x='612' y='117' fill='%23666' text-anchor='middle' font-size='15'%3Esetosa%3C/text%3E%3Ctext x='86' y='161' fill='%232b2b2b' text-anchor='end' font-size='14'%3EFlower 2%3C/text%3E%3Crect x='100' y='136' width='104' height='38' rx='4' fill='%23487da6' fill-opacity='0.24'/%3E%3Ctext x='152' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4.9%3C/text%3E%3Crect x='210' y='136' width='104' height='38' rx='4' fill='%23398d76' fill-opacity='0.24'/%3E%3Ctext x='262' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3.0%3C/text%3E%3Crect x='320' y='136' width='104' height='38' rx='4' fill='%23b58b45' fill-opacity='0.24'/%3E%3Ctext x='372' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1.4%3C/text%3E%3Crect x='430' y='136' width='104' height='38' rx='4' fill='%239670b5' fill-opacity='0.24'/%3E%3Ctext x='482' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0.2%3C/text%3E%3Ctext x='612' y='161' fill='%23666' text-anchor='middle' font-size='15'%3Esetosa%3C/text%3E%3Ctext x='86' y='205' fill='%232b2b2b' text-anchor='end' font-size='14'%3EFlower 3%3C/text%3E%3Crect x='100' y='180' width='104' height='38' rx='4' fill='%23487da6' fill-opacity='0.24'/%3E%3Ctext x='152' y='205' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6.3%3C/text%3E%3Crect x='210' y='180' width='104' height='38' rx='4' fill='%23398d76' fill-opacity='0.24'/%3E%3Ctext x='262' y='205' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3.3%3C/text%3E%3Crect x='320' y='180' width='104' height='38' rx='4' fill='%23b58b45' fill-opacity='0.24'/%3E%3Ctext x='372' y='205' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4.7%3C/text%3E%3Crect x='430' y='180' width='104' height='38' rx='4' fill='%239670b5' fill-opacity='0.24'/%3E%3Ctext x='482' y='205' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1.6%3C/text%3E%3Ctext x='612' y='205' fill='%23666' text-anchor='middle' font-size='15'%3Eversicolor%3C/text%3E%3Ctext x='86' y='249' fill='%232b2b2b' text-anchor='end' font-size='14'%3EFlower 4%3C/text%3E%3Crect x='100' y='224' width='104' height='38' rx='4' fill='%23487da6' fill-opacity='0.24'/%3E%3Ctext x='152' y='249' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6.5%3C/text%3E%3Crect x='210' y='224' width='104' height='38' rx='4' fill='%23398d76' fill-opacity='0.24'/%3E%3Ctext x='262' y='249' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3.0%3C/text%3E%3Crect x='320' y='224' width='104' height='38' rx='4' fill='%23b58b45' fill-opacity='0.24'/%3E%3Ctext x='372' y='249' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5.8%3C/text%3E%3Crect x='430' y='224' width='104' height='38' rx='4' fill='%239670b5' fill-opacity='0.24'/%3E%3Ctext x='482' y='249' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2.2%3C/text%3E%3Ctext x='612' y='249' fill='%23666' text-anchor='middle' font-size='15'%3Evirginica%3C/text%3E%3Ctext x='86' y='293' fill='%232b2b2b' text-anchor='end' font-size='14'%3EFlower 5%3C/text%3E%3Crect x='100' y='268' width='104' height='38' rx='4' fill='%23487da6' fill-opacity='0.24'/%3E%3Ctext x='152' y='293' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5.9%3C/text%3E%3Crect x='210' y='268' width='104' height='38' rx='4' fill='%23398d76' fill-opacity='0.24'/%3E%3Ctext x='262' y='293' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3.0%3C/text%3E%3Crect x='320' y='268' width='104' height='38' rx='4' fill='%23b58b45' fill-opacity='0.24'/%3E%3Ctext x='372' y='293' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5.1%3C/text%3E%3Crect x='430' y='268' width='104' height='38' rx='4' fill='%239670b5' fill-opacity='0.24'/%3E%3Ctext x='482' y='293' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1.8%3C/text%3E%3Ctext x='612' y='293' fill='%23666' text-anchor='middle' font-size='15'%3Evirginica%3C/text%3E%3Ctext x='612' y='62' fill='%23666' text-anchor='middle' font-size='14'%3Especies%3C/text%3E%3Ctext x='612' y='80' fill='%23666' text-anchor='middle' font-size='14'%3E(label, kept apart)%3C/text%3E%3Cline x1='546' y1='52' x2='546' y2='312' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Crect x='96' y='176' width='442' height='46' rx='7' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Crect x='316' y='88' width='112' height='222' rx='7' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='405' y='340' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Eone column = one feature%3C/text%3E%3Ctext x='165' y='340' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Eone row = one flower%3C/text%3E%3Ctext x='311' y='30' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EX: 5 %C3%97 4%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 3. The data matrix of the five
@@ -338,9 +338,9 @@ not exist, but for this work she was perfect.</p>
 is the number of the flower, so this one line speaks for all five. This
 is called <strong>centring</strong> the data. The new rows form the
 matrix
-<span class="tex">Z</span>.
+<span class="keep"><span class="tex">Z</span>.</span>
 The average flower itself becomes
-<span class="tex">(0,\ 0,\ 0,\ 0)</span>,
+<span class="keep"><span class="tex">(0,\ 0,\ 0,\ 0)</span>,</span>
 and the point where every measurement is
 <span class="tex">0</span>
 is called the <strong>origin</strong>. So the whole garden has moved,
@@ -357,7 +357,7 @@ of flower 3 announced that they were
 centimetres longer than average. In the petal length column, the first
 two flowers were as blue as a late evening and the other three glowed
 orange, so there were the two groups again. Each column added up to
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 because the plank was still level.</p>
 <p>But Oliver was uneasy. Not one number was the same as before. Suppose
 the flowers that used to be alike had become strangers?</p>
@@ -384,7 +384,7 @@ most?</h2>
 <p>Look at Figure 7 again. The petal length column is the brightest, and
 the sepal width column is as pale as mist. How can we say that with one
 number? It is no use to add up the column, because the sum is always
-<span class="tex">0</span>:
+<span class="keep"><span class="tex">0</span>:</span>
 whatever one side does, the other side undoes. To stop this, we square
 each difference before we add. After that, no number is negative any
 more. We could also have rubbed out the minus signs. But squares are
@@ -444,21 +444,21 @@ and get about
 <span class="tex">4.49</span>
 square centimetres. This is the <strong>variance</strong> of the petal
 length. Why
-<span class="tex">4</span>,
+<span class="keep"><span class="tex">4</span>,</span>
 when there are five flowers? The five differences add up to
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 so if you know four of them, the fifth has no choice. Only four of them
 can tell us anything new. Some school books divide by
 <span class="tex">5</span>
 instead and get
-<span class="tex">3.59</span>,
+<span class="keep"><span class="tex">3.59</span>,</span>
 so it is wise to ask which rule a book uses. The square root of the
 variance, about
 <span class="tex">2.12</span>
 centimetres, is the <strong>standard deviation</strong>. It tells us
 roughly how far a flower usually strays from the average.</p>
 <p>The sepal width had the smallest variance of all, only
-<span class="tex">0.053</span>.
+<span class="keep"><span class="tex">0.053</span>.</span>
 Oliver felt sorry for it, so he wrote that one column again in
 millimetres. At a stroke of the pen every number in it became
 <span class="tex">10</span>
@@ -529,7 +529,7 @@ whose standard deviation was
 has the standard deviation
 <span class="tex">2.12/2.12=1</span>
 afterwards, so every column has variance
-<span class="tex">1</span>,
+<span class="keep"><span class="tex">1</span>,</span>
 as in the last part of Figure 9.</p>
 <p>If one column is in centimetres and another is in grams, we must do
 this before we compare. If all columns have the same unit, we may
@@ -538,7 +538,8 @@ speaks as loudly as one that varies a great deal, and the two groups are
 not so far apart as they were. On the other hand, the nearest neighbour
 of flower 5 is now flower 4, of its own species. Which view is better
 depends on what you want to know.</p>
-<h2 id="the-road-so-far">The road so far</h2>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 10. From the notebook to the answer. We need to standardize only when the columns have different units." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive steps: notebook, matrix, subtract the average, divide by the standard deviation, compare%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENotebook%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eonly numbers%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMatrix X%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea row is a flower%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESubtract average%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecloud to origin%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDivide by std dev%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eonly if units differ%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECompare%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enear means alike%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 10. From the notebook to the
@@ -570,7 +571,9 @@ Divide by spread, and mend it quick.</div>
 long petals had long sepals too, as if the two features had arranged it
 between themselves. Can flowers make arrangements? That is the next
 story.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p>Take
 <span class="tex">n</span>
@@ -581,11 +584,11 @@ features each. The <strong>data matrix</strong>
 has the flower
 <span class="tex">\mathbf x_i^{\mathsf T}</span>
 as its row
-<span class="tex">i</span>.</p>
+<span class="keep"><span class="tex">i</span>.</span></p>
 <p><strong>Mean:</strong>
-<span class="tex">\mathbf m=\dfrac1n\displaystyle\sum_{i=1}^n\mathbf x_i</span>.</p>
+<span class="keep"><span class="tex">\mathbf m=\dfrac1n\displaystyle\sum_{i=1}^n\mathbf x_i</span>.</span></p>
 <p><strong>Centred data:</strong>
-<span class="tex">Z=X-\mathbf 1\mathbf m^{\mathsf T}</span>,
+<span class="keep"><span class="tex">Z=X-\mathbf 1\mathbf m^{\mathsf T}</span>,</span>
 where
 <span class="tex">\mathbf 1</span>
 is a column of
@@ -593,18 +596,18 @@ is a column of
 ones. Each column of
 <span class="tex">Z</span>
 adds up to
-<span class="tex">0</span>.</p>
+<span class="keep"><span class="tex">0</span>.</span></p>
 <p><strong>Variance and standard deviation of column
-<span class="tex">j</span>:</strong>
+<span class="keep"><span class="tex">j</span>:</span></strong>
 <span class="tex">s_j^2=\dfrac1{n-1}\displaystyle\sum_{i=1}^n z_{ij}^2</span>
 and
-<span class="tex">s_j=\sqrt{s_j^2}</span>.</p>
+<span class="keep"><span class="tex">s_j=\sqrt{s_j^2}</span>.</span></p>
 <p><strong>Standardizing:</strong> replace
 <span class="tex">z_{ij}</span>
 by
-<span class="tex">z_{ij}/s_j</span>,
+<span class="keep"><span class="tex">z_{ij}/s_j</span>,</span>
 when
-<span class="tex">s_j\ne0</span>.</p>
+<span class="keep"><span class="tex">s_j\ne0</span>.</span></p>
 </blockquote>
 <p>How to read the signs:
 <span class="tex">X\in\mathbb R^{n\times d}</span>
@@ -617,10 +620,10 @@ rows and
 columns. The sign
 <span class="tex">\sum</span>
 says “add them all up”, here for
-<span class="tex">i=1</span>,
+<span class="keep"><span class="tex">i=1</span>,</span>
 <span class="tex">2</span>
 and so on up to
-<span class="tex">n</span>.
+<span class="keep"><span class="tex">n</span>.</span>
 The number
 <span class="tex">z_{ij}</span>
 stands in row
@@ -628,7 +631,7 @@ stands in row
 and column
 <span class="tex">j</span>
 of
-<span class="tex">Z</span>.
+<span class="keep"><span class="tex">Z</span>.</span>
 In formulas, a vector such as
 <span class="tex">\mathbf x_i</span>
 or
@@ -643,13 +646,15 @@ written
 <span class="tex">n</span>
 times.</p>
 <p>There is a second reason for
-<span class="tex">n-1</span>.
+<span class="keep"><span class="tex">n-1</span>.</span>
 The five flowers speak for the whole notebook, but we measure from their
 own average, because we do not know the average of the notebook.
 Measured from their own average, the squares have a smaller sum than
 from any other point, so the sum is usually a little too small. The
 smaller divisor makes up for this.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -696,7 +701,9 @@ smaller divisor makes up for this.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>Margaret finds out that her ruler is worn, so every petal length in
 the notebook is
@@ -705,26 +712,31 @@ centimetres too large. Does Figure 7 change?</li>
 <li>In Figure 6, which way must the support move if we take flower 4
 away?</li>
 <li>A column has variance
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 What does this tell us about the flowers? Can we standardize that
 column?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1. No. If every number in the column is
+<p><strong>Answers</strong></p>
+<ol>
+<li>No. If every number in the column is
 <span class="tex">0.1</span>
 too large, the average is
 <span class="tex">0.1</span>
-too large as well, and the two errors cancel when we subtract. 2. To the
-left. The right side loses a ball, so the support must move towards the
-two flowers with short petals. The new average is
-<span class="tex">3.15</span>.
-3. All the flowers have the same value for that feature. We cannot
+too large as well, and the two errors cancel when we subtract.</li>
+<li>To the left. The right side loses a ball, so the support must move
+towards the two flowers with short petals. The new average is
+<span class="keep"><span class="tex">3.15</span>.</span></li>
+<li>All the flowers have the same value for that feature. We cannot
 standardize it, because we cannot divide by
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 The column does not help us tell the flowers apart, so we can leave it
-out.</p>
+out.</li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>The average pilot.</strong> In 1950, the United States Air
 Force had the measurements of 4,063 men. Many people thought that
 equipment only had to fit the average man. Gilbert Daniels tried to find
@@ -767,16 +779,21 @@ inside. After each step he kept only the men who were still average.</p>
 </table>
 <p>Like Oliver in the garden, Daniels found that the average can be a
 place where there is nobody at all.</p>
-<p><em>Source: G. S. Daniels, “The ‘Average Man’?”, Technical Note,
-Wright Air Development Center, December 1952.</em></p>
+<div class="source">
+<p>Source: G. S. Daniels, “The ‘Average Man’?”, Technical Note, Wright
+Air Development Center, December 1952.</p>
+</div>
 <p><strong>These flowers are real.</strong> The five rows in Margaret’s
 notebook come from a famous table of 150 irises of three species:
 setosa, versicolor and virginica. The botanist Edgar Anderson collected
 the data, and R. A. Fisher printed the table in 1936. Since then, a
 great many students of statistics and machine learning have started with
 these same flowers. We will meet the whole garden in tale 14.6.</p>
-<p><em>Source: R documentation, “Edgar Anderson’s Iris Data”; UCI
-Machine Learning Repository, “Iris”.</em></p>
+<div class="source">
+<p>Source: R documentation, “Edgar Anderson’s Iris Data”; UCI Machine
+Learning Repository, “Iris”.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/13-08/">← 13.8 The Clerk&#x27;s Sunday</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/14-02/">14.2 Features That Walk Together →</a></nav>
 </main>
@@ -785,7 +802,7 @@ Machine Learning Repository, “Iris”.</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

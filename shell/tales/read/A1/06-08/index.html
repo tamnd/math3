@@ -44,7 +44,8 @@ closing time. The gates stood open and hummed. On the long table lay a
 pair of kitchen scales, a pack of cards, and a brass gate that was not
 finished yet. There were four empty holes in it for four numbers.</p>
 <p>You do not need a hall for what follows. A kitchen will do.</p>
-<h2 id="the-laboratory">The laboratory</h2>
+<section id="the-laboratory" class="part laboratory">
+<h2>The laboratory</h2>
 <h3 id="the-bag-on-the-scales">The bag on the scales</h3>
 <p>This is a game for two. One of you puts some flour and some sugar
 into one bag, looks at how much of each it is, and tells nobody. The
@@ -52,14 +53,14 @@ other one weighs the bag. The scales say
 <span class="tex">200</span>
 grams. How much flour is in it?</p>
 <p>There is no answer. The scales are a linear gate with the rule
-<span class="tex">T(x,y)=x+y</span>,
+<span class="keep"><span class="tex">T(x,y)=x+y</span>,</span>
 where
 <span class="tex">x</span>
 is the flour and
 <span class="tex">y</span>
 the sugar. This gate forgets one direction. Take out ten grams of flour
 and put in ten grams of sugar: that is a move along the arrow
-<span class="tex">(-10,10)</span>,
+<span class="keep"><span class="tex">(-10,10)</span>,</span>
 and the pointer stands still.</p>
 <p>Now ask a second question, for the price. In Edmund’s shop ten grams
 of flour cost one penny, and ten grams of sugar cost two. Of all bags
@@ -113,7 +114,7 @@ pence. It is in the third line of the table.</p>
 <p>The price also forgets a direction, but another one. Take out twenty
 grams of flour, which cost two pence, and put in ten grams of sugar,
 which cost two pence as well. That is a move along
-<span class="tex">(-20,10)</span>,
+<span class="keep"><span class="tex">(-20,10)</span>,</span>
 and the price stays the same. But now the scales notice it, for the bag
 is ten grams lighter. The arrows
 <span class="tex">(-10,10)</span>
@@ -139,7 +140,7 @@ all. Seen from the front, this is the gate that leans, and the pencil
 line is still straight.</p>
 <p>Now push once more by the same amount. If the first push had the
 matrix
-<span class="tex">\begin{pmatrix}1&amp;\frac12\\0&amp;1\end{pmatrix}</span>,
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;\frac12\\0&amp;1\end{pmatrix}</span>,</span>
 then both together have</p>
 <div class="tex-d">\begin{pmatrix}1&amp;\frac12\\0&amp;1\end{pmatrix}\begin{pmatrix}1&amp;\frac12\\0&amp;1\end{pmatrix}=\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}</div>
 <p>A card at the height
@@ -147,7 +148,7 @@ then both together have</p>
 has moved by
 <span class="tex">2</span>
 and then again by
-<span class="tex">2</span>.
+<span class="keep"><span class="tex">2</span>.</span>
 A push back to the left brings the old pack again, so nothing was
 lost.</p>
 <p>For the third push lay a cup on its side and push with that instead
@@ -222,7 +223,7 @@ and no other</td>
 <td>exactly the direction in which everything comes out</td>
 <td><span class="tex">\begin{pmatrix}2&amp;-4\\1&amp;-2\end{pmatrix}</span></td>
 <td>Everything comes out on the line of
-<span class="tex">(2,1)</span>,
+<span class="keep"><span class="tex">(2,1)</span>,</span>
 and
 <span class="tex">(2,1)</span>
 goes to zero</td>
@@ -242,30 +243,32 @@ through, and
 <span class="tex">(-2,-1)</span>
 comes out. Send that through the same gate, and you get zero. It is so
 with every arrow. After the first time it lies on the line of
-<span class="tex">(2,1)</span>,
+<span class="keep"><span class="tex">(2,1)</span>,</span>
 and this is the line that the gate forgets. So the gate is not zero, but
 the gate used twice is.</p>
-<h2 id="puzzles">Puzzles</h2>
+</section>
+<section id="puzzles" class="part puzzles">
+<h2>Puzzles</h2>
 <ol>
 <li>Which of these gates are linear:
-<span class="tex">(x,y)\mapsto(3x,2y)</span>,
-<span class="tex">(x,y)\mapsto(x+5,y)</span>,
-<span class="tex">x\mapsto|x|</span>,
-<span class="tex">x\mapsto x^2</span>?
+<span class="keep"><span class="tex">(x,y)\mapsto(3x,2y)</span>,</span>
+<span class="keep"><span class="tex">(x,y)\mapsto(x+5,y)</span>,</span>
+<span class="keep"><span class="tex">x\mapsto|x|</span>,</span>
+<span class="keep"><span class="tex">x\mapsto x^2</span>?</span>
 The sign
 <span class="tex">|x|</span>
 means the number without its minus sign, so
 <span class="tex">|3|=3</span>
 and
-<span class="tex">|-3|=3</span>.</li>
+<span class="keep"><span class="tex">|-3|=3</span>.</span></li>
 <li>A linear gate
 <span class="tex">T</span>
 gives the same result for
 <span class="tex">(3,4)</span>
 and for
-<span class="tex">(5,2)</span>.
+<span class="keep"><span class="tex">(5,2)</span>.</span>
 What does it do to
-<span class="tex">(2,-2)</span>?</li>
+<span class="keep"><span class="tex">(2,-2)</span>?</span></li>
 <li>Twenty directions go into a linear gate, and the image has
 <span class="tex">12</span>
 dimensions. How large is the kernel?</li>
@@ -285,90 +288,92 @@ to
 and
 <span class="tex">(1,1)</span>
 to
-<span class="tex">(3,3)</span>.
+<span class="keep"><span class="tex">(3,3)</span>.</span>
 Where does it send
-<span class="tex">(2,3)</span>?</li>
+<span class="keep"><span class="tex">(2,3)</span>?</span></li>
 <li>First the mirror
 <span class="tex">(x,y)\mapsto(-x,y)</span>
 and then a quarter turn against the clock, or the other way round: is it
 the same? Follow the arrow
-<span class="tex">(1,0)</span>.</li>
+<span class="keep"><span class="tex">(1,0)</span>.</span></li>
 <li>Two plans say
 <span class="tex">\begin{pmatrix}1&amp;0\\0&amp;2\end{pmatrix}</span>
 and
-<span class="tex">\begin{pmatrix}2&amp;0\\0&amp;1\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}2&amp;0\\0&amp;1\end{pmatrix}</span>.</span>
 Can they show one and the same gate?</li>
 <li>A cloakroom takes the curves
-<span class="tex">a+bx</span>.
+<span class="keep"><span class="tex">a+bx</span>.</span>
 One man gives them the ticket
-<span class="tex">(b,a)</span>,
+<span class="keep"><span class="tex">(b,a)</span>,</span>
 a second one
-<span class="tex">(a+b,a-b)</span>,
+<span class="keep"><span class="tex">(a+b,a-b)</span>,</span>
 a third one
-<span class="tex">(a+b,2a+2b)</span>.
+<span class="keep"><span class="tex">(a+b,2a+2b)</span>.</span>
 Who runs a good cloakroom?</li>
 <li>Each place
 <span class="tex">(x,y)</span>
 of Alice’s village is written
 <span class="tex">(x,y,1)</span>
 and goes through the gate with the matrix
-<span class="tex">\begin{pmatrix}2&amp;0&amp;-3\\0&amp;2&amp;-1\\0&amp;0&amp;1\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}2&amp;0&amp;-3\\0&amp;2&amp;-1\\0&amp;0&amp;1\end{pmatrix}</span>.</span>
 Which place stays where it is, and what does the gate do to the
 village?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1. Only the first one. The second moves
+<p><strong>Answers</strong></p>
+<ol>
+<li>Only the first one. The second moves
 <span class="tex">(0,0)</span>
 to
-<span class="tex">(5,0)</span>.
+<span class="keep"><span class="tex">(5,0)</span>.</span>
 The third keeps
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 but
-<span class="tex">|1+(-1)|=0</span>,
+<span class="keep"><span class="tex">|1+(-1)|=0</span>,</span>
 while
-<span class="tex">|1|+|-1|=2</span>.
+<span class="keep"><span class="tex">|1|+|-1|=2</span>.</span>
 The fourth keeps
 <span class="tex">0</span>
 as well, but
-<span class="tex">(1+1)^2=4</span>,
+<span class="keep"><span class="tex">(1+1)^2=4</span>,</span>
 while
-<span class="tex">1^2+1^2=2</span>.
-2.
-<span class="tex">(2,-2)=(5,2)-(3,4)</span>,
+<span class="keep"><span class="tex">1^2+1^2=2</span>.</span></li>
+<li><span class="keep"><span class="tex">(2,-2)=(5,2)-(3,4)</span>,</span>
 so the result is
-<span class="tex">T(5,2)-T(3,4)=\mathbf 0</span>.
+<span class="keep"><span class="tex">T(5,2)-T(3,4)=\mathbf 0</span>.</span>
 The arrow
 <span class="tex">(2,-2)</span>
-lies in the kernel. 3.
-<span class="tex">20-12=8</span>
-dimensions. 4. No and no. In the first case the rank is at most
-<span class="tex">3</span>,
+lies in the kernel.</li>
+<li><span class="tex">20-12=8</span>
+dimensions.</li>
+<li>No and no. In the first case the rank is at most
+<span class="keep"><span class="tex">3</span>,</span>
 so the kernel has at least
 <span class="tex">5-3=2</span>
 dimensions. In the second case the rank is at most
-<span class="tex">3</span>,
+<span class="keep"><span class="tex">3</span>,</span>
 and the far side has
-<span class="tex">5</span>.
-5.
-<span class="tex">(0,1)=(1,1)-(1,0)</span>
+<span class="keep"><span class="tex">5</span>.</span></li>
+<li><span class="tex">(0,1)=(1,1)-(1,0)</span>
 goes to
-<span class="tex">(3,3)-(2,1)=(1,2)</span>.
+<span class="keep"><span class="tex">(3,3)-(2,1)=(1,2)</span>.</span>
 So
 <span class="tex">(2,3)</span>
 goes to
-<span class="tex">2(2,1)+3(1,2)=(7,8)</span>.
-6. It is not the same. First the mirror and then the turn:
+<span class="keep"><span class="tex">2(2,1)+3(1,2)=(7,8)</span>.</span></li>
+<li>It is not the same. First the mirror and then the turn:
 <span class="tex">(1,0)</span>
 goes to
 <span class="tex">(-1,0)</span>
 and then to
-<span class="tex">(0,-1)</span>.
+<span class="keep"><span class="tex">(0,-1)</span>.</span>
 The other way round it goes to
-<span class="tex">(0,1)</span>,
-and the mirror leaves it there. 7. Yes. The gate doubles one of two
-directions. If you count the two directions of the basis in the other
-order, the first plan becomes the second. 8. The first and the second.
-From
+<span class="keep"><span class="tex">(0,1)</span>,</span>
+and the mirror leaves it there.</li>
+<li>Yes. The gate doubles one of two directions. If you count the two
+directions of the basis in the other order, the first plan becomes the
+second.</li>
+<li>The first and the second. From
 <span class="tex">(b,a)</span>
 one can read both numbers, and from
 <span class="tex">(a+b,a-b)</span>
@@ -381,24 +386,27 @@ as half the difference. The third gives the curves
 and
 <span class="tex">x</span>
 the same ticket
-<span class="tex">(1,2)</span>,
+<span class="keep"><span class="tex">(1,2)</span>,</span>
 and nobody ever gets the ticket
-<span class="tex">(1,0)</span>.
-9. The place
+<span class="keep"><span class="tex">(1,0)</span>.</span></li>
+<li>The place
 <span class="tex">(x,y)</span>
 goes to
-<span class="tex">(2x-3,2y-1)</span>.
+<span class="keep"><span class="tex">(2x-3,2y-1)</span>.</span>
 It stays if
 <span class="tex">x=2x-3</span>
 and
-<span class="tex">y=2y-1</span>,
+<span class="keep"><span class="tex">y=2y-1</span>,</span>
 that is at
-<span class="tex">(3,1)</span>.
+<span class="keep"><span class="tex">(3,1)</span>.</span>
 Everything else ends up twice as far from
-<span class="tex">(3,1)</span>,
-in the same direction.</p>
+<span class="keep"><span class="tex">(3,1)</span>,</span>
+in the same direction.</li>
+</ol>
 </div>
-<h2 id="the-notebook-of-the-chapter">The notebook of the chapter</h2>
+</section>
+<section id="the-notebook-of-the-chapter" class="part notebook">
+<h2>The notebook of the chapter</h2>
 <table>
 
 
@@ -449,9 +457,9 @@ goes</td>
 </tr>
 <tr>
 <td>One gate after another</td>
-<td><span class="tex">BA</span>:
+<td><span class="keep"><span class="tex">BA</span>:</span>
 first
-<span class="tex">A</span>,
+<span class="keep"><span class="tex">A</span>,</span>
 then
 <span class="tex">B</span></td>
 <td>The order matters</td>
@@ -469,10 +477,10 @@ turns new numbers into old ones</td>
 </tr>
 <tr>
 <td>Affine map</td>
-<td><span class="tex">\mathbf v\mapsto A\mathbf v+\mathbf t</span>,
+<td><span class="keep"><span class="tex">\mathbf v\mapsto A\mathbf v+\mathbf t</span>,</span>
 a matrix with one coordinate more</td>
 <td>Place: last number
-<span class="tex">1</span>.
+<span class="keep"><span class="tex">1</span>.</span>
 Direction:
 <span class="tex">0</span></td>
 </tr>
@@ -488,18 +496,20 @@ Goodnight, poor umbrella, asleep on the ground,<br>
 Goodnight to the nothing that went in at ten:<br>
 It came out as nothing and went home again.</div>
 </div>
-<h2 id="the-next-door">The next door</h2>
+</section>
+<section id="the-next-door" class="part door">
+<h2>The next door</h2>
 <p>In the morning a surveyor stood in front of the shop, with a long
 tape over his shoulder and mud up to his knees. He had a square field,
 one step long and one step wide on his plan, and somebody had pushed the
 plan through the gate
-<span class="tex">\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}</span>.</span>
 Now the field was a slanted thing with the corners
-<span class="tex">(0,0)</span>,
-<span class="tex">(2,1)</span>,
+<span class="keep"><span class="tex">(0,0)</span>,</span>
+<span class="keep"><span class="tex">(2,1)</span>,</span>
 <span class="tex">(3,3)</span>
 and
-<span class="tex">(1,2)</span>.</p>
+<span class="keep"><span class="tex">(1,2)</span>.</span></p>
 <figure>
 <img alt="Figure 3. The field before the gate and after it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA square field and the slanted field with the corners (0, 0), (2, 1), (3, 3) and (1, 2)%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Cline x1='166' y1='210' x2='166' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='166' y='230' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='222' y1='210' x2='222' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='222' y='230' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='278' y1='210' x2='278' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='278' y='230' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='110' y1='154' x2='278' y2='154' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='159' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='110' y1='98' x2='278' y2='98' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='103' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='110' y1='42' x2='278' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='47' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='110' y1='210' x2='289' y2='210' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='296,210 288,213.6 288,206.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='110' y1='210' x2='110' y2='31' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='110,24 113.6,32 106.4,32' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='100' y='230' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cpolygon points='110,210 166,210 166,154 110,154' fill='%232a6fbb' fill-opacity='0.35' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='302' y='215' fill='%238a8a8a' text-anchor='start' font-size='14'%3Esteps%3C/text%3E%3Ctext x='120' y='28' fill='%238a8a8a' text-anchor='start' font-size='14'%3Esteps%3C/text%3E%3Ccircle cx='110' cy='210' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='166' cy='210' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='166' cy='154' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='110' cy='154' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='194' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebefore the gate%3C/text%3E%3Cline x1='456' y1='210' x2='456' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='456' y='230' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='512' y1='210' x2='512' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='512' y='230' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='568' y1='210' x2='568' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='568' y='230' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='400' y1='154' x2='568' y2='154' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='159' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='400' y1='98' x2='568' y2='98' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='103' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='400' y1='42' x2='568' y2='42' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='47' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='400' y1='210' x2='579' y2='210' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='586,210 578,213.6 578,206.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='400' y1='210' x2='400' y2='31' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='400,24 403.6,32 396.4,32' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='390' y='230' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cpolygon points='400,210 512,154 568,42 456,98' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='592' y='215' fill='%238a8a8a' text-anchor='start' font-size='14'%3Esteps%3C/text%3E%3Ctext x='410' y='28' fill='%238a8a8a' text-anchor='start' font-size='14'%3Esteps%3C/text%3E%3Ccircle cx='400' cy='210' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='512' cy='154' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='568' cy='42' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='456' cy='98' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='484' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eafter the gate%3C/text%3E%3Cline x1='306' y1='126' x2='358' y2='126' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='368,126 357,130.95 357,121.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='522' y='160' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(2, 1)%3C/text%3E%3Ctext x='578' y='42' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(3, 3)%3C/text%3E%3Ctext x='447' y='91' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(1, 2)%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 3. The field before the gate and
@@ -513,6 +523,7 @@ there was no room for a single blade of grass. So it is not enough to
 know how long the sides are.</p>
 <p>The four numbers of the gate must be enough, because they fix all
 four corners. How much larger or smaller does a gate make a field?</p>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/06-07/">← 6.7 The Village inside the Screen</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/07-01/">7.1 The Field That Became a Parallelogram →</a></nav>
 </main>
@@ -521,7 +532,7 @@ four corners. How much larger or smaller does a gate make a field?</p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

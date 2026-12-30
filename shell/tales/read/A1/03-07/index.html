@@ -121,9 +121,9 @@ along.</p>
 where it had made a zero. The 2 had made the zero in row 2 and column 1,
 so she put it there, and so on. On the main diagonal she wrote ones. The
 card is called
-<span class="tex">L</span>.
+<span class="keep"><span class="tex">L</span>.</span>
 What is left of the table at the end is called
-<span class="tex">U</span>:</p>
+<span class="keep"><span class="tex">U</span>:</span></p>
 <div class="tex-d">L=\begin{pmatrix}1&amp;0&amp;0\\2&amp;1&amp;0\\1&amp;3&amp;1\end{pmatrix}\qquad U=\begin{pmatrix}1&amp;2&amp;1\\0&amp;1&amp;1\\0&amp;0&amp;2\end{pmatrix}</div>
 <p><span class="tex">L</span>
 has only zeros above its main diagonal, and
@@ -135,9 +135,9 @@ for lower and U is for upper.</p>
 number, because all of them had been <em>taken away</em>. But the card
 is for giving back. Row 3 of the table had lost 1 time the first row and
 3 times the second row of
-<span class="tex">U</span>,
+<span class="keep"><span class="tex">U</span>,</span>
 and its rest is the third row of
-<span class="tex">U</span>.
+<span class="keep"><span class="tex">U</span>.</span>
 So the old row is</p>
 <div class="tex-d">1\cdot(1,2,1)+3\cdot(0,1,1)+1\cdot(0,0,2)=(1,5,6)</div>
 <p>The numbers 1, 3, 1 are the third row of the card. The same is true
@@ -146,7 +146,7 @@ to mix the rows of the right one, so all this together is one short
 line:</p>
 <div class="tex-d">A=LU</div>
 <p>This is called the <strong>LU factorization</strong> of
-<span class="tex">A</span>.
+<span class="keep"><span class="tex">A</span>.</span>
 The card is no extra work. The numbers on it were needed for the
 elimination anyway. Alice only did not throw them away.</p>
 <figure>
@@ -160,23 +160,23 @@ stairs</h2>
 <p>What does the card do for the next slip? We look for
 <span class="tex">\mathbf x</span>
 with
-<span class="tex">LU\mathbf x=\mathbf b</span>,
+<span class="keep"><span class="tex">LU\mathbf x=\mathbf b</span>,</span>
 where
 <span class="tex">\mathbf b</span>
 is the order. Give the unknown thing in the middle a name,
-<span class="tex">\mathbf c=U\mathbf x</span>.
+<span class="keep"><span class="tex">\mathbf c=U\mathbf x</span>.</span>
 Then there are two questions instead of one. First
-<span class="tex">L\mathbf c=\mathbf b</span>,
+<span class="keep"><span class="tex">L\mathbf c=\mathbf b</span>,</span>
 and then
-<span class="tex">U\mathbf x=\mathbf c</span>.
+<span class="keep"><span class="tex">U\mathbf x=\mathbf c</span>.</span>
 We write
-<span class="tex">c_1</span>,
-<span class="tex">c_2</span>,
+<span class="keep"><span class="tex">c_1</span>,</span>
+<span class="keep"><span class="tex">c_2</span>,</span>
 <span class="tex">c_3</span>
 for the three numbers of
 <span class="tex">\mathbf c</span>
 from top to bottom, and the same with
-<span class="tex">\mathbf x</span>.</p>
+<span class="keep"><span class="tex">\mathbf x</span>.</span></p>
 <p>They are easy, because a triangle is a staircase. In the first row of
 <span class="tex">L\mathbf c=\mathbf b</span>
 there is only one unknown number. In the second row there are two, but
@@ -258,12 +258,12 @@ column. Put these squares one on the other, and they do not make a cube
 but a pyramid, which has a third of its volume. So the cost is not
 <span class="tex">2n^3</span>
 but about
-<span class="tex">\frac23n^3</span>.</p>
+<span class="keep"><span class="tex">\frac23n^3</span>.</span></p>
 <p>The slip is much cheaper. A triangle has only about
 <span class="tex">\frac12n^2</span>
 numbers, and each is used once, for a multiplication and a subtraction.
 Two triangles cost about
-<span class="tex">2n^2</span>.</p>
+<span class="keep"><span class="tex">2n^2</span>.</span></p>
 <table>
 
 
@@ -305,7 +305,7 @@ and
 long bar is more than 70 times as long as the short one.</figcaption>
 </figure>
 <p>Why do we not find the inverse
-<span class="tex">A^{-1}</span>,
+<span class="keep"><span class="tex">A^{-1}</span>,</span>
 the machine that runs the table backwards, and multiply each order by
 it? That works too. But the inverse has
 <span class="tex">n</span>
@@ -320,7 +320,7 @@ steps, three times as much as for
 and
 <span class="tex">U</span>
 alone. After that each order costs about
-<span class="tex">2n^2</span>,
+<span class="keep"><span class="tex">2n^2</span>,</span>
 the same as with the two triangles. It is cheaper to keep the
 triangles.</p>
 <h2 id="when-the-corner-is-zero">When the corner is zero</h2>
@@ -338,13 +338,13 @@ but each multiple of 0 is 0.</p>
 before tea, the shop is still the same. The matrix that does this is the
 first tool from 3.4, the one that makes two rows change places. We call
 it
-<span class="tex">P</span>:</p>
+<span class="keep"><span class="tex">P</span>:</span></p>
 <div class="tex-d">PA=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\begin{pmatrix}0&amp;1\\1&amp;1\end{pmatrix}=\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}</div>
 <p>Now the pivot is 1, and here the triangle is even finished. In a
 larger table several rows may have to change places. Then
 <span class="tex">P</span>
 keeps a record of all these changes, and we get
-<span class="tex">PA=LU</span>.
+<span class="keep"><span class="tex">PA=LU</span>.</span>
 But the numbers on each slip must change places too. Oliver forgot this
 once with a gentleman who wanted 3 tea and 10 sugar, and he solved the
 equations for 10 tea and 3 sugar. The answer was 10 boxes of one kind
@@ -359,8 +359,8 @@ table and on the slip.</figcaption>
 pocket calculator keeps only three digits of each number. For 9999 it
 writes 10,000, for 9998 it also writes 10,000, and for 0.9999 it writes
 1. He tried it with these two equations, whose answer is very nearly
-<span class="tex">x=1</span>,
-<span class="tex">y=1</span>:</p>
+<span class="keep"><span class="tex">x=1</span>,</span>
+<span class="keep"><span class="tex">y=1</span>:</span></p>
 <div class="tex-d">0.0001x+y=1,\qquad x+y=2</div>
 <table>
 <thead>
@@ -388,9 +388,9 @@ writes 10,000, for 9998 it also writes 10,000, and for 0.9999 it writes
 </tr>
 <tr>
 <td>It finds</td>
-<td><span class="tex">y=1</span>,
+<td><span class="keep"><span class="tex">y=1</span>,</span>
 <span class="tex">x=0</span></td>
-<td><span class="tex">y=1</span>,
+<td><span class="keep"><span class="tex">y=1</span>,</span>
 <span class="tex">x=1</span></td>
 </tr>
 </tbody>
@@ -398,7 +398,7 @@ writes 10,000, for 9998 it also writes 10,000, and for 0.9999 it writes
 <p>In the middle column the number 10,000 was so large that the 1 and
 the 2 of the second row fell off the edge of the calculator, and with
 them all that this row had to say about
-<span class="tex">x</span>.
+<span class="keep"><span class="tex">x</span>.</span>
 So computer programs usually look down the column first and take the
 largest number, without its sign, as the pivot. Then no multiple is
 larger than 1. If the table has an inverse, there is always a number
@@ -411,7 +411,8 @@ no inverse, as we saw in 3.4.</p>
 calculator. The true answer is near (1, 1). With the tiny pivot the
 calculator is wrong by a whole unit.</figcaption>
 </figure>
-<h2 id="the-road-so-far">The road so far</h2>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 7. From the slip to the card and to the two staircases." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: two one three, card, rest, down and up, pay once, rows change places%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo, one, three%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esteps of the table%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECard L%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewhat was taken%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERest U%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea triangle%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDown and up%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone unknown a step%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPay once%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethen each slip is cheap%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERows change places%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eif the pivot is small%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 7. From the slip to the card and
@@ -436,7 +437,9 @@ the writing of Thomas the postman, who had carried all of them up the
 hill. He asked in how many ways one can walk from the village to the
 castle, because he would like to have a new one every day. There were no
 boxes in it and no prices. Can a matrix count ways?</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p>A matrix is <strong>lower triangular</strong> if there are only zeros
 above its main diagonal, and <strong>upper triangular</strong> if there
@@ -445,7 +448,7 @@ are only zeros below it.</p>
 matrix
 <span class="tex">A</span>
 never meets a zero pivot, then
-<span class="tex">A=LU</span>.
+<span class="keep"><span class="tex">A=LU</span>.</span>
 <span class="tex">U</span>
 is what the elimination leaves.
 <span class="tex">L</span>
@@ -456,13 +459,13 @@ and column
 below it the multiple of row
 <span class="tex">j</span>
 that was taken from row
-<span class="tex">i</span>.</p>
+<span class="keep"><span class="tex">i</span>.</span></p>
 <p><strong>Solving:</strong>
 <span class="tex">A\mathbf x=\mathbf b</span>
 becomes
-<span class="tex">L\mathbf c=\mathbf b</span>,
+<span class="keep"><span class="tex">L\mathbf c=\mathbf b</span>,</span>
 solved from the top down, and then
-<span class="tex">U\mathbf x=\mathbf c</span>,
+<span class="keep"><span class="tex">U\mathbf x=\mathbf c</span>,</span>
 solved from the bottom up. This needs that no number on the main
 diagonal of
 <span class="tex">U</span>
@@ -472,17 +475,17 @@ is 0.</p>
 steps once for
 <span class="tex">L</span>
 and
-<span class="tex">U</span>,
+<span class="keep"><span class="tex">U</span>,</span>
 and then about
 <span class="tex">2n^2</span>
 for each new
-<span class="tex">\mathbf b</span>.</p>
+<span class="keep"><span class="tex">\mathbf b</span>.</span></p>
 <p><strong>Row exchanges:</strong> each invertible matrix has
-<span class="tex">PA=LU</span>,
+<span class="keep"><span class="tex">PA=LU</span>,</span>
 where
 <span class="tex">P</span>
 only puts the rows in another order. Then one solves
-<span class="tex">LU\mathbf x=P\mathbf b</span>.</p>
+<span class="keep"><span class="tex">LU\mathbf x=P\mathbf b</span>.</span></p>
 </blockquote>
 <p><span class="tex">\mathbf b</span>
 is the order,
@@ -492,7 +495,9 @@ the answer, and
 the result halfway. The letter
 <span class="tex">n</span>
 is the number of rows. Steps are single operations with two numbers.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -524,7 +529,7 @@ is the number of rows. Steps are single operations with two numbers.</p>
 <td>The way up</td>
 </tr>
 <tr>
-<td><span class="tex">L\mathbf c=\mathbf b</span>,
+<td><span class="keep"><span class="tex">L\mathbf c=\mathbf b</span>,</span>
 <span class="tex">U\mathbf x=\mathbf c</span></td>
 <td>Down the stairs and up the stairs</td>
 <td>Solve with one unknown at a time</td>
@@ -544,16 +549,18 @@ and
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>Find
 <span class="tex">L</span>
 and
 <span class="tex">U</span>
 for
-<span class="tex">\begin{pmatrix}2&amp;3\\4&amp;7\end{pmatrix}</span>,
+<span class="keep"><span class="tex">\begin{pmatrix}2&amp;3\\4&amp;7\end{pmatrix}</span>,</span>
 and solve the equations with
-<span class="tex">\mathbf b=(3,7)</span>.</li>
+<span class="keep"><span class="tex">\mathbf b=(3,7)</span>.</span></li>
 <li>In our
 <span class="tex">U</span>
 the number at the lower right is 2. What would it mean if it were
@@ -562,33 +569,38 @@ the number at the lower right is 2. What would it mean if it were
 hundred slips must be done again, and what about the card?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1. Row 2 loses 2 times row 1. So
+<p><strong>Answers</strong></p>
+<ol>
+<li>Row 2 loses 2 times row 1. So
 <span class="tex">L=\begin{pmatrix}1&amp;0\\2&amp;1\end{pmatrix}</span>
 and
-<span class="tex">U=\begin{pmatrix}2&amp;3\\0&amp;1\end{pmatrix}</span>.
+<span class="keep"><span class="tex">U=\begin{pmatrix}2&amp;3\\0&amp;1\end{pmatrix}</span>.</span>
 Down:
-<span class="tex">c_1=3</span>,
-<span class="tex">c_2=7-6=1</span>.
+<span class="keep"><span class="tex">c_1=3</span>,</span>
+<span class="keep"><span class="tex">c_2=7-6=1</span>.</span>
 Up:
-<span class="tex">x_2=1</span>,
-<span class="tex">x_1=\frac{3-3}2=0</span>.
-2. The third row of
+<span class="keep"><span class="tex">x_2=1</span>,</span>
+<span class="keep"><span class="tex">x_1=\frac{3-3}2=0</span>.</span></li>
+<li>The third row of
 <span class="tex">U</span>
 would be all zeros, so
 <span class="tex">A</span>
 would have no inverse. The first step up would ask for
-<span class="tex">0\cdot x_3=c_3</span>.
+<span class="keep"><span class="tex">0\cdot x_3=c_3</span>.</span>
 For most orders there is no answer, and if
 <span class="tex">c_3=0</span>
-there are infinitely many. 3. All of them, because each answer comes
-from the table.
+there are infinitely many.</li>
+<li>All of them, because each answer comes from the table.
 <span class="tex">U</span>
 changes in any case. The card changes too if the number stands in the
 first or the second column. But the steps 2, 1 and 3 were made from
 these two columns alone. If the number stands in the last column, the
-card stays the same, and so does each walk down.</p>
+card stays the same, and so does each walk down.</li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>Forty-one equations in a week.</strong> Myrick Hascall
 Doolittle was a computer. That was a profession then. From 1873 to 1911
 he calculated for the Coast and Geodetic Survey of the United States. In
@@ -599,8 +611,11 @@ multiplier for a whole row of numbers, so he opened his printed tables
 of products only once for it. The numbers that he would need many times
 he copied into a table of their own. Alice did the same with her
 card.</p>
-<p><em>Source: J. F. Grcar, “How ordinary elimination became Gaussian
-elimination”, arXiv 0907.2397.</em></p>
+<div class="source">
+<p>Source: J. F. Grcar, “How ordinary elimination became Gaussian
+elimination”, arXiv 0907.2397.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/03-06/">← 3.6 The Machine That Would Not Go through the Door</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/03-08/">3.8 The Postman Who Wanted Every Way →</a></nav>
 </main>
@@ -609,7 +624,7 @@ elimination”, arXiv 0907.2397.</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

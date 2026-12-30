@@ -78,7 +78,7 @@ on the seam. It ran through the middle of the handle and through the
 middle of the mouth. For the second half he never copies the first one.
 He puts it in front of a mirror, and copies what he sees there.</p>
 <p>That was how he wanted to cast a matrix too. A bowl has a matrix
-<span class="tex">A=R^{\mathsf T}R</span>,
+<span class="keep"><span class="tex">A=R^{\mathsf T}R</span>,</span>
 a half and its mirror image. But where do you get the half?</p>
 <h2 id="a-half-with-nothing-on-one-side">A half with nothing on one
 side</h2>
@@ -94,33 +94,33 @@ matrix is called <strong>lower triangular</strong>. Its mirror image
 has its numbers above the seam. The same half twice,
 <span class="tex">L</span>
 times
-<span class="tex">L</span>,
+<span class="keep"><span class="tex">L</span>,</span>
 would not do: above the seam it has only zeros again. Will that be
 enough? She tried it with two rows, and put letters where she did not
 know the numbers:</p>
 <div class="tex-d">\begin{pmatrix}4&amp;2\\2&amp;3\end{pmatrix}=\begin{pmatrix}a&amp;0\\b&amp;c\end{pmatrix}\begin{pmatrix}a&amp;b\\0&amp;c\end{pmatrix}</div>
 <p>Multiply out the right side, place by place. At the top left you get
-<span class="tex">a\cdot a</span>,
+<span class="keep"><span class="tex">a\cdot a</span>,</span>
 and this must be
-<span class="tex">4</span>.
+<span class="keep"><span class="tex">4</span>.</span>
 So
-<span class="tex">a=2</span>.
+<span class="keep"><span class="tex">a=2</span>.</span>
 Below it you get
-<span class="tex">b\cdot a</span>,
+<span class="keep"><span class="tex">b\cdot a</span>,</span>
 and this must be
-<span class="tex">2</span>.
+<span class="keep"><span class="tex">2</span>.</span>
 So
-<span class="tex">b=1</span>.
+<span class="keep"><span class="tex">b=1</span>.</span>
 At the bottom right you get
-<span class="tex">b\cdot b+c\cdot c</span>,
+<span class="keep"><span class="tex">b\cdot b+c\cdot c</span>,</span>
 and this must be
-<span class="tex">3</span>.
+<span class="keep"><span class="tex">3</span>.</span>
 The
 <span class="tex">1</span>
 is already there,
 <span class="tex">2</span>
 is missing, and
-<span class="tex">c=\sqrt2\approx1.41</span>.</p>
+<span class="keep"><span class="tex">c=\sqrt2\approx1.41</span>.</span></p>
 <figure>
 <img alt="Figure 2. The matrix and its two halves. The zeros are the empty side of each half, and the diagonal is the seam." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe matrix 4, 2, 2, 3 is the product of the lower half 2, 0, 1, root of 2 and its mirror image%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='40' y='52' width='66' height='52' rx='4' fill='%238d8d8d' fill-opacity='0.18'/%3E%3Ctext x='73' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='111' y='52' width='66' height='52' rx='4' fill='%238d8d8d' fill-opacity='0.18'/%3E%3Ctext x='144' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='40' y='109' width='66' height='52' rx='4' fill='%238d8d8d' fill-opacity='0.18'/%3E%3Ctext x='73' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='111' y='109' width='66' height='52' rx='4' fill='%238d8d8d' fill-opacity='0.18'/%3E%3Ctext x='144' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M40 47H33V166H40' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M177 47H184V166H177' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='284' y='52' width='66' height='52' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='317' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='355' y='52' width='66' height='52' rx='4' fill='%238d8d8d' fill-opacity='0.07'/%3E%3Ctext x='388' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='284' y='109' width='66' height='52' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='317' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='355' y='109' width='66' height='52' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='388' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9A2%3C/text%3E%3Cpath d='M284 47H277V166H284' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M421 47H428V166H421' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='514' y='52' width='66' height='52' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='547' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='585' y='52' width='66' height='52' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='618' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='514' y='109' width='66' height='52' rx='4' fill='%238d8d8d' fill-opacity='0.07'/%3E%3Ctext x='547' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='585' y='109' width='66' height='52' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='618' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9A2%3C/text%3E%3Cpath d='M514 47H507V166H514' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M651 47H658V166H651' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='226' y='114' fill='%232b2b2b' text-anchor='middle' font-size='28' font-weight='600'%3E=%3C/text%3E%3Ctext x='468' y='114' fill='%232b2b2b' text-anchor='middle' font-size='28' font-weight='600'%3E%C2%B7%3C/text%3E%3Ctext x='108' y='30' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EA%3C/text%3E%3Ctext x='352' y='30' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EL%3C/text%3E%3Ctext x='582' y='30' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EL%E1%B5%80%3C/text%3E%3Crect x='286' y='54' width='62' height='48' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Crect x='357' y='111' width='62' height='48' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Crect x='516' y='54' width='62' height='48' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Crect x='587' y='111' width='62' height='48' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Ctext x='467' y='196' fill='%23555' text-anchor='middle' font-size='15'%3Ethe seam%3C/text%3E%3Cline x1='410' y1='182' x2='392' y2='165' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='524' y1='184' x2='604' y2='165' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 2. The matrix and its two halves.
@@ -130,32 +130,32 @@ seam.</figcaption>
 <p>Each equation had only one unknown number in it, thanks to the zeros.
 If you go through the places in the right order, everything else in the
 equation is known already. The top right place gives
-<span class="tex">a\cdot b=2</span>,
+<span class="keep"><span class="tex">a\cdot b=2</span>,</span>
 the same as the bottom left one. It asks for nothing new, because the
 matrix is symmetric.</p>
 <p>At
 <span class="tex">a\cdot a=4</span>
 you could also take
-<span class="tex">-2</span>.
+<span class="keep"><span class="tex">-2</span>.</span>
 We agree that the numbers on the diagonal of
 <span class="tex">L</span>
 are positive, and then there is no choice at any step. This is the
 <strong>Cholesky factorization</strong>
-<span class="tex">A=LL^{\mathsf T}</span>.
+<span class="keep"><span class="tex">A=LL^{\mathsf T}</span>.</span>
 It is the
 <span class="tex">A=R^{\mathsf T}R</span>
 of the bowls, with
-<span class="tex">R=L^{\mathsf T}</span>.</p>
+<span class="keep"><span class="tex">R=L^{\mathsf T}</span>.</span></p>
 <h2 id="three-rows">Three rows</h2>
 <p>For a larger matrix you work down one column after the other. The
 columns of
 <span class="tex">L^{\mathsf T}</span>
 are the rows of
-<span class="tex">L</span>.
+<span class="keep"><span class="tex">L</span>.</span>
 So each number of
 <span class="tex">A</span>
 is the dot product of two rows of
-<span class="tex">L</span>.
+<span class="keep"><span class="tex">L</span>.</span>
 You take away what the finished columns already give, and then you take
 a root on the diagonal, or divide below it. Alice did it for</p>
 <div class="tex-d">A=\begin{pmatrix}4&amp;2&amp;2\\2&amp;5&amp;3\\2&amp;3&amp;6\end{pmatrix}</div>
@@ -242,34 +242,34 @@ times row
 of
 <span class="tex">L</span>
 is
-<span class="tex">1\cdot1+1\cdot2+2\cdot0=3</span>,
+<span class="keep"><span class="tex">1\cdot1+1\cdot2+2\cdot0=3</span>,</span>
 as it should be. And a row times itself must give the number on the
 diagonal of
-<span class="tex">A</span>:
-<span class="tex">4</span>,
+<span class="keep"><span class="tex">A</span>:</span>
+<span class="keep"><span class="tex">4</span>,</span>
 then
-<span class="tex">1+4=5</span>,
+<span class="keep"><span class="tex">1+4=5</span>,</span>
 then
-<span class="tex">1+1+4=6</span>.
+<span class="keep"><span class="tex">1+1+4=6</span>.</span>
 This has a useful consequence. No number in the third row can ever be
 larger than
-<span class="tex">\sqrt6</span>.
+<span class="keep"><span class="tex">\sqrt6</span>.</span>
 In ordinary elimination the numbers can grow very large if you divide by
 a small one, and then you must exchange rows to keep the errors small.
 Here they cannot grow, and no exchange is necessary.</p>
 <h2 id="when-the-mould-breaks">When the mould breaks</h2>
 <p>Oliver wanted to see it go wrong, and he had a matrix ready:
-<span class="tex">\begin{pmatrix}1&amp;2\\2&amp;3\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;2\\2&amp;3\end{pmatrix}</span>.</span>
 All its numbers are positive. The first steps are
 <span class="tex">\sqrt1=1</span>
 and
-<span class="tex">2/1=2</span>.
+<span class="keep"><span class="tex">2/1=2</span>.</span>
 In the last place
 <span class="tex">3</span>
 is wanted, but
 <span class="tex">2\cdot2=4</span>
 is there already. What is left is
-<span class="tex">-1</span>,
+<span class="keep"><span class="tex">-1</span>,</span>
 and it has no real root.</p>
 <p>This is no accident of the method. If the numbers on the diagonal of
 <span class="tex">L</span>
@@ -283,7 +283,7 @@ takes
 times the first row from the second, and
 <span class="tex">3</span>
 becomes
-<span class="tex">3-2\cdot2=-1</span>.
+<span class="keep"><span class="tex">3-2\cdot2=-1</span>.</span>
 That is the same subtraction. If all of these numbers are positive, you
 have a bowl, and you have its half as well. For this reason, a computer
 that wants to know whether a matrix is positive definite does not look
@@ -296,7 +296,7 @@ stands there? The matrix
 leaves
 <span class="tex">9-3\cdot3=0</span>
 in the last place. It is no bowl but a trough. It still has a half,
-<span class="tex">\begin{pmatrix}1&amp;0\\3&amp;0\end{pmatrix}</span>,
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;0\\3&amp;0\end{pmatrix}</span>,</span>
 but this half has a
 <span class="tex">0</span>
 on the seam. In a larger matrix, the next step would have to divide by
@@ -305,21 +305,21 @@ it.</p>
 <p>What can you do with the half? You can solve equations. Take
 <span class="tex">A\mathbf x=\mathbf b</span>
 with
-<span class="tex">\mathbf b=(8,10,11)</span>,
+<span class="keep"><span class="tex">\mathbf b=(8,10,11)</span>,</span>
 which asks for the lowest point of a bowl in three variables. Now
 <span class="tex">A</span>
 is
 <span class="tex">L</span>
 times
-<span class="tex">L^{\mathsf T}</span>.
+<span class="keep"><span class="tex">L^{\mathsf T}</span>.</span>
 So first find
 <span class="tex">\mathbf y</span>
 with
-<span class="tex">L\mathbf y=\mathbf b</span>,
+<span class="keep"><span class="tex">L\mathbf y=\mathbf b</span>,</span>
 and then
 <span class="tex">\mathbf x</span>
 with
-<span class="tex">L^{\mathsf T}\mathbf x=\mathbf y</span>.</p>
+<span class="keep"><span class="tex">L^{\mathsf T}\mathbf x=\mathbf y</span>.</span></p>
 <table>
 <thead>
 <tr>
@@ -400,15 +400,15 @@ million</td>
 </table>
 <p>Cholesky needs half of the work because it never touches the upper
 half of
-<span class="tex">A</span>.
+<span class="keep"><span class="tex">A</span>.</span>
 That is also its danger. Give it
-<span class="tex">\begin{pmatrix}4&amp;9\\2&amp;3\end{pmatrix}</span>,
+<span class="keep"><span class="tex">\begin{pmatrix}4&amp;9\\2&amp;3\end{pmatrix}</span>,</span>
 and it reads only the
-<span class="tex">4</span>,
+<span class="keep"><span class="tex">4</span>,</span>
 the
 <span class="tex">2</span>
 and the
-<span class="tex">3</span>.
+<span class="keep"><span class="tex">3</span>.</span>
 It gives an answer, but the answer belongs to another matrix, the one
 with
 <span class="tex">2</span>
@@ -418,7 +418,7 @@ begin.</p>
 <p>Large matrices from real life are mostly empty. If a thousand springs
 hang in a net, each point touches only a few others, and all other
 places are
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 It would be good if the half stayed empty too. That depends on the
 order.</p>
 <p>Imagine eight people who write letters. One of them writes to
@@ -429,9 +429,9 @@ stands last:</p>
 <p>In the first one, take the place with the
 <span class="tex">0</span>
 in row
-<span class="tex">3</span>,
+<span class="keep"><span class="tex">3</span>,</span>
 column
-<span class="tex">2</span>.
+<span class="keep"><span class="tex">2</span>.</span>
 The first column of
 <span class="tex">L</span>
 has a
@@ -445,11 +445,11 @@ gets the number
 there. In the second one, the
 <span class="tex">0</span>
 stands in row
-<span class="tex">2</span>,
+<span class="keep"><span class="tex">2</span>,</span>
 column
-<span class="tex">1</span>.
+<span class="keep"><span class="tex">1</span>.</span>
 Nothing has to be taken away yet, and it stays
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 With eight people, the first order fills
 <span class="tex">21</span>
 empty places and the second fills none. The equations and their solution
@@ -471,21 +471,21 @@ right way?</p>
 <p>Take two independent random numbers
 <span class="tex">z_1</span>
 and
-<span class="tex">z_2</span>.
+<span class="keep"><span class="tex">z_2</span>.</span>
 Their average is
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 and we choose their size so that the average of
 <span class="tex">z_1^2</span>
 and of
 <span class="tex">z_2^2</span>
 is
-<span class="tex">1</span>.
+<span class="keep"><span class="tex">1</span>.</span>
 Then calculate
-<span class="tex">\mathbf x=L\mathbf z</span>.
+<span class="keep"><span class="tex">\mathbf x=L\mathbf z</span>.</span>
 For the matrix of Figure 2 this means</p>
 <div class="tex-d">x_1=2z_1\qquad\text{and}\qquad x_2=z_1+\sqrt2\,z_2</div>
 <p>Both contain
-<span class="tex">z_1</span>,
+<span class="keep"><span class="tex">z_1</span>,</span>
 so they tend to be large together. And how much? The product
 <span class="tex">z_1z_2</span>
 is
@@ -494,17 +494,17 @@ on average, because the positive and the negative products cancel. So
 the average of
 <span class="tex">x_1^2=4z_1^2</span>
 is
-<span class="tex">4</span>,
+<span class="keep"><span class="tex">4</span>,</span>
 that of
 <span class="tex">x_1x_2</span>
 is
-<span class="tex">2</span>,
+<span class="keep"><span class="tex">2</span>,</span>
 and that of
 <span class="tex">x_2^2</span>
 is
-<span class="tex">1+2=3</span>.
+<span class="keep"><span class="tex">1+2=3</span>.</span>
 These are exactly the numbers of
-<span class="tex">A</span>.</p>
+<span class="keep"><span class="tex">A</span>.</span></p>
 <figure>
 <img alt="Figure 6. Left: 200 pairs of independent random numbers. Right: the same pairs after the half has worked on them. The cloud leans to one side." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 356' width='700' height='356' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo clouds of dots: the first is round, and the second is stretched and leans to the upper right%3C/title%3E%3Crect width='700' height='356' fill='%23fff'/%3E%3Ctext x='178' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eindependent: z%3C/text%3E%3Cline x1='32' y1='196' x2='320' y2='196' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='328,196 319,200.05 319,191.95' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='178' y1='342' x2='178' y2='58' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='178,50 182.05,59 173.95,59' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='324' y='220' fill='%23555' text-anchor='middle' font-size='16'%3Ez%E2%82%81%3C/text%3E%3Ctext x='160' y='60' fill='%23555' text-anchor='middle' font-size='16'%3Ez%E2%82%82%3C/text%3E%3Ccircle cx='140.43' cy='189.94' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='170.77' cy='208.48' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='203.14' cy='194.28' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='170.86' cy='149.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='165.14' cy='228.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='142.27' cy='209.68' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='195.12' cy='173.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='207.61' cy='147.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='222.81' cy='178.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='213.35' cy='178.1' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='164.24' cy='173.38' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='180.76' cy='200.21' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='231.58' cy='174.48' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='166.66' cy='196.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='240.76' cy='201.08' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='198.74' cy='178.28' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='192.88' cy='179.11' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='166.77' cy='206.74' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='175.23' cy='203.98' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='200.72' cy='153.92' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='156.03' cy='180.15' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='153.63' cy='212.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='173.16' cy='191.71' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='167.92' cy='263.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='215.95' cy='201.69' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='162.7' cy='176.61' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='163.7' cy='232.19' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='192.37' cy='183.52' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='157.67' cy='172.44' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='189.29' cy='224.46' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='225.6' cy='187.49' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='149.52' cy='182.63' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='182.78' cy='168.97' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='143.87' cy='167.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='204.26' cy='176.25' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='195.52' cy='159.91' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='198.36' cy='191.2' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='157.36' cy='165.28' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='205.3' cy='186.74' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='183.42' cy='175.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='113.08' cy='186.24' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='113.5' cy='188.27' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='207.24' cy='144.68' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='166.93' cy='183.31' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='177.47' cy='253.33' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='198.53' cy='195.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='181.08' cy='219.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='178.18' cy='192.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='212.99' cy='187.01' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='271.25' cy='205.52' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='172.28' cy='196.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='157.88' cy='154.91' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='196.29' cy='228.32' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='182.09' cy='164.44' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='141.85' cy='190.83' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='172.99' cy='133.25' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='190.18' cy='205.53' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='164.44' cy='144.93' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='166.96' cy='134.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='138.06' cy='199.82' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='172.93' cy='213.32' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='173.65' cy='176.53' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='161.71' cy='232.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='214.69' cy='156.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='161.05' cy='186.73' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='111.43' cy='167.33' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='144.15' cy='209.39' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='236.25' cy='228.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='179.77' cy='222.98' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='130.5' cy='225.49' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='186.36' cy='229.22' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='163.67' cy='175.6' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='175.03' cy='229.34' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='218.68' cy='191.61' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='216.25' cy='222.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='223.68' cy='230.31' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='133.23' cy='205.99' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='169.41' cy='187.88' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='164.42' cy='178.07' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='214.38' cy='212.01' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='142.96' cy='205.38' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='200.77' cy='173.31' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='170.05' cy='220.79' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='178.71' cy='169.43' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='160.36' cy='160.62' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='185.12' cy='187.19' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='162.66' cy='158.94' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='180.31' cy='234.09' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='200.75' cy='205.89' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='207.55' cy='190.41' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='162.66' cy='190.34' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='166.22' cy='216.63' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='179.69' cy='172.9' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='181.04' cy='197.12' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='164.54' cy='179.8' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='186.33' cy='169.61' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='188.78' cy='138.73' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='137.76' cy='196.26' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='193.21' cy='171.23' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='138.77' cy='227.04' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='178.02' cy='167.15' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='208.04' cy='234.82' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='182.55' cy='164.01' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='179.85' cy='222.01' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='160.24' cy='230' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='210.54' cy='201.69' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='167.83' cy='217.9' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='175.45' cy='218.79' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='153.4' cy='195.98' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='173.06' cy='182.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='182.96' cy='163.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='177.91' cy='188.03' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='185.05' cy='216.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='210.35' cy='209.73' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='137.49' cy='162.09' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='196.27' cy='209.77' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='204.17' cy='169.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='197.58' cy='225.74' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='183.74' cy='222.19' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='163' cy='209.71' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='156.82' cy='181.97' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='158.34' cy='178.59' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='183.58' cy='210.85' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='183.55' cy='176.85' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='209.1' cy='201.72' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='224.68' cy='179.88' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='211.79' cy='230.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='151.25' cy='163.16' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='173.17' cy='182.72' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='210.6' cy='232.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='190.92' cy='144.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='200.06' cy='192.56' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='193.87' cy='194.71' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='199.38' cy='160.73' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='173.13' cy='179.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='187.05' cy='175.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='201.02' cy='223.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='209.63' cy='172.31' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='150.37' cy='202.4' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='140.81' cy='202.51' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='187.66' cy='225.29' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='158.78' cy='217.95' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='160.83' cy='215.24' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='151.03' cy='180.02' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='173.42' cy='216.5' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='204.93' cy='209.75' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='202.5' cy='227.38' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='215.91' cy='206.67' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='154.22' cy='184.23' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='144.05' cy='223.26' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='185.26' cy='207.6' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='189.5' cy='191.25' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='185.65' cy='191.53' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='197.67' cy='194.96' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='207.95' cy='170.2' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='127.59' cy='240.91' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='219.77' cy='206.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='183.9' cy='197.93' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='186.2' cy='137.21' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='160.52' cy='193.28' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='179.17' cy='223.27' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='156.17' cy='202.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='178.58' cy='184.91' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='127.7' cy='235.96' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='222.11' cy='199.69' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='200.53' cy='206.02' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='160.43' cy='139.73' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='146.73' cy='218.75' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='196.67' cy='194.53' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='136.12' cy='191.36' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='198.06' cy='234.88' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='164.38' cy='174.45' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='228.95' cy='255.77' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='160.96' cy='194.39' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='155.14' cy='218.7' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='165.85' cy='181.62' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='151.1' cy='172.39' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='200.68' cy='172.8' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='219.06' cy='208.69' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='177.64' cy='168.93' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='212.01' cy='170.52' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='167.17' cy='207.8' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='144.59' cy='206.41' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='155.57' cy='207.82' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='169.06' cy='173.36' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='201.28' cy='196.36' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='149.14' cy='196.45' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='190.22' cy='172.74' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='184.4' cy='173.98' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='161.8' cy='178.12' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='198.18' cy='204.29' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='159.17' cy='162.92' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='152.99' cy='177.16' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='171.89' cy='204.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='172.32' cy='206.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='177.93' cy='148.63' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='216.83' cy='198.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='191.21' cy='171.4' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='167.84' cy='147.17' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='179.81' cy='178.91' r='3.2' fill='%232a6fbb'/%3E%3Ctext x='522' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etogether: x = Lz%3C/text%3E%3Cline x1='376' y1='196' x2='664' y2='196' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='672,196 663,200.05 663,191.95' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='522' y1='342' x2='522' y2='58' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='522,50 526.05,59 517.95,59' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='668' y='220' fill='%23555' text-anchor='middle' font-size='16'%3Ex%E2%82%81%3C/text%3E%3Ctext x='504' y='60' fill='%23555' text-anchor='middle' font-size='16'%3Ex%E2%82%82%3C/text%3E%3Ccircle cx='446.85' cy='225.01' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='507.54' cy='220.88' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='572.28' cy='168.43' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='507.73' cy='136.85' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='496.28' cy='255.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='450.54' cy='251.08' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='556.24' cy='147.54' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='581.22' cy='98.28' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='611.63' cy='126.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='592.7' cy='135.33' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='494.47' cy='177.77' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='527.53' cy='199.19' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='629.15' cy='111.99' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='499.32' cy='208.24' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='647.51' cy='140.43' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='563.48' cy='150.21' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='551.76' cy='157.23' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='499.54' cy='222.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='516.46' cy='210.05' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='567.43' cy='113.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='478.07' cy='195.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='473.25' cy='244.11' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='512.32' cy='194.77' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='501.83' cy='301.26' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='597.91' cy='166.1' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='491.4' cy='183.89' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='493.4' cy='261.49' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='550.73' cy='163.99' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='481.34' cy='183.02' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='544.58' cy='224.95' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='617.19' cy='136.37' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='465.05' cy='205.57' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='531.55' cy='153' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='453.74' cy='189.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='574.52' cy='141.81' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='557.05' cy='127.44' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='562.72' cy='168.85' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='480.71' cy='173.2' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='576.61' cy='155.6' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='532.83' cy='161.66' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='392.15' cy='247.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='393' cy='249.57' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='580.49' cy='94.18' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='499.85' cy='189.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='520.94' cy='277.6' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='563.06' cy='174.25' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='528.16' cy='226.27' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='522.36' cy='190.98' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='591.97' cy='148.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='510.56' cy='201.9' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='481.77' cy='158' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='558.58' cy='223.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='530.17' cy='147.28' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='449.71' cy='224.83' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='511.98' cy='112.26' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='546.36' cy='197.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='494.87' cy='137.35' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='499.92' cy='120.18' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='442.12' cy='241.34' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='511.86' cy='225.56' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='513.29' cy='172.82' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='489.43' cy='263.98' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='595.38' cy='102.83' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='488.1' cy='199.83' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='388.85' cy='222.03' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='454.3' cy='248.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='638.5' cy='183.08' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='525.54' cy='232.38' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='427' cy='285.21' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='538.72' cy='234.62' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='493.34' cy='181.49' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='516.05' cy='246.12' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='603.36' cy='149.11' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='598.5' cy='195.11' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='613.35' cy='198.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='432.46' cy='254.9' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='504.81' cy='193.1' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='494.84' cy='184.22' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='594.76' cy='182.26' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='451.92' cy='244.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='567.53' cy='141.15' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='506.11' cy='239' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='523.42' cy='157.72' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='486.73' cy='163.6' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='536.24' cy='176.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='491.31' cy='158.93' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='526.61' cy='247.56' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='567.49' cy='187.24' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='581.11' cy='158.54' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='491.33' cy='203.33' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='498.43' cy='236.96' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='525.39' cy='161.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='528.08' cy='194.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='495.09' cy='186.54' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='538.66' cy='150.35' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='543.57' cy='104.23' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='441.52' cy='236.61' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='552.42' cy='145.76' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='443.54' cy='279.12' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='522.04' cy='155.18' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='582.08' cy='220.86' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='531.1' cy='146.21' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='525.7' cy='230.94' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='486.48' cy='261.85' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='587.08' cy='171.51' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='501.66' cy='237.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='516.9' cy='230.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='472.8' cy='220.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='512.11' cy='182.34' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='531.93' cy='145.48' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='521.81' cy='184.82' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='536.1' cy='217.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='586.7' cy='183.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='440.98' cy='188.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='558.54' cy='197.2' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='574.35' cy='132.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='561.17' cy='218.47' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='533.48' cy='227.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='491.99' cy='230.39' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='479.63' cy='197.34' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='482.68' cy='191.04' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='533.16' cy='211.42' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='533.1' cy='163.37' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='584.2' cy='172.99' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='615.37' cy='126.52' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='589.59' cy='210.89' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='468.5' cy='176.31' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='512.35' cy='182.05' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='587.2' cy='215.51' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='547.83' cy='109.63' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='566.13' cy='169.08' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='553.75' cy='178.3' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='564.76' cy='124.74' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='512.26' cy='178.01' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='540.1' cy='157.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='568.03' cy='211.26' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='585.26' cy='130.86' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='466.74' cy='232.69' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='447.63' cy='242.39' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='541.32' cy='227.77' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='483.56' cy='246.27' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='487.67' cy='240.38' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='468.05' cy='200.37' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='512.84' cy='229.58' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='575.86' cy='188.52' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='571.01' cy='215.88' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='597.82' cy='173.18' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='474.45' cy='203.13' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='454.11' cy='268.5' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='536.52' cy='205.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='544.99' cy='177.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='537.3' cy='182.02' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='561.35' cy='174.86' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='581.9' cy='129.56' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='421.17' cy='309.92' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='605.54' cy='169.19' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='533.79' cy='192.84' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='538.4' cy='104.66' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='487.04' cy='209.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='524.33' cy='233.39' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='478.34' cy='226.4' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='523.15' cy='179.74' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='421.41' cy='302.81' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='610.22' cy='157.1' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='567.06' cy='187.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='486.85' cy='133.99' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='459.47' cy='259.44' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='559.34' cy='175.24' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='438.25' cy='231.31' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='562.12' cy='230.93' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='494.76' cy='179.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='623.91' cy='229.57' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='487.92' cy='210.76' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='476.28' cy='250.96' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='497.7' cy='187.82' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='468.19' cy='189.51' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='567.35' cy='140.51' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='604.13' cy='172.88' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='521.28' cy='158.08' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='590.02' cy='125.95' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='500.35' cy='223.52' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='455.17' cy='244.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='477.14' cy='235.14' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='504.12' cy='172.92' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='568.56' cy='173.22' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='464.29' cy='225.49' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='546.44' cy='150.89' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='534.81' cy='158.45' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='489.6' cy='186.91' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='562.37' cy='187.55' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='484.33' cy='168.06' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='471.98' cy='194.37' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='509.79' cy='213.61' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='510.64' cy='216.64' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='521.87' cy='129.08' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='599.66' cy='160.78' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='548.41' cy='148' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='501.68' cy='137.1' r='3.2' fill='%232a6fbb'/%3E%3Ccircle cx='525.62' cy='170.02' r='3.2' fill='%232a6fbb'/%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 6. Left: 200 pairs of independent
@@ -512,11 +512,12 @@ random numbers. Right: the same pairs after the half has worked on them.
 The cloud leans to one side.</figcaption>
 </figure>
 <p>You choose the table
-<span class="tex">A</span>,
+<span class="keep"><span class="tex">A</span>,</span>
 and its half makes numbers that fit it. This is how people try out a
 thousand possible winters, or a thousand bad days on the stock market,
 before one of them comes.</p>
-<h2 id="the-road-so-far">The road so far</h2>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 7. From the bowl to its half, and three things that the half can do." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 216' width='700' height='216' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road from the bowl over one half, the columns and a root of 0 or less to the two staircases and the random numbers%3C/title%3E%3Crect width='700' height='216' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe bowl%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA = R%E1%B5%80R, many halves%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne half is enough%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ezeros above the seam%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EColumn by column%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etake away, root, divide%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERoot of 0 or less%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethen it is no bowl%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo staircases%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esolve Ax = b%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EL times z%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enumbers that go together%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 7. From the bowl to its half, and
@@ -547,7 +548,9 @@ not stay round. It gave way in one direction more than in all others. He
 turned it, and pulled again, and could not find out which direction it
 was. The eigenvalues would tell, but must you find them all for this?
 Which direction does a machine like best?</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p><strong>Cholesky factorization.</strong> Let
 <span class="tex">A</span>
@@ -561,7 +564,7 @@ with positive numbers on its diagonal and
 The columns of
 <span class="tex">L</span>
 are found one after the other, for
-<span class="tex">j=1,\dots,n</span>:
+<span class="keep"><span class="tex">j=1,\dots,n</span>:</span>
 </p>
 <div class="tex-d">\begin{gathered}\ell_{jj}=\sqrt{a_{jj}-\ell_{j1}^2-\dots-\ell_{j,j-1}^2}\\[6pt]\ell_{ij}=\dfrac{a_{ij}-\ell_{i1}\ell_{j1}-\dots-\ell_{i,j-1}\ell_{j,j-1}}{\ell_{jj}}\quad(i&gt;j)\end{gathered}</div>
 <p>
@@ -576,7 +579,7 @@ or negative.</p>
 is solved by
 <span class="tex">L\mathbf y=\mathbf b</span>
 and then
-<span class="tex">L^{\mathsf T}\mathbf x=\mathbf y</span>.</p>
+<span class="keep"><span class="tex">L^{\mathsf T}\mathbf x=\mathbf y</span>.</span></p>
 </blockquote>
 <p><span class="tex">a_{ij}</span>
 and
@@ -588,14 +591,16 @@ and column
 of
 <span class="tex">A</span>
 and of
-<span class="tex">L</span>.
+<span class="keep"><span class="tex">L</span>.</span>
 The two long formulas are the steps of the table: take away what is
 known, then take the root or divide.
 <span class="tex">L^{\mathsf T}</span>
 is
 <span class="tex">L</span>
 mirrored at its diagonal.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -644,15 +649,17 @@ quickly</td>
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>Find the half of
-<span class="tex">\begin{pmatrix}9&amp;3\\3&amp;5\end{pmatrix}</span>,
+<span class="keep"><span class="tex">\begin{pmatrix}9&amp;3\\3&amp;5\end{pmatrix}</span>,</span>
 and solve
 <span class="tex">A\mathbf x=(12,8)</span>
 with it.</li>
 <li>What happens with
-<span class="tex">\begin{pmatrix}1&amp;3\\3&amp;9\end{pmatrix}</span>?
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;3\\3&amp;9\end{pmatrix}</span>?</span>
 What kind of surface is this?</li>
 <li>Two people have calculated
 <span class="tex">L</span>
@@ -661,36 +668,41 @@ for the same matrix and got different results. Both say that
 is right. How can this be?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1.
-<span class="tex">L=\begin{pmatrix}3&amp;0\\1&amp;2\end{pmatrix}</span>.
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">L=\begin{pmatrix}3&amp;0\\1&amp;2\end{pmatrix}</span>.</span>
 Down:
 <span class="tex">3y_1=12</span>
 gives
-<span class="tex">y_1=4</span>,
+<span class="keep"><span class="tex">y_1=4</span>,</span>
 and
 <span class="tex">4+2y_2=8</span>
 gives
-<span class="tex">y_2=2</span>.
+<span class="keep"><span class="tex">y_2=2</span>.</span>
 Up:
 <span class="tex">2x_2=2</span>
 gives
-<span class="tex">x_2=1</span>,
+<span class="keep"><span class="tex">x_2=1</span>,</span>
 and
 <span class="tex">3x_1+1=4</span>
 gives
-<span class="tex">x_1=1</span>.
-2. Under the second root stands
-<span class="tex">9-3\cdot3=0</span>.
+<span class="keep"><span class="tex">x_1=1</span>.</span></li>
+<li>Under the second root stands
+<span class="keep"><span class="tex">9-3\cdot3=0</span>.</span>
 The form is
-<span class="tex">(x+3y)^2</span>,
-so it is a trough and not a bowl. 3. They have chosen different signs at
-a root. If you turn the sign of a whole column of
-<span class="tex">L</span>,
+<span class="keep"><span class="tex">(x+3y)^2</span>,</span>
+so it is a trough and not a bowl.</li>
+<li>They have chosen different signs at a root. If you turn the sign of
+a whole column of
+<span class="keep"><span class="tex">L</span>,</span>
 the product stays the same. With positive numbers on the diagonal there
 is only one
-<span class="tex">L</span>.</p>
+<span class="keep"><span class="tex">L</span>.</span></li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>The officer with the simple method.</strong> André-Louis
 Cholesky was a French officer who measured land. In 1905 he came to the
 map service of the army, which was looking for a simple, quick and exact
@@ -700,8 +712,11 @@ snow on the mountains of Crete. He died of his wounds on 31 August 1918.
 A fellow officer, Commandant Benoit, published the method in 1924, and
 hardly anybody took notice. Only in 1948 did Fox, Huskey and Wilkinson
 examine it in a paper.</p>
-<p><em>Source: MacTutor, University of St Andrews, biography of
-André-Louis Cholesky.</em></p>
+<div class="source">
+<p>Source: MacTutor, University of St Andrews, biography of André-Louis
+Cholesky.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/12-04/">← 12.4 The Bowl That Brings the Marble Home</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/12-06/">12.6 The Search for the Strongest Direction →</a></nav>
 </main>
@@ -710,7 +725,7 @@ André-Louis Cholesky.</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

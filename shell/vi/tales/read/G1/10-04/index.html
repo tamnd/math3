@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đám cháy nhỏ và tất cả các đội cứu hỏa: Truyện Xứ Toán</title>
+<meta name="description" content="Đám cháy nhỏ và tất cả các đội cứu hỏa, một truyện trong bộ Truyện Xứ Toán. Xứ sở không thể xé rách, chương 10: Cuộc truy tìm chiếc thước hoàn hảo.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/vi/tales/read/G1/10-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/G1/10-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/G1/10-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/G1/10-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/">Sách</a></li><li><a href="/vi/tales/" aria-current="true">Truyện</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
+    <nav class="langs" aria-label="Ngôn ngữ"><a href="/tales/read/G1/10-04/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/vi/tales/read/G1/">G1 · Xứ sở không thể xé rách</a> · Chương 10. Cuộc truy tìm chiếc thước hoàn hảo</p>
+<h1>Đám cháy nhỏ và tất cả các đội cứu hỏa</h1>
+</header>
+<p>Đám cháy to chừng cái bánh rán. Lửa bén trong một cái sọt giấy, ở căn
+phòng của cung điện trông ra Phố Dài, đúng chỗ nhà số
+<span class="keep"><span class="tex">0</span>.</span>
+Một đứa trẻ thổi phù một cái cũng tắt, nếu có đứa trẻ nào chen vào được
+đến nơi.</p>
+<p>Nhưng các đội cứu hỏa trong vương quốc đã nghe tiếng chuông. Các đội
+mang số
+<span class="keep"><span class="tex">1,2,3,\dots</span>,</span>
+đội nào cũng có một vùng phụ trách trên Phố Dài. Cầu thang chật ních mũ
+cứu hỏa, mà từ góc phố người ta còn kéo đến mãi không hết. Ai cũng hô
+rằng đây là vùng của mình, và ai cũng nói đúng.</p>
+<p>Cô bé Alice cầm ấm trà của nhà bếp chui qua dưới những cái thang, rồi
+rót cả ấm vào sọt giấy. Lửa tắt, còn đám đông vẫn cứ đông thêm. Chia một
+con phố thế nào để nhà nào cũng có người đến giúp, mà trước mỗi cửa chỉ
+có vài người?</p>
+<h2 id="ba-sắc-lệnh">Ba sắc lệnh</h2>
+<p>Sáng hôm sau, ba sắc lệnh của nhà vua được dán trong tủ kính cửa hàng
+ông Nagata, vì chỗ ấy đông người nhòm vào hơn là sách luật.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Sắc lệnh</th>
+<th>Nội dung</th>
+<th>Nhà toán học gọi là</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thứ nhất</td>
+<td>Nhà nào cũng nằm trong ít nhất một vùng, và mép vùng không thuộc
+vùng</td>
+<td><strong>Phủ mở</strong></td>
+</tr>
+<tr>
+<td>Thứ hai</td>
+<td>Nhà nào cũng có một lân cận, tức một khoảng nhỏ quanh nhà, mà chỉ
+hữu hạn vùng lấn vào</td>
+<td>Các vùng <strong>hữu hạn địa phương</strong></td>
+</tr>
+<tr>
+<td>Thứ ba</td>
+<td>Ai vẽ vùng mới thì mỗi vùng mới phải nằm gọn trong một vùng cũ</td>
+<td>Phủ mới <strong>mịn hơn</strong> phủ cũ</td>
+</tr>
+</tbody>
+</table>
+<p>Một thành phố gọi là <strong>paracompact</strong> nếu lúc nào cũng
+làm được như thế: nhà vua đưa ra phủ mở nào đi nữa, vẫn có một phủ mở
+mới giữ được sắc lệnh thứ hai và sắc lệnh thứ ba. Vậy nhà vua ra lệnh
+thế nào thì cũng không việc gì phải chen chúc.</p>
+<p>Phố Dài không có đầu cũng không có cuối, và số nào cũng có nhà, kể cả
+những số không nguyên. Đội
+<span class="tex">n</span>
+phụ trách từ nhà
+<span class="tex">-n</span>
+đến nhà
+<span class="keep"><span class="tex">n</span>,</span>
+không kể hai nhà ấy. Vậy vùng của đội là tập mở
+<span class="keep"><span class="tex">(-n;\ n)</span>.</span>
+Sắc lệnh thứ nhất được giữ, vì nhà nào cũng nằm trong
+<span class="tex">(-n;\ n)</span>
+khi
+<span class="tex">n</span>
+đủ lớn. Nhưng nhà số
+<span class="tex">0</span>
+nằm trong
+<span class="keep"><span class="tex">(-1;\ 1)</span>,</span>
+trong
+<span class="keep"><span class="tex">(-2;\ 2)</span>,</span>
+trong
+<span class="keep"><span class="tex">(-3;\ 3)</span>,</span>
+và trong tất cả những vùng còn lại. Đám đông là từ đấy mà ra.</p>
+<figure>
+<img alt="Hình 1. Các vùng cũ trên Phố Dài. Vùng nào cũng chứa nhà số 0. Đầu mút đứt nét không thuộc vùng." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ECon ph%E1%BB%91 t%E1%BB%AB -5 %C4%91%E1%BA%BFn 5 v%E1%BB%9Bi b%E1%BB%91n %C4%91o%E1%BA%A1n quanh s%E1%BB%91 0 x%E1%BA%BFp ch%E1%BB%93ng l%C3%AAn nhau, v%C3%A0 b%E1%BB%91n ng%C6%B0%E1%BB%9Di %C4%91%E1%BB%99i m%C5%A9 %C4%91%E1%BB%A9ng b%C3%AAn %C4%91%C3%A1m ch%C3%A1y%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cg transform='translate(190 150) scale(0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%232a6fbb' stroke='%232a6fbb' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%232a6fbb' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%232a6fbb' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M173 55C175 32 205 32 207 55Z' fill='%23c0392b'/%3E%3Crect x='169' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='190' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 1%3C/text%3E%3Cg transform='translate(262 150) scale(0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%232f7d6b' stroke='%232f7d6b' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%232f7d6b' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%232f7d6b' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M245 55C247 32 277 32 279 55Z' fill='%23c0392b'/%3E%3Crect x='241' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='262' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 2%3C/text%3E%3Cg transform='translate(438 150) scale(-0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%236b5b8c' stroke='%236b5b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%236b5b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%236b5b8c' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M421 55C423 32 453 32 455 55Z' fill='%23c0392b'/%3E%3Crect x='417' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='438' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 3%3C/text%3E%3Cg transform='translate(510 150) scale(-0.8 0.8)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%238a5a2b' stroke='%238a5a2b' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='48.4' y2='-93.3' stroke='%238a5a2b' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-93.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%238a5a2b' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M493 55C495 32 525 32 527 55Z' fill='%23c0392b'/%3E%3Crect x='489' y='53' width='42' height='5' rx='2' fill='%23c0392b'/%3E%3Ctext x='510' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 4%3C/text%3E%3Cpath d='M330 118L370 118L364 150L336 150Z' fill='%23f5f1e8' stroke='%232b2b2b' stroke-width='2'/%3E%3Cg transform='translate(350 120) scale(1.0)'%3E%3Cpath d='M0 0C-16 -4 -14 -20 -6 -28C-5 -20 0 -20 1 -38C14 -26 18 -6 0 0Z' fill='%23d9730d'/%3E%3Cpath d='M0 -1C-7 -4 -6 -12 -1 -17C2 -12 8 -8 0 -1Z' fill='%23f2b632'/%3E%3C/g%3E%3Ctext x='350' y='175' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ech%C3%A1y %E1%BB%9F 0%3C/text%3E%3Cline x1='296' y1='224' x2='404' y2='224' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='288.0' cy='224' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='412.0' cy='224' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='428' y='229' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E1%3C/text%3E%3Cline x1='234' y1='252' x2='466' y2='252' stroke='%232f7d6b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='226.0' cy='252' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='474.0' cy='252' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='490' y='257' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E2%3C/text%3E%3Cline x1='172' y1='280' x2='528' y2='280' stroke='%236b5b8c' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='164.0' cy='280' r='7' fill='%23fff' stroke='%236b5b8c' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='536.0' cy='280' r='7' fill='%23fff' stroke='%236b5b8c' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='552' y='285' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E3%3C/text%3E%3Cline x1='110' y1='308' x2='590' y2='308' stroke='%238a5a2b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='102.0' cy='308' r='7' fill='%23fff' stroke='%238a5a2b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='598.0' cy='308' r='7' fill='%23fff' stroke='%238a5a2b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='614' y='313' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E4%3C/text%3E%3Cline x1='350' y1='186' x2='350' y2='326' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cline x1='20' y1='336' x2='680' y2='336' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='40' y1='331' x2='40' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='40' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%925%3C/text%3E%3Cline x1='102' y1='331' x2='102' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='102' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%924%3C/text%3E%3Cline x1='164' y1='331' x2='164' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='164' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%923%3C/text%3E%3Cline x1='226' y1='331' x2='226' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='226' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%922%3C/text%3E%3Cline x1='288' y1='331' x2='288' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='288' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%921%3C/text%3E%3Cline x1='350' y1='331' x2='350' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='412' y1='331' x2='412' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='412' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='474' y1='331' x2='474' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='474' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='536' y1='331' x2='536' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='536' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Cline x1='598' y1='331' x2='598' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='598' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Cline x1='660' y1='331' x2='660' y2='341' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='660' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Các vùng cũ trên Phố Dài. Vùng
+nào cũng chứa nhà số 0. Đầu mút đứt nét không thuộc vùng.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Đủ mặt</strong></p>
+<div class="line-block">Đội một mang vòi nước,<br>
+Đội hai mang cái thang.<br>
+Đội ba giẫm chân bạn,<br>
+Đội bốn đứng chắn ngang.<br>
+<br>
+Đội năm và sau nữa<br>
+Đứng kín phố, kín nhà.<br>
+Ai cũng hỏi đám cháy,<br>
+Chẳng ai chỉ được ra.</div>
+</div>
+<h2 id="lân-cận-của-ngôi-nhà">Lân cận của ngôi nhà</h2>
+<p>Sao sắc lệnh thứ hai lại nói đến <em>lân cận của ngôi nhà</em> mà
+không nói luôn đến ngôi nhà? Oliver cho rằng vua chúa vốn thích câu dài.
+Theo cậu, chỉ cần mỗi nhà nằm trong hữu hạn vùng là được.</p>
+<p>Ông Nagata vẽ cho cậu những vùng khác, đúng như thế. Đội trưởng cứu
+hỏa lo cả con phố. Đội
+<span class="tex">1</span>
+lo các nhà từ
+<span class="tex">\frac12</span>
+đến
+<span class="keep"><span class="tex">1</span>,</span>
+đội
+<span class="tex">2</span>
+từ
+<span class="tex">\frac13</span>
+đến
+<span class="keep"><span class="tex">\frac12</span>,</span>
+đội
+<span class="tex">3</span>
+từ
+<span class="tex">\frac14</span>
+đến
+<span class="keep"><span class="tex">\frac13</span>,</span>
+và cứ thế, vùng nào cũng không kể hai đầu. Không nhà nào bị quên, cũng
+không nhà nào nằm trong quá hai vùng. Nhà số
+<span class="tex">0</span>
+thì chỉ nằm trong vùng của đội trưởng. Nhưng lửa đâu có đứng yên ở một
+con số. Từ nhà số
+<span class="keep"><span class="tex">0</span>,</span>
+lửa chỉ cần lan sang phải một chút, ít đến đâu cũng vậy, là chạm ngay
+vào vô hạn vùng, và cầu thang lại chật ních.</p>
+<figure>
+<img alt="Hình 2. Các vùng dồn về phía số 0. Không kể vùng là cả con phố, mỗi nhà nằm trong nhiều nhất một vùng, vậy mà lân cận nào của nhà số 0 cũng có vô hạn vùng lấn vào." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 266' width='700' height='266' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ECon ph%E1%BB%91 t%E1%BB%AB 0 %C4%91%E1%BA%BFn 1 v%E1%BB%9Bi c%C3%A1c %C4%91o%E1%BA%A1n ng%E1%BA%AFn d%E1%BA%A7n v%E1%BB%81 ph%C3%ADa 0, m%E1%BB%99t v%C3%B9ng d%C3%A0i l%C3%A0 c%E1%BA%A3 con ph%E1%BB%91, v%C3%A0 m%E1%BB%99t kho%E1%BA%A3ng nh%E1%BB%8F quanh s%E1%BB%91 0%3C/title%3E%3Crect width='700' height='266' fill='%23fff'/%3E%3Crect x='56' y='66' width='68' height='130' rx='0' fill='%23d9730d' fill-opacity='0.2'/%3E%3Cline x1='378' y1='100' x2='642' y2='100' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='370.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='650.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='510' y='86' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 1%3C/text%3E%3Cline x1='284.67' y1='126' x2='362' y2='126' stroke='%232f7d6b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='276.7' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='370.0' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='323.33' y='152' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 2%3C/text%3E%3Cline x1='238' y1='100' x2='268.67' y2='100' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='230.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='276.7' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='253.33' y='86' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i 3%3C/text%3E%3Cline x1='210' y1='126' x2='222' y2='126' stroke='%232f7d6b' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='202.0' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='230.0' cy='126' r='7' fill='%23fff' stroke='%232f7d6b' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Cline x1='191.33' y1='100' x2='194' y2='100' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='183.3' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='202.0' cy='100' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Crect x='170.0' y='122' width='13.3' height='8' fill='%232f7d6b'/%3E%3Crect x='160.0' y='96' width='10.0' height='8' fill='%232a6fbb'/%3E%3Crect x='152.2' y='122' width='7.8' height='8' fill='%232f7d6b'/%3E%3Crect x='146.0' y='96' width='6.2' height='8' fill='%232a6fbb'/%3E%3Crect x='140.9' y='122' width='5.1' height='8' fill='%232f7d6b'/%3E%3Crect x='136.7' y='96' width='4.2' height='8' fill='%232a6fbb'/%3E%3Crect x='133.1' y='122' width='3.6' height='8' fill='%232f7d6b'/%3E%3Ccircle cx='100' cy='113' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='108' cy='113' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='116' cy='113' r='1.8' fill='%232b2b2b'/%3E%3Cline x1='30' y1='166' x2='684' y2='166' stroke='%238a8a8a' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='510' y='190' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99i tr%C6%B0%E1%BB%9Fng: c%E1%BA%A3 con ph%E1%BB%91%3C/text%3E%3Cline x1='30' y1='216' x2='684' y2='216' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='90' y1='211' x2='90' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='90' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='230' y1='211' x2='230' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='230' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/4%3C/text%3E%3Cline x1='276.67' y1='211' x2='276.67' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='276.67' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/3%3C/text%3E%3Cline x1='370' y1='211' x2='370' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='370' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/2%3C/text%3E%3Cline x1='650' y1='211' x2='650' y2='221' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='650' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='24' y='28' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Equanh 0, kho%E1%BA%A3ng n%C3%A0o c%C5%A9ng th%E1%BA%BF%3C/text%3E%3Ctext x='24' y='50' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ev%C3%B4 h%E1%BA%A1n v%C3%B9ng l%E1%BA%A5n v%C3%A0o %C4%91%C3%A2y%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Các vùng dồn về phía số 0. Không
+kể vùng là cả con phố, mỗi nhà nằm trong nhiều nhất một vùng, vậy mà lân
+cận nào của nhà số 0 cũng có vô hạn vùng lấn vào.</figcaption>
+</figure>
+<p>“Hữu hạn địa phương” cũng không có nghĩa là chỉ có hữu hạn vùng. Nếu
+vùng nào cũng có hai đầu thì con phố dài vô tận phải cần vô hạn vùng, vì
+hữu hạn vùng thế nào cũng dừng ở đâu đó. Từ ấy nghĩa là đứng ở bất kỳ
+nhà nào mà nhìn thật gần quanh mình, ta không <em>thấy</em> vô hạn vùng.
+Phép cộng cũng được nhờ điều ấy: chỗ nào chỉ có hữu hạn số khác
+<span class="tex">0</span>
+thì cứ yên tâm mà cộng.</p>
+<h2 id="gạch-bớt-không-ăn-thua">Gạch bớt không ăn thua</h2>
+<p>Oliver bèn muốn cho bớt các đội về nhà. Cậu lấy bút chì đỏ gạch tên
+các vùng, đầu tiên cứ hai vùng gạch một, sau thì mười vùng gạch chín.
+Nhưng nếu chỉ còn hữu hạn vùng thì vùng rộng nhất cũng phải hết ở đâu
+đó, và những nhà phía sau cứ thế mà cháy. Còn nếu vẫn còn vô hạn vùng
+thì nhà số
+<span class="tex">0</span>
+nằm trong tất cả. Vậy ở đây, chỉ gạch bớt thì không bao giờ giữ được cả
+sắc lệnh thứ nhất lẫn sắc lệnh thứ hai.</p>
+<p>Vì thế sắc lệnh thứ ba cho phép một việc khác: cắt vùng cho nhỏ lại.
+Với mỗi số nguyên
+<span class="keep"><span class="tex">n</span>,</span>
+kể cả số âm, ta cử một đội phụ trách từ
+<span class="tex">n-1</span>
+đến
+<span class="keep"><span class="tex">n+1</span>.</span>
+Giờ thì nhà
+<span class="tex">\text{2,3}</span>
+nằm trong vùng quanh
+<span class="tex">2</span>
+và vùng quanh
+<span class="keep"><span class="tex">3</span>.</span>
+Nếu chừa mỗi bên một khoảng
+<span class="keep"><span class="tex">\text{0,5}</span>,</span>
+tức là từ
+<span class="tex">\text{1,8}</span>
+đến
+<span class="keep"><span class="tex">\text{2,8}</span>,</span>
+thì có thêm vùng quanh
+<span class="tex">1</span>
+lấn vào, ngoài ra không còn vùng nào. Lân cận cỡ ấy không bao giờ bị quá
+ba vùng lấn vào. Và vùng mới nào cũng nằm gọn trong một vùng cũ, chẳng
+hạn
+<span class="tex">(1;\ 3)</span>
+nằm trong
+<span class="keep"><span class="tex">(-3;\ 3)</span>.</span></p>
+<figure>
+<img alt="Hình 3. Các vùng mới. Lân cận này của nhà 2,3 có ba vùng lấn vào." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EC%C3%A1c %C4%91o%E1%BA%A1n g%E1%BB%91i l%C3%AAn nhau t%E1%BB%AB n-1 %C4%91%E1%BA%BFn n+1 quanh 0, 1, 2, 3 v%C3%A0 4. C%C3%A1c %C4%91o%E1%BA%A1n quanh 1, 2 v%C3%A0 3 l%E1%BA%A5n v%C3%A0o kho%E1%BA%A3ng t%E1%BB%AB 1,8 %C4%91%E1%BA%BFn 2,8%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='285.8' y='46' width='91' height='172' rx='0' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='331.3' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ekho%E1%BA%A3ng quanh 2,3%3C/text%3E%3Cline x1='39' y1='92' x2='205' y2='92' stroke='%238a8a8a' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='31.0' cy='92' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='213.0' cy='92' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='122' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Equanh 0%3C/text%3E%3Cline x1='130' y1='142' x2='296' y2='142' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='122.0' cy='142' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='304.0' cy='142' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='213' y='128' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Equanh 1%3C/text%3E%3Cline x1='221' y1='192' x2='387' y2='192' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='213.0' cy='192' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='395.0' cy='192' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='304' y='178' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Equanh 2%3C/text%3E%3Cline x1='312' y1='92' x2='478' y2='92' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='304.0' cy='92' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='486.0' cy='92' r='7' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='395' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Equanh 3%3C/text%3E%3Cline x1='403' y1='142' x2='569' y2='142' stroke='%238a8a8a' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='395.0' cy='142' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='577.0' cy='142' r='7' fill='%23fff' stroke='%238a8a8a' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ctext x='486' y='128' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Equanh 4%3C/text%3E%3Cline x1='11' y1='222' x2='597' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='31' y1='217' x2='31' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='31' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%921%3C/text%3E%3Cline x1='122' y1='217' x2='122' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='122' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='213' y1='217' x2='213' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='213' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='304' y1='217' x2='304' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='304' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='395' y1='217' x2='395' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='395' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Cline x1='486' y1='217' x2='486' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='486' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Cline x1='577' y1='217' x2='577' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='577' y='246' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Ccircle cx='331.3' cy='222' r='6' fill='%23d9730d'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Các vùng mới. Lân cận này của nhà
+2,3 có ba vùng lấn vào.</figcaption>
+</figure>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Các vùng</th>
+<th>Bao nhiêu vùng chứa nhà số 0?</th>
+<th>Bao nhiêu vùng lấn vào một lân cận nhỏ của số 0?</th>
+<th>Sắc lệnh thứ hai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(-n;\ n)</span>
+với
+<span class="tex">n=1,2,3,\dots</span></td>
+<td>tất cả</td>
+<td>tất cả</td>
+<td>không giữ được</td>
+</tr>
+<tr>
+<td>cả con phố, và
+<span class="tex">(\frac1{n+1};\ \frac1n)</span>
+với
+<span class="tex">n=1,2,3,\dots</span></td>
+<td>một</td>
+<td>vô hạn vùng</td>
+<td>không giữ được</td>
+</tr>
+<tr>
+<td><span class="tex">(n-1;\ n+1)</span>
+với mỗi số nguyên
+<span class="tex">n</span></td>
+<td>một</td>
+<td>ba</td>
+<td>giữ được</td>
+</tr>
+</tbody>
+</table>
+<p>Đấy mới là một phủ. Nhưng nhà vua nghĩ ra phủ nào thì Phố Dài cũng
+giữ được các sắc lệnh. Lấy đoạn phố từ
+<span class="tex">n</span>
+đến
+<span class="keep"><span class="tex">n+1</span>,</span>
+kể cả hai đầu. Đoạn này compact, nghĩa là, như ta đã biết ở chương về
+những chiếc vali, chỉ cần hữu hạn vùng cũ là phủ hết. Ta cắt mấy vùng ấy
+lại để chúng không vượt quá
+<span class="tex">n-1</span>
+và
+<span class="keep"><span class="tex">n+2</span>.</span>
+Đoạn phố nào cũng làm như vậy. Khi đó quanh mỗi nhà chỉ có vùng của vài
+đoạn phố lấn vào, và mỗi đoạn chỉ góp hữu hạn vùng. Vậy Phố Dài là
+paracompact mà không compact. Ở một thành phố compact thì việc còn chóng
+hơn: ở đó cứ gạch bớt đến khi còn hữu hạn vùng là xong.</p>
+<h2 id="nhà-số-23-thì-ai-làm">Nhà số 2,3 thì ai làm?</h2>
+<p>Nhà
+<span class="tex">\text{2,3}</span>
+có hai đội phụ trách, và đội nào cũng lịch sự nhường đội kia. Ông Nagata
+bèn lập một bảng phân công. Ở nhà số
+<span class="keep"><span class="tex">n</span>,</span>
+đội
+<span class="tex">n</span>
+làm hết. Càng xa nhà ấy về hai phía thì phần việc của đội giảm đều, đến
+<span class="tex">n-1</span>
+và
+<span class="tex">n+1</span>
+thì còn
+<span class="keep"><span class="tex">0</span>.</span>
+Ở nhà
+<span class="keep"><span class="tex">\text{2,3}</span>,</span>
+đội
+<span class="tex">2</span>
+làm
+<span class="tex">\text{0,7}</span>
+phần việc, đội
+<span class="tex">3</span>
+làm
+<span class="keep"><span class="tex">\text{0,3}</span>,</span>
+mọi đội khác làm
+<span class="keep"><span class="tex">0</span>.</span>
+Ở nhà nào các phần cũng cộng lại bằng
+<span class="keep"><span class="tex">1</span>.</span></p>
+<figure>
+<img alt="Hình 4. Phần việc của các đội 1, 2, 3 và 4. Ở nhà 2,3 là 0,7 và 0,3, cộng lại bằng 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EB%E1%BB%91n h%C3%ACnh tam gi%C3%A1c cao 1 tr%C3%AAn c%C3%A1c s%E1%BB%91 1, 2, 3 v%C3%A0 4. %C4%90%C6%B0%E1%BB%9Dng d%E1%BB%8Dc t%E1%BA%A1i 2,3 c%E1%BA%AFt hai h%C3%ACnh %E1%BB%9F 0,7 v%C3%A0 0,3%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Ctext x='172' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='284' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='396' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='508' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='620' y='270' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='50' y='85' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='60' y1='250' x2='631' y2='250' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='638,250 630,253.6 630,246.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='60' y1='250' x2='60' y2='69' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='60,62 63.6,70 56.4,70' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='50' y='270' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='644' y='255' fill='%232b2b2b' text-anchor='start' font-size='15'%3Enh%C3%A0%3C/text%3E%3Ctext x='60' y='54' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eph%E1%BA%A7n vi%E1%BB%87c%3C/text%3E%3Cpolygon points='60,250 71.2,233 82.4,216 93.6,199 104.8,182 116,165 127.2,148 138.4,131 149.6,114 160.8,97 172,80 183.2,97 194.4,114 205.6,131 216.8,148 228,165 239.2,182 250.4,199 261.6,216 272.8,233 284,250' fill='%238a8a8a' fill-opacity='0.13'/%3E%3Cpolyline points='60,250 71.2,233 82.4,216 93.6,199 104.8,182 116,165 127.2,148 138.4,131 149.6,114 160.8,97 172,80 183.2,97 194.4,114 205.6,131 216.8,148 228,165 239.2,182 250.4,199 261.6,216 272.8,233 284,250' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='172' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%C4%91%E1%BB%99i 1%3C/text%3E%3Cpolygon points='172,250 183.2,233 194.4,216 205.6,199 216.8,182 228,165 239.2,148 250.4,131 261.6,114 272.8,97 284,80 295.2,97 306.4,114 317.6,131 328.8,148 340,165 351.2,182 362.4,199 373.6,216 384.8,233 396,250' fill='%232a6fbb' fill-opacity='0.13'/%3E%3Cpolyline points='172,250 183.2,233 194.4,216 205.6,199 216.8,182 228,165 239.2,148 250.4,131 261.6,114 272.8,97 284,80 295.2,97 306.4,114 317.6,131 328.8,148 340,165 351.2,182 362.4,199 373.6,216 384.8,233 396,250' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='284' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%91%E1%BB%99i 2%3C/text%3E%3Cpolygon points='284,250 295.2,233 306.4,216 317.6,199 328.8,182 340,165 351.2,148 362.4,131 373.6,114 384.8,97 396,80 407.2,97 418.4,114 429.6,131 440.8,148 452,165 463.2,182 474.4,199 485.6,216 496.8,233 508,250' fill='%232f7d6b' fill-opacity='0.13'/%3E%3Cpolyline points='284,250 295.2,233 306.4,216 317.6,199 328.8,182 340,165 351.2,148 362.4,131 373.6,114 384.8,97 396,80 407.2,97 418.4,114 429.6,131 440.8,148 452,165 463.2,182 474.4,199 485.6,216 496.8,233 508,250' fill='none' fill-opacity='1' stroke='%232f7d6b' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='396' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%91%E1%BB%99i 3%3C/text%3E%3Cpolygon points='396,250 407.2,233 418.4,216 429.6,199 440.8,182 452,165 463.2,148 474.4,131 485.6,114 496.8,97 508,80 519.2,97 530.4,114 541.6,131 552.8,148 564,165 575.2,182 586.4,199 597.6,216 608.8,233 620,250' fill='%238a8a8a' fill-opacity='0.13'/%3E%3Cpolyline points='396,250 407.2,233 418.4,216 429.6,199 440.8,182 452,165 463.2,148 474.4,131 485.6,114 496.8,97 508,80 519.2,97 530.4,114 541.6,131 552.8,148 564,165 575.2,182 586.4,199 597.6,216 608.8,233 620,250' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='508' y='68' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%C4%91%E1%BB%99i 4%3C/text%3E%3Cline x1='317.6' y1='250' x2='317.6' y2='131' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='317.6' cy='131' r='6.5' fill='%23d9730d'/%3E%3Ctext x='327.6' y='123' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E0,7%3C/text%3E%3Ccircle cx='317.6' cy='199' r='6.5' fill='%23d9730d'/%3E%3Ctext x='307.6' y='201' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E0,3%3C/text%3E%3Ctext x='317.6' y='288' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E1%BB%9F 2,3: 0,7 + 0,3 = 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Phần việc của các đội 1, 2, 3 và
+4. Ở nhà 2,3 là 0,7 và 0,3, cộng lại bằng 1.</figcaption>
+</figure>
+<p>Một bảng như thế gọi là <strong>phân hoạch đơn vị</strong>. Mỗi phần
+việc là một bức tranh, tức là một hàm liên tục nhận giá trị trong
+<span class="keep"><span class="tex">[0;\ 1]</span>.</span>
+Có vô hạn bức tranh, vậy mà lần này không ai cần đến các trọng số
+<span class="keep"><span class="tex">\frac12,\frac14,\frac18</span>.</span>
+Mỗi nhà có một lân cận mà trong đó chỉ hữu hạn phần việc khác
+<span class="keep"><span class="tex">0</span>,</span>
+nên ở đấy ta cộng như ở trường. Bảng ấy dùng để làm gì? Giả sử trong
+vùng mình đội
+<span class="tex">2</span>
+đòi trước mỗi cửa mười xô nước, còn đội
+<span class="tex">3</span>
+đòi hai mươi. Vậy ở nhà
+<span class="tex">\text{2,3}</span>
+sẽ có
+<span class="tex">\text{0,7}\cdot10+\text{0,3}\cdot20=13</span>
+xô, và đi dọc phố thì số xô thay đổi dần, không nhảy vọt. Mỗi vùng đã có
+một quy tắc thì nhờ bảng này ta ghép được thành quy tắc cho cả thành
+phố. Trong thành phố paracompact và Hausdorff, phủ mở nào cũng có một
+bảng như vậy.</p>
+<h2 id="xếp-hàng-trước-tòa-thị-chính">Xếp hàng trước tòa thị chính</h2>
+<p>Phố Dài là một con phố nền nếp. Còn những thành phố mà các vùng cũ
+chồng chéo lung tung, và có khi nhiều đến mức không danh sách nào ghi
+hết thì sao? Giáo sư Abel đọc to một câu, ngắn so với điều câu ấy nói:
+thành phố nào có thước thì cũng paracompact. Đó là <strong>định lý
+Stone</strong>. Rồi ông mời các đội xếp hàng.</p>
+<p>Hàng này phải xếp sao cho lấy ra nhóm đội nào thì trong nhóm cũng có
+một đội đứng đầu. (Đám đông lớn đến đâu cũng xếp được như thế, đó là nhờ
+tiên đề chọn. Tiên đề này nói: có bao nhiêu chiếc hộp cũng được, miễn
+không hộp nào rỗng, ta có thể lấy từ mỗi hộp một thứ, dù chẳng có quy
+tắc nào bảo lấy thứ gì.) Một ngôi nhà thuộc về đội đứng trước nhất trong
+hàng, trong số những đội có vùng cũ chứa nhà ấy. Giờ các đội làm việc
+theo từng vòng. Ở vòng
+<span class="tex">1</span>
+một bước dài
+<span class="keep"><span class="tex">\frac12</span>,</span>
+ở vòng
+<span class="tex">2</span>
+một bước dài
+<span class="keep"><span class="tex">\frac14</span>,</span>
+cứ mỗi vòng bước lại ngắn đi một nửa. Ở vòng
+<span class="keep"><span class="tex">n</span>,</span>
+mỗi đội tìm những nhà thuộc về mình, chưa vòng nào trước đó phục vụ, và
+quanh nhà còn <em>ba bước</em> về mọi phía vẫn thuộc vùng cũ của đội.
+Quanh mỗi nhà như thế, đội lấy quả cầu bán kính <em>một</em> bước. Tất
+cả quả cầu của đội trong vòng này gộp lại thành một vùng mới.</p>
+<p>Trên Phố Dài ta xem được tận mắt. Các vùng cũ vẫn là
+<span class="keep"><span class="tex">(-n;\ n)</span>,</span>
+hàng xếp là
+<span class="keep"><span class="tex">1,2,3,\dots</span>.</span>
+Vậy các nhà ở giữa
+<span class="tex">-1</span>
+và
+<span class="tex">1</span>
+thuộc về đội
+<span class="keep"><span class="tex">1</span>.</span>
+Thuộc về đội
+<span class="tex">2</span>
+là các nhà từ
+<span class="tex">1</span>
+đến sát trước
+<span class="keep"><span class="tex">2</span>,</span>
+bên trái cũng vậy. Ở vòng đầu, ba bước dài
+<span class="keep"><span class="tex">\text{1,5}</span>,</span>
+mà trong vùng của đội mình thì chẳng nhà nào có chỗ rộng như vậy. Ở vòng
+<span class="keep"><span class="tex">2</span>,</span>
+ba bước dài
+<span class="keep"><span class="tex">\text{0,75}</span>.</span>
+Trong
+<span class="keep"><span class="tex">(-1;\ 1)</span>,</span>
+chỉ các nhà từ
+<span class="tex">-\text{0,25}</span>
+đến
+<span class="tex">\text{0,25}</span>
+có chỗ rộng chừng ấy. Đội
+<span class="tex">1</span>
+chọn các nhà này, lấy quanh mỗi nhà một quả cầu
+<span class="keep"><span class="tex">\text{0,25}</span>,</span>
+thế là phục vụ từ
+<span class="tex">-\text{0,5}</span>
+đến
+<span class="keep"><span class="tex">\text{0,5}</span>.</span>
+Ở vòng
+<span class="keep"><span class="tex">3</span>,</span>
+ba bước dài
+<span class="keep"><span class="tex">\text{0,375}</span>,</span>
+và các nhà đến
+<span class="tex">\text{0,625}</span>
+đều đủ chỗ. Trong đó những nhà mới là từ
+<span class="tex">\text{0,5}</span>
+đến
+<span class="keep"><span class="tex">\text{0,625}</span>,</span>
+mỗi nhà một quả cầu
+<span class="keep"><span class="tex">\text{0,125}</span>,</span>
+thế là đội phục vụ từ
+<span class="tex">\text{0,375}</span>
+đến
+<span class="keep"><span class="tex">\text{0,75}</span>.</span>
+Bảng sau ghi đủ cả:</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Vòng</th>
+<th>Bước</th>
+<th>Đội 1 phục vụ</th>
+<th>Đội 2 phục vụ, ở phía phải</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1/4</td>
+<td>từ
+<span class="tex">-\text{0,5}</span>
+đến
+<span class="tex">\text{0,5}</span></td>
+<td>từ
+<span class="tex">\text{0,75}</span>
+đến
+<span class="tex">\text{1,5}</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>1/8</td>
+<td>từ
+<span class="tex">\text{0,375}</span>
+đến
+<span class="keep"><span class="tex">\text{0,75}</span>,</span>
+bên trái cũng vậy</td>
+<td>từ
+<span class="tex">\text{1,375}</span>
+đến
+<span class="tex">\text{1,75}</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td>1/16</td>
+<td>quanh
+<span class="keep"><span class="tex">\text{0,75}</span>,</span>
+bên trái cũng vậy</td>
+<td>quanh
+<span class="tex">\text{1,75}</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Hình 5. Các vòng trên nửa phải của Phố Dài. Trong mỗi vòng, vùng của các đội khác nhau đều cách nhau một quãng. Sau vòng 4 không còn sót nhà nào." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBa h%C3%A0ng cho v%C3%B2ng 2, 3 v%C3%A0 4 ph%C3%ADa tr%C3%AAn con ph%E1%BB%91 t%E1%BB%AB 0 %C4%91%E1%BA%BFn 3. Trong m%E1%BB%97i h%C3%A0ng, %C4%91o%E1%BA%A1n c%E1%BB%A7a c%C3%A1c %C4%91%E1%BB%99i 1, 2 v%C3%A0 3 c%C3%A1ch nhau m%E1%BB%99t qu%C3%A3ng%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='16' y='68' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev%C3%B2ng 2%3C/text%3E%3Ctext x='16' y='88' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eb%C6%B0%E1%BB%9Bc 1/4%3C/text%3E%3Cline x1='170' y1='96' x2='674' y2='96' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='170' y='57' width='84' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Cline x1='254' y1='57' x2='254' y2='83' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='212' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='296' y='57' width='126' height='26' rx='0' fill='%23d9730d' fill-opacity='0.3'/%3E%3Cline x1='296' y1='57' x2='296' y2='83' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='422' y1='57' x2='422' y2='83' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='359' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='464' y='57' width='126' height='26' rx='0' fill='%232f7d6b' fill-opacity='0.3'/%3E%3Cline x1='464' y1='57' x2='464' y2='83' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='590' y1='57' x2='590' y2='83' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='527' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='16' y='126' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev%C3%B2ng 3%3C/text%3E%3Ctext x='16' y='146' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eb%C6%B0%E1%BB%9Bc 1/8%3C/text%3E%3Cline x1='170' y1='154' x2='674' y2='154' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='233' y='115' width='63' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Cline x1='233' y1='115' x2='233' y2='141' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='296' y1='115' x2='296' y2='141' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='264.5' y='110' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E1%3C/text%3E%3Crect x='401' y='115' width='63' height='26' rx='0' fill='%23d9730d' fill-opacity='0.3'/%3E%3Cline x1='401' y1='115' x2='401' y2='141' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='464' y1='115' x2='464' y2='141' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='432.5' y='110' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Crect x='569' y='115' width='63' height='26' rx='0' fill='%232f7d6b' fill-opacity='0.3'/%3E%3Cline x1='569' y1='115' x2='569' y2='141' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='632' y1='115' x2='632' y2='141' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='600.5' y='110' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Ctext x='16' y='184' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev%C3%B2ng 4%3C/text%3E%3Ctext x='16' y='204' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eb%C6%B0%E1%BB%9Bc 1/16%3C/text%3E%3Cline x1='170' y1='212' x2='674' y2='212' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='285.5' y='173' width='21' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Cline x1='285.5' y1='173' x2='285.5' y2='199' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='306.5' y1='173' x2='306.5' y2='199' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='296' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E1%3C/text%3E%3Crect x='453.5' y='173' width='21' height='26' rx='0' fill='%23d9730d' fill-opacity='0.3'/%3E%3Cline x1='453.5' y1='173' x2='453.5' y2='199' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='474.5' y1='173' x2='474.5' y2='199' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='464' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Crect x='621.5' y='173' width='21' height='26' rx='0' fill='%232f7d6b' fill-opacity='0.3'/%3E%3Cline x1='621.5' y1='173' x2='621.5' y2='199' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='642.5' y1='173' x2='642.5' y2='199' stroke='%232f7d6b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='632' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Crect x='190' y='18' width='20' height='16' rx='3' fill='%232a6fbb' fill-opacity='0.3' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='218' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3E%C4%91%E1%BB%99i 1%3C/text%3E%3Crect x='340' y='18' width='20' height='16' rx='3' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='2'/%3E%3Ctext x='368' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3E%C4%91%E1%BB%99i 2%3C/text%3E%3Crect x='490' y='18' width='20' height='16' rx='3' fill='%232f7d6b' fill-opacity='0.3' stroke='%232f7d6b' stroke-width='2'/%3E%3Ctext x='518' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3E%C4%91%E1%BB%99i 3%3C/text%3E%3Cline x1='150' y1='238' x2='694' y2='238' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='170' y1='233' x2='170' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='170' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='254' y1='233' x2='254' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='254' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0,5%3C/text%3E%3Cline x1='338' y1='233' x2='338' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='338' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='422' y1='233' x2='422' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='422' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1,5%3C/text%3E%3Cline x1='506' y1='233' x2='506' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='506' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='590' y1='233' x2='590' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='590' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2,5%3C/text%3E%3Cline x1='674' y1='233' x2='674' y2='243' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='674' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='16' y='243' fill='%232b2b2b' text-anchor='start' font-size='15'%3EPh%E1%BB%91 D%C3%A0i%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 5. Các vòng trên nửa phải của Phố
+Dài. Trong mỗi vòng, vùng của các đội khác nhau đều cách nhau một quãng.
+Sau vòng 4 không còn sót nhà nào.</figcaption>
+</figure>
+<p>Vùng mới nào cũng nằm trong một vùng cũ, điều đó có sẵn trong luật.
+Cũng không nhà nào bị quên: quanh nhà ấy còn một khoảng nằm trong vùng
+cũ của đội mình, và đến một vòng nào đó thì ba bước ngắn hơn khoảng ấy.
+Khi đó nhà được một quả cầu, nếu trước đấy chưa ai phục vụ.</p>
+<p>Thế sao lại không có đám đông? Lấy
+<span class="tex">c</span>
+là nhà của một đội, và
+<span class="tex">c'</span>
+là nhà của một đội đứng sau trong hàng, cả hai được chọn trong cùng một
+vòng. Mọi nơi cách
+<span class="tex">c</span>
+chưa đến ba bước đều nằm trong vùng cũ của đội đứng trước. Mà
+<span class="tex">c'</span>
+thì không nằm trong đó, nếu không thì
+<span class="tex">c'</span>
+đã thuộc về đội đứng trước. Vậy
+<span class="tex">c</span>
+và
+<span class="tex">c'</span>
+cách nhau ít nhất ba bước. Mỗi quả cầu chỉ lấy đi một bước, nên ở giữa
+còn lại ít nhất một bước. Vậy với mỗi vòng, một lân cận đủ nhỏ của ngôi
+nhà chỉ gặp nhiều nhất một vùng mới của vòng ấy.</p>
+<figure>
+<img alt="Hình 6. Hai nhà của hai đội khác nhau trong cùng một vòng. Hai nhà cách nhau ba bước, mỗi quả cầu lấy đi một bước." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EHai qu%E1%BA%A3 c%E1%BA%A7u nh%E1%BB%8F c%C3%B3 t%C3%A2m c v%C3%A0 c ph%E1%BA%A9y. Qu%E1%BA%A3 c%E1%BA%A7u l%E1%BB%9Bn ba b%C6%B0%E1%BB%9Bc quanh c kh%C3%B4ng ch%E1%BB%A9a c ph%E1%BA%A9y%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cpath d='M30 176C20 60 130 8 260 10C360 12 402 90 402 166C402 262 350 324 250 324C120 324 38 290 30 176Z' fill='%232a6fbb' fill-opacity='.09' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='6 5'/%3E%3Cellipse cx='250' cy='166' rx='144' ry='144' fill='none' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='3 5'/%3E%3Ccircle cx='250' cy='166' r='48' fill='%232a6fbb' fill-opacity='.28' stroke='%232a6fbb' stroke-width='2.5' stroke-dasharray='6 5'/%3E%3Ccircle cx='413.2' cy='166' r='48' fill='%23d9730d' fill-opacity='.28' stroke='%23d9730d' stroke-width='2.5' stroke-dasharray='6 5'/%3E%3Cline x1='250' y1='166' x2='413.2' y2='166' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='250' cy='166' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='413.2' cy='166' r='5' fill='%232b2b2b'/%3E%3Ctext x='250' y='154' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ec%3C/text%3E%3Ctext x='427.2' y='156' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ec%E2%80%B2%3C/text%3E%3Ctext x='250' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1 b%C6%B0%E1%BB%9Bc%3C/text%3E%3Cline x1='332' y1='166' x2='332' y2='250' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='332' y1='250' x2='486' y2='250' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='494' y='255' fill='%232b2b2b' text-anchor='start' font-size='15'%3Equ%C3%A3ng c%C3%A1ch: %C3%ADt nh%E1%BA%A5t 1 b%C6%B0%E1%BB%9Bc%3C/text%3E%3Cline x1='386' y1='90' x2='486' y2='60' stroke='%232a6fbb' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='494' y='58' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ev%C3%B9ng c%C5%A9 c%E1%BB%A7a%3C/text%3E%3Ctext x='494' y='78' fill='%232b2b2b' text-anchor='start' font-size='15'%3E%C4%91%E1%BB%99i %C4%91%E1%BB%A9ng tr%C6%B0%E1%BB%9Bc%3C/text%3E%3Ctext x='494' y='160' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ec: %C4%91%E1%BB%99i %C4%91%E1%BB%A9ng tr%C6%B0%E1%BB%9Bc%3C/text%3E%3Ctext x='494' y='182' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ec%E2%80%B2: %C4%91%E1%BB%99i %C4%91%E1%BB%A9ng sau%3C/text%3E%3Cline x1='250' y1='214' x2='250' y2='338' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cline x1='413.2' y1='214' x2='413.2' y2='338' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cline x1='250' y1='338' x2='413.2' y2='338' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='250' y1='332' x2='250' y2='344' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='413.2' y1='332' x2='413.2' y2='344' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='331.6' y='358' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C3%ADt nh%E1%BA%A5t 3 b%C6%B0%E1%BB%9Bc%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 6. Hai nhà của hai đội khác nhau
+trong cùng một vòng. Hai nhà cách nhau ba bước, mỗi quả cầu lấy đi một
+bước.</figcaption>
+</figure>
+<p>Vẫn còn vô hạn vòng. Nhưng nhà
+<span class="tex">x</span>
+nào cũng được phục vụ ở một vòng nào đó, và cả một quả cầu nhỏ quanh
+<span class="tex">x</span>
+cũng được phục vụ theo. Các vòng sau chỉ chọn những nhà ở ngoài quả cầu
+ấy, mà bước thì mỗi lúc một ngắn. Từ một vòng nào đó trở đi, chúng không
+với tới quanh
+<span class="tex">x</span>
+được nữa. Vậy chỉ còn hữu hạn vòng. Với mỗi vòng ấy ta lại thu nhỏ lân
+cận của
+<span class="tex">x</span>
+cho vừa, và cuối cùng nó gặp nhiều nhất một vùng của mỗi vòng. Cả ba sắc
+lệnh đều được giữ.</p>
+<section id="con-đường-đã-đi" class="part road">
+<h2>Con đường đã đi</h2>
+<figure>
+<img alt="Hình 7. Từ đám đông đến nền nếp mà thành phố nào có thước cũng có." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 220' width='700' height='220' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ES%C3%A1u b%C6%B0%E1%BB%9Bc: ph%E1%BB%A7 m%E1%BB%9F, h%E1%BB%AFu h%E1%BA%A1n %C4%91%E1%BB%8Ba ph%C6%B0%C6%A1ng, ph%E1%BB%A7 m%E1%BB%8Bn h%C6%A1n, chia ph%E1%BA%A7n vi%E1%BB%87c, x%E1%BA%BFp h%C3%A0ng %C4%91i v%C3%B2ng, %C4%91%E1%BB%8Bnh l%C3%BD Stone%3C/title%3E%3Crect width='700' height='220' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPh%E1%BB%A7 m%E1%BB%9F%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enh%C3%A0 n%C3%A0o c%C5%A9ng c%C3%B3 ng%C6%B0%E1%BB%9Di lo%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EH%E1%BB%AFu h%E1%BA%A1n %C4%91%E1%BB%8Ba ph%C6%B0%C6%A1ng%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eg%E1%BA%A7n nh%C3%A0 kh%C3%B4ng c%C3%B3 %C4%91%C3%A1m %C4%91%C3%B4ng%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPh%E1%BB%A7 m%E1%BB%8Bn h%C6%A1n%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ev%C3%B9ng m%E1%BB%9Bi trong v%C3%B9ng c%C5%A9%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EChia ph%E1%BA%A7n vi%E1%BB%87c%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0,7 v%C3%A0 0,3%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EX%E1%BA%BFp h%C3%A0ng, %C4%91i v%C3%B2ng%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eba b%C6%B0%E1%BB%9Bc, m%E1%BB%99t b%C6%B0%E1%BB%9Bc%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%90%E1%BB%8Bnh l%C3%BD Stone%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ec%C3%B3 th%C6%B0%E1%BB%9Bc th%C3%AC c%C3%B3 n%E1%BB%81n n%E1%BA%BFp%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 7. Từ đám đông đến nền nếp mà thành
+phố nào có thước cũng có.</figcaption>
+</figure>
+<p>Nhà vua ưng các vùng mới đến nỗi cho đặt sắc lệnh thành thơ:</p>
+<div class="verse">
+<p><strong>Sắc lệnh để ngâm</strong></p>
+<div class="line-block">Nhà nào cũng phải có người,<br>
+Cửa nào cũng chỉ năm mười đội sang.<br>
+Vùng xưa chồng chéo dọc ngang,<br>
+Thì chia nhỏ lại, gọn gàng bên trong.<br>
+Đội nào đứng trước thong dong,<br>
+Đủ ba bước rộng, khoanh vòng một nơi.<br>
+Vùng ai cũng cách vùng người,<br>
+Nhà nhà yên giấc thảnh thơi đêm ngày.</div>
+</div>
+<p>Oliver gỡ ba sắc lệnh khỏi tủ kính và bỏ vào hộp. Thành phố giữ được
+sắc lệnh thì phải có thước, cậu bảo, vì thành phố có thước thì giữ được
+sắc lệnh. Ông Nagata không nói gì, chỉ mở hộp diêm. Hai viên đá có chung
+mọi tập mở là một thành phố compact, nên cũng paracompact. Thế mà như ta
+đã thấy, chẳng có chiếc thước nào vừa với chúng. Mũi tên chỉ đi một
+chiều.</p>
+<p>Còn Alice thì nghĩ đến anh bốc vác với những trọng số. Tranh của anh
+phải nằm trong một danh sách đánh số, không thế thì anh không mang nổi.
+Ở đây có khi số vùng nhiều hơn sức chứa của mọi danh sách, vậy mà trước
+mỗi cánh cửa vẫn chỉ có vài vùng. Có thước thì xếp được các vùng cho có
+nền nếp. Vậy phải thêm điều gì để từ các vùng có nền nếp, ta làm ra được
+chiếc thước?</p>
+</section>
+<section id="bí-mật-toán-học" class="part secret">
+<h2>Bí mật toán học</h2>
+<blockquote>
+<p><strong>Hữu hạn địa phương:</strong> họ
+<span class="tex">(A_i)_{i\in I}</span>
+các tập con của
+<span class="tex">X</span>
+là hữu hạn địa phương nếu mỗi điểm có một lân cận chỉ cắt
+<span class="tex">A_i</span>
+với hữu hạn chỉ số
+<span class="keep"><span class="tex">i</span>.</span></p>
+<p><strong>Paracompact:</strong>
+<span class="tex">X</span>
+là paracompact nếu với mọi phủ mở
+<span class="tex">\mathcal U</span>
+của
+<span class="tex">X</span>
+có một phủ mở
+<span class="tex">\mathcal V</span>
+hữu hạn địa phương và mịn hơn
+<span class="keep"><span class="tex">\mathcal U</span>,</span>
+nghĩa là mỗi
+<span class="tex">V\in\mathcal V</span>
+nằm trong một
+<span class="tex">U\in\mathcal U</span>
+nào đó.</p>
+<p><strong>Phân hoạch đơn vị:</strong> trong không gian paracompact
+Hausdorff, với mỗi phủ mở
+<span class="tex">(U_i)_{i\in I}</span>
+có các hàm liên tục
+<span class="tex">\varphi_i\colon X\to[0;\ 1]</span>
+sao cho
+<span class="keep"><span class="tex">\sum_i\varphi_i=1</span>.</span>
+Các tập đóng
+<span class="tex">\overline{\{\varphi_i\ne0\}}</span>
+hữu hạn địa phương, và tập thứ
+<span class="tex">i</span>
+nằm trong
+<span class="keep"><span class="tex">U_i</span>.</span></p>
+<p><strong>Định lý Stone:</strong> mọi không gian khả metric đều
+paracompact.</p>
+<p><strong>Những điều đã biết khác:</strong> mọi không gian compact đều
+paracompact, và mọi không gian paracompact Hausdorff đều chuẩn tắc
+(Dieudonné). Chỉ riêng tính paracompact thì chưa cho ta metric.</p>
+</blockquote>
+<p>Tập
+<span class="tex">\{\varphi_i\ne0\}</span>
+gồm mọi điểm mà tại đó hàm
+<span class="tex">\varphi_i</span>
+khác
+<span class="keep"><span class="tex">0</span>,</span>
+còn dấu gạch ngang trên đầu là lấy thêm cả mép. Trong một họ, cùng một
+tập có thể có mặt hai lần, nên mỗi tập mang một tên
+<span class="tex">i</span>
+lấy từ tập tên
+<span class="keep"><span class="tex">I</span>.</span>
+Có những cuốn sách đòi không gian paracompact phải là Hausdorff nữa.</p>
+</section>
+<section id="sổ-tay-của-alice" class="part notebook">
+<h2>Sổ tay của Alice</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Ý tưởng</th>
+<th>Hình ảnh để nhớ</th>
+<th>Dùng để làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phủ mở</td>
+<td>Nhà nào cũng nằm trong một vùng</td>
+<td>Biết chắc không ai bị quên</td>
+</tr>
+<tr>
+<td>Hữu hạn địa phương</td>
+<td>Đứng ở nhà nào nhìn gần cũng không thấy đám đông</td>
+<td>Cộng và ghép vô hạn thứ mà không sợ</td>
+</tr>
+<tr>
+<td>Phủ mịn hơn</td>
+<td>Vùng mới nằm gọn trong vùng cũ</td>
+<td>Lập lại nền nếp khi gạch bớt không ăn thua</td>
+</tr>
+<tr>
+<td>Paracompact</td>
+<td>Con phố giữ được sắc lệnh với mọi phủ</td>
+<td>Làm việc với vô hạn vùng như thể chỉ có vài vùng</td>
+</tr>
+<tr>
+<td>Phân hoạch đơn vị</td>
+<td>Người này làm 0,7, người kia làm 0,3</td>
+<td>Ghép quy tắc của các vùng thành một quy tắc cho cả thành phố</td>
+</tr>
+<tr>
+<td>Định lý Stone</td>
+<td>Rộng ba bước, quả cầu một bước</td>
+<td>Biết rằng thành phố nào có thước cũng paracompact</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="thử-nghĩ-xem" class="part think">
+<h2>Thử nghĩ xem</h2>
+<ol>
+<li>Trên Phố Dài, cho mỗi nhà có số nguyên
+<span class="tex">n</span>
+một vùng từ
+<span class="tex">n-2</span>
+đến
+<span class="keep"><span class="tex">n+2</span>.</span>
+Bao nhiêu vùng chứa nhà số
+<span class="keep"><span class="tex">0</span>,</span>
+bao nhiêu vùng chứa nhà
+<span class="keep"><span class="tex">\text{0,5}</span>?</span>
+Họ này có hữu hạn địa phương không?</li>
+<li>Trong một thành phố, mỗi nơi ở một mình trong một tập mở, và có vô
+số nơi. Vì sao thành phố ấy paracompact?</li>
+<li>Trong các vòng của đội cứu hỏa, giả sử quả cầu có bán kính hai bước,
+còn chỗ rộng quanh nhà vẫn là ba bước. Lập luận hỏng ở chỗ nào?</li>
+</ol>
+<div class="answers">
+<p><strong>Lời giải</strong></p>
+<ol>
+<li>Nhà số
+<span class="tex">0</span>
+nằm trong các vùng với
+<span class="keep"><span class="tex">n=-1,0,1</span>,</span>
+vậy là ba vùng. Nhà
+<span class="tex">\text{0,5}</span>
+nằm trong các vùng với
+<span class="keep"><span class="tex">n=-1,0,1,2</span>,</span>
+vậy là bốn. Họ này hữu hạn địa phương, vì chừa mỗi bên nhà một khoảng
+<span class="tex">\text{0,5}</span>
+thì nhiều nhất năm vùng lấn vào.</li>
+<li>Cho mỗi nơi một vùng riêng chỉ chứa nơi ấy. Vùng nào cũng nằm trong
+một vùng cũ, và lân cận chỉ gồm chính nơi ấy thì có đúng một vùng lấn
+vào.</li>
+<li>Hai nhà của hai đội khác nhau cách nhau ít nhất ba bước, mà hai quả
+cầu lấy đi bốn bước. Vậy hai quả cầu có thể chạm nhau, và giữa các vùng
+trong cùng một vòng không còn quãng cách nào nữa.</li>
+</ol>
+</div>
+</section>
+<section id="ghi-chú-lịch-sử" class="part history">
+<h2>Ghi chú lịch sử</h2>
+<p><strong>Từ chứng minh dài đến một trang giấy.</strong> Năm 1948,
+Arthur Stone chứng minh rằng mọi không gian metric đều paracompact,
+trong một bài báo sáu trang. Năm 1969, Mary Ellen Rudin công bố một
+chứng minh mới, gói gọn trong một trang. Đó chính là các vòng mà những
+đội cứu hỏa vừa đi. Bà Rudin quê ở Leakey, bang Texas. Đến năm 1971 bà
+vẫn giữ chức giảng viên, rồi được phong thẳng lên giáo sư. Nói về cách
+làm việc của mình, bà bảo bà chưa bao giờ thấy phiền khi nằm làm toán
+trên chiếc ghế dài giữa phòng khách, mặc cho lũ con leo trèo khắp
+người.</p>
+<p><strong>Xếp hàng không miễn phí.</strong> Các chứng minh của Stone và
+của Rudin xếp các vùng thành hàng, và muốn vậy phải dùng tiên đề chọn.
+Dùng cho tiện thôi chăng? Không: năm 1998, Good, Tree và Watson đã chứng
+minh rằng thiếu nó thì không xong. Họ bỏ tiên đề chọn ra khỏi các tiên
+đề quen dùng của lý thuyết tập hợp. Khi đó không suy ra được định lý
+Stone, dù có thêm một dạng yếu cho phép chọn lần lượt từng cái một. Năm
+2020, Samuel Corson chứng minh điều tương tự với một tiên đề yếu khác.
+Vậy điều ta chỉ nhắc trong ngoặc đơn lúc xếp hàng lại là thứ định lý
+không thể thiếu.</p>
+<div class="source">
+<p>Nguồn: A. H. Stone, “Paracompactness and product spaces”, Bulletin of
+the AMS 54 (1948). M. E. Rudin, “A new proof that metric spaces are
+paracompact”, Proceedings of the AMS 20 (1969). J. J. O’Connor và E. F.
+Robertson, “Mary Ellen Rudin”, MacTutor. C. Good, I. J. Tree và W. S.
+Watson, “On Stone’s theorem and the axiom of choice”, Proceedings of the
+AMS 126 (1998), theo lời thuật của S. M. Corson, “The independence of
+Stone’s theorem from the Boolean prime ideal theorem”, arXiv:2001.06513
+(2020).</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/G1/10-03/">← 10.3 Nửa đêm trong cung điện</a><a href="/vi/tales/read/G1/">Các truyện của G1</a><a rel="next" href="/vi/tales/read/G1/10-05/">10.5 Tấm bưu thiếp từ thành phố Ẩn Sĩ →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.4.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+  </div>
+</footer>
+</body>
+</html>

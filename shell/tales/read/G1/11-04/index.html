@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hide and Seek on a Map Full of Threads: Math 3.0 Tales</title>
+<meta name="description" content="Hide and Seek on a Map Full of Threads, a tale of Math 3.0. The World That Would Not Tear, chapter 11: The World with No Lost Points.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/G1/11-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/G1/11-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/G1/11-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/G1/11-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/G1/11-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/G1/">G1 · The World That Would Not Tear</a> · Chapter 11. The World with No Lost Points</p>
+<h1>Hide and Seek on a Map Full of Threads</h1>
+</header>
+<p>The geographers of the castle had one rule for their work: a map is
+finished when no white is left on it. They did not colour. They laid
+black silk threads across the sheet, because the last map had been
+painted and still smelled. One thread stood upright through the middle
+and one lay across it, then there were two at one third and two at two
+thirds, and so on, for every fraction. The spools came in a crate with a
+list, and the list had no last line.</p>
+<p>The map was one metre wide and one metre high, and it showed the
+whole castle with everybody who lived there. Baire looked at it for a
+long time. He had been missing for eleven years himself, and he knew
+something about places that nobody finds. He said that he could always
+hide on this map, and that they might lay as many threads as they
+pleased.</p>
+<h2 id="what-is-thin">What is thin?</h2>
+<p>The geographers were sure of their case because of a small word.
+Their threads were thin, of course. But they had so many. Before one can
+bet on this, one has to know what thin means, and it does not mean
+short. A thread can run from edge to edge, or wind about like a
+brook.</p>
+<p>Take a disc on the map, as small as you like. If each disc contains a
+smaller disc without any point of a set in it, the set is called
+<strong>nowhere dense</strong>. This is our word for thin. A single dot
+is nowhere dense, because beside the dot there is room. A thread is too.
+A blot of ink is not, however small it is. Put the disc inside the blot,
+and there is no white in it.</p>
+<figure>
+<img alt="Figure 1. A dot, a thread and a blot. In each disc with a dot or a thread there is a smaller disc that is free. In the disc inside the blot there is none. A solid edge belongs to the disc." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree discs, one with a dot, one with a thread and one inside a blot. The first two have a smaller free disc in them%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Ctext x='120' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ea dot%3C/text%3E%3Ctext x='350' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ea thread%3C/text%3E%3Ctext x='580' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ea blot%3C/text%3E%3Ccircle cx='120.0' cy='120.0' r='88.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ccircle cx='112' cy='128' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='156.0' cy='82.0' r='28.0' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='156' y='87' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efree%3C/text%3E%3Ccircle cx='350.0' cy='120.0' r='88.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Cpolyline points='236,170 278,146 306,158 336,130 372,128 398,92 430,80 464,54' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='386.0' cy='160.0' r='28.0' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='386' y='165' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efree%3C/text%3E%3Cpath d='M478 116C470 60 520 14 586 18C650 12 694 66 684 124C690 186 640 226 580 220C520 230 474 180 478 116Z' fill='%232b2b2b' fill-opacity='0.32' /%3E%3Ccircle cx='580.0' cy='120.0' r='58.0' fill='%232a6fbb' fill-opacity='0.1' stroke='%232a6fbb' stroke-width='3'/%3E%3Ctext x='580' y='125' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3Enothing free%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. A dot, a thread and a blot. In
+each disc with a dot or a thread there is a smaller disc that is free.
+In the disc inside the blot there is none. A solid edge belongs to the
+disc.</figcaption>
+</figure>
+<p>Now take many thin things together. Two threads are thin, and so are
+a hundred. The first thread leaves a free disc, in this one the second
+thread leaves a smaller one, and after a hundred turns there is still a
+disc without any thread. With a list that has no end, this does not work
+any more. All the threads of the crate together go through each disc on
+the map, since there are fractions everywhere. No disc stays free. So a
+list of thin sets can make something that is not thin at all. One needs
+a second word for it: a set that is made of a list of nowhere dense sets
+is called <strong>meagre</strong>.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>On the map</th>
+<th>Is there a free disc in each disc?</th>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a dot, a thread, a hundred threads</td>
+<td>yes</td>
+<td>nowhere dense</td>
+</tr>
+<tr>
+<td>all the threads of the crate together</td>
+<td>no</td>
+<td>meagre, but not nowhere dense</td>
+</tr>
+<tr>
+<td>a blot</td>
+<td>no</td>
+<td>not nowhere dense, and is it meagre?</td>
+</tr>
+</tbody>
+</table>
+<p>The last question is the bet. If a blot could be made of a list of
+threads, the whole map could perhaps be covered too.</p>
+<h2 id="baire-takes-a-quarter">Baire takes a quarter</h2>
+<p>They agreed on a game. Baire puts a paper disc on the map, with its
+edge, and says that he is somewhere under it. The geographers lay a
+thread. Then Baire may take a smaller disc inside the last one, and it
+is the turn of the next thread. The geographers were even allowed to
+choose from the crate what they liked, in any order. A thread counts
+when it is laid, so if they want to use the whole crate, each thread
+must have its turn at some time. Alice thought that this was fair. If
+Baire wins against people who see where he is, he will certainly win
+against a list that was written before.</p>
+<p>The first disc had its centre in the middle of the map and a radius
+of
+<span class="tex">40</span>
+centimetres. The geographers did what everybody would do, and laid the
+thread right through the centre.</p>
+<p>Baire’s answer was always the same. He went half a radius away from
+the thread and took a disc with a quarter of the old radius.</p>
+<figure>
+<img alt="Figure 2. One turn of the game. The new centre is half a radius away from the thread, and the new radius is a quarter of the old one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA disc of radius r with a thread through its centre, and beside the thread a disc of radius r/4 whose centre is r/2 away%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Ccircle cx='270.0' cy='165.0' r='146.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Cline x1='270' y1='4' x2='270' y2='344' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='343.0' cy='165.0' r='36.5' fill='%23d9730d' fill-opacity='0.3' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ccircle cx='270' cy='165' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='343' cy='165' r='5' fill='%23d9730d'/%3E%3Cline x1='270' y1='227' x2='343' y2='227' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='270' y1='221' x2='270' y2='233' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='343' y1='221' x2='343' y2='233' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='306.5' y='251' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Er/2%3C/text%3E%3Cline x1='343' y1='173' x2='343' y2='225' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='270' y1='165' x2='128.24' y2='130.07' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='252' y='73' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eradius r%3C/text%3E%3Cline x1='357' y1='151' x2='452' y2='78' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='458' y='78' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eradius r/4%3C/text%3E%3Ctext x='280' y='338' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethread%3C/text%3E%3Cg transform='translate(560 290) scale(-1 1)'%3E%3Cpath d='M-6 -22.5 L-6 -3 L0 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.5 L7 -3 L13 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -96.0 L11 -96.0 L15 -18.5 L-15 -18.5 Z' fill='%234b6b62' stroke='%234b6b62' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-90.0' x2='26.7' y2='-52.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-90.0' x2='26.7' y2='-52.9' stroke='%234b6b62' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-52.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-115.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -98.0 L11 -98.0 L14 -32.5 L-4 -32.5 Z' fill='%239b2f3f'/%3E%3Ccircle cx='6' cy='-86.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-72.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-58.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-15 -111.0 C-19 -118.0 -16 -124.0 -9 -125.0 C-8 -119.0 -10 -114.0 -15 -111.0 Z' fill='%234a3a2c'/%3E%3Cpath d='M-13 -123.0 L-10 -142.0 C-4 -146.0 8 -146.0 12 -141.0 L13 -123.0 Z' fill='%234a3a2c'/%3E%3Cpath d='M-13 -127.0 L13 -127.0' stroke='%23c79a2b' stroke-width='4'/%3E%3Cpath d='M-23 -123.0 L23 -123.0' stroke='%234a3a2c' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M0 -107.0 C3 -112.0 6 -111.0 8 -109.0 C10 -111.0 14 -112.0 18 -108.0' fill='none' stroke='%234a3a2c' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. One turn of the game. The new
+centre is half a radius away from the thread, and the new radius is a
+quarter of the old one.</figcaption>
+</figure>
+<p>Two short sums show that this is always allowed. The new centre is at
+least
+<span class="tex">\frac r2</span>
+away from the thread, and the new disc reaches only
+<span class="keep"><span class="tex">\frac r4</span>,</span>
+so it does not touch the thread. And from the old centre to the farthest
+point of the new disc it is at most
+<span class="keep"><span class="tex">\frac r2+\frac r4=\frac34r</span>.</span>
+So the new disc lies inside the old one, and does not even come near its
+edge.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Thread</th>
+<th>goes through</th>
+<th>Baire’s new centre (cm from the left, cm from below)</th>
+<th>new radius (cm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>50 cm, upright</td>
+<td>70, 50</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>50 cm, lying</td>
+<td>70, 55</td>
+<td>2.5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>70 cm, upright</td>
+<td>68.75, 55</td>
+<td>0.625</td>
+</tr>
+<tr>
+<td>4</td>
+<td>55 cm, lying</td>
+<td>68.75, 54.6875</td>
+<td>0.156</td>
+</tr>
+<tr>
+<td>5</td>
+<td>68.75 cm, upright</td>
+<td>68.828, 54.6875</td>
+<td>0.039</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 3. The first four threads. Each picture shows the last disc four times as large, with the thread that is laid through it and the next disc." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour discs with radius 40, 10, 2.5 and 0.625 centimetres, each with a thread through the centre and the next disc beside it%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Ccircle cx='92.0' cy='100.0' r='72.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Cline x1='92' y1='14' x2='92' y2='186' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='128.0' cy='100.0' r='18.0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='26' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='92' y='216' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Er = 40 cm%3C/text%3E%3Cline x1='168' y1='212' x2='186' y2='212' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpolygon points='196,212 185,216.95 185,207.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='264.0' cy='100.0' r='72.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Cline x1='180' y1='100' x2='348' y2='100' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='264.0' cy='64.0' r='18.0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='198' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='264' y='216' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Er = 10 cm%3C/text%3E%3Cline x1='340' y1='212' x2='358' y2='212' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpolygon points='368,212 357,216.95 357,207.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='436.0' cy='100.0' r='72.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Cline x1='436' y1='14' x2='436' y2='186' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='400.0' cy='100.0' r='18.0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='370' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='436' y='216' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Er = 2.5 cm%3C/text%3E%3Cline x1='512' y1='212' x2='530' y2='212' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpolygon points='540,212 529,216.95 529,207.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='608.0' cy='100.0' r='72.0' fill='%232a6fbb' fill-opacity='0.13' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Cline x1='524' y1='100' x2='692' y2='100' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='608.0' cy='136.0' r='18.0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='542' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='608' y='216' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Er = 0.625 cm%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The first four threads. Each
+picture shows the last disc four times as large, with the thread that is
+laid through it and the next disc.</figcaption>
+</figure>
+<p>After the tenth thread the radius was less than half a thousandth of
+a millimetre, and Oliver could not find the disc even with a magnifying
+glass. He was for calling it a draw. The geographers would never use up
+the crate, and Baire would never have his last disc, so who had won?</p>
+<p>To answer this, nobody has to lay all the threads. Whatever the
+geographers choose, the rule says what each disc will be. Look at the
+centres of all these discs. From turn
+<span class="tex">n</span>
+on, all centres lie in disc
+<span class="keep"><span class="tex">n</span>,</span>
+and the discs become as small as one likes. So the centres are a Cauchy
+walk. The map is complete, and a Cauchy walk arrives at a place
+<span class="tex">p</span>
+of the map. From some turn on, the whole walk is in disc
+<span class="keep"><span class="tex">n</span>,</span>
+and this disc has its edge, so the walk cannot slip out in the end:
+<span class="tex">p</span>
+is in disc
+<span class="tex">n</span>
+too. This is true for each
+<span class="keep"><span class="tex">n</span>.</span>
+Disc
+<span class="tex">n</span>
+does not touch thread
+<span class="keep"><span class="tex">n</span>.</span>
+So
+<span class="tex">p</span>
+does not lie on the first thread, nor on the second, nor on any thread
+that is ever laid. And if each thread of the crate has its turn, he lies
+on none of them.</p>
+<div class="verse">
+<p><strong>Beside the String</strong></p>
+<div class="line-block">You lay your thread. I step aside<br>
+    And draw a smaller ring.<br>
+You lay the next, and once again<br>
+    I stand beside the string.<br>
+<br>
+You never miss by very much,<br>
+    But miss me, every one.<br>
+When all your threads have had their turn,<br>
+    I’m sitting in the sun.</div>
+</div>
+<p>Baire took the notebook from his pocket. For the first time in his
+life he had walked and had known before the first step that he would
+arrive.</p>
+<h2 id="what-the-game-proves">What the game proves</h2>
+<p>Nothing in it depended on straight threads. A thin set leaves a free
+disc in each disc, and then Baire takes one a little smaller that lies
+inside. And he did not have to begin in the middle. He can begin with
+any disc that you point at. This is the <strong>Baire category
+theorem</strong>: in a complete land a list of nowhere dense sets never
+covers a disc, not even the smallest one. In each region there is
+somebody who is not hit. So a blot is not meagre, and in each region of
+the map some white is left for ever.</p>
+<p>It gives more than one hiding place. Suppose that somebody makes a
+list of all hiding places on the map. Then lay a dot on each of them.
+The threads and the dots together are still a list of thin sets, and
+Baire hides again, at a place that is missing from the list. So there
+are uncountably many hiding places.</p>
+<p>One can also say the theorem with doors. What a closed thin set
+leaves free is an open door that lets somebody through in each region of
+the land. An open set that has points in each region is called open and
+<strong>dense</strong>. The theorem says: behind a list of open dense
+doors there are residents in each region. A land in which this is true
+for every such list is called a <strong>Baire space</strong>. (Books use
+the same two words for the tree of tickets in the last tale. That is one
+single land. Here it is a property that many lands have.)</p>
+<p>Each rule of the game had its work to do.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>What we used</th>
+<th>What it gives</th>
+<th>What happens without it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>each set is thin</td>
+<td>a free disc for the next turn</td>
+<td>one blot covers everything</td>
+</tr>
+<tr>
+<td>the sets are on a list</td>
+<td>each has its turn</td>
+<td>one dot for each place covers the map</td>
+</tr>
+<tr>
+<td>the discs have their edge</td>
+<td>the end of the walk is still inside</td>
+<td>the intervals
+<span class="tex">0&lt;x&lt;\frac1n</span>
+lie one in the other, and no place is in all of them</td>
+</tr>
+<tr>
+<td>the discs shrink and the land is complete</td>
+<td>a place where the walk arrives</td>
+<td>the game among fractions</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-same-game-among-fractions">The same game among
+fractions</h2>
+<p>The last line of the table is the Kingdom of Fractions. Play the game
+on its road from
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">1</span>.</span>
+The geographers have small flags now, one for each house:
+<span class="tex">0,1,\frac12,\frac13,\frac23</span>
+and so on. One house is a thin set there, since beside each house there
+are others. Baire begins with the piece from
+<span class="tex">\frac18</span>
+to
+<span class="keep"><span class="tex">\frac78</span>,</span>
+so the first two flags stand outside. After this he moves as before. If
+a flag stands in his interval, he goes half a radius away from it and
+takes a quarter. If it stands outside, he need not move at all. All
+moves are allowed, the intervals lie one in the other, and their centres
+are a Cauchy walk. And at the end nobody is at home. There cannot be
+anybody, because each house of the kingdom has got its flag.</p>
+<figure>
+<img alt="Figure 4. The game among fractions, with the flags that hit Baire’s interval. Each strip shows the last interval in large, with rounded numbers at its ends. The walk goes on well, but the place to which it leads has no house." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour strips. The flags 1/2, 1/3, 1/4 and 3/11 stand in the intervals, and the next interval lies beside the flag%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='40' y1='62' x2='660' y2='62' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='40' y1='53' x2='40' y2='71' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='660' y1='53' x2='660' y2='71' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='40' y='88' fill='%232b2b2b' text-anchor='start' font-size='14'%3E0.125%3C/text%3E%3Ctext x='660' y='88' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.875%3C/text%3E%3Crect x='117.5' y='53' width='155' height='18' rx='0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2'/%3E%3Cline x1='350' y1='62' x2='350' y2='18' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='350,18 374,26 350,35' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='350' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/2%3C/text%3E%3Cpolygon points='117.5,73 272.5,73 660,139 40,139' fill='%23d9730d' fill-opacity='0.09'/%3E%3Cline x1='40' y1='150' x2='660' y2='150' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='40' y1='141' x2='40' y2='159' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='660' y1='141' x2='660' y2='159' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='40' y='176' fill='%232b2b2b' text-anchor='start' font-size='14'%3E0.219%3C/text%3E%3Ctext x='660' y='176' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.406%3C/text%3E%3Crect x='117.5' y='141' width='155' height='18' rx='0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2'/%3E%3Cline x1='418.89' y1='150' x2='418.89' y2='106' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='418.89,106 442.89,114 418.89,123' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='418.89' y='174' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/3%3C/text%3E%3Cpolygon points='117.5,161 272.5,161 660,227 40,227' fill='%23d9730d' fill-opacity='0.09'/%3E%3Cline x1='40' y1='238' x2='660' y2='238' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='40' y1='229' x2='40' y2='247' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='660' y1='229' x2='660' y2='247' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='40' y='264' fill='%232b2b2b' text-anchor='start' font-size='14'%3E0.242%3C/text%3E%3Ctext x='660' y='264' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.289%3C/text%3E%3Crect x='427.5' y='229' width='155' height='18' rx='0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2'/%3E%3Cline x1='143.33' y1='238' x2='143.33' y2='194' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='143.33,194 167.33,202 143.33,211' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='143.33' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/4%3C/text%3E%3Cpolygon points='427.5,249 582.5,249 660,315 40,315' fill='%23d9730d' fill-opacity='0.09'/%3E%3Cline x1='40' y1='326' x2='660' y2='326' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='40' y1='317' x2='40' y2='335' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='660' y1='317' x2='660' y2='335' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='40' y='352' fill='%232b2b2b' text-anchor='start' font-size='14'%3E0.271%3C/text%3E%3Ctext x='660' y='352' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.283%3C/text%3E%3Crect x='427.5' y='317' width='155' height='18' rx='0' fill='%23d9730d' fill-opacity='0.35' stroke='%23d9730d' stroke-width='2'/%3E%3Cline x1='105.76' y1='326' x2='105.76' y2='282' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='105.76,282 129.76,290 105.76,299' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='105.76' y='350' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3/11%3C/text%3E%3Ctext x='350' y='384' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eand so on: no house at the end%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The game among fractions, with
+the flags that hit Baire’s interval. Each strip shows the last interval
+in large, with rounded numbers at its ends. The walk goes on well, but
+the place to which it leads has no house.</figcaption>
+</figure>
+<p>So the Kingdom of Fractions is not a Baire space. This answers the
+question on which Baire had spent his boots. Read the theorem once more:
+it speaks of doors, of open and of dense, and a ruler is not mentioned.
+We used a complete ruler only to prove it. If there were any complete
+ruler at all that fits the open sets of the kingdom, however bent and
+cunning, the theorem would be true there. It is false there. So there is
+no such ruler, and nobody has to look for it any more.</p>
+<p>Oliver asked in a small voice what this meant for his castle with the
+board <em>Fractions only</em>. Tale 11.2 gave each list of doors a
+complete ruler, so there can be no castle for fractions only. But one
+can also meet the strangers in person. What door
+<span class="tex">n</span>
+sends away is a closed set, and it contains no interval, because there
+are fractions in each interval and this door lets them all in. So it is
+thin. Take these thin sets, one for each door, and add each fraction as
+a single dot. This is a list. By the theorem there is somebody on the
+road who is not hit by it. He comes through all of Oliver’s doors, and
+he is not a fraction. In fact there are uncountably many like him.</p>
+<div class="verse">
+<p><strong>Roll-Call</strong></p>
+<div class="line-block">He called the fractions, one by one,<br>
+    And each of them was there.<br>
+Between two names he heard a sound,<br>
+    A footstep on the stair.<br>
+<br>
+He shouted: “Is there someone else?”<br>
+    And held the lamp ahead.<br>
+“There’s no one here but fractions, sir,”<br>
+    A hundred strangers said.</div>
+</div>
+<p>There is something odd about these strangers. The gaps of door
+<span class="tex">n</span>
+are at most
+<span class="tex">\frac4n</span>
+long altogether, and all residents of the castle live in these gaps.
+This is true for each
+<span class="keep"><span class="tex">n</span>,</span>
+so they fit into gaps that are together as short as one likes. A set
+like this has length
+<span class="keep"><span class="tex">0</span>.</span>
+Those who were sent away fill the whole length of the road, and they are
+only a list of thin sets. Short and thin are two different kinds of
+small, and a set can be large in one sense and small in the other.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Residents of the castle</th>
+<th>Those who were sent away</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>length</td>
+<td><span class="tex">0</span></td>
+<td>the whole road</td>
+</tr>
+<tr>
+<td>a list of thin sets?</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 5. Two ways to be small, and four sets on the road from 0 to 1. The residents are few thin lines, drawn much too thick, and those who were sent away are all the rest of the road." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table of four sets: the fractions, the residents, those who were sent away, and the whole road%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Ctext x='265' y='36' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ea list of thin sets%3C/text%3E%3Ctext x='545' y='36' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Enot a list of thin sets%3C/text%3E%3Ctext x='62' y='119' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Elength 0%3C/text%3E%3Ctext x='62' y='245' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Efull length%3C/text%3E%3Crect x='130' y='56' width='270' height='116' rx='6' fill='%232a6fbb' fill-opacity='0.12' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='265' y='92' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethe fractions%3C/text%3E%3Ccircle cx='160' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='167' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='174' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='181' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='188' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='195' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='202' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='209' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='216' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='223' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='230' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='237' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='244' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='251' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='258' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='265' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='272' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='279' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='286' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='293' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='300' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='307' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='314' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='321' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='328' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='335' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='342' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='349' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='356' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='363' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Ccircle cx='370' cy='134' r='1.8' fill='%232b2b2b'/%3E%3Crect x='410' y='56' width='270' height='116' rx='6' fill='%23d9730d' fill-opacity='0.12' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='545' y='92' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethe residents%3C/text%3E%3Cline x1='444.2' y1='123' x2='444.2' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='458.9' y1='123' x2='458.9' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='467.3' y1='123' x2='467.3' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='490.4' y1='123' x2='490.4' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='505.1' y1='123' x2='505.1' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='509.3' y1='123' x2='509.3' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='534.5' y1='123' x2='534.5' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='549.2' y1='123' x2='549.2' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='566' y1='123' x2='566' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='572.3' y1='123' x2='572.3' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='595.4' y1='123' x2='595.4' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='614.3' y1='123' x2='614.3' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='620.6' y1='123' x2='620.6' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='643.7' y1='123' x2='643.7' y2='145' stroke='%232b2b2b' stroke-width='0.9' stroke-linecap='round'/%3E%3Crect x='130' y='182' width='270' height='116' rx='6' fill='%23d9730d' fill-opacity='0.12' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='265' y='218' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethose who were sent away%3C/text%3E%3Crect x='160' y='249' width='210' height='22' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Cline x1='164.2' y1='248' x2='164.2' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='178.9' y1='248' x2='178.9' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='187.3' y1='248' x2='187.3' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='210.4' y1='248' x2='210.4' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='225.1' y1='248' x2='225.1' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='229.3' y1='248' x2='229.3' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='254.5' y1='248' x2='254.5' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='269.2' y1='248' x2='269.2' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='286' y1='248' x2='286' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='292.3' y1='248' x2='292.3' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='315.4' y1='248' x2='315.4' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='334.3' y1='248' x2='334.3' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='340.6' y1='248' x2='340.6' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Cline x1='363.7' y1='248' x2='363.7' y2='272' stroke='%23fff' stroke-width='0.9' stroke-linecap='round'/%3E%3Crect x='410' y='182' width='270' height='116' rx='6' fill='%232a6fbb' fill-opacity='0.12' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='545' y='218' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethe whole road%3C/text%3E%3Crect x='440' y='249' width='210' height='22' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Two ways to be small, and four
+sets on the road from 0 to 1. The residents are few thin lines, drawn
+much too thick, and those who were sent away are all the rest of the
+road.</figcaption>
+</figure>
+<h2 id="rooms-with-lids">Rooms with lids</h2>
+<p>Not every land has a ruler. Can one play there too? Baire needed a
+place at the end of his walk, and there is another thing that gives such
+places: the suitcase from Chapter 5, compactness. Suppose that any two
+different points of the land have regions that do not touch, and that
+around each point there is a small room which is compact when one puts
+the lid on, that is, when one adds its edge. Such a land is called
+<strong>locally compact Hausdorff</strong>.</p>
+<p>Then Baire takes rooms with lids instead of discs. The next thin set
+leaves a free region in his room. Around a point of this region he takes
+a room so small that its lid is still inside. (Here one needs that two
+points can be kept apart.) The rooms lie one in the other, and none of
+them is empty. The first one is compact, and in a compact room closed
+sets that lie one in the other like this have a common point. This is
+the rule about rugs from Chapter 5: if open rugs cover a compact room, a
+few of them are enough. Take as rugs what lies outside the second room,
+outside the third and so on. If the rooms had no common point, the rugs
+would cover the first room, a few would be enough, and then one of the
+rooms would be empty. So somebody is hidden again.</p>
+<figure>
+<img alt="Figure 6. Rooms with lids, one in the other, each beside the next thread. No radius is needed. The first room is compact, and so there is a point that lies in all of them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree rooms of irregular shape, one in the other, each beside the next thread. A point lies in all of them%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cpolygon points='468.06,165 472.78,185.53 470.8,206.41 461.68,226.38 445.85,244.15 424.54,258.75 399.51,269.66 372.68,276.91 345.76,281.1 319.9,283.13 295.57,284.06 272.52,284.74 250,285.66 227.1,286.78 203.07,287.6 177.67,287.24 151.28,284.69 124.93,279.09 100.09,269.94 78.36,257.19 61.16,241.32 49.38,223.17 43.29,203.77 42.46,184.13 45.96,165 52.64,146.81 61.42,129.63 71.58,113.27 82.86,97.45 95.5,82.01 110.06,67.04 127.16,52.94 147.23,40.4 170.28,30.28 195.79,23.38 222.78,20.28 250,21.13 276.2,25.68 300.43,33.25 322.23,42.93 341.71,53.81 359.46,65.15 376.32,76.57 393.08,88.15 410.13,100.28 427.27,113.6 443.64,128.68 457.8,145.85' fill='%232a6fbb' fill-opacity='0.1' stroke='%232a6fbb' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpolygon points='468.06,165 472.78,185.53 470.8,206.41 461.68,226.38 445.85,244.15 424.54,258.75 399.51,269.66 372.68,276.91 345.76,281.1 319.9,283.13 295.57,284.06 272.52,284.74 250,285.66 227.1,286.78 203.07,287.6 177.67,287.24 151.28,284.69 124.93,279.09 100.09,269.94 78.36,257.19 61.16,241.32 49.38,223.17 43.29,203.77 42.46,184.13 45.96,165 52.64,146.81 61.42,129.63 71.58,113.27 82.86,97.45 95.5,82.01 110.06,67.04 127.16,52.94 147.23,40.4 170.28,30.28 195.79,23.38 222.78,20.28 250,21.13 276.2,25.68 300.43,33.25 322.23,42.93 341.71,53.81 359.46,65.15 376.32,76.57 393.08,88.15 410.13,100.28 427.27,113.6 443.64,128.68 457.8,145.85' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpolyline points='30,222 110,190 180,178 246,132 320,92 390,40 440,18' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpolygon points='423.87,212 424.58,221.06 421.96,229.99 416.24,238.28 407.97,245.55 397.9,251.59 386.8,256.43 375.32,260.24 363.86,263.29 352.54,265.86 341.27,268.09 329.83,270.03 318,271.51 305.71,272.27 293.12,271.98 280.58,270.35 268.63,267.23 257.84,262.63 248.72,256.74 241.55,249.88 236.36,242.44 232.9,234.77 230.77,227.1 229.52,219.52 228.78,212 228.42,204.38 228.57,196.52 229.59,188.35 232.03,179.95 236.44,171.58 243.19,163.68 252.39,156.78 263.82,151.39 276.9,147.91 290.83,146.52 304.78,147.16 318,149.5 330.01,153.08 340.68,157.33 350.21,161.77 359.05,166.08 367.71,170.16 376.64,174.13 386,178.3 395.64,183.05 405.04,188.71 413.44,195.48 419.98,203.33' fill='%232a6fbb' fill-opacity='0.16' stroke='%232a6fbb' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpolygon points='423.87,212 424.58,221.06 421.96,229.99 416.24,238.28 407.97,245.55 397.9,251.59 386.8,256.43 375.32,260.24 363.86,263.29 352.54,265.86 341.27,268.09 329.83,270.03 318,271.51 305.71,272.27 293.12,271.98 280.58,270.35 268.63,267.23 257.84,262.63 248.72,256.74 241.55,249.88 236.36,242.44 232.9,234.77 230.77,227.1 229.52,219.52 228.78,212 228.42,204.38 228.57,196.52 229.59,188.35 232.03,179.95 236.44,171.58 243.19,163.68 252.39,156.78 263.82,151.39 276.9,147.91 290.83,146.52 304.78,147.16 318,149.5 330.01,153.08 340.68,157.33 350.21,161.77 359.05,166.08 367.71,170.16 376.64,174.13 386,178.3 395.64,183.05 405.04,188.71 413.44,195.48 419.98,203.33' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpolyline points='196,316 262,250 330,216 382,208 474,236' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpolygon points='346.3,186 347.02,188.46 346.8,190.98 345.55,193.41 343.3,195.59 340.21,197.4 336.52,198.76 332.51,199.67 328.45,200.18 324.52,200.4 320.83,200.45 317.36,200.46 314,200.5 310.61,200.59 307.06,200.67 303.29,200.65 299.33,200.4 295.31,199.8 291.45,198.78 288.01,197.3 285.23,195.41 283.3,193.21 282.28,190.82 282.15,188.38 282.77,186 283.97,183.76 285.55,181.68 287.35,179.74 289.28,177.91 291.34,176.15 293.59,174.43 296.12,172.8 299.02,171.3 302.32,170.03 306,169.09 309.95,168.56 314,168.5 317.97,168.9 321.71,169.7 325.1,170.81 328.14,172.13 330.86,173.55 333.37,175.02 335.79,176.53 338.18,178.09 340.57,179.76 342.84,181.62 344.83,183.7' fill='%23d9730d' fill-opacity='0.5' stroke='%23d9730d' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpolygon points='346.3,186 347.02,188.46 346.8,190.98 345.55,193.41 343.3,195.59 340.21,197.4 336.52,198.76 332.51,199.67 328.45,200.18 324.52,200.4 320.83,200.45 317.36,200.46 314,200.5 310.61,200.59 307.06,200.67 303.29,200.65 299.33,200.4 295.31,199.8 291.45,198.78 288.01,197.3 285.23,195.41 283.3,193.21 282.28,190.82 282.15,188.38 282.77,186 283.97,183.76 285.55,181.68 287.35,179.74 289.28,177.91 291.34,176.15 293.59,174.43 296.12,172.8 299.02,171.3 302.32,170.03 306,169.09 309.95,168.56 314,168.5 317.97,168.9 321.71,169.7 325.1,170.81 328.14,172.13 330.86,173.55 333.37,175.02 335.79,176.53 338.18,178.09 340.57,179.76 342.84,181.62 344.83,183.7' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' stroke-linejoin='round'/%3E%3Ccircle cx='316' cy='187' r='4.5' fill='%232b2b2b'/%3E%3Cline x1='322' y1='184' x2='500' y2='120' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='506' y='122' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ea point in all rooms%3C/text%3E%3Ctext x='150' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ecompact%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Rooms with lids, one in the
+other, each beside the next thread. No radius is needed. The first room
+is compact, and so there is a point that lies in all of
+them.</figcaption>
+</figure>
+<p>The rooms need not shrink to one point, and nobody can say how large
+they are. For the game it does not matter. There are two ways into the
+theorem, and one land may come in by one and not by the other.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Land</th>
+<th>Complete ruler?</th>
+<th>Locally compact Hausdorff?</th>
+<th>Baire space?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the real line</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the tree of tickets</td>
+<td>yes</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>a board with a dial from
+<span class="tex">0</span>
+to
+<span class="tex">1</span>
+for each real number; a point is one setting of all the dials</td>
+<td>no ruler at all fits</td>
+<td>yes, it is even compact</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the fractions</td>
+<td>no</td>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p>The last line has a consequence that sounds as if it came from
+another book. Take a land of one of the two good kinds that has houses,
+but so few that they fit on a list. Then some house stands alone, with a
+region that contains nobody else. If no house were alone, each house
+would be a thin set, and the whole land would be a list of thin sets.
+The posts at
+<span class="tex">1,\frac12,\frac13,\frac14,\ldots</span>
+together with
+<span class="tex">0</span>
+show it. Each post is alone in a small interval. Only
+<span class="tex">0</span>
+is not.</p>
+<figure>
+<img alt="Figure 7. A compact land whose houses fit on a list. Each post has an interval for itself, drawn with dashed edges. Only 0 has neighbours as near as one likes." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 190' width='700' height='190' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA line with the posts 1, 1/2, 1/3 and so on, each in a small dashed interval, and the point 0%3C/title%3E%3Crect width='700' height='190' fill='%23fff'/%3E%3Cline x1='36' y1='120' x2='674' y2='120' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='610.5' y='100' width='59' height='40' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='610.5' y1='100' x2='610.5' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='669.5' y1='100' x2='669.5' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='640' y1='120' x2='640' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='640' y='166' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Crect x='303.7' y='100' width='82.6' height='40' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='303.7' y1='100' x2='303.7' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='386.3' y1='100' x2='386.3' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='345' y1='120' x2='345' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='345' y='166' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/2%3C/text%3E%3Crect x='226.02' y='100' width='41.3' height='40' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='226.02' y1='100' x2='226.02' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='267.32' y1='100' x2='267.32' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='246.67' y1='120' x2='246.67' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='246.67' y='166' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/3%3C/text%3E%3Crect x='185.11' y='100' width='24.78' height='40' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='185.11' y1='100' x2='185.11' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='209.89' y1='100' x2='209.89' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='197.5' y1='120' x2='197.5' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='197.5' y='166' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/4%3C/text%3E%3Crect x='159.74' y='100' width='16.52' height='40' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='159.74' y1='100' x2='159.74' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='176.26' y1='100' x2='176.26' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='168' y1='120' x2='168' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='168' y='166' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/5%3C/text%3E%3Crect x='142.43' y='100' width='11.8' height='40' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='142.43' y1='100' x2='142.43' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='154.23' y1='100' x2='154.23' y2='140' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='4 3'/%3E%3Cline x1='148.33' y1='120' x2='148.33' y2='80' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='134.29' y1='120' x2='134.29' y2='80' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='123.75' y1='120' x2='123.75' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='115.56' y1='120' x2='115.56' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='109' y1='120' x2='109' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='103.64' y1='120' x2='103.64' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='99.17' y1='120' x2='99.17' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='95.38' y1='120' x2='95.38' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='92.14' y1='120' x2='92.14' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='89.33' y1='120' x2='89.33' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='86.88' y1='120' x2='86.88' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='84.71' y1='120' x2='84.71' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='82.78' y1='120' x2='82.78' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='81.05' y1='120' x2='81.05' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='79.5' y1='120' x2='79.5' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='78.1' y1='120' x2='78.1' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='76.82' y1='120' x2='76.82' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='75.65' y1='120' x2='75.65' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='74.58' y1='120' x2='74.58' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='73.6' y1='120' x2='73.6' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='72.69' y1='120' x2='72.69' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='71.85' y1='120' x2='71.85' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='71.07' y1='120' x2='71.07' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='70.34' y1='120' x2='70.34' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cline x1='69.67' y1='120' x2='69.67' y2='80' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='120' r='6' fill='%23d9730d'/%3E%3Ctext x='50' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. A compact land whose houses fit
+on a list. Each post has an interval for itself, drawn with dashed
+edges. Only 0 has neighbours as near as one likes.</figcaption>
+</figure>
+<p>Now start from the other end. If a complete land has houses and none
+of them stands alone, then there are so many that no list is long
+enough. The real line is one of them.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. From thin sets to the game, and from the game to the two kinds of good lands." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 204' width='700' height='204' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: thin, meagre, the game, complete, Baire space, compact rooms%3C/title%3E%3Crect width='700' height='204' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThin%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea free disc everywhere%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMeagre%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea list of thin sets%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe game%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eaway and smaller%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EComplete%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe walk arrives%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBaire space%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esomebody in each region%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECompact rooms%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno ruler needed%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From thin sets to the game, and
+from the game to the two kinds of good lands.</figcaption>
+</figure>
+<p>Baire opened his notebook at the first page and wrote under
+<em>Arrivals</em>: one, on a map, between the threads. The geographers
+rolled up the sheet and sent the crate back. Only Oliver was not
+content. With discs, he said, one always knew how small a room was, here
+and at the other end of the map. With lids nobody could say whether a
+room here was smaller than a room there. Is there something between a
+ruler, which knows every distance, and the open sets, which cannot
+compare two places?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let
+<span class="tex">X</span>
+be a topological space.</p>
+<p><strong>Nowhere dense:</strong> a set
+<span class="tex">A</span>
+whose closure contains no nonempty open set,
+<span class="keep"><span class="tex">\operatorname{int}(\overline A)=\varnothing</span>.</span>
+<strong>Meagre:</strong> a union
+<span class="tex">A_1\cup A_2\cup A_3\cup\ldots</span>
+of nowhere dense sets.</p>
+<p><strong>Baire space:</strong> if
+<span class="tex">U_1,U_2,U_3,\ldots</span>
+are open and dense in
+<span class="keep"><span class="tex">X</span>,</span>
+then
+<span class="tex">\bigcap_nU_n</span>
+is dense in
+<span class="keep"><span class="tex">X</span>.</span>
+This is the same as: no nonempty open set of
+<span class="tex">X</span>
+is meagre.</p>
+<p><strong>Theorem (Baire).</strong>
+<span class="tex">X</span>
+is a Baire space if there is a complete metric for its topology, and
+also if
+<span class="tex">X</span>
+is locally compact and Hausdorff.</p>
+<p><strong>Consequences:</strong>
+<span class="tex">\mathbb Q</span>
+is not a Baire space, so it is not completely metrizable, not locally
+compact and not a
+<span class="tex">G_\delta</span>
+set in
+<span class="keep"><span class="tex">\mathbb R</span>.</span>
+If
+<span class="tex">X</span>
+is not empty, countable, and of one of the two kinds in the theorem,
+then
+<span class="tex">X</span>
+has an isolated point.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\mathbb R</span>
+is the real line and
+<span class="tex">\mathbb Q</span>
+the set of all fractions.
+<span class="tex">\overline A</span>
+is the closure, the set with its edge, and
+<span class="tex">\operatorname{int}</span>
+is the inner part, the largest open set inside. So a nowhere dense set
+has no inner part, even if one adds its edge. An isolated point is one
+that is an open set all by itself. “Dense” means that the set meets each
+nonempty open set.</p>
+<p>For a topological group, a group with a topology that fits it, the
+last statement says more: if it is countable, locally compact and
+Hausdorff, then all its points are isolated, because the multiplication
+by a fixed element moves each point to any other point that one
+likes.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nowhere dense</td>
+<td>A thread: in each disc there is a free disc</td>
+<td>The exact word for thin</td>
+</tr>
+<tr>
+<td>Meagre</td>
+<td>A crate of threads with a list</td>
+<td>Small in the sense of topology</td>
+</tr>
+<tr>
+<td>Baire’s rule</td>
+<td>Half a radius away, a quarter as large</td>
+<td>The proof</td>
+</tr>
+<tr>
+<td>Baire category theorem</td>
+<td>Somebody is hidden in each region</td>
+<td>Show that something exists without naming it</td>
+</tr>
+<tr>
+<td>Fractions</td>
+<td>A flag on each house</td>
+<td>There is no complete ruler for them</td>
+</tr>
+<tr>
+<td>Length 0 but not meagre</td>
+<td>The strangers in Oliver’s castle</td>
+<td>Thin and short are different</td>
+</tr>
+<tr>
+<td>Rooms with lids</td>
+<td>Compact instead of complete</td>
+<td>Lands without a ruler</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>The geographers always lay the thread through the middle, upright
+and lying by turns, and Baire goes right, up, left, down, right and so
+on. At which place
+<span class="tex">p</span>
+does he arrive? It has fractions for its address, so there is a thread
+through it in the crate. Why does this not spoil his victory?</li>
+<li>Can the plane be covered by a list of circles (only the lines, not
+the discs inside)? Can it be covered by circles at all, if one may also
+use single dots and need no list?</li>
+<li>Take the road from
+<span class="tex">0</span>
+to
+<span class="tex">1</span>
+and cut an open gap of length
+<span class="tex">\frac14</span>
+out of the middle. From the middle of each of the
+<span class="tex">2</span>
+pieces cut a gap of length
+<span class="keep"><span class="tex">\frac1{16}</span>,</span>
+from each of the
+<span class="tex">4</span>
+new pieces a gap of length
+<span class="keep"><span class="tex">\frac1{64}</span>,</span>
+and so on. How long are all gaps together? Is what is left nowhere
+dense?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>To the right he goes
+<span class="tex">20</span>
+cm, then back
+<span class="keep"><span class="tex">\frac{20}{16}</span>,</span>
+forward
+<span class="tex">\frac{20}{256}</span>
+and so on. This gives
+<span class="keep"><span class="tex">50+20\cdot\frac{16}{17}=68.82\ldots</span>,</span>
+and upwards it is
+<span class="tex">50+5\cdot\frac{16}{17}=54.70\ldots</span>
+In this game nobody laid the threads through
+<span class="keep"><span class="tex">p</span>.</span>
+If they had, he would have moved away from them at that turn, and would
+have arrived at another place. The hiding place depends on the whole
+list.</li>
+<li>Not by a list, because a circle is nowhere dense and the plane is
+complete. Without a list it is possible: take all circles around one
+point, and this point as a dot.</li>
+<li>The gaps have the length
+<span class="keep"><span class="tex">\frac14+\frac2{16}+\frac4{64}+\ldots=\frac14+\frac18+\frac1{16}+\ldots=\frac12</span>.</span>
+What is left is closed, and after step
+<span class="tex">n</span>
+its pieces are shorter than
+<span class="keep"><span class="tex">\frac1{2^n}</span>,</span>
+so it contains no interval. It is nowhere dense, and still it has half
+of the length of the road.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Interval in interval.</strong> René Baire, the son of a
+tailor in Paris, was a school teacher when he wrote his thesis of 1899
+on functions with jumps. On page 65 he takes a set that is made of a
+list of nowhere dense sets and says that it is “of the first category”.
+Then he chooses in any part of a line an interval without points of the
+first set, in this one an interval without points of the second set, and
+so on, and finds a point that belongs to none of them. That is the game
+with the discs. On the next page he remarks that one cannot see the
+category of a set by counting its points alone, nor by asking alone
+whether it is dense. The word “category” has stayed in the name of the
+theorem.</p>
+<p><strong>What he wanted it for.</strong> The thesis is about functions
+<span class="tex">f</span>
+that are limits of continuous functions
+<span class="keep"><span class="tex">f_1,f_2,f_3,\ldots</span>:</span>
+at each place
+<span class="tex">x</span>
+the values
+<span class="tex">f_1(x),f_2(x),f_3(x),\ldots</span>
+come nearer and nearer to
+<span class="keep"><span class="tex">f(x)</span>.</span>
+Such an
+<span class="tex">f</span>
+may have jumps, but by the theorem there are places in each interval at
+which it is continuous. So the function which is
+<span class="tex">1</span>
+at each fraction and
+<span class="tex">0</span>
+at all other places is not such a limit, because it jumps
+everywhere.</p>
+<div class="source">
+<p>Source: R. Baire, “Sur les fonctions de variables réelles”, Annali di
+Matematica (3) 3, 1899, section 59, pages 65 and 66; J. J. O’Connor and
+E. F. Robertson, “René-Louis Baire”, MacTutor History of
+Mathematics.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/G1/11-03/">← 11.3 The Ticket without an End</a><a href="/tales/read/G1/">The tales of G1</a><a rel="next" href="/tales/read/G1/11-05/">11.5 A Strip of Cloth Along the Diagonal →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

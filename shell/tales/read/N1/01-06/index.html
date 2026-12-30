@@ -271,33 +271,33 @@ notebook against the wall: <em>Leave the ends on.</em></p>
 is the set of all
 <span class="tex">x</span>
 with
-<span class="tex">a\le x\le b</span>.
+<span class="keep"><span class="tex">a\le x\le b</span>.</span>
 Both ends belong to it. For the open interval
 <span class="tex">(a,b)</span>
 one takes only the
 <span class="tex">x</span>
 with
-<span class="tex">a&lt;x&lt;b</span>,
+<span class="keep"><span class="tex">a&lt;x&lt;b</span>,</span>
 and that is a box without boards. In both cases the length is
-<span class="tex">b-a</span>.</p>
+<span class="keep"><span class="tex">b-a</span>.</span></p>
 <p><strong>Nested intervals.</strong> Let
-<span class="tex">[a_1,b_1]</span>,
+<span class="keep"><span class="tex">[a_1,b_1]</span>,</span>
 <span class="tex">[a_2,b_2]</span>
 and so on be closed intervals, and let each be inside the one before.
 Then there is a number
 <span class="tex">s</span>
 that is in all of them. If the lengths get smaller than every
-<span class="tex">\varepsilon&gt;0</span>,
+<span class="keep"><span class="tex">\varepsilon&gt;0</span>,</span>
 there is only one.</p>
 <p><em>Why?</em> Each
 <span class="tex">a_n</span>
 is at most as big as each
-<span class="tex">b_m</span>,
+<span class="keep"><span class="tex">b_m</span>,</span>
 because in the later one of the two boxes both ends stand on the right
 side of each other. So the
 <span class="tex">a_n</span>
 have an upper bound, and completeness gives
-<span class="tex">s=\sup a_n</span>.
+<span class="keep"><span class="tex">s=\sup a_n</span>.</span>
 Each
 <span class="tex">b_m</span>
 is an upper bound too, and
@@ -305,13 +305,13 @@ is an upper bound too, and
 is the least one. Hence</p>
 <div class="tex-d">a_n\le s\le b_n</div>
 <p>for each
-<span class="tex">n</span>.
+<span class="keep"><span class="tex">n</span>.</span>
 If
 <span class="tex">s</span>
 and
 <span class="tex">t</span>
 were two such numbers, each box would have at least the length
-<span class="tex">|s-t|</span>.</p>
+<span class="keep"><span class="tex">|s-t|</span>.</span></p>
 <table>
 
 
@@ -327,8 +327,8 @@ were two such numbers, each box would have at least the length
 </thead>
 <tbody>
 <tr>
-<td><span class="tex">[1,2]</span>,
-<span class="tex">[1,\frac32]</span>,
+<td><span class="keep"><span class="tex">[1,2]</span>,</span>
+<span class="keep"><span class="tex">[1,\frac32]</span>,</span>
 <span class="tex">[\frac54,\frac32]</span>
 and so on</td>
 <td><span class="tex">\sqrt2</span></td>
@@ -358,9 +358,9 @@ and so on</td>
 </tbody>
 </table>
 <p>In the same way each endless decimal is a chain of boxes: 1.4 means
-<span class="tex">[1.4,1.5]</span>,
+<span class="keep"><span class="tex">[1.4,1.5]</span>,</span>
 then 1.41 means
-<span class="tex">[1.41,1.42]</span>.
+<span class="keep"><span class="tex">[1.41,1.42]</span>.</span>
 The theorem says that each list of digits hits a place. On the rope of
 Edmund, where there are only fractions, that would be wrong. There the
 first line of the table closes in on nothing.</p>
@@ -392,7 +392,7 @@ well?</li>
 goes from
 <span class="tex">-\frac1n</span>
 to
-<span class="tex">\frac1n</span>,
+<span class="keep"><span class="tex">\frac1n</span>,</span>
 without boards. Is there somebody in all of them?</li>
 <li>The husband works for the side of three fields and begins with 1 and
 2. What stands on the ends of his fourth box?</li>
@@ -402,7 +402,7 @@ without boards. Is there somebody in all of them?</li>
 and
 <span class="tex">2^{10}=1024</span>
 is more than 1000. With nine you cannot be sure, because
-<span class="tex">2^9=512</span>.
+<span class="keep"><span class="tex">2^9=512</span>.</span>
 <strong>2.</strong> Yes, the 0. It is not on the end here but in the
 middle, and it does not need a board. Boards help you to be sure.
 Without them you may still be lucky. <strong>3.</strong>
@@ -410,13 +410,13 @@ Without them you may still be lucky. <strong>3.</strong>
 is more than 3 and
 <span class="tex">\frac32^2=\frac94</span>
 is less. So box two is
-<span class="tex">[\frac32,2]</span>,
+<span class="keep"><span class="tex">[\frac32,2]</span>,</span>
 box three is
-<span class="tex">[\frac32,\frac74]</span>,
+<span class="keep"><span class="tex">[\frac32,\frac74]</span>,</span>
 and because
 <span class="tex">\frac{13}8^2=\frac{169}{64}</span>
 is less than 3, box four is
-<span class="tex">[\frac{13}8,\frac74]</span>.</p>
+<span class="keep"><span class="tex">[\frac{13}8,\frac74]</span>.</span></p>
 </div>
 <h2 id="where-the-story-is-not-quite-true">Where the story is not quite
 true</h2>
@@ -509,7 +509,7 @@ algorithm <code>alg:reals-bisection-sqrt</code>.</p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

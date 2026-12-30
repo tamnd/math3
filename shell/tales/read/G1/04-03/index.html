@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The King Cuts a Ribbon: Math 3.0 Tales</title>
+<meta name="description" content="The King Cuts a Ribbon, a tale of Math 3.0. The World That Would Not Tear, chapter 4: The Kingdom That Could Not Be Divided.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/G1/04-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/G1/04-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/G1/04-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/G1/04-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/G1/04-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/G1/">G1 · The World That Would Not Tear</a> · Chapter 4. The Kingdom That Could Not Be Divided</p>
+<h1>The King Cuts a Ribbon</h1>
+</header>
+<p>A gull had eaten the list of the islands. It sat on the rail of the
+royal ship and looked so satisfied that the list must have been
+complete. The King, who owned everything that stuck out of this part of
+the sea, no longer knew how many things that was. So Oliver was sent up
+the mast to count. He shouted down that he saw seven. Alice, who had
+rowed about in the dinghy, had counted five, and she had touched them
+all.</p>
+<p>Oliver had counted hilltops. Two of the islands have two hills each,
+with a low meadow in between that one does not see from a mast in the
+haze. The King wished to know which of the two was right, and the gull
+was no help. When are two hills on one island?</p>
+<h2 id="begin-anywhere">Begin anywhere</h2>
+<p>Only the land counts here. Our space is all the dry land together,
+and the water does not belong to it. In the map room we called a set
+<strong>connected</strong> if it cannot be cut in two parts that are
+both open, and a set is open if each of its residents has a little room
+round him that still belongs to it.</p>
+<p>Oliver looked for the islands from above, all at once. Alice began
+with one place. Take any place
+<span class="tex">x</span>
+on land, and look at all connected sets that contain
+<span class="keep"><span class="tex">x</span>:</span>
+the footprint you stand in, the meadow, the meadow with the hill, the
+whole beach walk. Put them all together. They have the place
+<span class="tex">x</span>
+in common, and we know from the map room that connected sets with a
+common place make one connected set. So the result is connected too, and
+nothing connected that contains
+<span class="tex">x</span>
+can be larger. It is called the <strong>component</strong> of
+<span class="keep"><span class="tex">x</span>.</span>
+That is the exact word for “island”.</p>
+<figure>
+<img alt="Figure 1. Seven hilltops and five islands. The low meadows on A and D cannot be seen from the mast." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive islands in the sea with seven hilltops%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Crect x='6' y='6' width='688' height='268' rx='8' fill='%23dfeaf3' fill-opacity='1' stroke='none' stroke-width='0'/%3E%3Cpolygon points='258.09,105 256.86,108.67 254.85,112.23 252.15,115.74 248.87,119.26 245.14,122.87 241.07,126.59 236.75,130.42 232.25,134.32 227.65,138.2 222.95,141.95 218.16,145.42 213.25,148.5 208.18,151.04 202.91,152.97 197.38,154.25 191.55,154.88 185.39,154.93 178.89,154.51 172.08,153.73 165,152.75 157.74,151.69 150.39,150.67 143.07,149.73 135.9,148.9 129.02,148.14 122.52,147.37 116.51,146.48 111.06,145.35 106.2,143.87 101.96,141.95 98.31,139.53 95.2,136.6 92.57,133.21 90.35,129.44 88.46,125.4 86.82,121.21 85.39,116.99 84.12,112.84 83.01,108.84 82.09,105 81.4,101.33 81.01,97.77 81.01,94.26 81.49,90.74 82.54,87.13 84.25,83.41 86.68,79.58 89.87,75.68 93.81,71.8 98.5,68.05 103.85,64.58 109.8,61.5 116.23,58.96 123.01,57.03 130.03,55.75 137.16,55.12 144.3,55.07 151.35,55.49 158.27,56.27 165,57.25 171.55,58.31 177.92,59.33 184.16,60.27 190.29,61.1 196.37,61.86 202.42,62.63 208.47,63.52 214.51,64.65 220.51,66.13 226.41,68.05 232.14,70.47 237.59,73.4 242.64,76.79 247.17,80.56 251.06,84.6 254.21,88.79 256.52,93.01 257.95,97.16 258.47,101.16' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M97 113 Q112.6 111 118 85 Q123 80 128 85 Q133.4 111 149 113Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Cpath d='M181 113 Q196.6 111 202 85 Q207 80 212 85 Q217.4 111 233 113Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Ctext x='165' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Cpolygon points='417.89,75 416.77,77.76 415.37,80.57 413.75,83.47 411.98,86.48 410.08,89.57 408.09,92.71 406.01,95.82 403.83,98.81 401.51,101.57 399.04,104.02 396.35,106.07 393.41,107.69 390.19,108.87 386.67,109.63 382.83,110.03 378.69,110.17 374.28,110.15 369.65,110.06 364.86,109.98 360,109.96 355.14,110.03 350.37,110.15 345.76,110.28 341.37,110.32 337.25,110.18 333.43,109.76 329.92,108.98 326.71,107.77 323.77,106.11 321.07,104.02 318.57,101.54 316.23,98.75 314,95.75 311.88,92.64 309.84,89.51 307.9,86.43 306.09,83.44 304.44,80.55 303.02,77.75 301.89,75 301.13,72.24 300.8,69.43 300.96,66.53 301.66,63.52 302.91,60.43 304.73,57.29 307.1,54.18 309.98,51.19 313.31,48.43 317.01,45.98 321.01,43.93 325.23,42.31 329.58,41.13 334.01,40.37 338.44,39.97 342.84,39.83 347.2,39.85 351.5,39.94 355.76,40.02 360,40.04 364.24,39.97 368.52,39.85 372.84,39.72 377.21,39.68 381.64,39.82 386.09,40.24 390.53,41.02 394.89,42.23 399.1,43.89 403.1,45.98 406.78,48.46 410.07,51.25 412.91,54.25 415.24,57.36 417.01,60.49 418.22,63.57 418.88,66.56 419.01,69.45 418.66,72.25' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M334 83 Q349.6 81 355 55 Q360 50 365 55 Q370.4 81 386 83Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Ctext x='360' y='104' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Cpolygon points='352.65,200 352.1,202.77 351.45,205.67 350.69,208.66 349.82,211.71 348.82,214.72 347.64,217.62 346.25,220.31 344.58,222.72 342.6,224.8 340.26,226.51 337.54,227.87 334.42,228.93 330.92,229.74 327.07,230.4 322.91,230.98 318.51,231.57 313.94,232.21 309.28,232.93 304.61,233.72 300,234.51 295.51,235.23 291.19,235.8 287.08,236.09 283.16,236.03 279.46,235.54 275.94,234.57 272.57,233.14 269.33,231.27 266.18,229.03 263.09,226.51 260.07,223.81 257.1,221.02 254.2,218.23 251.42,215.49 248.81,212.83 246.43,210.26 244.35,207.73 242.65,205.22 241.39,202.65 240.65,200 240.45,197.23 240.83,194.33 241.79,191.34 243.3,188.29 245.34,185.28 247.85,182.38 250.75,179.69 253.97,177.28 257.43,175.2 261.06,173.49 264.8,172.13 268.59,171.07 272.4,170.26 276.22,169.6 280.05,169.02 283.9,168.43 287.8,167.79 291.76,167.07 295.82,166.28 300,165.49 304.3,164.77 308.72,164.2 313.22,163.91 317.77,163.97 322.32,164.46 326.78,165.43 331.09,166.86 335.16,168.73 338.91,170.97 342.29,173.49 345.23,176.19 347.71,178.98 349.7,181.77 351.22,184.51 352.28,187.17 352.95,189.74 353.25,192.27 353.27,194.78 353.05,197.35' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M274 208 Q289.6 206 295 180 Q300 175 305 180 Q310.4 206 326 208Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Ctext x='300' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Cpolygon points='587.47,190 588,194.14 588.26,198.37 588.19,202.59 587.69,206.67 586.66,210.51 585.02,214 582.71,217.1 579.66,219.79 575.87,222.11 571.35,224.11 566.13,225.9 560.31,227.59 553.97,229.27 547.24,231.02 540.23,232.88 533.08,234.82 525.9,236.8 518.78,238.71 511.8,240.41 505,241.76 498.4,242.62 492,242.88 485.78,242.45 479.68,241.32 473.68,239.51 467.72,237.11 461.79,234.23 455.87,231.01 449.99,227.59 444.18,224.11 438.52,220.66 433.1,217.31 428.03,214.07 423.43,210.9 419.43,207.76 416.13,204.56 413.63,201.24 412,197.71 411.28,193.97 411.47,190 412.54,185.86 414.43,181.63 417.05,177.41 420.3,173.33 424.06,169.49 428.21,166 432.64,162.9 437.28,160.21 442.04,157.89 446.9,155.89 451.83,154.1 456.86,152.41 462.01,150.73 467.34,148.98 472.88,147.12 478.7,145.18 484.81,143.2 491.25,141.29 497.99,139.59 505,138.24 512.21,137.38 519.54,137.12 526.86,137.55 534.07,138.68 541.03,140.49 547.62,142.89 553.75,145.77 559.32,148.99 564.29,152.41 568.64,155.89 572.36,159.34 575.49,162.69 578.1,165.93 580.25,169.1 582.03,172.24 583.51,175.44 584.77,178.76 585.83,182.29 586.74,186.03' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M437 198 Q452.6 196 458 170 Q463 165 468 170 Q473.4 196 489 198Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Cpath d='M521 198 Q536.6 196 542 170 Q547 165 552 170 Q557.4 196 573 198Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Ctext x='505' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Cpolygon points='666.66,80 667.22,82.88 667.5,85.69 667.43,88.37 667,90.86 666.18,93.13 664.95,95.19 663.32,97.07 661.31,98.81 658.96,100.47 656.33,102.13 653.45,103.83 650.41,105.59 647.24,107.42 644.01,109.29 640.76,111.12 637.53,112.85 634.34,114.36 631.19,115.56 628.08,116.36 625,116.7 621.93,116.55 618.86,115.92 615.76,114.85 612.64,113.41 609.47,111.7 606.29,109.81 603.11,107.85 599.97,105.89 596.92,103.97 594.01,102.13 591.3,100.35 588.86,98.59 586.73,96.8 584.96,94.92 583.58,92.89 582.62,90.67 582.07,88.25 581.91,85.63 582.12,82.86 582.66,80 583.48,77.12 584.53,74.31 585.76,71.63 587.11,69.14 588.57,66.87 590.1,64.81 591.69,62.93 593.35,61.19 595.09,59.53 596.93,57.87 598.9,56.17 601.03,54.41 603.35,52.58 605.88,50.71 608.62,48.88 611.58,47.15 614.73,45.64 618.05,44.44 621.49,43.64 625,43.3 628.52,43.45 632,44.08 635.37,45.15 638.59,46.59 641.62,48.3 644.43,50.19 647,52.15 649.35,54.11 651.47,56.03 653.41,57.87 655.18,59.65 656.82,61.41 658.35,63.2 659.81,65.08 661.19,67.11 662.51,69.33 663.75,71.75 664.88,74.37 665.86,77.14' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M599 88 Q614.6 86 620 60 Q625 55 630 60 Q635.4 86 651 88Z' fill='%23a9c08a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Ctext x='625' y='109' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Cline x1='165' y1='112' x2='165' y2='176' stroke='%232b2b2b' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='165' y='194' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Elow meadow%3C/text%3E%3Cline x1='547' y1='160' x2='575' y2='138' stroke='%232b2b2b' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='580' y='142' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ehilltop%3C/text%3E%3Cg transform='translate(80 245) scale(0.9 0.9)'%3E%3Cpath d='M-30 0 L30 0 L20 16 L-20 16 Z' fill='%239b2f3f'/%3E%3Cline x1='0' y1='0' x2='0' y2='-44' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M3 -42 L3 -7 L25 -7 Z' fill='%23fff' stroke='%233b3a36' stroke-width='1.5'/%3E%3Cpath d='M-3 -34 L-3 -7 L-19 -7 Z' fill='%239b2f3f' opacity='.35'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Seven hilltops and five
+islands. The low meadows on A and D cannot be seen from the
+mast.</figcaption>
+</figure>
+<p>What if Alice had begun with another place? If the component of
+<span class="tex">x</span>
+and the component of
+<span class="tex">y</span>
+share even one place, then together they are connected again. But
+neither can grow, since each is the largest already. So they are the
+same. Two components are either the same or have no place in common, and
+each place lies in one. The land falls into components by itself, and
+nobody needs the list.</p>
+<figure>
+<img alt="Figure 2. On the left the connected sets round x grow into the component of x. On the right two connected sets with a common place: together they are connected, so they cannot be two components." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EConnected sets that grow round a place, and two connected sets with a common place%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Cellipse cx='188' cy='135' rx='130' ry='92' fill='%232a6fbb' fill-opacity='.11' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Cellipse cx='178' cy='135' rx='95' ry='66' fill='%232a6fbb' fill-opacity='.11' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cellipse cx='172' cy='135' rx='60' ry='42' fill='%232a6fbb' fill-opacity='.11' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cellipse cx='170' cy='135' rx='27' ry='20' fill='%232a6fbb' fill-opacity='.11' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ccircle cx='170' cy='135' r='5' fill='%232b2b2b'/%3E%3Ctext x='184' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ex%3C/text%3E%3Ctext x='188' y='260' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ecomponent of x%3C/text%3E%3Cellipse cx='455' cy='135' rx='85' ry='62' fill='%232a6fbb' fill-opacity='.14' stroke='%232b2b2b' stroke-width='2'/%3E%3Cellipse cx='600' cy='135' rx='60' ry='78' fill='%23d9730d' fill-opacity='.14' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='540' cy='135' r='6' fill='%232b2b2b'/%3E%3Cline x1='540' y1='126' x2='540' y2='48' stroke='%232b2b2b' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='530' y='38' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eone common place%3C/text%3E%3Ctext x='530' y='260' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Etogether connected, so one component%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. On the left the connected sets
+round x grow into the component of x. On the right two connected sets
+with a common place: together they are connected, so they cannot be two
+components.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>How to Count an Island</strong></p>
+<div class="line-block">Begin with any place you please,<br>
+    And add what holds to it.<br>
+Go on past houses, hills and trees,<br>
+    And do not rest a bit.<br>
+<br>
+When nothing can be added more,<br>
+    Then that is island one.<br>
+Now find a place not reached before,<br>
+    And do as you have done.</div>
+</div>
+<h2 id="bridges">Bridges</h2>
+<p>The King had bridges built. A bridge is a connected strip, and it
+matters that its two ends belong to it and stand on land. Then the first
+island and the bridge have a place in common, and so do the bridge and
+the second island. All three become one component. A bridge that lacked
+its last plank, and so did not touch the shore, would be a component of
+its own, and a nuisance.</p>
+<table>
+<thead>
+<tr>
+<th>Bridge</th>
+<th>Joins</th>
+<th>Components after it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>none</td>
+<td></td>
+<td><span class="tex">5</span></td>
+</tr>
+<tr>
+<td>1</td>
+<td><span class="tex">A</span>
+and
+<span class="tex">B</span></td>
+<td><span class="tex">4</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td><span class="tex">B</span>
+and
+<span class="tex">C</span></td>
+<td><span class="tex">3</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td><span class="tex">A</span>
+and
+<span class="tex">C</span></td>
+<td><span class="tex">3</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td><span class="tex">D</span>
+and
+<span class="tex">E</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>5</td>
+<td><span class="tex">C</span>
+and
+<span class="tex">D</span></td>
+<td><span class="tex">1</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 3. The five islands with the five bridges in the order in which they were built. Bridge 3 is grey: it joins what was joined before." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive islands with five numbered bridges%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Crect x='6' y='6' width='688' height='268' rx='8' fill='%23dfeaf3' fill-opacity='1' stroke='none' stroke-width='0'/%3E%3Cline x1='252' y1='100' x2='303' y2='78' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='252' y1='100' x2='303' y2='78' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='345' y1='108' x2='322' y2='168' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='345' y1='108' x2='322' y2='168' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='205' y1='146' x2='252' y2='180' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='205' y1='146' x2='252' y2='180' stroke='%23c9c9c9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='568' y1='158' x2='606' y2='106' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='568' y1='158' x2='606' y2='106' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='354' y1='200' x2='420' y2='194' stroke='%232b2b2b' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='354' y1='200' x2='420' y2='194' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cpolygon points='258.09,105 256.86,108.67 254.85,112.23 252.15,115.74 248.87,119.26 245.14,122.87 241.07,126.59 236.75,130.42 232.25,134.32 227.65,138.2 222.95,141.95 218.16,145.42 213.25,148.5 208.18,151.04 202.91,152.97 197.38,154.25 191.55,154.88 185.39,154.93 178.89,154.51 172.08,153.73 165,152.75 157.74,151.69 150.39,150.67 143.07,149.73 135.9,148.9 129.02,148.14 122.52,147.37 116.51,146.48 111.06,145.35 106.2,143.87 101.96,141.95 98.31,139.53 95.2,136.6 92.57,133.21 90.35,129.44 88.46,125.4 86.82,121.21 85.39,116.99 84.12,112.84 83.01,108.84 82.09,105 81.4,101.33 81.01,97.77 81.01,94.26 81.49,90.74 82.54,87.13 84.25,83.41 86.68,79.58 89.87,75.68 93.81,71.8 98.5,68.05 103.85,64.58 109.8,61.5 116.23,58.96 123.01,57.03 130.03,55.75 137.16,55.12 144.3,55.07 151.35,55.49 158.27,56.27 165,57.25 171.55,58.31 177.92,59.33 184.16,60.27 190.29,61.1 196.37,61.86 202.42,62.63 208.47,63.52 214.51,64.65 220.51,66.13 226.41,68.05 232.14,70.47 237.59,73.4 242.64,76.79 247.17,80.56 251.06,84.6 254.21,88.79 256.52,93.01 257.95,97.16 258.47,101.16' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='165' y='111' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EA%3C/text%3E%3Cpolygon points='417.89,75 416.77,77.76 415.37,80.57 413.75,83.47 411.98,86.48 410.08,89.57 408.09,92.71 406.01,95.82 403.83,98.81 401.51,101.57 399.04,104.02 396.35,106.07 393.41,107.69 390.19,108.87 386.67,109.63 382.83,110.03 378.69,110.17 374.28,110.15 369.65,110.06 364.86,109.98 360,109.96 355.14,110.03 350.37,110.15 345.76,110.28 341.37,110.32 337.25,110.18 333.43,109.76 329.92,108.98 326.71,107.77 323.77,106.11 321.07,104.02 318.57,101.54 316.23,98.75 314,95.75 311.88,92.64 309.84,89.51 307.9,86.43 306.09,83.44 304.44,80.55 303.02,77.75 301.89,75 301.13,72.24 300.8,69.43 300.96,66.53 301.66,63.52 302.91,60.43 304.73,57.29 307.1,54.18 309.98,51.19 313.31,48.43 317.01,45.98 321.01,43.93 325.23,42.31 329.58,41.13 334.01,40.37 338.44,39.97 342.84,39.83 347.2,39.85 351.5,39.94 355.76,40.02 360,40.04 364.24,39.97 368.52,39.85 372.84,39.72 377.21,39.68 381.64,39.82 386.09,40.24 390.53,41.02 394.89,42.23 399.1,43.89 403.1,45.98 406.78,48.46 410.07,51.25 412.91,54.25 415.24,57.36 417.01,60.49 418.22,63.57 418.88,66.56 419.01,69.45 418.66,72.25' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='360' y='81' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EB%3C/text%3E%3Cpolygon points='352.65,200 352.1,202.77 351.45,205.67 350.69,208.66 349.82,211.71 348.82,214.72 347.64,217.62 346.25,220.31 344.58,222.72 342.6,224.8 340.26,226.51 337.54,227.87 334.42,228.93 330.92,229.74 327.07,230.4 322.91,230.98 318.51,231.57 313.94,232.21 309.28,232.93 304.61,233.72 300,234.51 295.51,235.23 291.19,235.8 287.08,236.09 283.16,236.03 279.46,235.54 275.94,234.57 272.57,233.14 269.33,231.27 266.18,229.03 263.09,226.51 260.07,223.81 257.1,221.02 254.2,218.23 251.42,215.49 248.81,212.83 246.43,210.26 244.35,207.73 242.65,205.22 241.39,202.65 240.65,200 240.45,197.23 240.83,194.33 241.79,191.34 243.3,188.29 245.34,185.28 247.85,182.38 250.75,179.69 253.97,177.28 257.43,175.2 261.06,173.49 264.8,172.13 268.59,171.07 272.4,170.26 276.22,169.6 280.05,169.02 283.9,168.43 287.8,167.79 291.76,167.07 295.82,166.28 300,165.49 304.3,164.77 308.72,164.2 313.22,163.91 317.77,163.97 322.32,164.46 326.78,165.43 331.09,166.86 335.16,168.73 338.91,170.97 342.29,173.49 345.23,176.19 347.71,178.98 349.7,181.77 351.22,184.51 352.28,187.17 352.95,189.74 353.25,192.27 353.27,194.78 353.05,197.35' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='300' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EC%3C/text%3E%3Cpolygon points='587.47,190 588,194.14 588.26,198.37 588.19,202.59 587.69,206.67 586.66,210.51 585.02,214 582.71,217.1 579.66,219.79 575.87,222.11 571.35,224.11 566.13,225.9 560.31,227.59 553.97,229.27 547.24,231.02 540.23,232.88 533.08,234.82 525.9,236.8 518.78,238.71 511.8,240.41 505,241.76 498.4,242.62 492,242.88 485.78,242.45 479.68,241.32 473.68,239.51 467.72,237.11 461.79,234.23 455.87,231.01 449.99,227.59 444.18,224.11 438.52,220.66 433.1,217.31 428.03,214.07 423.43,210.9 419.43,207.76 416.13,204.56 413.63,201.24 412,197.71 411.28,193.97 411.47,190 412.54,185.86 414.43,181.63 417.05,177.41 420.3,173.33 424.06,169.49 428.21,166 432.64,162.9 437.28,160.21 442.04,157.89 446.9,155.89 451.83,154.1 456.86,152.41 462.01,150.73 467.34,148.98 472.88,147.12 478.7,145.18 484.81,143.2 491.25,141.29 497.99,139.59 505,138.24 512.21,137.38 519.54,137.12 526.86,137.55 534.07,138.68 541.03,140.49 547.62,142.89 553.75,145.77 559.32,148.99 564.29,152.41 568.64,155.89 572.36,159.34 575.49,162.69 578.1,165.93 580.25,169.1 582.03,172.24 583.51,175.44 584.77,178.76 585.83,182.29 586.74,186.03' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='505' y='196' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ED%3C/text%3E%3Cpolygon points='666.66,80 667.22,82.88 667.5,85.69 667.43,88.37 667,90.86 666.18,93.13 664.95,95.19 663.32,97.07 661.31,98.81 658.96,100.47 656.33,102.13 653.45,103.83 650.41,105.59 647.24,107.42 644.01,109.29 640.76,111.12 637.53,112.85 634.34,114.36 631.19,115.56 628.08,116.36 625,116.7 621.93,116.55 618.86,115.92 615.76,114.85 612.64,113.41 609.47,111.7 606.29,109.81 603.11,107.85 599.97,105.89 596.92,103.97 594.01,102.13 591.3,100.35 588.86,98.59 586.73,96.8 584.96,94.92 583.58,92.89 582.62,90.67 582.07,88.25 581.91,85.63 582.12,82.86 582.66,80 583.48,77.12 584.53,74.31 585.76,71.63 587.11,69.14 588.57,66.87 590.1,64.81 591.69,62.93 593.35,61.19 595.09,59.53 596.93,57.87 598.9,56.17 601.03,54.41 603.35,52.58 605.88,50.71 608.62,48.88 611.58,47.15 614.73,45.64 618.05,44.44 621.49,43.64 625,43.3 628.52,43.45 632,44.08 635.37,45.15 638.59,46.59 641.62,48.3 644.43,50.19 647,52.15 649.35,54.11 651.47,56.03 653.41,57.87 655.18,59.65 656.82,61.41 658.35,63.2 659.81,65.08 661.19,67.11 662.51,69.33 663.75,71.75 664.88,74.37 665.86,77.14' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ctext x='625' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='252' cy='100' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='303' cy='78' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='279.5' cy='71.0' r='12' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='279.5' y='76' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='345' cy='108' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='322' cy='168' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='355.5' cy='144.0' r='12' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='355.5' y='149' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='205' cy='146' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='252' cy='180' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='216.5' cy='183.0' r='12' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='216.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='568' cy='158' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='606' cy='106' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='569.0' cy='126.0' r='12' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='569' y='131' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='354' cy='200' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='420' cy='194' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='387.0' cy='223.0' r='12' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='387' y='228' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The five islands with the five
+bridges in the order in which they were built. Bridge 3 is grey: it
+joins what was joined before.</figcaption>
+</figure>
+<p>Bridge 3 cost as much as the others, and the number did not change,
+because
+<span class="tex">A</span>
+and
+<span class="tex">C</span>
+were in one component before. It is a new way round, and good for walks.
+One bridge makes the number smaller by one or leaves it as it was. To
+know which, ask whether its ends stand on the same component.</p>
+<h2 id="the-ribbon">The ribbon</h2>
+<p>At the opening of the fifth bridge the King was given a pair of
+scissors. He took more than he should have. He cut the whole middle
+third out of the ribbon as a souvenir, and the two threads at the edges
+of the cut stayed with the parts that were left. Now there were two
+ribbons, and each of them had a middle. He could not stop.</p>
+<p>Oliver has a ruler from home in his pocket, and we call the length of
+the whole ribbon
+<span class="keep"><span class="tex">1</span>.</span>
+In each round the middle third of each piece is cut out, and the two
+ends always stay.</p>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Pieces</th>
+<th>Length of each</th>
+<th>Length together</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">0</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+</tr>
+<tr>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">\frac13</span></td>
+<td><span class="tex">0.667</span></td>
+</tr>
+<tr>
+<td><span class="tex">2</span></td>
+<td><span class="tex">4</span></td>
+<td><span class="tex">\frac19</span></td>
+<td><span class="tex">0.444</span></td>
+</tr>
+<tr>
+<td><span class="tex">3</span></td>
+<td><span class="tex">8</span></td>
+<td><span class="tex">\frac1{27}</span></td>
+<td><span class="tex">0.296</span></td>
+</tr>
+<tr>
+<td><span class="tex">5</span></td>
+<td><span class="tex">32</span></td>
+<td><span class="tex">\frac1{243}</span></td>
+<td><span class="tex">0.132</span></td>
+</tr>
+<tr>
+<td><span class="tex">10</span></td>
+<td><span class="tex">1024</span></td>
+<td><span class="tex">\frac1{59\,049}</span></td>
+<td><span class="tex">0.017</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 4. The first five rounds. In each round every piece loses its middle third, and the two ends stay." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA ribbon after no round and after one to five rounds of cutting%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Ctext x='50' y='28' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eround%3C/text%3E%3Ctext x='50' y='60' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='90' y='45' width='580' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='50' y='102' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='90' y='87' width='193.33' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='476.67' y='87' width='193.33' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='50' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='90' y='129' width='64.44' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='218.89' y='129' width='64.44' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='476.67' y='129' width='64.44' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='605.56' y='129' width='64.44' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='50' y='186' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='90' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='132.96' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='218.89' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='261.85' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='476.67' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='519.63' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='605.56' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='648.52' y='171' width='21.48' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='50' y='228' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='90' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='104.32' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='132.96' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='147.28' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='218.89' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='233.21' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='261.85' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='276.17' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='476.67' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='490.99' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='519.63' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='533.95' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='605.56' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='619.88' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='648.52' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='662.84' y='213' width='7.16' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='50' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Crect x='90' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='94.77' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='104.32' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='109.09' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='132.96' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='137.74' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='147.28' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='152.06' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='218.89' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='223.66' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='233.21' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='237.98' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='261.85' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='266.63' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='276.17' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='280.95' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='476.67' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='481.44' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='490.99' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='495.76' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='519.63' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='524.4' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='533.95' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='538.72' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='605.56' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='610.33' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='619.88' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='624.65' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='648.52' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='653.29' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='662.84' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='667.61' y='255' width='2.39' height='20' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='90' y='292' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ctext x='670' y='292' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The first five rounds. In each
+round every piece loses its middle third, and the two ends
+stay.</figcaption>
+</figure>
+<p>In each round two thirds of the length stay, so after
+<span class="tex">n</span>
+rounds it is
+<span class="keep"><span class="tex">\left(\frac23\right)^n</span>,</span>
+and this comes as near to
+<span class="tex">0</span>
+as you like. Imagine that the King has done all the rounds, one for each
+number
+<span class="tex">1,2,3,\dots</span>
+What is left has the length
+<span class="keep"><span class="tex">0</span>.</span>
+Oliver expected the empty set, or a few threads at the ends of the
+cuts.</p>
+<p>The ends are indeed left. But take the place
+<span class="keep"><span class="tex">\frac14</span>.</span>
+It lies in the left third. Enlarge this third three times, to the length
+<span class="keep"><span class="tex">1</span>,</span>
+and the place is at
+<span class="keep"><span class="tex">\frac34</span>,</span>
+in the right third. Enlarge the right third three times, and it is at
+<span class="tex">3\cdot\frac34-2=\frac14</span>
+again. So it goes left, right, left, right for ever. It is never in a
+middle. And it is no end of a cut either. If you follow an end in this
+way, it stands at
+<span class="tex">0</span>
+or at
+<span class="tex">1</span>
+after some rounds, and from then on it does not move.</p>
+<figure>
+<img alt="Figure 5. The way of the place 1/4 through the rounds: left, right, left, right." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 380' width='700' height='380' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe place one quarter in four rounds, each enlarged to the full length%3C/title%3E%3Crect width='700' height='380' fill='%23fff'/%3E%3Crect x='110' y='50' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Crect x='430' y='50' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Cpath d='M270.0 50H430.0V76H270.0Z' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='4 4'/%3E%3Ctext x='350' y='68' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecut out%3C/text%3E%3Ccircle cx='230' cy='63' r='8' fill='%23d9730d'/%3E%3Ctext x='202' y='69' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/4%3C/text%3E%3Ctext x='660' y='69' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EL%3C/text%3E%3Ctext x='60' y='68' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eround 1%3C/text%3E%3Cline x1='110' y1='78' x2='110' y2='136' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='270' y1='78' x2='590' y2='136' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Crect x='110' y='138' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Crect x='430' y='138' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Cpath d='M270.0 138H430.0V164H270.0Z' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='4 4'/%3E%3Ctext x='350' y='156' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecut out%3C/text%3E%3Ccircle cx='470' cy='151' r='8' fill='%23d9730d'/%3E%3Ctext x='498' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3/4%3C/text%3E%3Ctext x='660' y='157' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3ER%3C/text%3E%3Ctext x='60' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eround 2%3C/text%3E%3Cline x1='430' y1='166' x2='110' y2='224' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='590' y1='166' x2='590' y2='224' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Crect x='110' y='226' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Crect x='430' y='226' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Cpath d='M270.0 226H430.0V252H270.0Z' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='4 4'/%3E%3Ctext x='350' y='244' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecut out%3C/text%3E%3Ccircle cx='230' cy='239' r='8' fill='%23d9730d'/%3E%3Ctext x='202' y='245' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/4%3C/text%3E%3Ctext x='660' y='245' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EL%3C/text%3E%3Ctext x='60' y='244' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eround 3%3C/text%3E%3Cline x1='110' y1='254' x2='110' y2='312' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='270' y1='254' x2='590' y2='312' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Crect x='110' y='314' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Crect x='430' y='314' width='160' height='26' rx='0' fill='%232a6fbb' fill-opacity='0.28'/%3E%3Cpath d='M270.0 314H430.0V340H270.0Z' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='4 4'/%3E%3Ctext x='350' y='332' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecut out%3C/text%3E%3Ccircle cx='470' cy='327' r='8' fill='%23d9730d'/%3E%3Ctext x='498' y='333' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3/4%3C/text%3E%3Ctext x='660' y='333' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3ER%3C/text%3E%3Ctext x='60' y='332' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eround 4%3C/text%3E%3Ctext x='190' y='372' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eleft third%3C/text%3E%3Ctext x='510' y='372' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eright third%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The way of the place 1/4
+through the rounds: left, right, left, right.</figcaption>
+</figure>
+<p>Each place that is left has such an address, an endless word with the
+letters
+<span class="tex">L</span>
+and
+<span class="keep"><span class="tex">R</span>.</span>
+And each word leads to a place. Its letters name pieces that lie one
+inside the other and get as short as you like, and such pieces close in
+on exactly one place, which lies in all of them. How many words are
+there? Suppose that somebody had them all in a numbered list. Write a
+new word: its first letter differs from the first letter of word
+<span class="keep"><span class="tex">1</span>,</span>
+its second letter from the second letter of word
+<span class="keep"><span class="tex">2</span>,</span>
+and so on. This word is not in the list, for it differs from each word
+in it at one letter. So no numbered list has them all. The dust in the
+King’s lap has no length, and there is more of it than one can
+count.</p>
+<p>What are its components? Two grains with different addresses part at
+some round. There a middle lies between them, which was cut out. The
+dust to the left of this gap is one part, the dust to the right of it is
+the other, and both are open, because the gap leaves room for everybody.
+A connected set cannot have grains on both sides. So no connected set
+has two grains, and each component is a single grain. Such a space is
+called <strong>totally disconnected</strong>.</p>
+<h2 id="not-lonely">Not lonely</h2>
+<p>It is easy to think now of stepping stones, each by itself in the
+water. But find a grain that is alone! Take a grain and any room round
+it. At a late round the piece in which the grain lies is so short that
+the whole piece fits into the room, and in this piece at least its two
+ends are left. So there is always another grain in the room. No single
+grain is an open set.</p>
+<table>
+<thead>
+<tr>
+<th>Space</th>
+<th>Component of a place</th>
+<th>Is a component open?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>five islands</td>
+<td>the island</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>stepping stones, one point each</td>
+<td>one point</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the King’s dust</td>
+<td>one point</td>
+<td>no</td>
+</tr>
+<tr>
+<td>all fractions on the line</td>
+<td>one point</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p>The last line says that the fractions are dust as well, since between
+two fractions
+<span class="tex">a&lt;b</span>
+one can always cut at the number
+<span class="keep"><span class="tex">a+\frac{b-a}{\sqrt2}</span>.</span>
+It lies between them, and it is no fraction, because
+<span class="tex">\sqrt2</span>
+is none. A space in which each single point is open is called discrete.
+The stones are discrete, and dust and fractions are not.</p>
+<p>A component is always closed. For if each room round a place
+<span class="tex">p</span>
+has somebody of the component in it, then
+<span class="tex">p</span>
+may be added and the set stays connected. We saw this in the map room.
+But the component is the largest already, so
+<span class="tex">p</span>
+was in it. If there are only finitely many components, each is open too.
+For a place in it has, for each of the other components, a room that
+this one does not enter, and the smallest of finitely many rooms avoids
+them all. With infinitely many there need not be a smallest room, and
+the dust shows that it can fail.</p>
+<h2 id="two-nails-and-a-missing-pale">Two nails and a missing pale</h2>
+<p>Along the harbour runs a fence, and it leads to one more surprise.
+Its pales are upright, all of the same height, and they stand at the
+distances
+<span class="tex">1,\frac12,\frac13,\frac14</span>
+and so on from the place
+<span class="keep"><span class="tex">0</span>.</span>
+At
+<span class="tex">0</span>
+itself the pale is missing. Only its two nails are left, the lower one
+<span class="tex">p</span>
+and the upper one
+<span class="keep"><span class="tex">q</span>.</span>
+The space is all the pales and the two nails.</p>
+<p>Play the game with the flags: red or blue, and round each resident a
+room of one colour. A pale is connected, so each pale has one colour. In
+a room round
+<span class="tex">p</span>
+are the feet of all pales that are near enough, so from some pale on
+they all have the colour of
+<span class="keep"><span class="tex">p</span>.</span>
+In a room round
+<span class="tex">q</span>
+are the heads, so from some pale on they all have the colour of
+<span class="keep"><span class="tex">q</span>.</span>
+Therefore
+<span class="tex">p</span>
+and
+<span class="tex">q</span>
+have the same flag. No division of this space ever parts them.</p>
+<figure>
+<img alt="Figure 6. The fence with the missing pale. The feet of the near pales are in the room round p, and their heads are in the room round q." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA fence with pales that come nearer and nearer to two nails%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Cline x1='630' y1='70' x2='630' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='380' y1='70' x2='380' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='296.67' y1='70' x2='296.67' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='255' y1='70' x2='255' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='230' y1='70' x2='230' y2='270' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='213.33' y1='70' x2='213.33' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='201.43' y1='70' x2='201.43' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='192.5' y1='70' x2='192.5' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='185.56' y1='70' x2='185.56' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='180' y1='70' x2='180' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='175.45' y1='70' x2='175.45' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='171.67' y1='70' x2='171.67' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='168.46' y1='70' x2='168.46' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='165.71' y1='70' x2='165.71' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='163.33' y1='70' x2='163.33' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='161.25' y1='70' x2='161.25' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='159.41' y1='70' x2='159.41' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='157.78' y1='70' x2='157.78' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='156.32' y1='70' x2='156.32' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='155' y1='70' x2='155' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='153.81' y1='70' x2='153.81' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='152.73' y1='70' x2='152.73' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='151.74' y1='70' x2='151.74' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='150.83' y1='70' x2='150.83' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='150' y1='70' x2='150' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='149.23' y1='70' x2='149.23' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='148.52' y1='70' x2='148.52' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='147.86' y1='70' x2='147.86' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='147.24' y1='70' x2='147.24' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='146.67' y1='70' x2='146.67' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='146.13' y1='70' x2='146.13' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='145.62' y1='70' x2='145.62' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='145.15' y1='70' x2='145.15' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='144.71' y1='70' x2='144.71' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='144.29' y1='70' x2='144.29' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='143.89' y1='70' x2='143.89' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='143.51' y1='70' x2='143.51' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='143.16' y1='70' x2='143.16' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='142.82' y1='70' x2='142.82' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='142.5' y1='70' x2='142.5' y2='270' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round'/%3E%3Cellipse cx='130' cy='270' rx='66' ry='34' fill='%23d9730d' fill-opacity='.14' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='7 5'/%3E%3Ccircle cx='130' cy='270' r='6' fill='%232b2b2b'/%3E%3Ctext x='112' y='276' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ep%3C/text%3E%3Cellipse cx='130' cy='70' rx='66' ry='34' fill='%23d9730d' fill-opacity='.14' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='7 5'/%3E%3Ccircle cx='130' cy='70' r='6' fill='%232b2b2b'/%3E%3Ctext x='112' y='76' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eq%3C/text%3E%3Cline x1='130' y1='84' x2='130' y2='256' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='2 7'/%3E%3Ctext x='12' y='168' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ethe missing%3C/text%3E%3Ctext x='12' y='186' fill='%232b2b2b' text-anchor='start' font-size='14'%3Epale%3C/text%3E%3Ctext x='630' y='325' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='380' y='325' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/2%3C/text%3E%3Ctext x='296.67' y='325' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/3%3C/text%3E%3Ctext x='255' y='325' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/4%3C/text%3E%3Ctext x='230' y='325' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/5%3C/text%3E%3Ctext x='130' y='325' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The fence with the missing
+pale. The feet of the near pales are in the room round p, and their
+heads are in the room round q.</figcaption>
+</figure>
+<p>So are
+<span class="tex">p</span>
+and
+<span class="tex">q</span>
+in the same component? They are not. Take any one pale. There is air on
+both sides of it, so this pale is one open part of the space, and all
+the rest is the other. A connected set cannot lie in both parts. So if
+it contains
+<span class="keep"><span class="tex">p</span>,</span>
+it contains nothing of this pale, and the same holds for every other
+pale. That leaves
+<span class="tex">p</span>
+and
+<span class="tex">q</span>
+alone, and two nails are two pieces. The component of
+<span class="tex">p</span>
+is only
+<span class="keep"><span class="tex">p</span>.</span>
+All the places that no division of the whole space parts from
+<span class="tex">p</span>
+are called its <strong>quasi-component</strong>, and that is
+<span class="keep"><span class="tex">\{p,q\}</span>.</span>
+The component always lies inside the quasi-component, but it can be
+smaller. This is a warning about the game with the flags. If two places
+can have different flags, they lie in different components. If they
+never can, they may still lie in different ones.</p>
+<p>What is all this good for? A computer that counts the cells in a
+photograph does what Alice did: it begins with one dark dot, adds all
+dark dots that touch, and when nothing can be added, that was cell
+number one. The engineers of a power grid count components after a
+storm. And whoever wants to know something about a large space can study
+each component by itself, for a connected set never lies in two of
+them.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From the count of islands to the missing pale." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe steps of the tale%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBegin at x%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eadd what holds%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EComponent%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe largest one%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBridges%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone less, or none%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERibbon%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecut the middles%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDust%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Epieces of one grain%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo nails%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enot parted, not one%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From the count of islands to
+the missing pale.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Ribbon</strong></p>
+<div class="line-block">He cut the middle out for fun,<br>
+    And two short ribbons stayed.<br>
+He cut a middle from each one,<br>
+    And four were what he made.<br>
+<br>
+He snipped till he had lost his strength,<br>
+    And still the dust remains.<br>
+It has, all told, no inch of length,<br>
+    And grains, and grains, and grains.</div>
+</div>
+<p>On the way home the ship left this part of the sea and called at an
+island that has the form of a sickle. In the post office at its middle
+lay two heaps of letters. An old gentleman at the one point of the
+sickle and an old lady at the other had written to each other for forty
+years, and had not met. The island is one component, and Alice had
+checked it. But does that mean that there is a way from the one door to
+the other?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Component.</strong> The component
+<span class="tex">C(x)</span>
+of a point
+<span class="tex">x\in X</span>
+is the union of all connected subsets of
+<span class="tex">X</span>
+that contain
+<span class="keep"><span class="tex">x</span>.</span>
+It is connected and closed, and it is the largest connected set with
+<span class="tex">x</span>
+in it. The components are a partition of
+<span class="keep"><span class="tex">X</span>.</span>
+If there are only finitely many, they are open.</p>
+<p><strong>Totally disconnected</strong> means
+<span class="tex">C(x)=\{x\}</span>
+for all
+<span class="keep"><span class="tex">x</span>.</span>
+Examples are the discrete spaces, the rational numbers
+<span class="tex">\mathbb Q</span>
+and the Cantor set. The last two are not discrete.</p>
+<p><strong>Quasi-component.</strong>
+<span class="tex">Q(x)</span>
+is the intersection of all open and closed sets that contain
+<span class="keep"><span class="tex">x</span>.</span>
+Always
+<span class="keep"><span class="tex">C(x)\subseteq Q(x)</span>.</span>
+In a compact Hausdorff space they are equal, but not in each space.
+(Hausdorff means that any two points have rooms that do not meet.)</p>
+</blockquote>
+<p>The Cantor set is the dust of the ribbon. A partition is a division
+into sets that have nothing in common and leave nothing out. What
+“compact” means is told in the next chapter; the fence is not compact,
+because the missing pale is missing.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Component</td>
+<td>Begin at one place and add what holds to it</td>
+<td>Say exactly what an island is</td>
+</tr>
+<tr>
+<td>Number of components</td>
+<td>A bridge takes away one or none</td>
+<td>See how a network hangs together</td>
+</tr>
+<tr>
+<td>Totally disconnected</td>
+<td>The dust in the King’s lap</td>
+<td>Know a space without any connected piece of two points</td>
+</tr>
+<tr>
+<td>Discrete</td>
+<td>Stepping stones</td>
+<td>Do not mistake it for dust</td>
+</tr>
+<tr>
+<td>Address</td>
+<td>Left, right, left, right</td>
+<td>Name each grain, and see that no list has them all</td>
+</tr>
+<tr>
+<td>Quasi-component</td>
+<td>Two nails of the missing pale</td>
+<td>Tell “cannot be parted” from “in one piece”</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A country consists of the numbers from
+<span class="tex">0</span>
+to
+<span class="tex">1</span>
+with both ends, the numbers between
+<span class="tex">2</span>
+and
+<span class="tex">3</span>
+without the ends, and the number
+<span class="keep"><span class="tex">4</span>.</span>
+What are its components, and which of them are open?</li>
+<li>How many pieces are there after four rounds, and what is their
+length together? Is the place
+<span class="tex">\frac13</span>
+still there after all rounds?</li>
+<li>A space consists of
+<span class="tex">0</span>
+and the numbers
+<span class="tex">1,\frac12,\frac13,\frac14,\dots</span>
+What is the component of
+<span class="keep"><span class="tex">0</span>?</span>
+Is it open?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The three parts that are named. All three are open in this country,
+also the first and the single point
+<span class="keep"><span class="tex">4</span>,</span>
+for they have room of their own and there are only finitely many.</li>
+<li><span class="tex">2^4=16</span>
+pieces, each of length
+<span class="keep"><span class="tex">\frac1{81}</span>,</span>
+together
+<span class="keep"><span class="tex">\frac{16}{81}</span>,</span>
+which is about
+<span class="keep"><span class="tex">0.198</span>.</span>
+The place
+<span class="tex">\frac13</span>
+is an end after the first round, and ends are never cut away. Its
+address is
+<span class="tex">L</span>
+and then always
+<span class="keep"><span class="tex">R</span>.</span></li>
+<li>Only
+<span class="keep"><span class="tex">\{0\}</span>,</span>
+because just below each
+<span class="tex">\frac1n</span>
+there is a gap in which one can cut, so no
+<span class="tex">\frac1n</span>
+is in one piece with
+<span class="keep"><span class="tex">0</span>.</span>
+It is not open: each room round
+<span class="tex">0</span>
+contains some
+<span class="keep"><span class="tex">\frac1n</span>.</span>
+The points
+<span class="tex">\frac1n</span>
+are open, one by one.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The dust before Cantor.</strong> The set that is left of the
+ribbon bears the name of Georg Cantor, who described it in 1883. But
+Henry Smith, who was born in Dublin in 1826 and lived in Oxford, had
+described such a set eight years before, in a paper of 1875 in the
+Proceedings of the London Mathematical Society. This seems to be less
+well known than his other work, such as the normal form of a matrix that
+is called after him. Something is cut out of each piece, again and
+again, and there remains a set without any piece of ribbon and without a
+grain that is alone.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Henry John Stephen
+Smith”, MacTutor History of Mathematics Archive.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/G1/04-02/">← 4.2 The Organ with Endless Stops</a><a href="/tales/read/G1/">The tales of G1</a><a rel="next" href="/tales/read/G1/04-04/">4.4 The Road That Shakes →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

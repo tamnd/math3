@@ -189,9 +189,9 @@ cạnh là số vòng của ngọn kế tiếp. Lần nào cũng thiếu một.<
 <p>Mấy lá thư ấy là một <strong>định nghĩa đệ quy</strong>. Gọi
 <span class="tex">a_n</span>
 là số vòng của đèn số
-<span class="tex">n</span>,
+<span class="keep"><span class="tex">n</span>,</span>
 đèn thấp nhất mang số
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 Khi đó chỉ với hai dòng, mười lá thư nói được điều mà một bản danh sách
 phải nói trong mười dòng:</p>
 <div class="tex-d">a_0=1,\qquad a_{k+1}=2\,a_k .</div>
@@ -199,57 +199,57 @@ phải nói trong mười dòng:</p>
 vì ở vế phải là một số thứ tự <em>nhỏ hơn</em>. Ai hỏi
 <span class="tex">a_9</span>
 thì được chỉ sang
-<span class="tex">a_8</span>,
+<span class="keep"><span class="tex">a_8</span>,</span>
 từ đó sang
-<span class="tex">a_7</span>,
+<span class="keep"><span class="tex">a_7</span>,</span>
 và theo nguyên lý thứ tự tốt ở truyện 7.4, không có đường nào đi xuống
 mãi. Ở số
 <span class="tex">0</span>
 có sẵn một con số.</p>
 <p>Hai người cùng làm theo thư có thể ra hai kết quả khác nhau không?
 Gọi số của Alice là
-<span class="tex">a_n</span>,
+<span class="keep"><span class="tex">a_n</span>,</span>
 số của Oliver là
-<span class="tex">b_n</span>.
+<span class="keep"><span class="tex">b_n</span>.</span>
 Lúc đầu
-<span class="tex">a_0=b_0</span>.
+<span class="keep"><span class="tex">a_0=b_0</span>.</span>
 Và nếu
 <span class="tex">a_k=b_k</span>
 thì
-<span class="tex">2a_k=2b_k</span>,
+<span class="keep"><span class="tex">2a_k=2b_k</span>,</span>
 nên
-<span class="tex">a_{k+1}=b_{k+1}</span>.
+<span class="keep"><span class="tex">a_{k+1}=b_{k+1}</span>.</span>
 Theo quy nạp, ở ngọn đèn nào họ cũng ra cùng một số. Hai dòng kia được
 việc chính là ở chỗ ấy: <em>lá thư đầu và một bước đi định ra tất
 cả.</em></p>
 <p>Cũng bằng cách đó ta chứng minh được
-<span class="tex">a_n=2^n</span>.
+<span class="keep"><span class="tex">a_n=2^n</span>.</span>
 Còn cái tổng làm Oliver ngồi bật dậy là</p>
 <div class="tex-d">1+2+4+\dots+2^n=2^{n+1}-1 .</div>
 <p>Với
 <span class="tex">n=0</span>
 thì đúng, vì
-<span class="tex">1=2-1</span>.
+<span class="keep"><span class="tex">1=2-1</span>.</span>
 Nếu đúng với
-<span class="tex">k</span>,
+<span class="keep"><span class="tex">k</span>,</span>
 ta cộng
 <span class="tex">2^{k+1}</span>
 vào hai vế, và vế phải thành
-<span class="tex">2\cdot 2^{k+1}-1=2^{k+2}-1</span>.</p>
+<span class="keep"><span class="tex">2\cdot 2^{k+1}-1=2^{k+2}-1</span>.</span></p>
 <p>Nhân tiện, ba dấu chấm trong một tổng cũng chỉ là một cái nháy mắt.
 Muốn nói cho chính xác thì ta nói bằng đệ quy:
 <span class="tex">\sum_{i=1}^{0}a_i=0</span>
 và
-<span class="tex">\sum_{i=1}^{k+1}a_i=\bigl(\sum_{i=1}^{k}a_i\bigr)+a_{k+1}</span>.
+<span class="keep"><span class="tex">\sum_{i=1}^{k+1}a_i=\bigl(\sum_{i=1}^{k}a_i\bigr)+a_{k+1}</span>.</span>
 Vậy tổng rỗng bằng
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 còn tổng dài hơn là tổng ngắn hơn cộng thêm một số nữa.</p>
 <p>Một lá thư cũng có thể hỏi <em>hai</em> lá khác. Nếu lá nào cũng dặn
 “bằng hai lá ngay dưới tôi cộng lại” thì cả hai lá thấp nhất đều phải
 cho một con số. Bắt đầu bằng
 <span class="tex">1</span>
 và
-<span class="tex">1</span>,
+<span class="keep"><span class="tex">1</span>,</span>
 ta được <strong>các số Fibonacci</strong>
 <span class="tex">1,1,2,3,5,8,13,\dots</span>
 Và ở đây, ai không ghi lại gì thì sẽ khổ. Vì từ mỗi lá thư Oliver phải
@@ -275,17 +275,17 @@ lần. Bốn đồng thì làm thế nào? Hãy dùng một lá thư tự gọi 
 Dọn tòa tháp, trừ đồng to nhất, lên trên nó.</em> Thế dọn tòa tháp trừ
 đồng to nhất thì làm thế nào? Lá thư ấy cũng biết luôn. Còn phải chuyển
 bao nhiêu lần? Gấp đôi tòa tháp ít hơn một đồng, rồi thêm một. Vậy là
-<span class="tex">1</span>,
-<span class="tex">3</span>,
-<span class="tex">7</span>,
-<span class="tex">15</span>,
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">7</span>,</span>
+<span class="keep"><span class="tex">15</span>,</span>
 và với mười đồng là
-<span class="tex">1023</span>.
+<span class="keep"><span class="tex">1023</span>.</span>
 Đúng bằng số vòng mà hôm ấy người ta đã quay ở phía trên đám mây.</p>
 <h2 id="câu-đố">Câu đố</h2>
 <ol>
 <li>Ở một cầu thang khác, lá thấp nhất, lá số
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 nói “một vòng”, còn lá số
 <span class="tex">n</span>
 nói “gấp
@@ -298,9 +298,9 @@ cho những số nào? Tính đến hết lá số
 <span class="tex">5</span>
 thì có tất cả bao nhiêu vòng?</li>
 <li>Những bộ thư nào sau đây định ra một con số cho mọi bậc? (a) Lá số
-<span class="tex">0</span>:
+<span class="keep"><span class="tex">0</span>:</span>
 năm vòng. Mỗi lá khác: hơn lá ngay dưới tôi ba vòng. (b) Lá số
-<span class="tex">0</span>:
+<span class="keep"><span class="tex">0</span>:</span>
 một vòng. Mỗi lá khác: bằng hai lá ngay dưới tôi cộng lại. (c) Lá nào
 cũng nói: gấp đôi lá ngay dưới tôi.</li>
 <li>Với những lá thư hỏi hai lá dưới mình, lá số
@@ -310,27 +310,27 @@ và lá số
 nói “một vòng”. Mỗi lá ấy Oliver chỉ phải đọc
 <span class="tex">1</span>
 lá. Để biết lá số
-<span class="tex">3</span>,
+<span class="keep"><span class="tex">3</span>,</span>
 cậu đọc lá số
-<span class="tex">3</span>,
+<span class="keep"><span class="tex">3</span>,</span>
 lá số
 <span class="tex">2</span>
 và lá số
-<span class="tex">1</span>,
+<span class="keep"><span class="tex">1</span>,</span>
 tức là
 <span class="tex">3</span>
 lá. Hãy chỉ ra rằng để biết lá số
-<span class="tex">n</span>,
+<span class="keep"><span class="tex">n</span>,</span>
 cậu đọc
 <span class="tex">2F_n-1</span>
 lá, trong đó
 <span class="tex">F_n</span>
 là số Fibonacci thứ
-<span class="tex">n</span>.</li>
+<span class="keep"><span class="tex">n</span>.</span></li>
 </ol>
 <div class="answers">
 <p><strong>1.</strong>
-<span class="tex">1, 2, 6, 24, 120</span>.
+<span class="keep"><span class="tex">1, 2, 6, 24, 120</span>.</span>
 Cộng cả lá số
 <span class="tex">0</span>
 là
@@ -338,7 +338,7 @@ là
 vòng. Con số mà lá số
 <span class="tex">n</span>
 cho ta được viết là
-<span class="tex">n!</span>,
+<span class="keep"><span class="tex">n!</span>,</span>
 đọc là
 “<span class="tex">n</span>
 <strong>giai thừa</strong>”, và
@@ -354,18 +354,18 @@ vẫn còn đó. <strong>3.</strong> Dùng quy nạp mạnh. Với
 và
 <span class="tex">2</span>
 thì đúng, vì
-<span class="tex">2\cdot 1-1=1</span>.
+<span class="keep"><span class="tex">2\cdot 1-1=1</span>.</span>
 Với lá số
-<span class="tex">n</span>,
+<span class="keep"><span class="tex">n</span>,</span>
 cậu đọc chính lá ấy, rồi đi một lần vì
 <span class="tex">n-1</span>
 và một lần vì
-<span class="tex">n-2</span>:
-<span class="tex">1+(2F_{n-1}-1)+(2F_{n-2}-1)=2(F_{n-1}+F_{n-2})-1=2F_n-1</span>.
+<span class="keep"><span class="tex">n-2</span>:</span>
+<span class="keep"><span class="tex">1+(2F_{n-1}-1)+(2F_{n-2}-1)=2(F_{n-1}+F_{n-2})-1=2F_n-1</span>.</span>
 Với lá số
 <span class="tex">10</span>
 thì đó là
-<span class="tex">109</span>,
+<span class="keep"><span class="tex">109</span>,</span>
 còn với lá số
 <span class="tex">30</span>
 thì hơn một triệu rưỡi.</p>
@@ -465,7 +465,7 @@ chỗ dễ sai <code>pit:ind-bad-recursion</code>.</p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.3.6, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.4.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
   </div>
 </footer>
 </body>

@@ -110,9 +110,9 @@ trên đường này thì ở yên. Các số còn lại đổi bên: số đang
 2 chuyển sang hàng 2, cột 3.</p>
 <p>Bảng mới gọi là <strong>ma trận chuyển vị</strong> của bảng cũ. Nếu
 ma trận ban đầu là
-<span class="tex">K</span>,
+<span class="keep"><span class="tex">K</span>,</span>
 ta viết
-<span class="tex">K^{\mathsf T}</span>,
+<span class="keep"><span class="tex">K^{\mathsf T}</span>,</span>
 thêm một chữ T nhỏ:</p>
 <div class="tex-d">K=\begin{pmatrix}1&amp;2\\2&amp;3\\0&amp;4\end{pmatrix}\qquad K^{\mathsf T}=\begin{pmatrix}1&amp;2&amp;0\\2&amp;3&amp;4\end{pmatrix}</div>
 <p>Bảng 3 hàng 2 cột thành bảng 2 hàng 3 cột. Chuyển vị hai lần thì bảng
@@ -153,7 +153,7 @@ thầy coi kệ. Tờ phiếu ghi 41 gói nhỏ và 98 gói lớn.</p>
 bảng chuyển vị, mà không về được chỗ cũ.</figcaption>
 </figure>
 <p>Sai ở đâu? Hãy xem số 41 từ đâu ra:
-<span class="tex">1\cdot9+2\cdot16+0\cdot8</span>.
+<span class="keep"><span class="tex">1\cdot9+2\cdot16+0\cdot8</span>.</span>
 Nghĩa là lấy trà nhân với trà, đường nhân với đường. Muốn mở gói ra thì
 có ai đem hộp trà nhân với hộp trà bao giờ. Chuyển vị chỉ cho hàng và
 cột đổi chỗ, và thường thì đó không phải đường về. Muốn có nghịch đảo
@@ -163,11 +163,11 @@ trượt sang trái, chứ không phải trượt lên trên. Cũng có ngoại 
 quay một phần tư vòng có hai hàng
 <span class="tex">(0,-1)</span>
 và
-<span class="tex">(1,0)</span>.
+<span class="keep"><span class="tex">(1,0)</span>.</span>
 Chuyển vị có hai hàng
 <span class="tex">(0,1)</span>
 và
-<span class="tex">(-1,0)</span>,
+<span class="keep"><span class="tex">(-1,0)</span>,</span>
 và đó đúng là phép quay ngược lại một phần tư vòng.</p>
 <h2 id="cuốn-sổ-thứ-hai-dùng-để-làm-gì">Cuốn sổ thứ hai dùng để làm
 gì</h2>
@@ -175,9 +175,9 @@ gì</h2>
 bảng giá trên tường xuống. Một hộp trà giá 4 đồng xu, một túi đường 3
 đồng, một cây nến 2 đồng. Gói nhỏ giá bao nhiêu? Một trà, hai đường,
 không có nến, tức là
-<span class="tex">4+6+0=10</span>.
+<span class="keep"><span class="tex">4+6+0=10</span>.</span>
 Gói lớn giá
-<span class="tex">8+9+8=25</span>.
+<span class="keep"><span class="tex">8+9+8=25</span>.</span>
 Muốn tính như vậy, ta phải biết mọi thứ nằm trong cùng một gói, và đó
 chính là một hàng trong cuốn sổ thứ hai:</p>
 <div class="tex-d">\begin{pmatrix}1&amp;2&amp;0\\2&amp;3&amp;4\end{pmatrix}\begin{pmatrix}4\\3\\2\end{pmatrix}=\begin{pmatrix}10\\25\end{pmatrix}</div>
@@ -243,11 +243,11 @@ gói. Cách đúng là</p>
 <p>Hãy xem số 25. Số ấy do hàng “giá tiền” của
 <span class="tex">C</span>
 nhân với cột “gói lớn” của
-<span class="tex">K</span>.
+<span class="keep"><span class="tex">K</span>.</span>
 Trong phép nhân, hàng lấy từ bảng bên trái, cột lấy từ bảng bên phải.
 Sau khi chuyển vị, “gói lớn” thành hàng còn “giá tiền” thành cột. Vậy
 bây giờ bảng có “gói lớn” phải đứng bên trái, mà đó là
-<span class="tex">K^{\mathsf T}</span>.</p>
+<span class="keep"><span class="tex">K^{\mathsf T}</span>.</span></p>
 <figure>
 <img alt="Hình 4. Số 25 trước và sau khi chuyển vị. Hàng đã thành cột, nên hai bảng đổi chỗ cho nhau." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ES%E1%BB%91 25 do m%E1%BB%99t h%C3%A0ng c%E1%BB%A7a C nh%C3%A2n m%E1%BB%99t c%E1%BB%99t c%E1%BB%A7a K, sau khi chuy%E1%BB%83n v%E1%BB%8B th%C3%AC do m%E1%BB%99t h%C3%A0ng c%E1%BB%A7a K chuy%E1%BB%83n v%E1%BB%8B nh%C3%A2n m%E1%BB%99t c%E1%BB%99t c%E1%BB%A7a C chuy%E1%BB%83n v%E1%BB%8B%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Ctext x='24' y='30' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Etr%C6%B0%E1%BB%9Bc%3C/text%3E%3Crect x='60' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='83' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='111' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='134' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='162' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='185' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='60' y='123' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='83' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='111' y='123' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='134' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='162' y='123' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='185' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M60 77.0H53V164.0H60' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M208 77.0H215V164.0H208' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='134' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EC%3C/text%3E%3Ctext x='228' y='130' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E%C3%97%3C/text%3E%3Crect x='254' y='62' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='305' y='62' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='328' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='254' y='103' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='127' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='305' y='103' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='328' y='127' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='254' y='144' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='305' y='144' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='328' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M254 57.0H247V185.0H254' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M351 57.0H358V185.0H351' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='302.5' y='48' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EK%3C/text%3E%3Ctext x='371' y='130' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Crect x='397' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='448' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='471' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E12%3C/text%3E%3Crect x='397' y='123' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='448' y='123' width='46' height='36' rx='4' fill='%234d7c5a' fill-opacity='0.38'/%3E%3Ctext x='471' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E25%3C/text%3E%3Cpath d='M397 77.0H390V164.0H397' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M494 77.0H501V164.0H494' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='445.5' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ECK%3C/text%3E%3Ctext x='24' y='220' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Esau khi chuy%E1%BB%83n v%E1%BB%8B%3C/text%3E%3Crect x='60' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='83' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='111' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='134' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='162' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='185' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='60' y='313' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='83' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='111' y='313' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='134' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='162' y='313' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='185' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M60 267.0H53V354.0H60' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M208 267.0H215V354.0H208' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='134' y='258' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EK%E1%B5%80%3C/text%3E%3Ctext x='228' y='320' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E%C3%97%3C/text%3E%3Crect x='254' y='252' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='305' y='252' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='328' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='254' y='293' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='317' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='305' y='293' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='328' y='317' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='254' y='334' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='358' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='305' y='334' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='328' y='358' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M254 247.0H247V375.0H254' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M351 247.0H358V375.0H351' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='302.5' y='238' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EC%E1%B5%80%3C/text%3E%3Ctext x='371' y='320' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Crect x='397' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='448' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='471' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='397' y='313' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E12%3C/text%3E%3Crect x='448' y='313' width='46' height='36' rx='4' fill='%234d7c5a' fill-opacity='0.38'/%3E%3Ctext x='471' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E25%3C/text%3E%3Cpath d='M397 267.0H390V354.0H397' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M494 267.0H501V354.0H494' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='445.5' y='258' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(CK)%E1%B5%80%3C/text%3E%3Crect x='566' y='160' width='22' height='22' rx='4' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Ctext x='598' y='177' fill='%232b2b2b' text-anchor='start' font-size='17'%3Egi%C3%A1 ti%E1%BB%81n%3C/text%3E%3Crect x='566' y='194' width='22' height='22' rx='4' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Ctext x='598' y='211' fill='%232b2b2b' text-anchor='start' font-size='17'%3Eg%C3%B3i l%E1%BB%9Bn%3C/text%3E%3Crect x='566' y='228' width='22' height='22' rx='4' fill='%234d7c5a' fill-opacity='0.38' stroke='%234d7c5a' stroke-width='1'/%3E%3Ctext x='598' y='245' fill='%232b2b2b' text-anchor='start' font-size='17'%3E25%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Hình 4. Số 25 trước và sau khi chuyển vị.
@@ -255,20 +255,20 @@ Hàng đã thành cột, nên hai bảng đổi chỗ cho nhau.</figcaption>
 </figure>
 <p>Oliver vẫn ngồi giữa đống gói hàng. Đến đây cậu chợt hiểu vì sao hai
 hóa đơn phải bằng nhau mà không cần đếm đồng xu nào. Số món là
-<span class="tex">K\mathbf x</span>,
+<span class="keep"><span class="tex">K\mathbf x</span>,</span>
 trong đó
 <span class="tex">\mathbf x</span>
 là đơn hàng, còn giá là
-<span class="tex">\mathbf p</span>.
+<span class="keep"><span class="tex">\mathbf p</span>.</span>
 Thầy thứ nhất nhân số món với giá. Viết thành một hàng nhân một cột, đó
 là
-<span class="tex">(K\mathbf x)^{\mathsf T}\mathbf p</span>.
+<span class="keep"><span class="tex">(K\mathbf x)^{\mathsf T}\mathbf p</span>.</span>
 Bây giờ áp dụng quy tắc cho tích
-<span class="tex">K\mathbf x</span>.
+<span class="keep"><span class="tex">K\mathbf x</span>.</span>
 Chuyển vị của tích này là
-<span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}</span>,
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}</span>,</span>
 vậy cũng hóa đơn ấy là
-<span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p</span>.
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p</span>.</span>
 Trong tích ba thừa số, ta được phép nhân hai thừa số cuối trước.
 <span class="tex">K^{\mathsf T}\mathbf p</span>
 là giá của hai loại gói, 10 và 25, còn
@@ -312,7 +312,7 @@ tính bằng ki-lô-mét.</p>
 </table>
 <p>Đây là trang duy nhất họ chưa từng cãi nhau. Đường đi dài bao nhiêu
 thì đường về dài bấy nhiêu, nên soi gương cũng chẳng có gì thay đổi:
-<span class="tex">R^{\mathsf T}=R</span>.
+<span class="keep"><span class="tex">R^{\mathsf T}=R</span>.</span>
 Ma trận như thế gọi là <strong>ma trận đối xứng</strong>. Ma trận đối
 xứng phải vuông, nếu không thì chuyển vị xong đã khác cỡ. Giả sử bảng
 ghi thời gian đi bộ, mà cối xay lại nằm trên đồi, thì lúc lên lâu hơn
@@ -326,27 +326,27 @@ nhau. Hai ô cùng màu là cùng một con đường.</figcaption>
 gương thứ tự bị đảo và
 <span class="tex">AB</span>
 thành
-<span class="tex">BA</span>.
+<span class="keep"><span class="tex">BA</span>.</span>
 Một phép kéo giãn và một phép lật cho thấy điều đó:</p>
 <div class="tex-d">\begin{pmatrix}2&amp;0\\0&amp;1\end{pmatrix}\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}=\begin{pmatrix}0&amp;2\\1&amp;0\end{pmatrix}</div>
 <p>Nhưng có một tích lúc nào cũng đối xứng, dù bắt đầu từ bảng nào:
 chuyển vị của bảng nhân với chính bảng ấy. Trong
-<span class="tex">(K^{\mathsf T}K)^{\mathsf T}</span>,
+<span class="keep"><span class="tex">(K^{\mathsf T}K)^{\mathsf T}</span>,</span>
 hai thừa số đổi chỗ và mỗi thừa số được chuyển vị, nên cuối cùng lại ra
-<span class="tex">K^{\mathsf T}K</span>.
+<span class="keep"><span class="tex">K^{\mathsf T}K</span>.</span>
 Với hai loại gói hàng, ta có</p>
 <div class="tex-d">K^{\mathsf T}K=\begin{pmatrix}5&amp;8\\8&amp;29\end{pmatrix}</div>
 <p>Mỗi số ở đây là tích vô hướng của hai gói. Gói nhỏ với chính gói nhỏ
 cho
-<span class="tex">1\cdot1+2\cdot2+0\cdot0=5</span>,
+<span class="keep"><span class="tex">1\cdot1+2\cdot2+0\cdot0=5</span>,</span>
 gói nhỏ với gói lớn cho
-<span class="tex">1\cdot2+2\cdot3+0\cdot4=8</span>.
+<span class="keep"><span class="tex">1\cdot2+2\cdot3+0\cdot4=8</span>.</span>
 Hãy coi một gói là một mũi tên trong căn phòng. Mỗi hộp trà là một bước
 sang phải, mỗi túi đường là một bước tới trước, mỗi cây nến là một bước
 lên cao. Khi ấy 5 và 29 là bình phương độ dài của hai mũi tên, còn số 8
 cho biết về góc giữa hai mũi tên. Ở Chương 1, cosin của góc bằng tích vô
 hướng chia cho hai độ dài. Ở đây là
-<span class="tex">\frac{8}{\sqrt5\,\sqrt{29}}\approx\text{0,66}</span>.
+<span class="keep"><span class="tex">\frac{8}{\sqrt5\,\sqrt{29}}\approx\text{0,66}</span>.</span>
 Hai mũi tên cùng hướng thì cosin bằng 1, vuông góc thì cosin bằng 0, vậy
 hai gói hàng nằm đâu đó ở giữa. Nếu hai gói không có món nào chung thì ở
 chỗ số 8 sẽ là số 0, và hai mũi tên vuông góc.</p>
@@ -359,7 +359,8 @@ nghiệm.</p>
 và số 29 trong bảng cho biết độ dài, thêm số 8 thì tính được cosin của
 góc giữa hai mũi tên.</figcaption>
 </figure>
-<h2 id="con-đường-đã-đi">Con đường đã đi</h2>
+<section id="con-đường-đã-đi" class="part road">
+<h2>Con đường đã đi</h2>
 <figure>
 <img alt="Hình 7. Từ hai cuốn sổ đến cái bảng giống hệt ảnh của mình trong gương." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ES%C3%A1u b%C6%B0%E1%BB%9Bc: hai cu%E1%BB%91n s%E1%BB%95, kh%C3%B4ng ph%E1%BA%A3i %C4%91%C6%B0%E1%BB%9Dng v%E1%BB%81, m%C3%B3n v%C3%A0 gi%C3%A1, chuy%E1%BB%83n v%E1%BB%8B m%E1%BB%99t t%C3%ADch, %C4%91%E1%BB%91i x%E1%BB%A9ng, K chuy%E1%BB%83n v%E1%BB%8B nh%C3%A2n K%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHai cu%E1%BB%91n s%E1%BB%95%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eh%C3%A0ng th%C3%A0nh c%E1%BB%99t%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EKh%C3%B4ng ph%E1%BA%A3i %C4%91%C6%B0%E1%BB%9Dng v%E1%BB%81%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E41 g%C3%B3i nh%E1%BB%8F%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EM%C3%B3n v%C3%A0 gi%C3%A1%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Em%E1%BB%99t h%C3%B3a %C4%91%C6%A1n, hai c%C3%A1ch%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EChuy%E1%BB%83n v%E1%BB%8B m%E1%BB%99t t%C3%ADch%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eth%E1%BB%A9 t%E1%BB%B1 %C4%91%E1%BA%A3o ng%C6%B0%E1%BB%A3c%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%90%E1%BB%91i x%E1%BB%A9ng%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Egi%E1%BB%91ng %E1%BA%A3nh trong g%C6%B0%C6%A1ng%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EK%E1%B5%80K%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%C4%91%E1%BB%99 d%C3%A0i v%C3%A0 g%C3%B3c%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Hình 7. Từ hai cuốn sổ đến cái bảng giống
@@ -389,14 +390,16 @@ biết tính phải lấy mỗi kệ bao nhiêu, mà tính một lần cho cả 
 làng của ông và làng trên núi. Ngay chiều hôm ấy, xe chở máy đến, và
 Alice với Oliver đi theo xe về nhà kho gạch đỏ. Cỗ máy rộng hơn cửa.
 Phải làm sao với một ma trận không lọt qua cửa?</p>
-<h2 id="bí-mật-toán-học">Bí mật toán học</h2>
+</section>
+<section id="bí-mật-toán-học" class="part secret">
+<h2>Bí mật toán học</h2>
 <blockquote>
 <p><strong>Ma trận chuyển vị</strong>
 <span class="tex">A^{\mathsf T}</span>
 của ma trận
 <span class="tex">A</span>
 có các cột là các hàng của
-<span class="tex">A</span>.
+<span class="keep"><span class="tex">A</span>.</span>
 Nếu
 <span class="tex">A</span>
 có
@@ -410,29 +413,29 @@ có
 hàng,
 <span class="tex">m</span>
 cột, và
-<span class="tex">(A^{\mathsf T})^{\mathsf T}=A</span>.</p>
+<span class="keep"><span class="tex">(A^{\mathsf T})^{\mathsf T}=A</span>.</span></p>
 <p><strong>Tích vô hướng:</strong> với hai cột
 <span class="tex">\mathbf x</span>
 và
 <span class="tex">\mathbf y</span>
 có cùng số phần tử,
-<span class="tex">\mathbf x\cdot\mathbf y=\mathbf x^{\mathsf T}\mathbf y</span>.</p>
+<span class="keep"><span class="tex">\mathbf x\cdot\mathbf y=\mathbf x^{\mathsf T}\mathbf y</span>.</span></p>
 <p><strong>Tích ma trận:</strong>
-<span class="tex">(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}</span>,
+<span class="keep"><span class="tex">(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}</span>,</span>
 thứ tự bị đảo ngược. Vì thế
-<span class="tex">(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)</span>.</p>
+<span class="keep"><span class="tex">(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)</span>.</span></p>
 <p><strong>Ma trận đối xứng:</strong> ma trận vuông có
-<span class="tex">A^{\mathsf T}=A</span>.
+<span class="keep"><span class="tex">A^{\mathsf T}=A</span>.</span>
 Với mọi ma trận
-<span class="tex">A</span>,
+<span class="keep"><span class="tex">A</span>,</span>
 tích
 <span class="tex">A^{\mathsf T}A</span>
 là ma trận đối xứng, và các số trong đó là tích vô hướng của các cột của
-<span class="tex">A</span>.</p>
+<span class="keep"><span class="tex">A</span>.</span></p>
 <p><strong>Khác với nghịch đảo:</strong> nói chung
 <span class="tex">A^{\mathsf T}</span>
 không xóa được việc của
-<span class="tex">A</span>.</p>
+<span class="keep"><span class="tex">A</span>.</span></p>
 </blockquote>
 <p>Chữ T viết trên cao không phải là số mũ. Chữ ấy bảo ta lật bảng qua
 đường chéo chính. Dấu chấm giữa hai bộ số nghĩa là “nhân từng cặp rồi
@@ -441,7 +444,9 @@ cộng”. Có thể đọc
 là đơn hàng và
 <span class="tex">\mathbf p</span>
 là bảng giá.</p>
-<h2 id="sổ-tay-của-alice">Sổ tay của Alice</h2>
+</section>
+<section id="sổ-tay-của-alice" class="part notebook">
+<h2>Sổ tay của Alice</h2>
 <table>
 
 
@@ -489,10 +494,12 @@ là bảng giá.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="thử-nghĩ-xem">Thử nghĩ xem</h2>
+</section>
+<section id="thử-nghĩ-xem" class="part think">
+<h2>Thử nghĩ xem</h2>
 <ol>
 <li>Hãy viết ma trận chuyển vị của
-<span class="tex">\begin{pmatrix}1&amp;0&amp;2\\3&amp;-1&amp;4\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;0&amp;2\\3&amp;-1&amp;4\end{pmatrix}</span>.</span>
 Những số nào ở yên?</li>
 <li>Cỗ máy
 <span class="tex">\begin{pmatrix}2&amp;1\\1&amp;1\end{pmatrix}</span>
@@ -506,32 +513,36 @@ thành tổng của một bảng đối xứng và một bảng mà khi chuyển
 đổi dấu. Có làm được không?</li>
 </ol>
 <div class="answers">
-<p><strong>Đáp án.</strong> 1.
-<span class="tex">\begin{pmatrix}1&amp;3\\0&amp;-1\\2&amp;4\end{pmatrix}</span>.
+<p><strong>Đáp án</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">\begin{pmatrix}1&amp;3\\0&amp;-1\\2&amp;4\end{pmatrix}</span>.</span>
 Các số trên đường chéo chính ở yên, đó là 1 và
-<span class="tex">-1</span>.
-2. Phải. Lấy
+<span class="keep"><span class="tex">-1</span>.</span></li>
+<li>Phải. Lấy
 <span class="tex">AA^{-1}=I</span>
 rồi chuyển vị cả hai vế. Thứ tự bị đảo, còn
 <span class="tex">I</span>
 đối xứng, nên
-<span class="tex">(A^{-1})^{\mathsf T}A^{\mathsf T}=I</span>.
+<span class="keep"><span class="tex">(A^{-1})^{\mathsf T}A^{\mathsf T}=I</span>.</span>
 Nghĩa là chuyển vị của nghịch đảo xóa được việc của
-<span class="tex">A^{\mathsf T}</span>.
+<span class="keep"><span class="tex">A^{\mathsf T}</span>.</span>
 Nếu
 <span class="tex">A^{\mathsf T}=A</span>
 thì ma trận này xóa được việc của
-<span class="tex">A</span>,
+<span class="keep"><span class="tex">A</span>,</span>
 vậy chính là
-<span class="tex">A^{-1}</span>.
-3. Được. Ở hai ô có số 4 và 2, bảng thứ nhất nhận số trung bình là 3,
+<span class="keep"><span class="tex">A^{-1}</span>.</span></li>
+<li>Được. Ở hai ô có số 4 và 2, bảng thứ nhất nhận số trung bình là 3,
 bảng thứ hai nhận phần còn lại là 1 và
-<span class="tex">-1</span>:
-<span class="tex">\begin{pmatrix}1&amp;3\\3&amp;3\end{pmatrix}+\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}</span>.
+<span class="keep"><span class="tex">-1</span>:</span>
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;3\\3&amp;3\end{pmatrix}+\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}</span>.</span>
 Trên đường chéo chính của bảng thứ hai phải là số 0, vì chỉ số 0 mới
-bằng số đối của chính nó.</p>
+bằng số đối của chính nó.</li>
+</ol>
 </div>
-<h2 id="ghi-chú-lịch-sử">Ghi chú lịch sử</h2>
+</section>
+<section id="ghi-chú-lịch-sử" class="part history">
+<h2>Ghi chú lịch sử</h2>
 <p><strong>Ô chữ trên bức tường đỏ.</strong> Năm 1868, ở Cirencester
 nước Anh, người ta tìm thấy một mảnh vữa tường sơn đỏ. Vào thế kỷ thứ
 hai, ai đó đã vạch lên đấy năm từ La-tinh, từ này dưới từ kia: ROTAS,
@@ -540,7 +551,10 @@ Arepo cẩn thận giữ những bánh xe”. Cái tên Arepo thì chưa ai gặ
 nào khác. Ô chữ ấy còn được tìm thấy ở Pompeii. Đọc theo hàng hay đọc
 theo cột thì vẫn là năm từ đó. Người học toán sẽ bảo bảng chữ này đối
 xứng, và hai thầy ký có thể ngồi đọc chung mà không cãi nhau.</p>
-<p><em>Nguồn: Roman Inscriptions of Britain, RIB 2447.20.</em></p>
+<div class="source">
+<p>Nguồn: Roman Inscriptions of Britain, RIB 2447.20.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A1/03-04/">← 3.4 Không thừa một con ốc</a><a href="/vi/tales/read/A1/">Các truyện của A1</a><a rel="next" href="/vi/tales/read/A1/03-06/">3.6 Cỗ máy không lọt cửa →</a></nav>
 </main>
@@ -549,7 +563,7 @@ xứng, và hai thầy ký có thể ngồi đọc chung mà không cãi nhau.</
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.3.6, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.4.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
   </div>
 </footer>
 </body>

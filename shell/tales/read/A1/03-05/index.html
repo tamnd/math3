@@ -111,7 +111,7 @@ others change sides: what stood in row 3 and column 2 now stands in row
 2 and column 3.</p>
 <p>The new table is called the <strong>transpose</strong> of the old
 one. If the matrix is
-<span class="tex">K</span>,
+<span class="keep"><span class="tex">K</span>,</span>
 we write
 <span class="tex">K^{\mathsf T}</span>
 with a small T:</p>
@@ -160,7 +160,7 @@ table, and then through the turned table. It does not come
 home.</figcaption>
 </figure>
 <p>What had gone wrong? Look at how the 41 is made:
-<span class="tex">1\cdot9+2\cdot16+0\cdot8</span>.
+<span class="keep"><span class="tex">1\cdot9+2\cdot16+0\cdot8</span>.</span>
 That is tea times tea and sugar times sugar. Nobody who wants to open
 parcels multiplies tins of tea by tins of tea. The transpose only lets
 rows and columns change places, and that is usually not the way back.
@@ -170,20 +170,20 @@ to the left, and not by a shear upwards. There are exceptions. The
 quarter turn has the rows
 <span class="tex">(0,-1)</span>
 and
-<span class="tex">(1,0)</span>,
+<span class="keep"><span class="tex">(1,0)</span>,</span>
 and its transpose, with the rows
 <span class="tex">(0,1)</span>
 and
-<span class="tex">(-1,0)</span>,
+<span class="keep"><span class="tex">(-1,0)</span>,</span>
 really is the quarter turn back.</p>
 <h2 id="what-the-second-book-is-for">What the second book is for</h2>
 <p>So what is the second book good for? The professor’s answer was to
 put something else into it, and he took the price list from the wall. A
 tin of tea costs 4 coins, a bag of sugar 3 and a candle 2. What does a
 small parcel cost? One tea, two sugar, no candles, that is
-<span class="tex">4+6+0=10</span>.
+<span class="keep"><span class="tex">4+6+0=10</span>.</span>
 A large one costs
-<span class="tex">8+9+8=25</span>.
+<span class="keep"><span class="tex">8+9+8=25</span>.</span>
 For this we need everything that is in one parcel, and just that is a
 row in the second book:</p>
 <div class="tex-d">\begin{pmatrix}1&amp;2&amp;0\\2&amp;3&amp;4\end{pmatrix}\begin{pmatrix}4\\3\\2\end{pmatrix}=\begin{pmatrix}10\\25\end{pmatrix}</div>
@@ -256,11 +256,11 @@ no three parcels. The right way is</p>
 <p>Look at the 25. It comes from the row “price” of
 <span class="tex">C</span>
 and the column “large” of
-<span class="tex">K</span>.
+<span class="keep"><span class="tex">K</span>.</span>
 In a product the rows come from the left table and the columns from the
 right one. After the turn “large” is a row and “price” is a column. So
 the table with “large” must stand on the left now, and that is
-<span class="tex">K^{\mathsf T}</span>.</p>
+<span class="keep"><span class="tex">K^{\mathsf T}</span>.</span></p>
 <figure>
 <img alt="Figure 4. The number 25 before and after the turn. What was a row is a column, so the two tables change places." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe number 25 comes from a row of C and a column of K, and after the turn from a row of K turned and a column of C turned%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Ctext x='24' y='30' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ebefore%3C/text%3E%3Crect x='60' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='83' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='111' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='134' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='162' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='185' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='60' y='123' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='83' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='111' y='123' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='134' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='162' y='123' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='185' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M60 77.0H53V164.0H60' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M208 77.0H215V164.0H208' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='134' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EC%3C/text%3E%3Ctext x='228' y='130' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E%C3%97%3C/text%3E%3Crect x='254' y='62' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='305' y='62' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='328' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='254' y='103' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='127' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='305' y='103' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='328' y='127' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='254' y='144' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='305' y='144' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='328' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M254 57.0H247V185.0H254' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M351 57.0H358V185.0H351' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='302.5' y='48' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EK%3C/text%3E%3Ctext x='371' y='130' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Crect x='397' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='448' y='82' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='471' y='106' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E12%3C/text%3E%3Crect x='397' y='123' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='448' y='123' width='46' height='36' rx='4' fill='%234d7c5a' fill-opacity='0.38'/%3E%3Ctext x='471' y='147' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E25%3C/text%3E%3Cpath d='M397 77.0H390V164.0H397' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M494 77.0H501V164.0H494' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='445.5' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ECK%3C/text%3E%3Ctext x='24' y='220' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eafter the turn%3C/text%3E%3Crect x='60' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='83' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='111' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='134' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='162' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='185' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='60' y='313' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='83' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='111' y='313' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='134' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='162' y='313' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='185' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M60 267.0H53V354.0H60' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M208 267.0H215V354.0H208' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='134' y='258' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EK%E1%B5%80%3C/text%3E%3Ctext x='228' y='320' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E%C3%97%3C/text%3E%3Crect x='254' y='252' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='305' y='252' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='328' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='254' y='293' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='317' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='305' y='293' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='328' y='317' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='254' y='334' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='277' y='358' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='305' y='334' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='328' y='358' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M254 247.0H247V375.0H254' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M351 247.0H358V375.0H351' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='302.5' y='238' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EC%E1%B5%80%3C/text%3E%3Ctext x='371' y='320' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Crect x='397' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='448' y='272' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='471' y='296' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='397' y='313' width='46' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='420' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E12%3C/text%3E%3Crect x='448' y='313' width='46' height='36' rx='4' fill='%234d7c5a' fill-opacity='0.38'/%3E%3Ctext x='471' y='337' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E25%3C/text%3E%3Cpath d='M397 267.0H390V354.0H397' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M494 267.0H501V354.0H494' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='445.5' y='258' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(CK)%E1%B5%80%3C/text%3E%3Crect x='566' y='160' width='22' height='22' rx='4' fill='%232a6fbb' fill-opacity='0.38' stroke='%232a6fbb' stroke-width='1'/%3E%3Ctext x='598' y='177' fill='%232b2b2b' text-anchor='start' font-size='17'%3Eprice%3C/text%3E%3Crect x='566' y='194' width='22' height='22' rx='4' fill='%23d9730d' fill-opacity='0.38' stroke='%23d9730d' stroke-width='1'/%3E%3Ctext x='598' y='211' fill='%232b2b2b' text-anchor='start' font-size='17'%3Elarge%3C/text%3E%3Crect x='566' y='228' width='22' height='22' rx='4' fill='%234d7c5a' fill-opacity='0.38' stroke='%234d7c5a' stroke-width='1'/%3E%3Ctext x='598' y='245' fill='%232b2b2b' text-anchor='start' font-size='17'%3E25%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 4. The number 25 before and after
@@ -269,20 +269,20 @@ places.</figcaption>
 </figure>
 <p>Oliver, who was still sitting among his parcels, now saw why the two
 bills must agree without counting any coins. The goods are
-<span class="tex">K\mathbf x</span>,
+<span class="keep"><span class="tex">K\mathbf x</span>,</span>
 where
 <span class="tex">\mathbf x</span>
 is the order, and the prices are
-<span class="tex">\mathbf p</span>.
+<span class="keep"><span class="tex">\mathbf p</span>.</span>
 The first clerk multiplies goods by prices. As a row times a column this
 is
-<span class="tex">(K\mathbf x)^{\mathsf T}\mathbf p</span>.
+<span class="keep"><span class="tex">(K\mathbf x)^{\mathsf T}\mathbf p</span>.</span>
 Now use the rule for the product
-<span class="tex">K\mathbf x</span>.
+<span class="keep"><span class="tex">K\mathbf x</span>.</span>
 Its transpose is
-<span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}</span>,
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}</span>,</span>
 so the same bill is
-<span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p</span>.
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p</span>.</span>
 In a product of three we may begin with the last two.
 <span class="tex">K^{\mathsf T}\mathbf p</span>
 is the list of the parcel prices, 10 and 25, and
@@ -326,7 +326,7 @@ these places, in kilometres.</p>
 </table>
 <p>This was the only page about which they had never quarrelled. A road
 is as long there as it is back, so the mirror changes nothing:
-<span class="tex">R^{\mathsf T}=R</span>.
+<span class="keep"><span class="tex">R^{\mathsf T}=R</span>.</span>
 Such a matrix is called <strong>symmetric</strong>. It must be square,
 or the mirror image would have another form. If the table held the time
 on foot, and the mill were on a hill, the way up would take longer than
@@ -340,7 +340,7 @@ is back. Equal colours are the same road.</figcaption>
 because the mirror turns the order round and makes
 <span class="tex">BA</span>
 from
-<span class="tex">AB</span>.
+<span class="keep"><span class="tex">AB</span>.</span>
 A stretch and a reflection show it:</p>
 <div class="tex-d">\begin{pmatrix}2&amp;0\\0&amp;1\end{pmatrix}\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}=\begin{pmatrix}0&amp;2\\1&amp;0\end{pmatrix}</div>
 <p>But one product is always symmetric, whatever table you begin with:
@@ -352,15 +352,15 @@ comes out again. For the parcels it is</p>
 <div class="tex-d">K^{\mathsf T}K=\begin{pmatrix}5&amp;8\\8&amp;29\end{pmatrix}</div>
 <p>Each number here is the dot product of two parcels. The small one
 with itself gives
-<span class="tex">1\cdot1+2\cdot2+0\cdot0=5</span>,
+<span class="keep"><span class="tex">1\cdot1+2\cdot2+0\cdot0=5</span>,</span>
 and the small one with the large one gives
-<span class="tex">1\cdot2+2\cdot3+0\cdot4=8</span>.
+<span class="keep"><span class="tex">1\cdot2+2\cdot3+0\cdot4=8</span>.</span>
 Think of a parcel as an arrow in a room. Each tin of tea is a step to
 the right, each bag of sugar a step forwards, and each candle a step
 upwards. Then 5 and 29 are the squares of the two lengths, and the 8
 tells us about the angle. In Chapter 1 the cosine of an angle was the
 dot product divided by the two lengths. Here that is
-<span class="tex">\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66</span>.
+<span class="keep"><span class="tex">\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66</span>.</span>
 The cosine is 1 for two arrows in the same direction and 0 for a right
 angle, so our two parcels lie somewhere between. If they had no goods in
 common, there would be 0 instead of the 8, and the arrows would stand at
@@ -374,7 +374,8 @@ has none.</p>
 5 and the 29 in the table give their lengths, and with the 8 we get the
 cosine of the angle between them.</figcaption>
 </figure>
-<h2 id="the-road-so-far">The road so far</h2>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 7. From two books to the table that is its own mirror image." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: two books, not a way back, goods and prices, a product, symmetric, K turned times K%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo books%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Erows become columns%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENot a way back%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E41 small parcels%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EGoods and prices%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone bill, two ways%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA product%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe order turns%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESymmetric%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eits own mirror image%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EK%E1%B5%80K%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Elengths and angles%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 7. From two books to the table
@@ -406,7 +407,9 @@ came the same afternoon on a cart, and Alice and Oliver went along to
 the red brick shed, where all the machines are kept. The machine was
 wider than the door. What do you do with a matrix that does not go
 through the door?</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p>The <strong>transpose</strong>
 <span class="tex">A^{\mathsf T}</span>
@@ -427,29 +430,29 @@ has
 rows and
 <span class="tex">m</span>
 columns, and
-<span class="tex">(A^{\mathsf T})^{\mathsf T}=A</span>.</p>
+<span class="keep"><span class="tex">(A^{\mathsf T})^{\mathsf T}=A</span>.</span></p>
 <p><strong>Dot product:</strong> for two columns
 <span class="tex">\mathbf x</span>
 and
 <span class="tex">\mathbf y</span>
 of the same length,
-<span class="tex">\mathbf x\cdot\mathbf y=\mathbf x^{\mathsf T}\mathbf y</span>.</p>
+<span class="keep"><span class="tex">\mathbf x\cdot\mathbf y=\mathbf x^{\mathsf T}\mathbf y</span>.</span></p>
 <p><strong>Products:</strong>
-<span class="tex">(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}</span>.
+<span class="keep"><span class="tex">(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}</span>.</span>
 The order turns round. So
-<span class="tex">(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)</span>.</p>
+<span class="keep"><span class="tex">(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)</span>.</span></p>
 <p><strong>Symmetric:</strong> a square matrix is symmetric if
-<span class="tex">A^{\mathsf T}=A</span>.
+<span class="keep"><span class="tex">A^{\mathsf T}=A</span>.</span>
 For each matrix
 <span class="tex">A</span>
 the product
 <span class="tex">A^{\mathsf T}A</span>
 is symmetric, and its entries are the dot products of the columns of
-<span class="tex">A</span>.</p>
+<span class="keep"><span class="tex">A</span>.</span></p>
 <p><strong>Not the inverse:</strong> in general
 <span class="tex">A^{\mathsf T}</span>
 does not undo
-<span class="tex">A</span>.</p>
+<span class="keep"><span class="tex">A</span>.</span></p>
 </blockquote>
 <p>The raised T is not a power. It says “turn the table over its main
 diagonal”. The dot between two lists means “multiply the pairs and add”,
@@ -458,7 +461,9 @@ and
 and
 <span class="tex">\mathbf p</span>
 can be read as the order and the prices.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -506,15 +511,17 @@ can be read as the order and the prices.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>Write the transpose of
-<span class="tex">\begin{pmatrix}1&amp;0&amp;2\\3&amp;-1&amp;4\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;0&amp;2\\3&amp;-1&amp;4\end{pmatrix}</span>.</span>
 Which numbers stay in their place?</li>
 <li>The machine
 <span class="tex">\begin{pmatrix}2&amp;1\\1&amp;1\end{pmatrix}</span>
 is symmetric, and its inverse is
-<span class="tex">\begin{pmatrix}1&amp;-1\\-1&amp;2\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;-1\\-1&amp;2\end{pmatrix}</span>.</span>
 This is symmetric too. Must that be so for each symmetric matrix with an
 inverse?</li>
 <li>Oliver wants to split
@@ -523,33 +530,38 @@ into a symmetric table and one that changes all its signs in the mirror.
 Can he?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1.
-<span class="tex">\begin{pmatrix}1&amp;3\\0&amp;-1\\2&amp;4\end{pmatrix}</span>.
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">\begin{pmatrix}1&amp;3\\0&amp;-1\\2&amp;4\end{pmatrix}</span>.</span>
 The numbers on the main diagonal stay, that is 1 and
-<span class="tex">-1</span>.
-2. Yes. Take
+<span class="keep"><span class="tex">-1</span>.</span></li>
+<li>Yes. Take
 <span class="tex">AA^{-1}=I</span>
 and turn both sides. The order changes, and
 <span class="tex">I</span>
 is its own mirror image, so
-<span class="tex">(A^{-1})^{\mathsf T}A^{\mathsf T}=I</span>.
+<span class="keep"><span class="tex">(A^{-1})^{\mathsf T}A^{\mathsf T}=I</span>.</span>
 This says that the turned inverse undoes
-<span class="tex">A^{\mathsf T}</span>.
+<span class="keep"><span class="tex">A^{\mathsf T}</span>.</span>
 If
-<span class="tex">A^{\mathsf T}=A</span>,
+<span class="keep"><span class="tex">A^{\mathsf T}=A</span>,</span>
 it undoes
-<span class="tex">A</span>,
+<span class="keep"><span class="tex">A</span>,</span>
 and so it is
 <span class="tex">A^{-1}</span>
-itself. 3. Yes. In the places with 4 and 2 he puts the mean 3 into the
-first table and the rest, 1 and
-<span class="tex">-1</span>,
+itself.</li>
+<li>Yes. In the places with 4 and 2 he puts the mean 3 into the first
+table and the rest, 1 and
+<span class="keep"><span class="tex">-1</span>,</span>
 into the second:
-<span class="tex">\begin{pmatrix}1&amp;3\\3&amp;3\end{pmatrix}+\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}</span>.
+<span class="keep"><span class="tex">\begin{pmatrix}1&amp;3\\3&amp;3\end{pmatrix}+\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}</span>.</span>
 On the main diagonal of the second table there must be zeros, because
-only 0 is equal to its own opposite.</p>
+only 0 is equal to its own opposite.</li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>A square on a red wall.</strong> In 1868 a piece of painted
 plaster was found in Cirencester in England. In the second century
 somebody had scratched five Latin words into it, one under the other:
@@ -559,7 +571,10 @@ anywhere else. The same square was found in Pompeii too. You can read it
 across or downwards, and the words are the same. A mathematician would
 say that this table of letters is symmetric, and the two clerks could
 have read it together without a quarrel.</p>
-<p><em>Source: Roman Inscriptions of Britain, RIB 2447.20.</em></p>
+<div class="source">
+<p>Source: Roman Inscriptions of Britain, RIB 2447.20.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/03-04/">← 3.4 No Screw Left Over</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/03-06/">3.6 The Machine That Would Not Go through the Door →</a></nav>
 </main>
@@ -568,7 +583,7 @@ have read it together without a quarrel.</p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

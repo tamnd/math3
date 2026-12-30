@@ -95,9 +95,9 @@ and the heights
 <span class="tex">y</span>
 stand in Henry’s table, and nobody is looking for them. We are looking
 for
-<span class="tex">a</span>,
+<span class="keep"><span class="tex">a</span>,</span>
 the height at the start, and
-<span class="tex">b</span>,
+<span class="keep"><span class="tex">b</span>,</span>
 the growth in one week, which is called the slope of the line. (This
 <span class="tex">b</span>
 is a single number and not a list of readings. The readings are called
@@ -110,7 +110,7 @@ smallest sum of squares is called <strong>fitting a line</strong>. The
 best one is the <strong>regression line</strong>.</p>
 <p>Oliver laid his ruler on the paper and found a line that goes exactly
 through three dots,
-<span class="tex">y=2+t</span>.
+<span class="keep"><span class="tex">y=2+t</span>.</span>
 No line touches more than three. He put his pencil away, for he did not
 see how anyone could beat three.</p>
 <figure>
@@ -190,7 +190,7 @@ its square of paper.</figcaption>
 </tbody>
 </table>
 <p>The better line,
-<span class="tex">y=1.8+1.4t</span>,
+<span class="keep"><span class="tex">y=1.8+1.4t</span>,</span>
 touches no dot at all. Oliver’s line pleases three Sundays and forgets
 the last one, and the last one alone costs him four squares of paper out
 of five. We want a line that stays near all of them. To touch some of
@@ -214,12 +214,12 @@ The fit is a mixture of only two columns.</figcaption>
 </figure>
 <p>Now the problem is an old friend. There is a point with five
 coordinates, the heights
-<span class="tex">(2,3,5,5,8)</span>.
+<span class="keep"><span class="tex">(2,3,5,5,8)</span>.</span>
 There is a plane, made of all mixtures of the two columns. We look for
 the point of the plane that is nearest to the heights. For this the
 residual must stand at a right angle to both columns, and that gives the
 normal equations
-<span class="tex">A^{\mathsf T}A\hat{\mathbf x}=A^{\mathsf T}\mathbf y</span>:</p>
+<span class="keep"><span class="tex">A^{\mathsf T}A\hat{\mathbf x}=A^{\mathsf T}\mathbf y</span>:</span></p>
 <div class="tex-d">\begin{aligned}5a+10b&amp;=23\\10a+30b&amp;=60\end{aligned}</div>
 <p>The
 <span class="tex">5</span>
@@ -233,40 +233,40 @@ the sum of the heights. In
 <span class="tex">60</span>
 each height is multiplied by its week. Take the second equation and
 subtract the first one twice. That leaves
-<span class="tex">10b=14</span>.
+<span class="keep"><span class="tex">10b=14</span>.</span>
 So
 <span class="tex">b=1.4</span>
 and
-<span class="tex">a=1.8</span>.</p>
+<span class="keep"><span class="tex">a=1.8</span>.</span></p>
 <p>The tree grows
 <span class="tex">1.4</span>
 centimetres a week, as far as a straight line can tell. The
 <span class="tex">1.8</span>
 is what the line says for week
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 Henry had measured
-<span class="tex">2</span>,
+<span class="keep"><span class="tex">2</span>,</span>
 and the line is allowed to disagree with him.</p>
 <h2 id="the-pin-in-the-middle">The pin in the middle</h2>
 <p>Add up the misses of the regression line:
-<span class="tex">0.2-0.2+0.4-1.0+0.6=0</span>.
+<span class="keep"><span class="tex">0.2-0.2+0.4-1.0+0.6=0</span>.</span>
 This is no luck. One of the columns consists of ones, and the residual
 stands at a right angle to it. Its dot product with the ones is nothing
 but the sum of the misses.</p>
 <p>If the misses add up to
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 then the five heights together are exactly as much as the five values of
 the line together. This is the first normal equation,
-<span class="tex">23=5a+10b</span>.
+<span class="keep"><span class="tex">23=5a+10b</span>.</span>
 Divide it by
-<span class="tex">5</span>,
+<span class="keep"><span class="tex">5</span>,</span>
 and it says
-<span class="tex">4.6=a+2b</span>.
+<span class="keep"><span class="tex">4.6=a+2b</span>.</span>
 On the left stands the mean height, and on the right stands what the
 line says for week
-<span class="tex">2</span>,
+<span class="keep"><span class="tex">2</span>,</span>
 the mean week. So we can put a pin through the paper at
-<span class="tex">(2,\ 4.6)</span>.
+<span class="keep"><span class="tex">(2,\ 4.6)</span>.</span>
 The best line goes through this pin, and we only have to turn it until
 the slope is right.</p>
 <figure>
@@ -277,7 +277,7 @@ found.</figcaption>
 </figure>
 <p>Count weeks and heights from the pin, and one unknown is left, the
 slope. For one unknown there is one test, and it says
-<span class="tex">b\cdot10=14</span>:</p>
+<span class="keep"><span class="tex">b\cdot10=14</span>:</span></p>
 <table>
 <thead>
 <tr>
@@ -327,16 +327,16 @@ than the Sundays near it, just as one turns a gate by its end and not by
 its hinge.</p>
 <p>Oliver, who did not like to wait for Sundays, once measured the tree
 five times in one afternoon. He got
-<span class="tex">4.9</span>,
-<span class="tex">5.1</span>,
-<span class="tex">5</span>,
+<span class="keep"><span class="tex">4.9</span>,</span>
+<span class="keep"><span class="tex">5.1</span>,</span>
+<span class="keep"><span class="tex">5</span>,</span>
 <span class="tex">5.2</span>
 and
-<span class="tex">4.8</span>.
+<span class="keep"><span class="tex">4.8</span>.</span>
 His dots stood exactly above each other. Every line through their mean
 point is then equally good, the steep ones too, because he had never
 seen the tree in any other week. The column of weeks was
-<span class="tex">(2,2,2,2,2)</span>,
+<span class="keep"><span class="tex">(2,2,2,2,2)</span>,</span>
 two times the column of ones, and the columns were not independent. For
 a line we need at least two different moments.</p>
 <figure>
@@ -350,26 +350,26 @@ nothing</h2>
 be bent? Yes, and nothing in the method changes. For
 <span class="tex">y=a+bt+ct^2</span>
 we give the matrix one more column, with the squares
-<span class="tex">0,1,4,9,16</span>.
+<span class="keep"><span class="tex">0,1,4,9,16</span>.</span>
 “Linear” does not mean that the picture is straight. It means that the
 unknown amounts
-<span class="tex">a</span>,
+<span class="keep"><span class="tex">a</span>,</span>
 <span class="tex">b</span>
 and
 <span class="tex">c</span>
 each stand alone, multiplied by known numbers and added up. A rule such
 as
-<span class="tex">y=a\cdot b^t</span>,
+<span class="keep"><span class="tex">y=a\cdot b^t</span>,</span>
 for a thing that doubles and doubles, is not linear: there one unknown
 is multiplied by the other, and our two tests are not enough.</p>
 <p>Oliver was delighted. If one bend made the misses smaller, more bends
 would make them smaller still. He added
 <span class="tex">t^3</span>
 and
-<span class="tex">t^4</span>,
+<span class="keep"><span class="tex">t^4</span>,</span>
 and then he had five columns for five Sundays, and his curve went
 through every dot. The sum of the squares was
-<span class="tex">0</span>.
+<span class="keep"><span class="tex">0</span>.</span>
 He said that mathematics had now nothing left to improve.</p>
 <figure>
 <img alt="Figure 6. The line misses every dot. The curve with t⁴ meets every dot, and then it shoots out of the garden." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe regression line and the curve of degree four through five dots. In week 5 the curve is at 27 cm, the line at 8.8, the tree at 9%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='70' y1='345' x2='573' y2='345' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='580,345 572,348.6 572,341.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='70' y1='345' x2='70' y2='41.2' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='70,34.2 73.6,42.2 66.4,42.2' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='94' y='365' fill='%23555' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='186' y='365' fill='%23555' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='278' y='365' fill='%23555' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='370' y='365' fill='%23555' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='462' y='365' fill='%23555' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='554' y='365' fill='%23555' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='66' y1='302.6' x2='70' y2='302.6' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='307.6' fill='%23555' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='66' y1='260.2' x2='70' y2='260.2' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='265.2' fill='%23555' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='66' y1='217.8' x2='70' y2='217.8' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='222.8' fill='%23555' text-anchor='end' font-size='14'%3E12%3C/text%3E%3Cline x1='66' y1='175.4' x2='70' y2='175.4' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='180.4' fill='%23555' text-anchor='end' font-size='14'%3E16%3C/text%3E%3Cline x1='66' y1='133' x2='70' y2='133' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='138' fill='%23555' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='66' y1='90.6' x2='70' y2='90.6' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='95.6' fill='%23555' text-anchor='end' font-size='14'%3E24%3C/text%3E%3Cline x1='66' y1='48.2' x2='70' y2='48.2' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='61' y='53.2' fill='%23555' text-anchor='end' font-size='14'%3E28%3C/text%3E%3Ctext x='324' y='387' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eweek%3C/text%3E%3Ctext x='44' y='24.2' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight (cm)%3C/text%3E%3Cpolyline points='91.7,323.1 94,323.8 96.3,324.43 98.6,324.98 100.9,325.46 103.2,325.88 105.5,326.22 107.8,326.51 110.1,326.74 112.4,326.9 114.7,327.01 117,327.07 119.3,327.08 121.6,327.03 123.9,326.94 126.2,326.8 128.5,326.62 130.8,326.39 133.1,326.13 135.4,325.83 137.7,325.5 140,325.12 142.3,324.72 144.6,324.29 146.9,323.83 149.2,323.34 151.5,322.83 153.8,322.29 156.1,321.74 158.4,321.16 160.7,320.56 163,319.95 165.3,319.32 167.6,318.68 169.9,318.02 172.2,317.36 174.5,316.68 176.8,316 179.1,315.3 181.4,314.61 183.7,313.91 186,313.2 188.3,312.49 190.6,311.78 192.9,311.08 195.2,310.37 197.5,309.66 199.8,308.96 202.1,308.26 204.4,307.57 206.7,306.88 209,306.2 211.3,305.53 213.6,304.87 215.9,304.21 218.2,303.57 220.5,302.93 222.8,302.31 225.1,301.7 227.4,301.1 229.7,300.52 232,299.95 234.3,299.39 236.6,298.85 238.9,298.33 241.2,297.82 243.5,297.32 245.8,296.85 248.1,296.38 250.4,295.94 252.7,295.51 255,295.11 257.3,294.71 259.6,294.34 261.9,293.98 264.2,293.65 266.5,293.33 268.8,293.03 271.1,292.74 273.4,292.48 275.7,292.23 278,292 280.3,291.79 282.6,291.59 284.9,291.42 287.2,291.26 289.5,291.11 291.8,290.99 294.1,290.87 296.4,290.78 298.7,290.7 301,290.63 303.3,290.58 305.6,290.55 307.9,290.52 310.2,290.51 312.5,290.51 314.8,290.52 317.1,290.55 319.4,290.58 321.7,290.62 324,290.67 326.3,290.73 328.6,290.8 330.9,290.87 333.2,290.95 335.5,291.03 337.8,291.11 340.1,291.2 342.4,291.29 344.7,291.38 347,291.46 349.3,291.55 351.6,291.63 353.9,291.7 356.2,291.77 358.5,291.84 360.8,291.89 363.1,291.94 365.4,291.97 367.7,291.99 370,292 372.3,291.99 374.6,291.97 376.9,291.92 379.2,291.86 381.5,291.77 383.8,291.67 386.1,291.53 388.4,291.37 390.7,291.18 393,290.96 395.3,290.71 397.6,290.43 399.9,290.11 402.2,289.75 404.5,289.35 406.8,288.91 409.1,288.43 411.4,287.9 413.7,287.33 416,286.7 418.3,286.02 420.6,285.29 422.9,284.5 425.2,283.66 427.5,282.75 429.8,281.78 432.1,280.74 434.4,279.64 436.7,278.46 439,277.22 441.3,275.9 443.6,274.5 445.9,273.02 448.2,271.46 450.5,269.81 452.8,268.07 455.1,266.25 457.4,264.33 459.7,262.31 462,260.2 464.3,257.98 466.6,255.66 468.9,253.24 471.2,250.7 473.5,248.05 475.8,245.28 478.1,242.4 480.4,239.39 482.7,236.26 485,233 487.3,229.6 489.6,226.08 491.9,222.41 494.2,218.61 496.5,214.66 498.8,210.56 501.1,206.31 503.4,201.91 505.7,197.35 508,192.62 510.3,187.74 512.6,182.69 514.9,177.46 517.2,172.06 519.5,166.48 521.8,160.72 524.1,154.77 526.4,148.63 528.7,142.3 531,135.77 533.3,129.05 535.6,122.11 537.9,114.97 540.2,107.61 542.5,100.04 544.8,92.25 547.1,84.24 549.4,75.99 551.7,67.51 554,58.8' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='94' y1='325.92' x2='572.4' y2='248.75' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='94' cy='323.8' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='186' cy='313.2' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='278' cy='292' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='370' cy='292' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='462' cy='260.2' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='554' cy='58.8' r='7' fill='%23d9730d'/%3E%3Ctext x='568' y='63.8' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E27 cm%3C/text%3E%3Ctext x='496' y='143.6' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ecurve with t%E2%81%B4%3C/text%3E%3Cellipse cx='554' cy='249.6' rx='10' ry='10' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='563' y1='257.6' x2='568' y2='283.6' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='672' y='299.6' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ethe next Sunday: 9 cm%3C/text%3E%3Ctext x='379.2' y='313.2' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eline%3C/text%3E%3C/svg%3E">
@@ -467,16 +467,17 @@ changes that.</p>
 <p>Henry’s question lies nearer. The line reaches the sill,
 <span class="tex">12</span>
 centimetres, when
-<span class="tex">1.8+1.4t=12</span>,
+<span class="keep"><span class="tex">1.8+1.4t=12</span>,</span>
 which is a little after week
-<span class="tex">7</span>.
+<span class="keep"><span class="tex">7</span>.</span>
 That is two or three Sundays away. He wrote “Saturn” on every night of
 the next two weeks, went on measuring, and promised the tree a better
 place before the winter. In the same way a doctor lays a line through
 the heights of a child, and an engineer through the lengths of a spring
 that carries more and more weight. They trust the slope, and beyond the
 last measurement they become careful.</p>
-<h2 id="the-road-so-far">The road so far</h2>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
 <figure>
 <img alt="Figure 7. From five Sundays to a forecast." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps from five Sundays to a forecast%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFive Sundays%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eweeks and heights%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMatrix%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eones and weeks%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENormal equations%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etwo for two unknowns%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERegression line%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1.8 + 1.4t%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA new Sunday%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ejudges the rule%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EForecast%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enear the dots%3C/text%3E%3C/svg%3E">
 <figcaption aria-hidden="true">Figure 7. From five Sundays to a
@@ -496,40 +497,42 @@ the weeks are not counted from a tree. They are counted from the first
 night, thirty years ago, so his five Sundays were the weeks
 <span class="tex">1560</span>
 to
-<span class="tex">1564</span>.
+<span class="keep"><span class="tex">1564</span>.</span>
 Then he put the numbers into his calculating machine, a brass one with
 four little windows, to have the slope confirmed. The machine hummed,
 rattled, and put out its paper tongue. What had it swallowed? That is
 the next story.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
 <blockquote>
 <p><strong>The regression line.</strong> Let
 <span class="tex">(t_1,y_1),\dots,(t_m,y_m)</span>
 be points, not all with the same
-<span class="tex">t_i</span>.
+<span class="keep"><span class="tex">t_i</span>.</span>
 The line
 <span class="tex">y=\hat a+\hat bt</span>
 with the smallest sum
 <span class="tex">\sum(y_i-a-bt_i)^2</span>
 is the only one with
-<span class="tex">A^{\mathsf T}A\binom{\hat a}{\hat b}=A^{\mathsf T}\mathbf y</span>,
+<span class="keep"><span class="tex">A^{\mathsf T}A\binom{\hat a}{\hat b}=A^{\mathsf T}\mathbf y</span>,</span>
 where the
 <span class="tex">i</span>-th
 row of
 <span class="tex">A</span>
 is
-<span class="tex">(1,\ t_i)</span>.</p>
+<span class="keep"><span class="tex">(1,\ t_i)</span>.</span></p>
 <p><strong>Its formulas.</strong> With the means
 <span class="tex">\bar t</span>
 and
-<span class="tex">\bar y</span>:
+<span class="keep"><span class="tex">\bar y</span>:</span>
 </p>
 <div class="tex-d">\hat b=\frac{\sum(t_i-\bar t)(y_i-\bar y)}{\sum(t_i-\bar t)^2},\qquad \hat a=\bar y-\hat b\,\bar t</div>
 <p>
 The line goes through
-<span class="tex">(\bar t,\bar y)</span>,
+<span class="keep"><span class="tex">(\bar t,\bar y)</span>,</span>
 and its residuals add up to
-<span class="tex">0</span>.</p>
+<span class="keep"><span class="tex">0</span>.</span></p>
 <p><strong>Curves.</strong> For
 <span class="tex">y=c_0+c_1t+\cdots+c_dt^d</span>
 the
@@ -537,7 +540,7 @@ the
 row of
 <span class="tex">A</span>
 is
-<span class="tex">(1,\ t_i,\ t_i^2,\ \dots,\ t_i^d)</span>.
+<span class="keep"><span class="tex">(1,\ t_i,\ t_i^2,\ \dots,\ t_i^d)</span>.</span>
 If at least
 <span class="tex">d+1</span>
 of the
@@ -545,7 +548,7 @@ of the
 are different, there is exactly one best curve. With exactly
 <span class="tex">d+1</span>
 points at different
-<span class="tex">t_i</span>,
+<span class="keep"><span class="tex">t_i</span>,</span>
 it goes through all of them.</p>
 </blockquote>
 <p>Read
@@ -553,12 +556,14 @@ it goes through all of them.</p>
 as “add up for all measurements”,
 <span class="tex">\bar t</span>
 as “the mean of the
-<span class="tex">t_i</span>”,
+<span class="keep"><span class="tex">t_i</span>”,</span>
 and the hat as “the best”. The number
 <span class="tex">d</span>
 is the highest power. It makes the curve more bent and does not make the
 problem harder in kind.</p>
-<h2 id="alices-notebook">Alice’s notebook</h2>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
 <table>
 
 
@@ -613,18 +618,20 @@ and
 </tr>
 </tbody>
 </table>
-<h2 id="think-about-it">Think about it</h2>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
 <li>Another tree is
-<span class="tex">1</span>,
+<span class="keep"><span class="tex">1</span>,</span>
 <span class="tex">2</span>
 and
 <span class="tex">4</span>
 centimetres high in the weeks
-<span class="tex">0</span>,
+<span class="keep"><span class="tex">0</span>,</span>
 <span class="tex">1</span>
 and
-<span class="tex">2</span>.
+<span class="keep"><span class="tex">2</span>.</span>
 Find the pin and the slope.</li>
 <li>Henry’s ruler was worn at its end, and each height is
 <span class="tex">2</span>
@@ -637,28 +644,34 @@ when he repairs all the numbers?</li>
 proud. What do you ask him for?</li>
 </ol>
 <div class="answers">
-<p><strong>Answers.</strong> 1. The mean week is
+<p><strong>Answers</strong></p>
+<ol>
+<li>The mean week is
 <span class="tex">1</span>
 and the mean height is
-<span class="tex">7/3</span>.
+<span class="keep"><span class="tex">7/3</span>.</span>
 From the mean, the weeks are
-<span class="tex">-1,0,1</span>,
+<span class="keep"><span class="tex">-1,0,1</span>,</span>
 so
-<span class="tex">\hat b=(-1\cdot1+0\cdot2+1\cdot4)/2=3/2</span>,
+<span class="keep"><span class="tex">\hat b=(-1\cdot1+0\cdot2+1\cdot4)/2=3/2</span>,</span>
 and
-<span class="tex">\hat a=7/3-3/2=5/6</span>.
+<span class="keep"><span class="tex">\hat a=7/3-3/2=5/6</span>.</span>
 (One may use the heights themselves here, because the weeks from the
 mean add up to
-<span class="tex">0</span>.)
-2. Every height grows by
-<span class="tex">2</span>,
+<span class="keep"><span class="tex">0</span>.)</span></li>
+<li>Every height grows by
+<span class="keep"><span class="tex">2</span>,</span>
 and so does
-<span class="tex">\hat a</span>.
-The slope stays, because the differences stay. 3. For a thirteenth point
-that he did not use. And how many unknowns are in his curve? If there
-are twelve, it had to go through the points, whatever they were.</p>
+<span class="keep"><span class="tex">\hat a</span>.</span>
+The slope stays, because the differences stay.</li>
+<li>For a thirteenth point that he did not use. And how many unknowns
+are in his curve? If there are twelve, it had to go through the points,
+whatever they were.</li>
+</ol>
 </div>
-<h2 id="history-notes">History notes</h2>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
 <p><strong>A planet found again.</strong> On 1 January 1801 Giuseppe
 Piazzi discovered the small planet Ceres. He could follow it over only
 nine degrees of its path before it disappeared behind the sun. Several
@@ -669,8 +682,11 @@ least squares, although he did not say so at the time. Our apple tree
 explains a part of this. A path around the sun may not bend as it likes.
 A few numbers describe it, and so a short piece, if it is measured with
 care, can already say a great deal.</p>
-<p><em>Source: MacTutor History of Mathematics, “Johann Carl Friedrich
-Gauss”.</em></p>
+<div class="source">
+<p>Source: MacTutor History of Mathematics, “Johann Carl Friedrich
+Gauss”.</p>
+</div>
+</section>
 </article>
 <nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/11-02/">← 11.2 How to Weigh a Cat Who Does Not Wish It</a><a href="/tales/read/A1/">The tales of A1</a><a rel="next" href="/tales/read/A1/11-04/">11.4 The Machine That Put Out Its Tongue →</a></nav>
 </main>
@@ -679,7 +695,7 @@ Gauss”.</em></p>
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

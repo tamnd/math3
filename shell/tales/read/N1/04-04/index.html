@@ -269,23 +269,23 @@ card gets over it. Then change the card.</p>
 <h2 id="the-mathematical-secret">The mathematical secret</h2>
 <p>Alice does not ask how small the terms are. She asks what happens
 from one term to the next. That is the quotient
-<span class="tex">\frac{a_{n+1}}{a_n}</span>,
+<span class="keep"><span class="tex">\frac{a_{n+1}}{a_n}</span>,</span>
 the part that is left of the last one.</p>
 <blockquote>
 <p><strong>The ratio test.</strong> Let all
-<span class="tex">a_n&gt;0</span>,
+<span class="keep"><span class="tex">a_n&gt;0</span>,</span>
 and let
 <span class="tex">\frac{a_{n+1}}{a_n}</span>
 go to a number
-<span class="tex">q</span>.
+<span class="keep"><span class="tex">q</span>.</span>
 If
-<span class="tex">q&lt;1</span>,
+<span class="keep"><span class="tex">q&lt;1</span>,</span>
 then
 <span class="tex">\sum a_n</span>
 has a sum. If
-<span class="tex">q&gt;1</span>,
+<span class="keep"><span class="tex">q&gt;1</span>,</span>
 it has none. If
-<span class="tex">q=1</span>,
+<span class="keep"><span class="tex">q=1</span>,</span>
 the test says nothing.</p>
 </blockquote>
 <p>If
@@ -298,14 +298,14 @@ and 1. From some line on, all quotients lie below the fence, and so each
 term is at most
 <span class="tex">r</span>
 times the last one. Then the rest lies under
-<span class="tex">a_n(r+r^2+r^3+\dots)</span>,
+<span class="keep"><span class="tex">a_n(r+r^2+r^3+\dots)</span>,</span>
 and we know that sum from Monday. It is
-<span class="tex">a_n\frac{r}{1-r}</span>.
+<span class="keep"><span class="tex">a_n\frac{r}{1-r}</span>.</span>
 So the test also tells you how far away you still are at most.</p>
 <p>The fence must stand still. It is not enough that all quotients are
 less than 1. That was the mistake of Oliver, and it is the most common
 one with this test. For the red boots the quotient is
-<span class="tex">\frac{n}{n+1}</span>.
+<span class="keep"><span class="tex">\frac{n}{n+1}</span>.</span>
 It is always less than 1, and it goes to 1, and the sum has no end.</p>
 <p>But for the bill with the lines
 <span class="tex">\frac1{n^2}</span>
@@ -321,11 +321,11 @@ root of
 and looks where
 <span class="tex">\sqrt[n]{a_n}</span>
 goes. The three cases are the same. It is good for terms like
-<span class="tex">\left(\frac{n}{2n+1}\right)^n</span>,
+<span class="keep"><span class="tex">\left(\frac{n}{2n+1}\right)^n</span>,</span>
 where the root takes the whole power away and leaves
-<span class="tex">\frac{n}{2n+1}</span>,
+<span class="keep"><span class="tex">\frac{n}{2n+1}</span>,</span>
 which goes to
-<span class="tex">\frac12</span>.</p>
+<span class="keep"><span class="tex">\frac12</span>.</span></p>
 <p>Then there are the yellow boots. Their bill is</p>
 <div class="tex-d">1+1+\frac1{2}+\frac1{2\cdot3}+\frac1{2\cdot3\cdot4}+\dots=\sum_{n=0}^{\infty}\frac{1}{n!}.</div>
 <p>The quotient goes to 0, and hardly any series runs faster. After
@@ -352,27 +352,27 @@ before? Use it to name a ceiling.</li>
 </ol>
 <div class="answers">
 <p><strong>1.</strong> Yes. The quotient is
-<span class="tex">\frac{n+1}{2n}</span>.
+<span class="keep"><span class="tex">\frac{n+1}{2n}</span>.</span>
 It starts with 1 and goes to
-<span class="tex">\frac12</span>,
+<span class="keep"><span class="tex">\frac12</span>,</span>
 and from the second half hour on it is never more than
-<span class="tex">\frac34</span>.
+<span class="keep"><span class="tex">\frac34</span>.</span>
 The total goes to 2. <strong>2.</strong> The parts are
-<span class="tex">\frac{n^2}{(n+1)^2}</span>,
+<span class="keep"><span class="tex">\frac{n^2}{(n+1)^2}</span>,</span>
 and they go to 1. So the question says nothing. But the prices are
-<span class="tex">1,\frac14,\frac19,\frac1{16}</span>,
+<span class="keep"><span class="tex">1,\frac14,\frac19,\frac1{16}</span>,</span>
 and Wednesday’s bill holds them below 2 crowns. <strong>3.</strong> The
 quotient is
-<span class="tex">\frac{2}{n+1}</span>,
+<span class="keep"><span class="tex">\frac{2}{n+1}</span>,</span>
 and it is at most
 <span class="tex">\frac12</span>
 from
 <span class="tex">n=3</span>
 on. The first two half hours cost 2 crowns each. The third one costs
-<span class="tex">\frac43</span>,
+<span class="keep"><span class="tex">\frac43</span>,</span>
 and with all that come after it, at most twice as much. That makes at
 most
-<span class="tex">2+2+\frac83</span>,
+<span class="keep"><span class="tex">2+2+\frac83</span>,</span>
 so less than 6.67 crowns.</p>
 </div>
 <h2 id="where-the-story-is-not-quite-true">Where the story is not quite
@@ -478,7 +478,7 @@ algorithm <code>alg:series-sum</code>, pitfall
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

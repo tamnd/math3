@@ -136,7 +136,7 @@ underneath, but the water had taken it. What was left was smooth.</p>
 <p>A recipe with a number, a multiple of
 <span class="tex">x</span>
 and a multiple of
-<span class="tex">x^2</span>,
+<span class="keep"><span class="tex">x^2</span>,</span>
 and nothing else. It could be any one of them.</p>
 <p>“Then we need a rule that’s right for <em>each</em> of them,” said
 Alice. “Three numbers. What the near post is worth, what the middle one
@@ -165,9 +165,9 @@ that only <em>you</em> can see. One mark deep where you sit, and at both
 walls the water just ends.”</p>
 <p>Oliver knew how to make a nought. One takes a factor for it. “Nought
 at the near wall, that’s
-<span class="tex">x</span>.
+<span class="keep"><span class="tex">x</span>.</span>
 Nought at the far wall, that’s
-<span class="tex">6-x</span>.
+<span class="keep"><span class="tex">6-x</span>.</span>
 Times each other.” He put in his own place, three paces from the wall.
 Three times three. “But then I call nine. So a ninth of it.”</p>
 <p>“No power above the second,” said Alice. “It counts.”</p>
@@ -276,14 +276,14 @@ was a short number, and it was right.</p>
 <p>Let
 <span class="tex">\mathcal P_2</span>
 be the recipes
-<span class="tex">a+bx+cx^2</span>,
+<span class="keep"><span class="tex">a+bx+cx^2</span>,</span>
 that is the polynomials of degree at most 2. It is a space of dimension
 3. Reading a depth at the place
 <span class="tex">t</span>
 is a linear functional on it: it takes the recipe
 <span class="tex">p</span>
 and gives the number
-<span class="tex">p(t)</span>.
+<span class="keep"><span class="tex">p(t)</span>.</span>
 For the places 0, 3 and 6 we look for the recipes that are one at their
 own place and nought at the others:</p>
 <div class="tex-d">l_0=\tfrac{(x-3)(x-6)}{18},\quad l_1=\tfrac{x(6-x)}{9},\quad l_2=\tfrac{x(x-3)}{18}</div>
@@ -296,10 +296,10 @@ one builds each recipe from its three readings:</p>
 on
 <span class="tex">\mathcal P_2</span>
 from the three readings. One only has to know what it says to
-<span class="tex">l_0</span>,
+<span class="keep"><span class="tex">l_0</span>,</span>
 <span class="tex">l_1</span>
 and
-<span class="tex">l_2</span>.
+<span class="keep"><span class="tex">l_2</span>.</span>
 The integral says 1, 4 and 1:</p>
 <div class="tex-d">\int_0^6 p(x)\,dx=p(0)+4\,p(3)+p(6)</div>
 <p>This is <strong>Simpson’s rule</strong>. For a piece of another
@@ -308,11 +308,11 @@ length
 with the middle
 <span class="tex">m</span>
 it is
-<span class="tex">\frac h6\bigl(p(a)+4p(m)+p(b)\bigr)</span>.
+<span class="keep"><span class="tex">\frac h6\bigl(p(a)+4p(m)+p(b)\bigr)</span>.</span>
 With
 <span class="tex">n+1</span>
 different places the same works for all polynomials of degree at most
-<span class="tex">n</span>.</p>
+<span class="keep"><span class="tex">n</span>.</span></p>
 <p>There is a present as well. The recipe
 <span class="tex">x(x-3)(x-6)</span>
 is nought at all three posts, and its area is nought too, because what
@@ -336,24 +336,24 @@ the same settings? And at which settings do all three show nought?</li>
 </ol>
 <div class="answers">
 <p><strong>1.</strong> Both times 12. It is
-<span class="tex">3+4\cdot2+1</span>,
+<span class="keep"><span class="tex">3+4\cdot2+1</span>,</span>
 and it is
-<span class="tex">0+4\cdot3+0</span>.
+<span class="keep"><span class="tex">0+4\cdot3+0</span>.</span>
 <strong>2.</strong> The lookout recipes are
 <span class="tex">1-x</span>
 and
-<span class="tex">x</span>.
+<span class="keep"><span class="tex">x</span>.</span>
 At 2 they have the values
 <span class="tex">-1</span>
 and
-<span class="tex">2</span>.
+<span class="keep"><span class="tex">2</span>.</span>
 So one takes twice the second call less the first one:
-<span class="tex">2\cdot8-3=13</span>.
+<span class="keep"><span class="tex">2\cdot8-3=13</span>.</span>
 The recipe is
-<span class="tex">3+5x</span>.
+<span class="keep"><span class="tex">3+5x</span>.</span>
 <strong>3.</strong> The first one and the second one, because the second
 label is the first one times
-<span class="tex">-2</span>.
+<span class="keep"><span class="tex">-2</span>.</span>
 The settings are a plane. The third gauge cuts it. What is left is one
 direction: 2, −1, 0 and all its multiples.</p>
 </div>
@@ -455,7 +455,7 @@ definition <code>def:dual-lagrange-basis</code>, example
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.6, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.4.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>
