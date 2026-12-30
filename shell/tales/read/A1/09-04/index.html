@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Two Teapots and the Hour That Stood Still: Math 3.0 Tales</title>
-<meta name="description" content="Two Teapots and the Hour That Stood Still, a tale of Math 3.0. The Land of Arrows, chapter 9: The Man with the Coin.">
+<title>The Two Vessels That Could Not Keep a Secret: Math 3.0 Tales</title>
+<meta name="description" content="The Two Vessels That Could Not Keep a Secret, a tale of Math 3.0. The Land of Arrows, chapter 9: The City That Never Slept.">
 <meta name="author" content="Duc-Tam Nguyen">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="/katex/katex.css">
 <link rel="stylesheet" href="/css/math3.css">
 <link rel="stylesheet" href="/css/tales.css">
-<script src="/tales/js/tales.js" defer></script>
-<script src="/tales/js/A1/09-04.js" defer></script>
+
 </head>
 <body class="tale-page">
 <a class="skip" href="#main">Skip to the content</a>
@@ -36,417 +35,601 @@
 <main id="main">
 <article class="tale undergraduate">
 <header>
-<p class="kicker"><a href="/tales/#A1">A1 · The Land of Arrows</a> · Chapter 9. The Man with the Coin</p>
-<h1>Two Teapots and the Hour That Stood Still</h1>
+<p class="kicker"><a href="/tales/#A1">A1 · The Land of Arrows</a> · Chapter 9. The City That Never Slept</p>
+<h1>The Two Vessels That Could Not Keep a Secret</h1>
 </header>
-<div class="sofar">
-<p><strong>The story so far.</strong> Three of the five bridges to the
-islands are broken, but one rope from Mill Island to Goat Island will be
-enough to bring the parcel for Arthur into town. The channel is too wild
-for a rope. Only at high water, on Thursday at four, does it lie still
-for ten minutes. How will they know when it is four? They will hear the
-town clock, said Sorrel. It has never missed a stroke in forty
-years.</p>
-</div>
-<p>“It’s still three o’clock,” said Oliver.</p>
-<p>He was kneeling on a chest under the skylight of Clara’s workshop. It
-rained on Thursday as if somebody up there were emptying a cellar. From
-here one could see the face of the town clock over the wet roofs, if one
-wiped the glass, and Oliver wiped it all the time.</p>
-<p>“You said that before,” said Alice.</p>
-<p>“It was three o’clock before, too.”</p>
-<p>They had a job, and it was an important one. At four, the rope had to
-be across. For this Rowan had to let its first end down from the quay at
-half past three, and not sooner, because a rope as thick as an arm
-drinks itself full and sinks. And not later either, because then the
-water would turn before the end arrived on the other side. In this rain
-nobody on the quay could see the clock. So Clara had put her largest
-lamp into the window that looks out on the harbour. When the big hand
-pointed straight down, Oliver would call, Clara would press the switch,
-and on the quay Rowan would see a light.</p>
-<p>“It will be half past at half past,” said Clara. “Drink
-something.”</p>
-<h2 id="the-twin-teapot">The Twin Teapot</h2>
-<p>At the stroke of three, Clara had filled the Twin Teapot, as she did
-each day.</p>
-<p>It stood in a box full of sheep’s wool, and only the two lids looked
-out. There were two pots of brass, exactly alike, and a copper rod went
-from the one into the other. A label was still tied to it. <em>Makes hot
-tea cold and cold tea hot, both at the same time. Edmund &amp;
-Sons.</em> Clara had won it in a raffle. In the left pot she poured the
-fresh tea, at eighty degrees. In the right pot she poured the tea of
-yesterday, at twenty. In each lid was one of the long thermometers that
-she used for her lamp oil, with marks for every quarter of a degree.</p>
-<p>“And what’s it for?” asked the professor, who had come in to get dry
-and was not getting dry.</p>
-<p>“After an hour I have two pots of tea that are neither hot nor cold,”
-said Clara. She poured herself a cup out of an ordinary can. “I look at
-it while I drink this one.”</p>
+<p>Clara, who makes lamps, owns two copper vessels, and they cannot keep
+a secret from each other. She has put a thick copper rod between them.
+If one of them is hot, the other knows it within the minute.</p>
+<p>She poured water of
+<span class="tex">80</span>
+degrees into the first vessel and water of
+<span class="tex">20</span>
+degrees into the second, and put felt round both, so that no heat could
+get out into the room. Then she set the table for tea. There was one
+blue glass cup, which was hers, and there was a plum cake.</p>
+<p>Oliver was in high spirits that afternoon, and he made a promise. He
+would not touch the cake until the two vessels were exactly equally
+warm. He said it in front of witnesses, and he had already worked it
+out. At the start the hot vessel lost
+<span class="tex">9</span>
+degrees in a minute. It had
+<span class="tex">30</span>
+degrees to lose until it stood at
+<span class="tex">50</span>,
+where the cold one would meet it. That makes three minutes and twenty
+seconds.</p>
+<p>After three minutes and twenty seconds the first vessel stood at
+<span class="tex">61</span>
+degrees and the second at
+<span class="tex">39</span>.
+Alice took a slice of cake. When may Oliver have his?</p>
+<h2 id="how-fast-and-not-how-much">How fast, and not how much</h2>
+<p>Oliver had read the speed once and used it for the whole journey. But
+the rod carries more heat when the gap is large, and less when it is
+small. Clara had measured her rod. At each moment the heat goes over at
+a speed of
+<span class="tex">0.15</span>
+of the gap per minute. As soon as some heat has crossed, the gap is
+smaller, and so the speed is smaller too.</p>
+<p>Write
+<span class="tex">T_1</span>
+and
+<span class="tex">T_2</span>
+for the two temperatures, and put a small dash behind a letter when you
+mean how fast it is changing at this moment, here in degrees per minute.
+This speed is called the <strong>derivative</strong>. Then the rod
+says</p>
+<div class="tex-d">T_1'=-0.15\,(T_1-T_2),\qquad T_2'=0.15\,(T_1-T_2).</div>
+<p>What the one loses, the other gains. In a matrix this is</p>
+<div class="tex-d">\begin{pmatrix}T_1'\\T_2'\end{pmatrix}=\begin{pmatrix}-0.15&amp;0.15\\0.15&amp;-0.15\end{pmatrix}\begin{pmatrix}T_1\\T_2\end{pmatrix},\qquad\text{or in short}\qquad \mathbf x'=A\mathbf x.</div>
+<p>This is a <strong>linear system of differential equations</strong>.
+It looks like the rule of the baths in the last tale, but it says
+something else. There the matrix gave the next state, one round later.
+Here it gives the speed at this moment, and no moment has a next one,
+because between any two there is a third.</p>
 <figure>
-<img alt="Figure 1. The Twin Teapot at the stroke of three, without its wool. The heat runs through the copper rod from the hot pot to the cold one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' width='760' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo brass teapots with long thermometers, joined by a copper rod. The left pot has 80 degrees and red tea, the right one 20 degrees and blue tea, and an arrow points from left to right along the rod. Clara and the professor stand beside it, and rain runs down the skylight%3C/title%3E%3Crect width='760' height='420' fill='%23fffdf7'/%3E%3Crect width='760' height='420' fill='%23efe3cd'/%3E%3Cpath d='M20 40 h110 v120 h-110 Z' fill='%23aab8bf' stroke='%236f5a41' stroke-width='9'/%3E%3Cline x1='75.0' y1='42.0' x2='75.0' y2='158.0' stroke='%236f5a41' stroke-width='6' stroke-linecap='round' /%3E%3Cline x1='45.0' y1='60.0' x2='39.0' y2='78.0' stroke='%23dfe8ec' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='62.0' y1='96.0' x2='56.0' y2='114.0' stroke='%23dfe8ec' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='40.0' y1='124.0' x2='34.0' y2='142.0' stroke='%23dfe8ec' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='98.0' y1='58.0' x2='92.0' y2='76.0' stroke='%23dfe8ec' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='112.0' y1='100.0' x2='106.0' y2='118.0' stroke='%23dfe8ec' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='92.0' y1='128.0' x2='86.0' y2='146.0' stroke='%23dfe8ec' stroke-width='2.4' stroke-linecap='round' /%3E%3Crect y='330' width='760' height='90' fill='%23cda877'/%3E%3Cline x1='0.0' y1='330.0' x2='760.0' y2='330.0' stroke='%23a88553' stroke-width='4' stroke-linecap='round' /%3E%3Crect x='262' y='253.0' width='216' height='18' rx='4' fill='%23c97b4a' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cg transform='translate(222 330) scale(-1.05 1.05)'%3E%3Cpath d='M58 -66 C92 -70 88 -112 112 -116 L122 -106 C104 -100 104 -48 58 -34 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%233b3a36' stroke-width='13'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%23c79a2b' stroke-width='7'/%3E%3Cpath d='M-46 -112 C-78 -92 -78 -18 -44 0 H44 C78 -18 78 -92 46 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-39 -92 C-60 -76 -60 -26 -36 -10 H36 C60 -26 60 -76 39 -92 Z' fill='%23cd4e24' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M-38 -112 Q0 -136 38 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='-6' y='-230' width='12' height='176' rx='6' fill='%23fff' stroke='%233b3a36' stroke-width='2.2'/%3E%3Crect x='-3' y='-209.0' width='6' height='153.0' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-50' r='10' fill='%23c2410c' stroke='%233b3a36' stroke-width='2.2'/%3E%3Cline x1='6.0' y1='-125.0' x2='14.0' y2='-125.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-146.0' x2='10.0' y2='-146.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-167.0' x2='14.0' y2='-167.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-188.0' x2='10.0' y2='-188.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-209.0' x2='14.0' y2='-209.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3C/g%3E%3Cg transform='translate(518 330) scale(1.05 1.05)'%3E%3Cpath d='M58 -66 C92 -70 88 -112 112 -116 L122 -106 C104 -100 104 -48 58 -34 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%233b3a36' stroke-width='13'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%23c79a2b' stroke-width='7'/%3E%3Cpath d='M-46 -112 C-78 -92 -78 -18 -44 0 H44 C78 -18 78 -92 46 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-39 -92 C-60 -76 -60 -26 -36 -10 H36 C60 -26 60 -76 39 -92 Z' fill='%234a86b8' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M-38 -112 Q0 -136 38 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='-6' y='-230' width='12' height='176' rx='6' fill='%23fff' stroke='%233b3a36' stroke-width='2.2'/%3E%3Crect x='-3' y='-83.0' width='6' height='27.0' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-50' r='10' fill='%23c2410c' stroke='%233b3a36' stroke-width='2.2'/%3E%3Cline x1='6.0' y1='-125.0' x2='14.0' y2='-125.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-146.0' x2='10.0' y2='-146.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-167.0' x2='14.0' y2='-167.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-188.0' x2='10.0' y2='-188.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-209.0' x2='14.0' y2='-209.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3C/g%3E%3Cline x1='318.0' y1='228.0' x2='404.8' y2='228.0' stroke='%23c2410c' stroke-width='8' stroke-linecap='round' /%3E%3Cpolygon points='424.0,228.0 402.1,218.2 402.1,237.8' fill='%23c2410c'/%3E%3Ctext x='222.0' y='366.0' font-size='30' fill='%23c2410c' text-anchor='middle' %3E80%3C/text%3E%3Ctext x='518.0' y='366.0' font-size='30' fill='%232f6fae' text-anchor='middle' %3E20%3C/text%3E%3Cpath d='M370 271 q-10 24 -4 42 l44 6 l7 -36 l-38 -6 Z' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cline x1='378.0' y1='290.0' x2='404.0' y2='293.0' stroke='%238c8674' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='378.0' y1='298.0' x2='404.0' y2='301.0' stroke='%238c8674' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='378.0' y1='306.0' x2='404.0' y2='309.0' stroke='%238c8674' stroke-width='2' stroke-linecap='round' /%3E%3Cg transform='translate(684 412) scale(-1.55 1.55)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%237a4a72' stroke='%237a4a72' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='39.2' y2='-109.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='39.2' y2='-109.0' stroke='%237a4a72' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='39.2' cy='-109.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23a9a39a'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23a9a39a'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(66 412) scale(1.35 1.35)'%3E%3Cpath d='M-6 -24.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -24.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -110.0 L11 -110.0 L15 -20.4 L-15 -20.4 Z' fill='%236b5b8c' stroke='%236b5b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='3' y1='-110.0' x2='4' y2='-20.4' stroke='%23fff' stroke-width='1.5' opacity='.6'/%3E%3Cline x1='7' y1='-104.0' x2='46.5' y2='-118.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-104.0' x2='46.5' y2='-118.4' stroke='%236b5b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='46.5' cy='-118.4' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-129.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-15 -123.0 C-26 -127.0 -24 -141.0 -15 -141.0 C-10 -151.0 4 -149.0 6 -143.0 C0 -139.0 -8 -137.0 -15 -123.0 Z' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Cpath d='M2 -122.0 q6 -4 12 1 q-6 3 -12 -1' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Ccircle cx='4' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Cg fill='none' stroke='%233b3a36' stroke-width='1.2'%3E%3Ccircle cx='3.4' cy='-130.0' r='4'/%3E%3Ccircle cx='11.6' cy='-130.0' r='4'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(372 412) scale(1.1 1.1)' fill='%2322211f'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%2322211f' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 1. The Twin Teapot at the stroke
-of three, without its wool. The heat runs through the copper rod from
-the hot pot to the cold one.</figcaption>
-</figure>
-<p>They waited. Euclid washed his left side, and then his right side,
-and then his left side again, because in the meantime it had been in
-contact with the chest.</p>
-<p>“Still three,” said Oliver.</p>
-<p>Alice put down her cup. “How long does he need for a side?”</p>
-<p>“What?”</p>
-<p>“Euclid. He’s done three sides. He has never done three sides in no
-minutes.”</p>
-<p>Oliver wiped the glass once more, and he looked, and this time he
-didn’t look at where the hands stood. He looked at whether they moved.
-The big hand stood straight up. A pigeon was sitting on it. It had put
-its head under its wing.</p>
-<p>“It’s standing,” he said. “Alice. The clock has
-<em>stopped</em>.”</p>
-<p>It was quiet enough now to hear the rain think.</p>
-<p>“Then what time is it?” asked Alice.</p>
-<p>“Ten past three,” said Oliver. “At the most.”</p>
-<p>“Nearly four,” said Clara. “My feet are cold.”</p>
-<p>“How long have I been here?” asked the professor, with real
-interest.</p>
-<p>On the quay Rowan stood in the rain with a rope as thick as an arm,
-and looked at a window that was dark. It might be twenty past. It might
-be half past at this very moment. Perhaps it had been half past for a
-long time.</p>
-<p>“I’ve got a sandglass,” said Clara. “For eggs. Ten minutes. I like
-them firm.”</p>
-<p>“That only helps if you turn it at three,” said Oliver. “A sandglass
-knows <em>how long</em>. It doesn’t know <em>since when</em>.”</p>
-<h2 id="what-the-tea-knows">What the tea knows</h2>
-<p>Alice was no longer listening. She had knelt down in front of the box
-with the wool.</p>
-<p>“But <em>they</em> know since when,” she said. “They were filled when
-it struck. Eighty and twenty, the difference was sixty.” She read off
-the thermometers. “Fifty-seven and a half. Forty-two and a half. Now
-it’s only fifteen.”</p>
-<p>“And how fast does it go?” asked Oliver.</p>
-<p>“I don’t know. Turn the glass!”</p>
-<p>He turned it. It was the longest egg of his life. The sand ran, the
-rain ran, and the pots did something that nobody could see. When the
-last grain had fallen, Alice read them again, with her nose nearly in
-the wool.</p>
-<p>“Fifty-three and three quarters. Forty-six and a quarter.”</p>
-<p>“Seven and a half between them,” said Oliver, and he already had his
-pencil. “It was fifteen before. So it loses seven and a half in ten
-minutes. And it began with sixty. Sixty take away seven and a half is
-fifty-two and a half, and that is seven times seven and a half.” The
-pencil stopped. All the colour went out of his ears. “Seven glasses.
-Seventy minutes. It’s ten past four, Alice. We’ve missed it.”</p>
-<p>Clara took her hand from the switch.</p>
-<p>You can stop here for a moment. At three o’clock the difference was
-60 degrees. One sandglass ago it was 15, and now it is 7½. Is Oliver
-right? How long is it since three o’clock?</p>
-<h2 id="half-as-much-half-as-fast">Half as much, half as fast</h2>
-<p>“No,” said Alice.</p>
-<p>“I’ve checked it twice!”</p>
-<p>“You’ve checked the <em>arithmetic</em>. But it didn’t lose seven and
-a half each time.” She was speaking with great speed, and she held on to
-the box. “It’s the pipes. It’s the flags again! On the islands a tenth
-of the difference ran through. If the difference was large, much water
-ran, and if it was small, little. Here it’s the heat. At the beginning,
-one pot was hot and the other was cold, so it <em>poured</em> through
-that rod. Now they are nearly alike, so it only drips.”</p>
-<p>“Then it was faster before,” said Oliver.</p>
-<p>“Much faster. So it can’t have been seventy minutes. It must have
-been less!”</p>
-<p>“But how much less?”</p>
-<p>“How far apart were they,” asked the professor, “ten minutes before
-you first looked?”</p>
-<p>Alice looked at the two numbers on Oliver’s paper, 15 and 7½. She put
-her finger on the second and then on the first.</p>
-<p>“It has halved,” she said slowly. “In one glass it has halved. And if
-the difference is twice as big, then <em>everything</em> is twice as
-fast. Twice as far to go, and twice the speed. So it needs the same time
-again.” Now she counted backwards, one finger for each glass. “Seven and
-a half now. Fifteen, one glass ago. Thirty, two glasses ago. Sixty
-…”</p>
-<p>“Three glasses,” said Oliver.</p>
-<p>“Thirty minutes.”</p>
-<p>They looked at each other. Then they both shouted the same word, and
-it wasn’t even a word. Clara threw the switch.</p>
-<p>The big lamp went on. It threw a road of light through the rain,
-across the roofs, across the masts and down to the quay, and at the end
-of it somebody very small and very wet threw both arms into the air.</p>
-<figure>
-<img alt="Figure 2. The difference between the two pots, each time ten minutes later. The dotted line is Oliver’s, and it goes back from the last two points in a straight line." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 720 410%22 width=%22720%22 height=%22410%22 role=%22img%22 font-family=%22Libertinus Serif, Georgia, serif%22%3E%3Ctitle%3EFour columns of heights 60, 30, 15 and 7%C2%BD above clock faces that show three o'clock, ten past, twenty past and half past three. A smooth curve touches the tops. A dotted straight line through the last two tops goes back to the height 60 much too early, at twenty past two%3C/title%3E%3Crect width=%22720%22 height=%22410%22 fill=%22%23fffdf7%22/%3E%3Cline x1=%22-10.0%22 y1=%22350.0%22 x2=%22720.0%22 y2=%22350.0%22 stroke=%22%233b3a36%22 stroke-width=%222.4%22 stroke-linecap=%22round%22 /%3E%3Cline x1=%22392.0%22 y1=%2224.0%22 x2=%22392.0%22 y2=%22350.0%22 stroke=%22%233b3a36%22 stroke-width=%222.4%22 stroke-linecap=%22round%22 /%3E%3Cpath d=%22M392.0 50.0 L396.3 60.2 L400.6 70.1 L404.9 79.6 L409.2 88.8 L413.5 97.7 L417.8 106.3 L422.1 114.6 L426.4 122.6 L430.7 130.4 L435.0 137.9 L439.3 145.1 L443.6 152.1 L447.9 158.8 L452.2 165.3 L456.5 171.6 L460.8 177.7 L465.1 183.6 L469.4 189.2 L473.7 194.7 L478.0 200.0 L482.3 205.1 L486.6 210.0 L490.9 214.8 L495.2 219.4 L499.5 223.9 L503.8 228.2 L508.1 232.3 L512.4 236.3 L516.7 240.2 L521.0 243.9 L525.3 247.5 L529.6 251.0 L533.9 254.4 L538.2 257.7 L542.5 260.8 L546.8 263.8 L551.1 266.8 L555.4 269.6 L559.7 272.4 L564.0 275.0 L568.3 277.6 L572.6 280.0 L576.9 282.4 L581.2 284.7 L585.5 286.9 L589.8 289.1 L594.1 291.2 L598.4 293.2 L602.7 295.1 L607.0 297.0 L611.3 298.8 L615.6 300.5 L619.9 302.2 L624.2 303.8 L628.5 305.4 L632.8 306.9 L637.1 308.4 L641.4 309.8 L645.7 311.2 L650.0 312.5 L654.3 313.8 L658.6 315.0 L662.9 316.2 L667.2 317.4 L671.5 318.5 L675.8 319.5 L680.1 320.6 L684.4 321.6 L688.7 322.5 L693.0 323.5 L697.3 324.4 L701.6 325.3%22 fill=%22none%22 stroke=%22%231d4ed8%22 stroke-width=%225%22/%3E%3Crect x=%22379.0%22 y=%2250.0%22 width=%2226%22 height=%22300.0%22 fill=%22%23cd4e24%22 opacity=%22.85%22 stroke=%22%233b3a36%22 stroke-width=%221.6%22/%3E%3Ctext x=%22422.0%22 y=%2241.0%22 font-size=%2224%22 fill=%22%233b3a36%22 text-anchor=%22middle%22 %3E60%3C/text%3E%3Crect x=%22465.0%22 y=%22200.0%22 width=%2226%22 height=%22150.0%22 fill=%22%238c6a6e%22 opacity=%22.85%22 stroke=%22%233b3a36%22 stroke-width=%221.6%22/%3E%3Ctext x=%22504.0%22 y=%22191.0%22 font-size=%2224%22 fill=%22%233b3a36%22 text-anchor=%22middle%22 %3E30%3C/text%3E%3Crect x=%22551.0%22 y=%22275.0%22 width=%2226%22 height=%2275.0%22 fill=%22%236b7893%22 opacity=%22.85%22 stroke=%22%233b3a36%22 stroke-width=%221.6%22/%3E%3Ctext x=%22590.0%22 y=%22266.0%22 font-size=%2224%22 fill=%22%233b3a36%22 text-anchor=%22middle%22 %3E15%3C/text%3E%3Crect x=%22637.0%22 y=%22312.5%22 width=%2226%22 height=%2237.5%22 fill=%22%235a7fa6%22 opacity=%22.85%22 stroke=%22%233b3a36%22 stroke-width=%221.6%22/%3E%3Ctext x=%22676.0%22 y=%22303.5%22 font-size=%2224%22 fill=%22%233b3a36%22 text-anchor=%22middle%22 %3E7%C2%BD%3C/text%3E%3Cpath d=%22M48.0 50.0 L684.4 327.5%22 stroke=%22%23c2410c%22 stroke-width=%224%22 stroke-dasharray=%223 11%22 stroke-linecap=%22round%22 fill=%22none%22/%3E%3Cpath d=%22M48.0 50.0 H376%22 stroke=%22%23b9b2a2%22 stroke-width=%222%22 stroke-dasharray=%226 6%22/%3E%3Ccircle cx=%22392.0%22 cy=%22382%22 r=%2221%22 fill=%22%23fff%22 stroke=%22%233b3a36%22 stroke-width=%223%22/%3E%3Cline x1=%22392.0%22 y1=%22382.0%22 x2=%22392.0%22 y2=%22365.6%22 stroke=%22%233b3a36%22 stroke-width=%222.8%22 stroke-linecap=%22round%22 /%3E%3Cline x1=%22392.0%22 y1=%22382.0%22 x2=%22402.5%22 y2=%22382.0%22 stroke=%22%233b3a36%22 stroke-width=%223.6%22 stroke-linecap=%22round%22 /%3E%3Ccircle cx=%22478.0%22 cy=%22382%22 r=%2221%22 fill=%22%23fff%22 stroke=%22%233b3a36%22 stroke-width=%223%22/%3E%3Cline x1=%22478.0%22 y1=%22382.0%22 x2=%22492.2%22 y2=%22373.8%22 stroke=%22%233b3a36%22 stroke-width=%222.8%22 stroke-linecap=%22round%22 /%3E%3Cline x1=%22478.0%22 y1=%22382.0%22 x2=%22488.5%22 y2=%22382.9%22 stroke=%22%233b3a36%22 stroke-width=%223.6%22 stroke-linecap=%22round%22 /%3E%3Ccircle cx=%22564.0%22 cy=%22382%22 r=%2221%22 fill=%22%23fff%22 stroke=%22%233b3a36%22 stroke-width=%223%22/%3E%3Cline x1=%22564.0%22 y1=%22382.0%22 x2=%22578.2%22 y2=%22390.2%22 stroke=%22%233b3a36%22 stroke-width=%222.8%22 stroke-linecap=%22round%22 /%3E%3Cline x1=%22564.0%22 y1=%22382.0%22 x2=%22574.3%22 y2=%22383.8%22 stroke=%22%233b3a36%22 stroke-width=%223.6%22 stroke-linecap=%22round%22 /%3E%3Ccircle cx=%22650.0%22 cy=%22382%22 r=%2221%22 fill=%22%23fff%22 stroke=%22%233b3a36%22 stroke-width=%223%22/%3E%3Cline x1=%22650.0%22 y1=%22382.0%22 x2=%22650.0%22 y2=%22398.4%22 stroke=%22%233b3a36%22 stroke-width=%222.8%22 stroke-linecap=%22round%22 /%3E%3Cline x1=%22650.0%22 y1=%22382.0%22 x2=%22660.1%22 y2=%22384.7%22 stroke=%22%233b3a36%22 stroke-width=%223.6%22 stroke-linecap=%22round%22 /%3E%3Ccircle cx=%2254.0%22 cy=%22382%22 r=%2221%22 fill=%22%23fff%22 stroke=%22%23c2410c%22 stroke-width=%223%22/%3E%3Cline x1=%2254.0%22 y1=%22382.0%22 x2=%2268.2%22 y2=%22390.2%22 stroke=%22%23c2410c%22 stroke-width=%222.8%22 stroke-linecap=%22round%22 /%3E%3Cline x1=%2254.0%22 y1=%22382.0%22 x2=%2263.9%22 y2=%22378.4%22 stroke=%22%23c2410c%22 stroke-width=%223.6%22 stroke-linecap=%22round%22 /%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 2. The difference between the two
-pots, each time ten minutes later. The dotted line is Oliver’s, and it
-goes back from the last two points in a straight line.</figcaption>
+<img alt="Figure 1. The two vessels at the start and after five minutes. The arrow shows how much heat the rod carries." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo vessels with a rod between them. At the start 80 and 20 degrees and a thick arrow, after five minutes 56.7 and 43.3 and a thin arrow%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='124' y='132' width='104' height='18' rx='0' fill='%23c98a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='21' y='62' width='114' height='148' rx='14' fill='%23ddd6c6' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='28' y='66' width='100' height='138' rx='10' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='31' y='92' width='94' height='109' rx='7' fill='%23d9730d' fill-opacity='0.55'/%3E%3Ctext x='78' y='152' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E80%3C/text%3E%3Ctext x='78' y='232' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efirst vessel%3C/text%3E%3Crect x='217' y='62' width='114' height='148' rx='14' fill='%23ddd6c6' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='224' y='66' width='100' height='138' rx='10' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='227' y='92' width='94' height='109' rx='7' fill='%232a6fbb' fill-opacity='0.55'/%3E%3Ctext x='274' y='152' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E20%3C/text%3E%3Ctext x='274' y='232' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esecond vessel%3C/text%3E%3Cline x1='144' y1='118' x2='189' y2='118' stroke='%23d9730d' stroke-width='8.666666666666668' stroke-linecap='round'/%3E%3Cpolygon points='208,118 188,127 188,109' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='176' y='172' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecopper rod%3C/text%3E%3Ctext x='176' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eat the start%3C/text%3E%3Crect x='474' y='132' width='104' height='18' rx='0' fill='%23c98a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='371' y='62' width='114' height='148' rx='14' fill='%23ddd6c6' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='378' y='66' width='100' height='138' rx='10' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='381' y='92' width='94' height='109' rx='7' fill='%23957151' fill-opacity='0.55'/%3E%3Ctext x='428' y='152' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E56.7%3C/text%3E%3Ctext x='428' y='232' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efirst vessel%3C/text%3E%3Crect x='567' y='62' width='114' height='148' rx='14' fill='%23ddd6c6' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='574' y='66' width='100' height='138' rx='10' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='577' y='92' width='94' height='109' rx='7' fill='%236e7177' fill-opacity='0.55'/%3E%3Ctext x='624' y='152' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E43.3%3C/text%3E%3Ctext x='624' y='232' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esecond vessel%3C/text%3E%3Cline x1='494' y1='118' x2='547' y2='118' stroke='%23d9730d' stroke-width='3.4875344009895315' stroke-linecap='round'/%3E%3Cpolygon points='558,118 546,123.4 546,112.6' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='526' y='172' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecopper rod%3C/text%3E%3Ctext x='526' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eafter 5 minutes%3C/text%3E%3Cline x1='136' y1='196' x2='162' y2='206' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='166' y='213' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Efelt%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The two vessels at the start
+and after five minutes. The arrow shows how much heat the rod
+carries.</figcaption>
 </figure>
 <table>
+
+
+
+
+
+
+
 <thead>
 <tr>
-<th>Glass</th>
-<th>Time</th>
-<th>Hot pot</th>
-<th>Cold pot</th>
-<th>Difference</th>
+<th>Minute</th>
+<th>First vessel</th>
+<th>Second vessel</th>
+<th>Gap</th>
+<th>Speed of the first, degrees per
+minute</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0</td>
-<td>3:00</td>
-<td><span class="tex">80</span></td>
-<td><span class="tex">20</span></td>
-<td><span class="tex">60</span></td>
+<td>80.0</td>
+<td>20.0</td>
+<td>60.0</td>
+<td>−9.0</td>
 </tr>
 <tr>
 <td>1</td>
-<td>3:10</td>
-<td><span class="tex">65</span></td>
-<td><span class="tex">35</span></td>
-<td><span class="tex">30</span></td>
+<td>72.2</td>
+<td>27.8</td>
+<td>44.4</td>
+<td>−6.7</td>
 </tr>
 <tr>
 <td>2</td>
-<td>3:20</td>
-<td><span class="tex">57\tfrac12</span></td>
-<td><span class="tex">42\tfrac12</span></td>
-<td><span class="tex">15</span></td>
+<td>66.5</td>
+<td>33.5</td>
+<td>32.9</td>
+<td>−4.9</td>
 </tr>
 <tr>
-<td>3</td>
-<td>3:30</td>
-<td><span class="tex">53\tfrac34</span></td>
-<td><span class="tex">46\tfrac14</span></td>
-<td><span class="tex">7\tfrac12</span></td>
+<td>5</td>
+<td>56.7</td>
+<td>43.3</td>
+<td>13.4</td>
+<td>−2.0</td>
+</tr>
+<tr>
+<td>10</td>
+<td>51.5</td>
+<td>48.5</td>
+<td>3.0</td>
+<td>−0.4</td>
+</tr>
+<tr>
+<td>20</td>
+<td>50.1</td>
+<td>49.9</td>
+<td>0.1</td>
+<td>−0.02</td>
 </tr>
 </tbody>
 </table>
-<p>“It was half past at half past,” said Clara, and she finished her
-cup.</p>
-<div id="two-teapots" class="play">
-<p><img alt="A clock face that stands at three with a question mark below it, two teapots with thermometers at 57½ and 42½, joined by a copper rod, and a sandglass" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400' width='640' height='400' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA clock face that stands at three with a question mark below it, two teapots with thermometers at 57%C2%BD and 42%C2%BD, joined by a copper rod, and a sandglass%3C/title%3E%3Crect width='640' height='400' fill='%23fffdf7'/%3E%3Crect width='640' height='400' fill='%23f4ecdb'/%3E%3Crect y='336' width='640' height='64' fill='%23cda877'/%3E%3Crect x='236' y='267.0' width='168' height='18' rx='4' fill='%23c97b4a' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cg transform='translate(200 340) scale(-0.95 0.95)'%3E%3Cpath d='M58 -66 C92 -70 88 -112 112 -116 L122 -106 C104 -100 104 -48 58 -34 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%233b3a36' stroke-width='13'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%23c79a2b' stroke-width='7'/%3E%3Cpath d='M-46 -112 C-78 -92 -78 -18 -44 0 H44 C78 -18 78 -92 46 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-39 -92 C-60 -76 -60 -26 -36 -10 H36 C60 -26 60 -76 39 -92 Z' fill='%239d635a' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M-38 -112 Q0 -136 38 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='-6' y='-230' width='12' height='176' rx='6' fill='%23fff' stroke='%233b3a36' stroke-width='2.2'/%3E%3Crect x='-3' y='-162.8' width='6' height='106.8' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-50' r='10' fill='%23c2410c' stroke='%233b3a36' stroke-width='2.2'/%3E%3Cline x1='6.0' y1='-125.0' x2='14.0' y2='-125.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-146.0' x2='10.0' y2='-146.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-167.0' x2='14.0' y2='-167.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-188.0' x2='10.0' y2='-188.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-209.0' x2='14.0' y2='-209.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3C/g%3E%3Cg transform='translate(440 340) scale(0.95 0.95)'%3E%3Cpath d='M58 -66 C92 -70 88 -112 112 -116 L122 -106 C104 -100 104 -48 58 -34 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%233b3a36' stroke-width='13'/%3E%3Cpath d='M-58 -84 C-112 -96 -112 -22 -56 -28' fill='none' stroke='%23c79a2b' stroke-width='7'/%3E%3Cpath d='M-46 -112 C-78 -92 -78 -18 -44 0 H44 C78 -18 78 -92 46 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M-39 -92 C-60 -76 -60 -26 -36 -10 H36 C60 -26 60 -76 39 -92 Z' fill='%237a7182' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M-38 -112 Q0 -136 38 -112 Z' fill='%23c79a2b' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='-6' y='-230' width='12' height='176' rx='6' fill='%23fff' stroke='%233b3a36' stroke-width='2.2'/%3E%3Crect x='-3' y='-129.2' width='6' height='73.2' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-50' r='10' fill='%23c2410c' stroke='%233b3a36' stroke-width='2.2'/%3E%3Cline x1='6.0' y1='-125.0' x2='14.0' y2='-125.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-146.0' x2='10.0' y2='-146.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-167.0' x2='14.0' y2='-167.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-188.0' x2='10.0' y2='-188.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='6.0' y1='-209.0' x2='14.0' y2='-209.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3C/g%3E%3Ctext x='200.0' y='380.0' font-size='28' fill='%23c2410c' text-anchor='middle' %3E57%C2%BD%3C/text%3E%3Ctext x='440.0' y='380.0' font-size='28' fill='%232f6fae' text-anchor='middle' %3E42%C2%BD%3C/text%3E%3Ccircle cx='320' cy='88' r='56' fill='%23fff' stroke='%233b3a36' stroke-width='3'/%3E%3Cline x1='320.0' y1='88.0' x2='320.0' y2='44.3' stroke='%233b3a36' stroke-width='2.8' stroke-linecap='round' /%3E%3Cline x1='320.0' y1='88.0' x2='348.0' y2='88.0' stroke='%233b3a36' stroke-width='3.6' stroke-linecap='round' /%3E%3Ctext x='320.0' y='186.0' font-size='52' fill='%23c2410c' text-anchor='middle' %3E?%3C/text%3E%3Cpath d='M304 232 h32 M304 200 h32' stroke='%233b3a36' stroke-width='0'/%3E%3Cpath d='M560 210 h56 M560 326 h56' stroke='%237b5a34' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M566 214 C566 250 584 256 584 268 C584 280 566 286 566 322 H610 C610 286 592 280 592 268 C592 256 610 250 610 214 Z' fill='%23fff' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cpath d='M572 236 h32 c-3 12 -13 18 -16 28 c-3 -10 -13 -16 -16 -28 Z M570 320 c2 -14 12 -18 18 -22 c6 4 16 8 18 22 Z' fill='%23e0b65a'/%3E%3Cline x1='588.0' y1='262.0' x2='588.0' y2='304.0' stroke='%23e0b65a' stroke-width='2' stroke-linecap='round' /%3E%3C/svg%3E"></p>
-<p><strong>What time is it?</strong> The town clock has stopped again at
-three, and Clara has other pots, with a thinner or a thicker rod. The
-difference was 60 degrees at three o’clock. Read the pots, turn the
-sandglass once, read them again, and then say how many minutes have
-passed since three. On paper: write down 60. Your friend secretly
-chooses a half, two thirds or three quarters, takes this share of the
-number again and again, and shows you only the last two numbers. How
-many times was it?</p>
-</div>
-<blockquote>
-<p><em>What runs because of a difference makes the difference smaller,
-and so it runs more slowly. It loses the same share in the same time,
-and not the same amount.</em></p>
-</blockquote>
-<h2 id="four-oclock-without-a-clock">Four o’clock without a clock</h2>
-<p>They were on the quay in time to see it. Nothing struck. Alice had
-turned the sandglass at once, she had carried it under her coat like a
-full cup, and she had turned it twice more on the way. At the end of the
-third glass, she said “Now”, and the water did as she said.</p>
-<p>It was like a room where everybody stops talking. The channel, which
-had foamed and pulled for days, lay flat and grey, and the rain drew
-rings on it. The rope lay in a long curve across it, and at its end swam
-a small barrel with a flag. On the other side the goatherd waded in up
-to the apron, with a hooked stick and a very interested goat. The barrel
-turned round once, politely. The hook caught.</p>
-<p>“Pull!” roared Boris, and he pulled so that nobody else had to.</p>
 <figure>
-<img alt="Figure 3. Thursday at four. The channel lies still for ten minutes, and the rope is across." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' width='760' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThe channel lies flat in the rain, with rings on the water. Boris stands on the quay and holds a thick rope, which lies in a long curve across the water. At its end swims a small barrel with a red flag, and the goatherd catches it with a hooked stick. Rowan stands beside him. Behind the roofs a window throws a road of light%3C/title%3E%3Crect width='760' height='420' fill='%23fffdf7'/%3E%3Crect width='760' height='420' fill='%23aeb9bd'/%3E%3Cpath d='M0 150 h40 v-40 l24 -22 l24 22 v40 h30 v-58 l30 -26 l30 26 v58 h40 v-34 l22 -20 l22 20 v34 h60 v30 H0 Z' fill='%236f7a80'/%3E%3Cpath d='M52 126 L760 40 V150 L52 134 Z' fill='%23fff3b8' opacity='.45'/%3E%3Crect x='44' y='118' width='20' height='22' fill='%23fff0a0' stroke='%234b4538' stroke-width='3'/%3E%3Crect y='180' width='760' height='240' fill='%2393a9b0'/%3E%3Cpath d='M430 180 Q500 162 760 160 V200 Q560 208 430 180 Z' fill='%237f9a72'/%3E%3Cpath d='M560 420 Q540 330 640 300 T760 262 V420 Z' fill='%238fae7d'/%3E%3Cpath d='M0 262 H190 Q214 268 210 300 L196 420 H0 Z' fill='%23b9ae98'/%3E%3Cellipse cx='300' cy='250' rx='16' ry='5.1' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='380' cy='330' rx='20' ry='6.4' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='470' cy='260' rx='14' ry='4.5' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='260' cy='350' rx='14' ry='4.5' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='440' cy='380' rx='18' ry='5.8' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='340' cy='210' rx='10' ry='3.2' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='520' cy='310' rx='12' ry='3.8' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cellipse cx='300' cy='400' rx='16' ry='5.1' fill='none' stroke='%23c9d8dc' stroke-width='2'/%3E%3Cpath d='M197 258 C236 400 330 262 430 306 C480 334 520 330 556 316' fill='none' stroke='%236b5230' stroke-width='13' stroke-linecap='round'/%3E%3Cpath d='M197 258 C236 400 330 262 430 306 C480 334 520 330 556 316' fill='none' stroke='%23c9a46a' stroke-width='8' stroke-dasharray='7 4'/%3E%3Cellipse cx='566' cy='312' rx='17' ry='12' fill='%23a9743f' stroke='%233b3a36' stroke-width='2'/%3E%3Cline x1='566.0' y1='302.0' x2='566.0' y2='270.0' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpath d='M566 270 l20 7 l-20 7 Z' fill='%23c2410c'/%3E%3Cg transform='translate(120 400) scale(1.3 1.3)'%3E%3Cpath d='M-6 -26.1 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -26.1 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -122.0 L11 -122.0 L15 -22.1 L-15 -22.1 Z' fill='%232d4f9e' stroke='%232d4f9e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-116.0' x2='48.6' y2='-110.2' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-116.0' x2='48.6' y2='-110.2' stroke='%232d4f9e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.6' cy='-110.2' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-141.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-15 -139.0 C-20 -159.0 10 -165.0 15 -147.0 C4 -149.0 -6 -150.0 -15 -139.0 Z' fill='%2326211f'/%3E%3Cpath d='M-24 -120.0 L24 -120.0 L18 -74.0 L-18 -74.0 Z' fill='%232d4f9e' stroke='%232d4f9e' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M-18 -30.1 H18' stroke='%233b3a36' stroke-width='5'/%3E%3Cline x1='9' y1='-116.0' x2='48.6' y2='-110.2' stroke='%23fffdf7' stroke-width='15' stroke-linecap='round'/%3E%3Cline x1='9' y1='-116.0' x2='48.6' y2='-110.2' stroke='%232d4f9e' stroke-width='12' stroke-linecap='round'/%3E%3Ccircle cx='48.6' cy='-110.2' r='6.4' fill='%23f0cba8'/%3E%3Cpath d='M-13 -140.0 C-13 -121.0 0 -114.0 8 -117.0 C17 -122.0 16 -132.0 14 -137.0 C7 -134.0 -4 -134.0 -13 -140.0 Z' fill='%2326211f'/%3E%3Ccircle cx='4' cy='-142.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-142.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(44 402) scale(1.05 1.05)'%3E%3Cpath d='M-6 -47.5 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -47.5 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L12 -43.5 L-12 -43.5 Z' fill='%23d08a2e' stroke='%23d08a2e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-83.0' y2='-83.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-72.0' y2='-72.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-61.0' y2='-61.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-86.0' x2='-22.4' y2='-103.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='-22.4' y2='-103.0' stroke='%23d08a2e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22.4' cy='-103.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -108.0 C-20 -131.0 12 -137.0 15.5 -115.0 C6 -114.0 -2 -119.0 -6 -120.0 C-8 -114.0 -11 -109.0 -16.5 -108.0 Z' fill='%238c3f22'/%3E%3Cpath d='M-4 -129.0 l5 -8 l1 8 Z' fill='%238c3f22'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(662 398) scale(-1.05 1.05)'%3E%3Cpath d='M-6 -23.0 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -23.0 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -100.0 L11 -100.0 L15 -19.0 L-15 -19.0 Z' fill='%236d7a4a' stroke='%236d7a4a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-94.0' x2='45.9' y2='-109.7' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-94.0' x2='45.9' y2='-109.7' stroke='%236d7a4a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='45.9' cy='-109.7' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-119.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-2 -84.0 L12 -84.0 L14 -21.0 L-6 -21.0 Z' fill='%23f3ecd9'/%3E%3Ccircle cx='-13' cy='-133.0' r='8' fill='%23d9d2c0'/%3E%3Cpath d='M-15.5 -115.0 C-20 -137.0 12 -143.0 15 -124.0 C6 -125.0 -4 -127.0 -15.5 -115.0 Z' fill='%23d9d2c0'/%3E%3Cline x1='-14' y1='-117.0' x2='6' y2='-127.0' stroke='%23c79a2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -113.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='660.0' y1='248.0' x2='582.0' y2='313.0' stroke='%237b5a34' stroke-width='5' stroke-linecap='round' /%3E%3Cg transform='translate(724 392) scale(-1.1 1.1)'%3E%3Cline x1='-13.0' y1='-16.0' x2='-13.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Cline x1='-7.0' y1='-16.0' x2='-7.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Cline x1='8.0' y1='-16.0' x2='8.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='-16.0' x2='14.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Crect x='-19' y='-32' width='38' height='19' rx='9' fill='%23f3efe4' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M-19 -28 l-6 -7' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M14 -30 L22 -46 L36 -40 L34 -34 L24 -30 L20 -22 Z' fill='%23f3efe4' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M22 -46 q-3 -11 -10 -11 M26 -45 q0 -12 -6 -14' fill='none' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cpath d='M31 -34 l0 9' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='27' cy='-40' r='1.6' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(706 296) scale(-0.7 0.7)'%3E%3Cline x1='-13.0' y1='-16.0' x2='-13.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Cline x1='-7.0' y1='-16.0' x2='-7.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Cline x1='8.0' y1='-16.0' x2='8.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Cline x1='14.0' y1='-16.0' x2='14.0' y2='0.0' stroke='%233b3a36' stroke-width='3.4' stroke-linecap='round' /%3E%3Crect x='-19' y='-32' width='38' height='19' rx='9' fill='%23bfb6a4' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M-19 -28 l-6 -7' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M14 -30 L22 -46 L36 -40 L34 -34 L24 -30 L20 -22 Z' fill='%23bfb6a4' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M22 -46 q-3 -11 -10 -11 M26 -45 q0 -12 -6 -14' fill='none' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cpath d='M31 -34 l0 9' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='27' cy='-40' r='1.6' fill='%233b3a36'/%3E%3C/g%3E%3Cline x1='90.0' y1='30.0' x2='83.0' y2='52.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='200.0' y1='60.0' x2='193.0' y2='82.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='300.0' y1='30.0' x2='293.0' y2='52.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='380.0' y1='90.0' x2='373.0' y2='112.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='470.0' y1='40.0' x2='463.0' y2='62.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='560.0' y1='90.0' x2='553.0' y2='112.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='650.0' y1='30.0' x2='643.0' y2='52.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='720.0' y1='100.0' x2='713.0' y2='122.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='260.0' y1='130.0' x2='253.0' y2='152.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='420.0' y1='150.0' x2='413.0' y2='172.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='620.0' y1='220.0' x2='613.0' y2='242.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='240.0' y1='230.0' x2='233.0' y2='252.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='350.0' y1='280.0' x2='343.0' y2='302.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3Cline x1='500.0' y1='210.0' x2='493.0' y2='232.0' stroke='%23d7e0e3' stroke-width='1.8' stroke-linecap='round' /%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 3. Thursday at four. The channel
-lies still for ten minutes, and the rope is across.</figcaption>
+<img alt="Figure 2. The two temperatures and Oliver’s guess. He followed the first speed in a straight line. The true curve bends at once." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo curves come together at 50 degrees. Two straight dashed lines cross after three minutes and twenty seconds, when the true values are 61 and 39%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Cline x1='60' y1='290' x2='630' y2='290' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='295' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='60' y1='230' x2='630' y2='230' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='235' fill='%232b2b2b' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='60' y1='170' x2='630' y2='170' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='175' fill='%232b2b2b' text-anchor='end' font-size='14'%3E40%3C/text%3E%3Cline x1='60' y1='110' x2='630' y2='110' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='115' fill='%232b2b2b' text-anchor='end' font-size='14'%3E60%3C/text%3E%3Cline x1='60' y1='50' x2='630' y2='50' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='55' fill='%232b2b2b' text-anchor='end' font-size='14'%3E80%3C/text%3E%3Ctext x='60' y='312' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='250' y='312' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='440' y='312' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Ctext x='630' y='312' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E15%3C/text%3E%3Ctext x='345' y='336' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eminutes%3C/text%3E%3Ctext x='26' y='32' fill='%232b2b2b' text-anchor='start' font-size='15'%3Edegrees%3C/text%3E%3Cline x1='60' y1='140' x2='630' y2='140' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cpolyline points='60,50 63.8,52.66 67.6,55.24 71.4,57.75 75.2,60.18 79,62.54 82.8,64.83 86.6,67.05 90.4,69.2 94.2,71.3 98,73.33 101.8,75.3 105.6,77.21 109.4,79.06 113.2,80.87 117,82.61 120.8,84.31 124.6,85.96 128.4,87.55 132.2,89.1 136,90.61 139.8,92.07 143.6,93.48 147.4,94.86 151.2,96.19 155,97.49 158.8,98.74 162.6,99.96 166.4,101.15 170.2,102.29 174,103.41 177.8,104.49 181.6,105.54 185.4,106.56 189.2,107.55 193,108.51 196.8,109.44 200.6,110.34 204.4,111.22 208.2,112.07 212,112.89 215.8,113.69 219.6,114.47 223.4,115.23 227.2,115.96 231,116.67 234.8,117.36 238.6,118.03 242.4,118.68 246.2,119.31 250,119.92 253.8,120.51 257.6,121.09 261.4,121.65 265.2,122.19 269,122.72 272.8,123.23 276.6,123.72 280.4,124.2 284.2,124.67 288,125.12 291.8,125.56 295.6,125.99 299.4,126.4 303.2,126.81 307,127.2 310.8,127.57 314.6,127.94 318.4,128.3 322.2,128.64 326,128.98 329.8,129.3 333.6,129.62 337.4,129.93 341.2,130.23 345,130.51 348.8,130.79 352.6,131.07 356.4,131.33 360.2,131.59 364,131.84 367.8,132.08 371.6,132.31 375.4,132.54 379.2,132.76 383,132.97 386.8,133.18 390.6,133.38 394.4,133.58 398.2,133.77 402,133.95 405.8,134.13 409.6,134.3 413.4,134.47 417.2,134.64 421,134.79 424.8,134.95 428.6,135.1 432.4,135.24 436.2,135.38 440,135.52 443.8,135.65 447.6,135.78 451.4,135.9 455.2,136.03 459,136.14 462.8,136.26 466.6,136.37 470.4,136.48 474.2,136.58 478,136.68 481.8,136.78 485.6,136.87 489.4,136.97 493.2,137.06 497,137.14 500.8,137.23 504.6,137.31 508.4,137.39 512.2,137.47 516,137.54 519.8,137.61 523.6,137.68 527.4,137.75 531.2,137.82 535,137.88 538.8,137.95 542.6,138.01 546.4,138.07 550.2,138.12 554,138.18 557.8,138.23 561.6,138.28 565.4,138.34 569.2,138.38 573,138.43 576.8,138.48 580.6,138.52 584.4,138.57 588.2,138.61 592,138.65 595.8,138.69 599.6,138.73 603.4,138.77 607.2,138.8 611,138.84 614.8,138.87 618.6,138.91 622.4,138.94 626.2,138.97 630,139' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='291.8' y='111.12' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Efirst vessel%3C/text%3E%3Cline x1='60' y1='50' x2='186.67' y2='140' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Ccircle cx='186.67' cy='106.89' r='5' fill='%23d9730d'/%3E%3Ctext x='196.67' y='98.89' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E61%3C/text%3E%3Cpolyline points='60,230 63.8,227.34 67.6,224.76 71.4,222.25 75.2,219.82 79,217.46 82.8,215.17 86.6,212.95 90.4,210.8 94.2,208.7 98,206.67 101.8,204.7 105.6,202.79 109.4,200.94 113.2,199.13 117,197.39 120.8,195.69 124.6,194.04 128.4,192.45 132.2,190.9 136,189.39 139.8,187.93 143.6,186.52 147.4,185.14 151.2,183.81 155,182.51 158.8,181.26 162.6,180.04 166.4,178.85 170.2,177.71 174,176.59 177.8,175.51 181.6,174.46 185.4,173.44 189.2,172.45 193,171.49 196.8,170.56 200.6,169.66 204.4,168.78 208.2,167.93 212,167.11 215.8,166.31 219.6,165.53 223.4,164.77 227.2,164.04 231,163.33 234.8,162.64 238.6,161.97 242.4,161.32 246.2,160.69 250,160.08 253.8,159.49 257.6,158.91 261.4,158.35 265.2,157.81 269,157.28 272.8,156.77 276.6,156.28 280.4,155.8 284.2,155.33 288,154.88 291.8,154.44 295.6,154.01 299.4,153.6 303.2,153.19 307,152.8 310.8,152.43 314.6,152.06 318.4,151.7 322.2,151.36 326,151.02 329.8,150.7 333.6,150.38 337.4,150.07 341.2,149.77 345,149.49 348.8,149.21 352.6,148.93 356.4,148.67 360.2,148.41 364,148.16 367.8,147.92 371.6,147.69 375.4,147.46 379.2,147.24 383,147.03 386.8,146.82 390.6,146.62 394.4,146.42 398.2,146.23 402,146.05 405.8,145.87 409.6,145.7 413.4,145.53 417.2,145.36 421,145.21 424.8,145.05 428.6,144.9 432.4,144.76 436.2,144.62 440,144.48 443.8,144.35 447.6,144.22 451.4,144.1 455.2,143.97 459,143.86 462.8,143.74 466.6,143.63 470.4,143.52 474.2,143.42 478,143.32 481.8,143.22 485.6,143.13 489.4,143.03 493.2,142.94 497,142.86 500.8,142.77 504.6,142.69 508.4,142.61 512.2,142.53 516,142.46 519.8,142.39 523.6,142.32 527.4,142.25 531.2,142.18 535,142.12 538.8,142.05 542.6,141.99 546.4,141.93 550.2,141.88 554,141.82 557.8,141.77 561.6,141.72 565.4,141.66 569.2,141.62 573,141.57 576.8,141.52 580.6,141.48 584.4,141.43 588.2,141.39 592,141.35 595.8,141.31 599.6,141.27 603.4,141.23 607.2,141.2 611,141.16 614.8,141.13 618.6,141.09 622.4,141.06 626.2,141.03 630,141' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='291.8' y='180.88' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Esecond vessel%3C/text%3E%3Cline x1='60' y1='230' x2='186.67' y2='140' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Ccircle cx='186.67' cy='173.11' r='5' fill='%232a6fbb'/%3E%3Ctext x='196.67' y='193.11' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E39%3C/text%3E%3Ccircle cx='186.67' cy='140' r='5' fill='%232b2b2b'/%3E%3Ctext x='364' y='46' fill='%232b2b2b' text-anchor='start' font-size='15'%3EOliver%E2%80%99s guess%3C/text%3E%3Cline x1='320' y1='41' x2='356' y2='41' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The two temperatures and
+Oliver’s guess. He followed the first speed in a straight line. The true
+curve bends at once.</figcaption>
 </figure>
-<p>Rowan sat down on the wet stones with their back against the bollard.
-“Which clock did you use?” they asked after some time. “Nothing has
-struck four.”</p>
-<p>“A teapot,” said Oliver.</p>
-<p>Rowan thought about this. An engineer has to know whether a thing can
-be trusted. “And is it accurate?”</p>
-<p>“To half a minute,” said Alice. “At half past. By this evening it
-won’t be good for anything. Then both of them are at fifty, and it can’t
-remember when it was filled.”</p>
-<p>“<em>Nearly</em> at fifty,” said Oliver. “It halves and halves. When
-is it really at fifty?”</p>
-<p>“Never,” said Alice, and then she was silent for a moment, because
-she had only now heard what she had said.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
-<p>Write
-<span class="tex">T_1</span>
+<p>(Each number is rounded by itself.) Look at the first minute. The
+speed at its start is
+<span class="tex">9</span>,
+but the first vessel does not come down to
+<span class="tex">71</span>.
+It comes only to
+<span class="tex">72.2</span>,
+because during this minute the speed has already sunk from
+<span class="tex">9</span>
+to
+<span class="tex">6.7</span>.</p>
+<p>Where did Alice get these numbers, if at every moment the speed is a
+different one?</p>
+<h2 id="the-middle-and-the-gap">The middle and the gap</h2>
+<p>She stopped looking at the vessels. She looked at the middle of the
+two temperatures and at the distance of each from the middle:</p>
+<div class="tex-d">\begin{pmatrix}80\\20\end{pmatrix}=50\begin{pmatrix}1\\1\end{pmatrix}+30\begin{pmatrix}1\\-1\end{pmatrix}.</div>
+<p>The first part is two vessels of
+<span class="tex">50</span>
+degrees. There is no gap, so nothing flows, and this part stays as it is
+for ever. The second part is nothing but gap. The rod makes it smaller,
+but it cannot change its shape: what is plus on the one side is minus on
+the other, all the time. So this part needs only one number, and this
+number
+<span class="tex">y</span>
+obeys</p>
+<div class="tex-d">y'=-0.3\,y.</div>
+<p>Why
+<span class="tex">0.3</span>?
+The first vessel comes down with
+<span class="tex">0.15</span>
+of the gap per minute, and the second comes up with
+<span class="tex">0.15</span>
+of it. Together they close the gap with
+<span class="tex">0.3</span>
+of itself per minute, and
+<span class="tex">y</span>
+is half the gap.</p>
+<p>Now divide one minute into a thousand short moments. In each of them
+<span class="tex">y</span>
+loses about
+<span class="tex">0.3</span>
+thousandths of itself, so it is multiplied by
+<span class="tex">0.9997</span>.
+A thousand times this makes
+<span class="tex">0.9997^{1000}\approx0.741</span>.
+The finer one divides, the nearer one comes to the number that is
+written
+<span class="tex">e^{-0.3}</span>,
+with
+<span class="tex">e=2.718\ldots</span>
+The next minute multiplies by the same factor again, and after
+<span class="tex">t</span>
+minutes the factor is
+<span class="tex">e^{-0.3t}</span>.
+In the same way
+<span class="tex">y'=\lambda y</span>
+always gives</p>
+<div class="tex-d">y(t)=y(0)\,e^{\lambda t}.</div>
+<p>Try it for one minute:
+<span class="tex">30\cdot0.741\approx22.2</span>,
+so the first vessel stands at
+<span class="tex">50+22.2=72.2</span>
+degrees, as in the table. The whole tea is</p>
+<div class="tex-d">\mathbf x(t)=50\begin{pmatrix}1\\1\end{pmatrix}+30\,e^{-0.3t}\begin{pmatrix}1\\-1\end{pmatrix}.</div>
+<figure>
+<img alt="Figure 3. The start is the sum of two arrows. The blue one stays, and the orange one shrinks." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 380' width='700' height='380' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe point (80, 20) as the sum of the arrow (50, 50) and the arrow (30, %E2%88%9230). After five minutes the second arrow is (6.7, %E2%88%926.7)%3C/title%3E%3Crect width='700' height='380' fill='%23fff'/%3E%3Cline x1='206' y1='330' x2='206' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='206' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%3C/text%3E%3Cline x1='242' y1='330' x2='242' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='242' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='278' y1='330' x2='278' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='278' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%3C/text%3E%3Cline x1='314' y1='330' x2='314' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='314' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Cline x1='350' y1='330' x2='350' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='350' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%3C/text%3E%3Cline x1='386' y1='330' x2='386' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='386' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Cline x1='422' y1='330' x2='422' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='422' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%3C/text%3E%3Cline x1='458' y1='330' x2='458' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='458' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E80%3C/text%3E%3Cline x1='494' y1='330' x2='494' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='494' y='350' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%3C/text%3E%3Cline x1='170' y1='294' x2='494' y2='294' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='299' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%3C/text%3E%3Cline x1='170' y1='258' x2='494' y2='258' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='263' fill='%238a8a8a' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='170' y1='222' x2='494' y2='222' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='227' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%3C/text%3E%3Cline x1='170' y1='186' x2='494' y2='186' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='191' fill='%238a8a8a' text-anchor='end' font-size='14'%3E40%3C/text%3E%3Cline x1='170' y1='150' x2='494' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='155' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%3C/text%3E%3Cline x1='170' y1='114' x2='494' y2='114' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='119' fill='%238a8a8a' text-anchor='end' font-size='14'%3E60%3C/text%3E%3Cline x1='170' y1='78' x2='494' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='160' y='83' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%3C/text%3E%3Cline x1='170' y1='330' x2='505' y2='330' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='512,330 504,333.6 504,326.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='170' y1='330' x2='170' y2='67' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='170,60 173.6,68 166.4,68' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='160' y='350' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='518' y='335' fill='%232b2b2b' text-anchor='start' font-size='15'%3Efirst vessel, degrees%3C/text%3E%3Ctext x='170' y='52' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esecond vessel, degrees%3C/text%3E%3Cline x1='170' y1='330' x2='339.39' y2='160.61' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='350,150 343.78,166.4 333.6,156.22' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='350' y1='150' x2='447.39' y2='247.39' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='458,258 441.6,251.78 451.78,241.6' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='374.1' cy='174.1' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='458' cy='258' r='5' fill='%232b2b2b'/%3E%3Ctext x='350' y='136' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Erest (50, 50)%3C/text%3E%3Ctext x='470' y='278' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart (80, 20)%3C/text%3E%3Ctext x='388.1' y='172.1' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eafter 5 minutes: 56.7; 43.3%3C/text%3E%3Ctext x='256' y='272' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Emiddle%3C/text%3E%3Ctext x='426.8' y='214.8' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Egap%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The start is the sum of two
+arrows. The blue one stays, and the orange one shrinks.</figcaption>
+</figure>
+<p>The two arrows are eigenvectors of
+<span class="tex">A</span>,
+with the eigenvalues
+<span class="tex">0</span>
 and
-<span class="tex">T_2</span>
-for the temperatures of the two pots. The temperature of the hot pot
-changes at each moment with a speed that is proportional to the
-difference, and the cold pot gains what the hot one loses. With a number
-<span class="tex">k</span>
-for the thickness of the rod, this is</p>
-<div class="tex-d">\frac{d}{dt}\begin{pmatrix}T_1\\T_2\end{pmatrix}=\begin{pmatrix}-k&amp;k\\k&amp;-k\end{pmatrix}\begin{pmatrix}T_1\\T_2\end{pmatrix}</div>
-<p>In short,
-<span class="tex">\mathbf T'=A\mathbf T</span>.
-This is a <strong>system of linear differential equations</strong>. The
-coin of Arthur makes a step at each stroke, but heat does not wait for a
-stroke. The matrix doesn’t tell where the pots will be next. It tells
-how fast they are moving <em>now</em>. By the way,
-<span class="tex">A</span>
-is
-<span class="tex">-k</span>
-times the Laplacian of two islands with one pipe.</p>
-<p>The two numbers disturb each other, because each speed contains both.
-So Alice looks for directions that don’t disturb each other. These are
-the eigenvectors:</p>
-<div class="tex-d">\begin{pmatrix}80\\20\end{pmatrix}=50\begin{pmatrix}1\\1\end{pmatrix}+30\begin{pmatrix}1\\-1\end{pmatrix}</div>
-<p>The first part says how warm the tea is altogether. Its eigenvalue is
-<span class="tex">0</span>,
-and it doesn’t change, because the wool lets nothing out. The second
-part is the difference. Its eigenvalue is
-<span class="tex">-2k</span>,
-and on this line only one simple equation is left,
-<span class="tex">y'=-2k\,y</span>.
-A quantity whose speed is always the same multiple of the quantity
-itself is an exponential function,
-<span class="tex">y(t)=y(0)\,e^{-2kt}</span>.
-Put together:</p>
-<div class="tex-d">T_1(t)=50+30\,e^{-2kt},\qquad T_2(t)=50-30\,e^{-2kt}</div>
-<p>For Clara’s rod,
-<span class="tex">e^{-2kt}</span>
-is one half after ten minutes, so
-<span class="tex">k</span>
-is about
-<span class="tex">0.035</span>
-per minute. The number
-<span class="tex">e^{-2kt}</span>
-gets as small as you like, but it is never zero. This is the answer to
-Oliver’s question. It is also why one can count back: each difference
-belongs to exactly one moment.</p>
-<p>This works with each matrix that has enough eigenvectors. Split the
-start into eigenvectors, let each part grow or shrink with its own
+<span class="tex">-0.3</span>.
+That was not luck. If
+<span class="tex">A\mathbf v=\lambda\mathbf v</span>,
+then a state along
+<span class="tex">\mathbf v</span>
+has a speed along
+<span class="tex">\mathbf v</span>,
+so it never leaves its line, and the whole system is one number there.
+For each new start one does the same three things: divide the start into
+eigenvectors, let each part run by itself with
 <span class="tex">e^{\lambda t}</span>,
-and add up again.</p>
+and add the parts again. One may add them because the rule is linear:
+the speed of a sum is the sum of the speeds.</p>
+<p>And the cake? The gap is
+<span class="tex">60e^{-0.3t}</span>.
+In every
+<span class="tex">2.31</span>
+minutes it falls to one half of what it was, and half of something is
+always something.</p>
+<div class="verse">
+<p><strong>The Promise</strong></p>
+<div class="line-block">He swore he would not touch the cake<br>
+    Until the two were one.<br>
+The gap was halved for fairness’ sake,<br>
+    And there was half to run.<br>
+<br>
+Then half of that was left to go,<br>
+    Then half of that once more,<br>
+And he who walks by halves, we know,<br>
+    Will not come through the door.<br>
+<br>
+The cake was plum. The clock struck three.<br>
+    The gap was very small.<br>
+“How small,” said Clara, “must it be<br>
+    To be no gap at all?”</div>
+</div>
+<p>Clara’s thermometer had marks for each tenth of a degree. After
+<span class="tex">21.4</span>
+minutes the gap was smaller than one of these marks, and no witness
+could have found it. By the formula the vessels never become equal. In
+the kitchen they do, as soon as nobody can tell the difference. Oliver
+thought that this was a very sound piece of mathematics, and took two
+slices.</p>
+<h2 id="a-tea-leaf-that-knows-the-way">A tea leaf that knows the
+way</h2>
+<p>Two temperatures are two numbers, and two numbers are a point in the
+plane. So the whole state of the table is one point, and while the tea
+cools, the point moves. At each point the matrix says how fast and in
+which direction. Alice drew this as a small arrow at many points, and
+the paper looked like a pond with a current in it. If you drop a tea
+leaf at your start, it floats along the arrows and shows you everything
+that is going to happen.</p>
 <figure>
-<img alt="Figure 4. One path for each start. In whatever way Clara fills the pots, the point runs at right angles to the line where both are equal, fast at first and then more and more slowly." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 480' width='520' height='480' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA plane with the temperature of the hot pot to the right and that of the cold pot upwards. Arrows run from both sides at right angles to the slanted line where both are equal, and they become shorter near it. The path from the point 80, 20 is blue and has dots after each ten minutes%3C/title%3E%3Crect width='520' height='480' fill='%23fffdf7'/%3E%3Cline x1='70.0' y1='440.0' x2='512.0' y2='440.0' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='70.0' y1='440.0' x2='70.0' y2='14.0' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cline x1='162.0' y1='440.0' x2='162.0' y2='447.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='162.0' y='468.0' font-size='19' fill='%233b3a36' text-anchor='middle' %3E20%3C/text%3E%3Cline x1='63.0' y1='348.0' x2='70.0' y2='348.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='57.0' y='354.0' font-size='19' fill='%233b3a36' text-anchor='end' %3E20%3C/text%3E%3Cline x1='300.0' y1='440.0' x2='300.0' y2='447.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='300.0' y='468.0' font-size='19' fill='%233b3a36' text-anchor='middle' %3E50%3C/text%3E%3Cline x1='63.0' y1='210.0' x2='70.0' y2='210.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='57.0' y='216.0' font-size='19' fill='%233b3a36' text-anchor='end' %3E50%3C/text%3E%3Cline x1='438.0' y1='440.0' x2='438.0' y2='447.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='438.0' y='468.0' font-size='19' fill='%233b3a36' text-anchor='middle' %3E80%3C/text%3E%3Cline x1='63.0' y1='72.0' x2='70.0' y2='72.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='57.0' y='78.0' font-size='19' fill='%233b3a36' text-anchor='end' %3E80%3C/text%3E%3Cpath d='M88.4 421.6 L483.99999999999994 26.000000000000057' stroke='%23c79a2b' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='346.0' y1='440.0' x2='298.6' y2='392.6' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='291.8,385.8 296.1,397.0 303.0,390.1' fill='%238fa3ad'/%3E%3Cline x1='277.0' y1='371.0' x2='255.5' y2='349.5' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='249.9,343.9 253.5,353.2 259.2,347.5' fill='%238fa3ad'/%3E%3Cline x1='242.5' y1='336.5' x2='233.5' y2='327.5' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='228.9,322.9 231.8,330.4 236.4,325.8' fill='%238fa3ad'/%3E%3Cline x1='484.0' y1='302.0' x2='436.6' y2='254.6' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='429.8,247.8 434.1,259.0 441.0,252.1' fill='%238fa3ad'/%3E%3Cline x1='415.0' y1='233.0' x2='393.5' y2='211.5' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='387.9,205.9 391.5,215.2 397.2,209.5' fill='%238fa3ad'/%3E%3Cline x1='380.5' y1='198.5' x2='371.5' y2='189.5' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='366.9,184.9 369.8,192.4 374.4,187.8' fill='%238fa3ad'/%3E%3Cline x1='70.0' y1='164.0' x2='117.4' y2='211.4' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='124.2,218.2 119.9,207.0 113.0,213.9' fill='%238fa3ad'/%3E%3Cline x1='139.0' y1='233.0' x2='160.5' y2='254.5' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='166.1,260.1 162.5,250.8 156.8,256.5' fill='%238fa3ad'/%3E%3Cline x1='173.5' y1='267.5' x2='182.5' y2='276.5' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='187.1,281.1 184.2,273.6 179.6,278.2' fill='%238fa3ad'/%3E%3Cline x1='208.0' y1='26.0' x2='255.4' y2='73.4' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='262.2,80.2 257.9,69.0 251.0,75.9' fill='%238fa3ad'/%3E%3Cline x1='277.0' y1='95.0' x2='298.5' y2='116.5' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='304.1,122.1 300.5,112.8 294.8,118.5' fill='%238fa3ad'/%3E%3Cline x1='311.5' y1='129.5' x2='320.5' y2='138.5' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='325.1,143.1 322.2,135.6 317.6,140.2' fill='%238fa3ad'/%3E%3Cline x1='162.0' y1='72.0' x2='209.4' y2='119.4' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='216.2,126.2 211.9,115.0 205.0,121.9' fill='%238fa3ad'/%3E%3Cline x1='231.0' y1='141.0' x2='252.5' y2='162.5' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='258.1,168.1 254.5,158.8 248.8,164.5' fill='%238fa3ad'/%3E%3Cline x1='265.5' y1='175.5' x2='274.5' y2='184.5' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='279.1,189.1 276.2,181.6 271.6,186.2' fill='%238fa3ad'/%3E%3Cline x1='70.0' y1='329.6' x2='84.9' y2='344.5' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='91.7,351.3 87.4,340.1 80.5,347.0' fill='%238fa3ad'/%3E%3Cline x1='97.6' y1='357.2' x2='103.2' y2='362.8' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='108.4,368.0 105.2,359.5 99.9,364.8' fill='%238fa3ad'/%3E%3Cline x1='111.4' y1='371.0' x2='114.2' y2='373.8' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='116.8,376.4 115.2,372.1 112.5,374.8' fill='%238fa3ad'/%3E%3Cline x1='208.0' y1='430.8' x2='189.5' y2='412.3' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='182.7,405.5 187.0,416.7 193.9,409.8' fill='%238fa3ad'/%3E%3Cline x1='175.8' y1='398.6' x2='168.8' y2='391.6' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='163.1,385.9 166.7,395.3 172.5,389.5' fill='%238fa3ad'/%3E%3Cline x1='159.7' y1='382.5' x2='156.4' y2='379.2' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='153.4,376.2 155.3,381.2 158.4,378.1' fill='%238fa3ad'/%3E%3Cline x1='484.0' y1='136.4' x2='469.1' y2='121.5' stroke='%238fa3ad' stroke-width='3.4' stroke-linecap='round' /%3E%3Cpolygon points='462.3,114.7 466.6,125.9 473.5,119.0' fill='%238fa3ad'/%3E%3Cline x1='456.4' y1='108.8' x2='450.8' y2='103.2' stroke='%238fa3ad' stroke-width='2.7' stroke-linecap='round' /%3E%3Cpolygon points='445.6,98.0 448.8,106.5 454.1,101.2' fill='%238fa3ad'/%3E%3Cline x1='442.6' y1='95.0' x2='439.8' y2='92.2' stroke='%238fa3ad' stroke-width='2.0' stroke-linecap='round' /%3E%3Cpolygon points='437.2,89.6 438.8,93.9 441.5,91.2' fill='%238fa3ad'/%3E%3Cline x1='438.0' y1='348.0' x2='385.8' y2='295.8' stroke='%231d4ed8' stroke-width='5' stroke-linecap='round' /%3E%3Cpolygon points='377.3,287.3 382.6,301.3 391.3,292.6' fill='%231d4ed8'/%3E%3Ccircle cx='438.0' cy='348.0' r='8' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='1.6'/%3E%3Cline x1='369.0' y1='279.0' x2='345.4' y2='255.4' stroke='%231d4ed8' stroke-width='5' stroke-linecap='round' /%3E%3Cpolygon points='338.6,248.6 342.9,259.8 349.8,252.9' fill='%231d4ed8'/%3E%3Ccircle cx='369.0' cy='279.0' r='7' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='1.6'/%3E%3Cline x1='334.5' y1='244.5' x2='324.4' y2='234.4' stroke='%231d4ed8' stroke-width='5' stroke-linecap='round' /%3E%3Cpolygon points='319.3,229.3 322.5,237.7 327.7,232.5' fill='%231d4ed8'/%3E%3Ccircle cx='334.5' cy='244.5' r='6' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='1.6'/%3E%3Ccircle cx='317.2' cy='227.3' r='5' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='1.6'/%3E%3Ccircle cx='308.6' cy='218.6' r='4' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='1.6'/%3E%3Ccircle cx='304.3' cy='214.3' r='3' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='1.6'/%3E%3Cpath d='M438.0 440 V348.0 H70' fill='none' stroke='%231d4ed8' stroke-width='1.8' stroke-dasharray='5 6'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 4. One path for each start. In
-whatever way Clara fills the pots, the point runs at right angles to the
-line where both are equal, fast at first and then more and more
-slowly.</figcaption>
+<img alt="Figure 4. All starts at once. Each path runs straight to the line of equal temperatures and gets slower on the way." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 420' width='700' height='420' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA plane of two temperatures with small arrows. All paths are straight and end on the diagonal of equal temperatures%3C/title%3E%3Crect width='700' height='420' fill='%23fff'/%3E%3Cline x1='230' y1='372' x2='230' y2='52' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='230' y='392' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='310' y1='372' x2='310' y2='52' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='310' y='392' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Cline x1='390' y1='372' x2='390' y2='52' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='392' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Cline x1='470' y1='372' x2='470' y2='52' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='470' y='392' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E80%3C/text%3E%3Cline x1='150' y1='292' x2='510' y2='292' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='140' y='297' fill='%238a8a8a' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='150' y1='212' x2='510' y2='212' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='140' y='217' fill='%238a8a8a' text-anchor='end' font-size='14'%3E40%3C/text%3E%3Cline x1='150' y1='132' x2='510' y2='132' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='140' y='137' fill='%238a8a8a' text-anchor='end' font-size='14'%3E60%3C/text%3E%3Cline x1='150' y1='52' x2='510' y2='52' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='140' y='57' fill='%238a8a8a' text-anchor='end' font-size='14'%3E80%3C/text%3E%3Cline x1='150' y1='372' x2='521' y2='372' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='528,372 520,375.6 520,368.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='150' y1='372' x2='150' y2='41' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='150,34 153.6,42 146.4,42' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='140' y='392' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='534' y='377' fill='%232b2b2b' text-anchor='start' font-size='15'%3Efirst vessel, degrees%3C/text%3E%3Ctext x='150' y='26' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esecond vessel, degrees%3C/text%3E%3Cline x1='193.5' y1='355.5' x2='189.99' y2='351.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='186.5,348.5 192.59,350.81 188.81,354.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='186.5' y1='308.5' x2='190.01' y2='312.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='193.5,315.5 187.41,313.19 191.19,309.41' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='185.5' y1='267.5' x2='189.81' y2='271.81' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='194.5,276.5 186.67,273.53 191.53,268.67' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='184.5' y1='226.5' x2='190.55' y2='232.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='195.5,237.5 187.3,234.39 192.39,229.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='183.5' y1='185.5' x2='191.55' y2='193.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='196.5,198.5 188.3,195.39 193.39,190.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='182.5' y1='144.5' x2='192.55' y2='154.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='197.5,159.5 189.3,156.39 194.39,151.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='181.5' y1='103.5' x2='193.55' y2='115.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='198.5,120.5 190.3,117.39 195.39,112.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='180.5' y1='62.5' x2='194.55' y2='76.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='199.5,81.5 191.3,78.39 196.39,73.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='234.5' y1='356.5' x2='230.19' y2='352.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='225.5,347.5 233.33,350.47 228.47,355.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='233.5' y1='315.5' x2='229.99' y2='311.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='226.5,308.5 232.59,310.81 228.81,314.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='226.5' y1='268.5' x2='230.01' y2='272.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='233.5,275.5 227.41,273.19 231.19,269.41' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='225.5' y1='227.5' x2='229.81' y2='231.81' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='234.5,236.5 226.67,233.53 231.53,228.67' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='224.5' y1='186.5' x2='230.55' y2='192.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='235.5,197.5 227.3,194.39 232.39,189.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='223.5' y1='145.5' x2='231.55' y2='153.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='236.5,158.5 228.3,155.39 233.39,150.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='222.5' y1='104.5' x2='232.55' y2='114.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='237.5,119.5 229.3,116.39 234.39,111.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='221.5' y1='63.5' x2='233.55' y2='75.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='238.5,80.5 230.3,77.39 235.39,72.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='275.5' y1='357.5' x2='269.45' y2='351.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='264.5,346.5 272.7,349.61 267.61,354.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='274.5' y1='316.5' x2='270.19' y2='312.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='265.5,307.5 273.33,310.47 268.47,315.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='273.5' y1='275.5' x2='269.99' y2='271.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='266.5,268.5 272.59,270.81 268.81,274.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='266.5' y1='228.5' x2='270.01' y2='232.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='273.5,235.5 267.41,233.19 271.19,229.41' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='265.5' y1='187.5' x2='269.81' y2='191.81' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='274.5,196.5 266.67,193.53 271.53,188.67' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='264.5' y1='146.5' x2='270.55' y2='152.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='275.5,157.5 267.3,154.39 272.39,149.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='263.5' y1='105.5' x2='271.55' y2='113.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='276.5,118.5 268.3,115.39 273.39,110.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='262.5' y1='64.5' x2='272.55' y2='74.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='277.5,79.5 269.3,76.39 274.39,71.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='316.5' y1='358.5' x2='308.45' y2='350.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='303.5,345.5 311.7,348.61 306.61,353.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='315.5' y1='317.5' x2='309.45' y2='311.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='304.5,306.5 312.7,309.61 307.61,314.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='314.5' y1='276.5' x2='310.19' y2='272.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='305.5,267.5 313.33,270.47 308.47,275.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='313.5' y1='235.5' x2='309.99' y2='231.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='306.5,228.5 312.59,230.81 308.81,234.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='306.5' y1='188.5' x2='310.01' y2='192.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='313.5,195.5 307.41,193.19 311.19,189.41' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='305.5' y1='147.5' x2='309.81' y2='151.81' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='314.5,156.5 306.67,153.53 311.53,148.67' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='304.5' y1='106.5' x2='310.55' y2='112.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='315.5,117.5 307.3,114.39 312.39,109.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='303.5' y1='65.5' x2='311.55' y2='73.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='316.5,78.5 308.3,75.39 313.39,70.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='357.5' y1='359.5' x2='347.45' y2='349.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='342.5,344.5 350.7,347.61 345.61,352.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='356.5' y1='318.5' x2='348.45' y2='310.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='343.5,305.5 351.7,308.61 346.61,313.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='355.5' y1='277.5' x2='349.45' y2='271.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='344.5,266.5 352.7,269.61 347.61,274.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='354.5' y1='236.5' x2='350.19' y2='232.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='345.5,227.5 353.33,230.47 348.47,235.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='353.5' y1='195.5' x2='349.99' y2='191.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='346.5,188.5 352.59,190.81 348.81,194.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='346.5' y1='148.5' x2='350.01' y2='152.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='353.5,155.5 347.41,153.19 351.19,149.41' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='345.5' y1='107.5' x2='349.81' y2='111.81' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='354.5,116.5 346.67,113.53 351.53,108.67' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='344.5' y1='66.5' x2='350.55' y2='72.55' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='355.5,77.5 347.3,74.39 352.39,69.3' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='398.5' y1='360.5' x2='386.45' y2='348.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='381.5,343.5 389.7,346.61 384.61,351.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='397.5' y1='319.5' x2='387.45' y2='309.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='382.5,304.5 390.7,307.61 385.61,312.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='396.5' y1='278.5' x2='388.45' y2='270.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='383.5,265.5 391.7,268.61 386.61,273.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='395.5' y1='237.5' x2='389.45' y2='231.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='384.5,226.5 392.7,229.61 387.61,234.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='394.5' y1='196.5' x2='390.19' y2='192.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='385.5,187.5 393.33,190.47 388.47,195.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='393.5' y1='155.5' x2='389.99' y2='151.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='386.5,148.5 392.59,150.81 388.81,154.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='386.5' y1='108.5' x2='390.01' y2='112.01' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='393.5,115.5 387.41,113.19 391.19,109.41' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='385.5' y1='67.5' x2='389.81' y2='71.81' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='394.5,76.5 386.67,73.53 391.53,68.67' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='439.5' y1='361.5' x2='425.45' y2='347.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='420.5,342.5 428.7,345.61 423.61,350.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='438.5' y1='320.5' x2='426.45' y2='308.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='421.5,303.5 429.7,306.61 424.61,311.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='437.5' y1='279.5' x2='427.45' y2='269.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='422.5,264.5 430.7,267.61 425.61,272.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='436.5' y1='238.5' x2='428.45' y2='230.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='423.5,225.5 431.7,228.61 426.61,233.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='435.5' y1='197.5' x2='429.45' y2='191.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='424.5,186.5 432.7,189.61 427.61,194.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='434.5' y1='156.5' x2='430.19' y2='152.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='425.5,147.5 433.33,150.47 428.47,155.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='433.5' y1='115.5' x2='429.99' y2='111.99' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='426.5,108.5 432.59,110.81 428.81,114.59' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='480.5' y1='362.5' x2='464.45' y2='346.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='459.5,341.5 467.7,344.61 462.61,349.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='479.5' y1='321.5' x2='465.45' y2='307.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='460.5,302.5 468.7,305.61 463.61,310.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='478.5' y1='280.5' x2='466.45' y2='268.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='461.5,263.5 469.7,266.61 464.61,271.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='477.5' y1='239.5' x2='467.45' y2='229.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='462.5,224.5 470.7,227.61 465.61,232.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='476.5' y1='198.5' x2='468.45' y2='190.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='463.5,185.5 471.7,188.61 466.61,193.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='475.5' y1='157.5' x2='469.45' y2='151.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='464.5,146.5 472.7,149.61 467.61,154.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='474.5' y1='116.5' x2='470.19' y2='112.19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='465.5,107.5 473.33,110.47 468.47,115.33' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='521.5' y1='363.5' x2='503.45' y2='345.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='498.5,340.5 506.7,343.61 501.61,348.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='520.5' y1='322.5' x2='504.45' y2='306.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='499.5,301.5 507.7,304.61 502.61,309.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='519.5' y1='281.5' x2='505.45' y2='267.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='500.5,262.5 508.7,265.61 503.61,270.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='518.5' y1='240.5' x2='506.45' y2='228.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='501.5,223.5 509.7,226.61 504.61,231.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='517.5' y1='199.5' x2='507.45' y2='189.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='502.5,184.5 510.7,187.61 505.61,192.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='516.5' y1='158.5' x2='508.45' y2='150.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='503.5,145.5 511.7,148.61 506.61,153.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='515.5' y1='117.5' x2='509.45' y2='111.45' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='504.5,106.5 512.7,109.61 507.61,114.7' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='150' y1='372' x2='470' y2='52' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Cline x1='470' y1='292' x2='350' y2='172' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='390.79' y1='212.79' x2='394.7' y2='216.7' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='398.79,220.79 391.83,218.15 396.15,213.83' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='470' cy='292' r='5' fill='%23d9730d'/%3E%3Ccircle cx='350' cy='172' r='4.5' fill='%232b2b2b'/%3E%3Cline x1='510' y1='172' x2='430' y2='92' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='454.53' y1='116.53' x2='458.43' y2='120.43' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='462.53,124.53 455.57,121.89 459.89,117.57' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='510' cy='172' r='5' fill='%23d9730d'/%3E%3Ccircle cx='430' cy='92' r='4.5' fill='%232b2b2b'/%3E%3Cline x1='330' y1='352' x2='250' y2='272' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='274.53' y1='296.53' x2='278.43' y2='300.43' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='282.53,304.53 275.57,301.89 279.89,297.57' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='330' cy='352' r='5' fill='%23d9730d'/%3E%3Ccircle cx='250' cy='272' r='4.5' fill='%232b2b2b'/%3E%3Cline x1='190' y1='92' x2='310' y2='212' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='269.21' y1='171.21' x2='265.3' y2='167.3' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='261.21,163.21 268.17,165.85 263.85,170.17' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='190' cy='92' r='5' fill='%23d9730d'/%3E%3Ccircle cx='310' cy='212' r='4.5' fill='%232b2b2b'/%3E%3Cline x1='170' y1='232' x2='230' y2='292' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='213.61' y1='275.61' x2='209.7' y2='271.7' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='205.61,267.61 212.57,270.25 208.25,274.57' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='170' cy='232' r='5' fill='%23d9730d'/%3E%3Ccircle cx='230' cy='292' r='4.5' fill='%232b2b2b'/%3E%3Cline x1='310' y1='52' x2='390' y2='132' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='365.47' y1='107.47' x2='361.57' y2='103.57' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='357.47,99.47 364.43,102.11 360.11,106.43' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='310' cy='52' r='5' fill='%23d9730d'/%3E%3Ccircle cx='390' cy='132' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='482' y='58' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Eequal temperatures%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. All starts at once. Each path
+runs straight to the line of equal temperatures and gets slower on the
+way.</figcaption>
 </figure>
-<h2 id="try-it-at-home-the-soup-as-a-clock">Try it at home: the soup as
-a clock</h2>
-<p>Pour hot soup or tea into a cup (with an adult), put in a kitchen
-thermometer, and measure the temperature of the room as well. Write down
-every five minutes how much warmer the soup is than the room. Does it
-lose the same amount each time, or the same share? Then ask somebody to
-do this alone and to show you only the first number, the last two
-numbers and the temperature of the room. Can you say when the soup was
-poured?</p>
-<h2 id="puzzles">Puzzles</h2>
+<p>Such a map is called a <strong>phase portrait</strong>. It shows the
+way of each leaf, but not the time. The vessels can rest at every point
+of a whole line, because one of the eigenvalues is
+<span class="tex">0</span>.
+Two paths never cross, because the arrow at a point depends only on the
+point, and so a leaf there has only one way to go.</p>
+<h2 id="four-saucers">Four saucers</h2>
+<p>Clara said that not everything in her workshop comes to rest so well,
+and she put four saucers on the table. In each of them the leaves moved
+by a different matrix, and in the middle was the state
+<span class="tex">\mathbf 0</span>,
+where nothing moves.</p>
+<figure>
+<img alt="Figure 5. Four phase portraits. The dashed lines in the first two are the lines of the eigenvectors, and each is marked with its eigenvalue." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 716' width='700' height='716' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour small planes: a saddle, a node, a spiral that comes in, and closed curves round a centre%3C/title%3E%3Crect width='700' height='716' fill='%23fff'/%3E%3Ctext x='175' y='26' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3ESaddle%3C/text%3E%3Crect x='25' y='38' width='300' height='300' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='25' y1='188' x2='325' y2='188' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='175' y1='38' x2='175' y2='338' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='100' y1='338' x2='250' y2='38' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ccircle cx='217.0' cy='104.0' r='14' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='217' y='109' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Cline x1='100' y1='38' x2='250' y2='338' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ccircle cx='217.0' cy='272.0' r='14' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='217' y='277' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E%E2%88%921%3C/text%3E%3Cpolyline points='79,38 80.54,45.03 81.91,52.1 83.1,59.23 84.12,66.44 84.94,73.75 85.57,81.2 85.98,88.82 86.17,96.63 86.13,104.67 85.83,112.97 85.27,121.58 84.43,130.54 83.28,139.89 81.81,149.68 79.98,159.97 77.78,170.82 75.17,182.3 72.12,194.46 68.59,207.4 64.56,221.2 59.96,235.93 54.76,251.72 48.9,268.65 42.34,286.86 34.99,306.47 26.8,327.62' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='85.95' y1='87.63' x2='86.09' y2='93.43' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='86.25,99.63 82.83,92.51 89.31,92.35' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='70.96' y1='198.72' x2='69.43' y2='204.32' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='67.81,210.3 66.57,202.5 72.82,204.2' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='94,38 96.02,43.18 97.95,48.27 99.78,53.29 101.52,58.24 103.16,63.14 104.7,67.99 106.14,72.81 107.48,77.61 108.71,82.4 109.84,87.19 110.85,92 111.75,96.83 112.52,101.71 113.17,106.65 113.69,111.67 114.07,116.79 114.31,122.03 114.39,127.41 114.3,132.95 114.04,138.68 113.6,144.63 112.96,150.83 112.1,157.3 111.02,164.09 109.69,171.24 108.1,178.78 106.22,186.76 104.04,195.22 101.52,204.24 98.65,213.85 95.38,224.14 91.69,235.15 87.54,246.99 82.89,259.71 77.7,273.43 71.91,288.23 65.48,304.22 58.35,321.52' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='108.99' y1='83.19' x2='110.19' y2='88.86' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='111.47,94.93 106.81,88.55 113.15,87.22' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='106.29' y1='186.51' x2='104.84' y2='192.13' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='103.29,198.13 101.95,190.35 108.23,191.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='106,38 108.41,41.69 110.78,45.2 113.13,48.53 115.44,51.68 117.73,54.65 120.01,57.43 122.27,60.01 124.53,62.4 126.78,64.59 129.04,66.56 131.31,68.33 133.6,69.87 135.92,71.17 138.27,72.23 140.66,73.04 143.11,73.57 145.62,73.82 148.2,73.77 150.87,73.39 153.63,72.67 156.51,71.59 159.51,70.12 162.66,68.22 165.97,65.88 169.45,63.05 173.14,59.7 177.05,55.79 181.2,51.26 185.63,46.08 190.37,40.18' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='120.32' y1='58.32' x2='124.48' y2='62.36' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='128.93,66.67 121.51,63.99 126.02,59.34' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='151.44' y1='74.08' x2='156.64' y2='71.53' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='162.21,68.8 157.17,74.88 154.32,69.06' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='121,38 123.9,39.83 126.83,41.37 129.81,42.59 132.84,43.49 135.95,44.03 139.14,44.21 142.43,44 145.83,43.38 149.37,42.32 153.04,40.78 156.89,38.74' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='121.48' y1='39.18' x2='126.85' y2='41.38' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='132.58,43.73 124.69,44 127.15,38' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='136.98' y1='45' x2='142.69' y2='43.96' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='148.78,42.84 142.29,47.33 141.12,40.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='271,338 269.46,330.97 268.09,323.9 266.9,316.77 265.88,309.56 265.06,302.25 264.43,294.8 264.02,287.18 263.83,279.37 263.87,271.33 264.17,263.03 264.73,254.42 265.57,245.46 266.72,236.11 268.19,226.32 270.02,216.03 272.22,205.18 274.83,193.7 277.88,181.54 281.41,168.6 285.44,154.8 290.04,140.07 295.24,124.28 301.1,107.35 307.66,89.14 315.01,69.53 323.2,48.38' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='264.05' y1='288.37' x2='263.91' y2='282.57' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='263.75,276.37 267.17,283.49 260.69,283.65' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='279.04' y1='177.28' x2='280.57' y2='171.68' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='282.19,165.7 283.43,173.5 277.18,171.8' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='256,338 253.98,332.82 252.05,327.73 250.22,322.71 248.48,317.76 246.84,312.86 245.3,308.01 243.86,303.19 242.52,298.39 241.29,293.6 240.16,288.81 239.15,284 238.25,279.17 237.48,274.29 236.83,269.35 236.31,264.33 235.93,259.21 235.69,253.97 235.61,248.59 235.7,243.05 235.96,237.32 236.4,231.37 237.04,225.17 237.9,218.7 238.98,211.91 240.31,204.76 241.9,197.22 243.78,189.24 245.96,180.78 248.48,171.76 251.35,162.15 254.62,151.86 258.31,140.85 262.46,129.01 267.11,116.29 272.3,102.57 278.09,87.77 284.52,71.78 291.65,54.48' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='241.01' y1='292.81' x2='239.81' y2='287.14' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='238.53,281.07 243.19,287.45 236.85,288.78' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='243.71' y1='189.49' x2='245.16' y2='183.87' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='246.71,177.87 248.05,185.65 241.77,184.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='244,338 241.59,334.31 239.22,330.8 236.87,327.47 234.56,324.32 232.27,321.35 229.99,318.57 227.73,315.99 225.47,313.6 223.22,311.41 220.96,309.44 218.69,307.67 216.4,306.13 214.08,304.83 211.73,303.77 209.34,302.96 206.89,302.43 204.38,302.18 201.8,302.23 199.13,302.61 196.37,303.33 193.49,304.41 190.49,305.88 187.34,307.78 184.03,310.12 180.55,312.95 176.86,316.3 172.95,320.21 168.8,324.74 164.37,329.92 159.63,335.82' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='229.68' y1='317.68' x2='225.52' y2='313.64' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='221.07,309.33 228.49,312.01 223.98,316.66' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='198.56' y1='301.92' x2='193.36' y2='304.47' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='187.79,307.2 192.83,301.12 195.68,306.94' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='229,338 226.1,336.17 223.17,334.63 220.19,333.41 217.16,332.51 214.05,331.97 210.86,331.79 207.57,332 204.17,332.62 200.63,333.68 196.96,335.22 193.11,337.26' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='228.52' y1='336.82' x2='223.15' y2='334.62' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='217.42,332.27 225.31,332 222.85,338' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='213.02' y1='331' x2='207.31' y2='332.04' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='201.22,333.16 207.71,328.67 208.88,335.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='175' cy='188' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='525' y='26' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3ENode%3C/text%3E%3Crect x='375' y='38' width='300' height='300' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='375' y1='188' x2='675' y2='188' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='525' y1='38' x2='525' y2='338' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='375' y1='338' x2='675' y2='38' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ccircle cx='654.0' cy='59.0' r='14' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='654' y='64' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E%E2%88%921%3C/text%3E%3Cline x1='375' y1='38' x2='675' y2='338' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ccircle cx='654.0' cy='317.0' r='14' fill='%23fff' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='654' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E%E2%88%923%3C/text%3E%3Cpolyline points='675,188 666.33,183.76 658.28,180.01 650.8,176.71 643.84,173.81 637.38,171.27 631.35,169.06 625.74,167.15 620.5,165.51 615.62,164.11 611.05,162.93 606.79,161.95 602.8,161.14 599.06,160.5 595.55,160 592.27,159.62 589.18,159.36 586.28,159.2 583.55,159.14 580.98,159.15 578.56,159.24 576.27,159.39 574.12,159.59 572.08,159.85 570.16,160.14 568.33,160.48 566.61,160.84 564.97,161.24 563.41,161.66 561.94,162.09 560.53,162.55 559.2,163.02 557.93,163.49 556.72,163.98 555.56,164.47 554.46,164.97 553.41,165.47 552.4,165.97 551.44,166.47 550.52,166.96 549.64,167.46 548.79,167.95 547.99,168.44 547.21,168.92 546.46,169.39 545.75,169.86 545.06,170.33 544.4,170.78 543.77,171.23 543.16,171.67 542.57,172.1 542,172.52 541.46,172.94 540.93,173.34 540.42,173.74 539.93,174.13 539.46,174.51 539.01,174.88 538.57,175.24 538.15,175.6 537.74,175.94 537.34,176.28 536.96,176.61 536.59,176.93 536.23,177.24 535.89,177.55 535.55,177.84 535.23,178.13 534.92,178.41 534.61,178.69 534.32,178.95 534.04,179.21 533.76,179.47 533.5,179.71 533.24,179.95 532.99,180.18 532.75,180.41 532.52,180.63 532.29,180.84 532.07,181.05 531.86,181.25 531.65,181.45 531.45,181.64 531.26,181.82 531.07,182 530.89,182.18 530.72,182.35 530.54,182.51 530.38,182.68 530.22,182.83 530.06,182.98 529.91,183.13 529.77,183.27 529.62,183.41 529.49,183.55 529.35,183.68 529.22,183.8 529.1,183.93 528.98,184.05 528.86,184.16 528.74,184.28 528.63,184.38 528.52,184.49 528.42,184.59 528.32,184.69 528.22,184.79 528.12,184.89 528.03,184.98 527.94,185.07 527.85,185.15 527.77,185.24 527.69,185.32 527.61,185.4 527.53,185.47 527.46,185.55 527.38,185.62 527.31,185.69 527.24,185.76 527.18,185.83 527.11,185.89 527.05,185.95 526.99,186.01 526.93,186.07 526.87,186.13 526.82,186.18 526.76,186.24 526.71,186.29 526.66,186.34 526.61,186.39 526.57,186.44 526.52,186.48 526.47,186.53 526.43,186.57 526.39,186.61 526.35,186.65 526.31,186.69' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='598.15' y1='160.12' x2='592.37' y2='159.63' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='586.19,159.11 593.64,156.48 593.09,162.94' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='525,38 529.24,46.67 532.99,54.72 536.29,62.2 539.19,69.16 541.73,75.62 543.94,81.65 545.85,87.26 547.49,92.5 548.89,97.38 550.07,101.95 551.05,106.21 551.86,110.2 552.5,113.94 553,117.45 553.38,120.73 553.64,123.82 553.8,126.72 553.86,129.45 553.85,132.02 553.76,134.44 553.61,136.73 553.41,138.88 553.15,140.92 552.86,142.84 552.52,144.67 552.16,146.39 551.76,148.03 551.34,149.59 550.91,151.06 550.45,152.47 549.98,153.8 549.51,155.07 549.02,156.28 548.53,157.44 548.03,158.54 547.53,159.59 547.03,160.6 546.53,161.56 546.04,162.48 545.54,163.36 545.05,164.21 544.56,165.01 544.08,165.79 543.61,166.54 543.14,167.25 542.67,167.94 542.22,168.6 541.77,169.23 541.33,169.84 540.9,170.43 540.48,171 540.06,171.54 539.66,172.07 539.26,172.58 538.87,173.07 538.49,173.54 538.12,173.99 537.76,174.43 537.4,174.85 537.06,175.26 536.72,175.66 536.39,176.04 536.07,176.41 535.76,176.77 535.45,177.11 535.16,177.45 534.87,177.77 534.59,178.08 534.31,178.39 534.05,178.68 533.79,178.96 533.53,179.24 533.29,179.5 533.05,179.76 532.82,180.01 532.59,180.25 532.37,180.48 532.16,180.71 531.95,180.93 531.75,181.14 531.55,181.35 531.36,181.55 531.18,181.74 531,181.93 530.82,182.11 530.65,182.28 530.49,182.46 530.32,182.62 530.17,182.78 530.02,182.94 529.87,183.09 529.73,183.23 529.59,183.38 529.45,183.51 529.32,183.65 529.2,183.78 529.07,183.9 528.95,184.02 528.84,184.14 528.72,184.26 528.62,184.37 528.51,184.48 528.41,184.58 528.31,184.68 528.21,184.78 528.11,184.88 528.02,184.97 527.93,185.06 527.85,185.15 527.76,185.23 527.68,185.31 527.6,185.39 527.53,185.47 527.45,185.54 527.38,185.62 527.31,185.69 527.24,185.76 527.17,185.82 527.11,185.89 527.05,185.95 526.99,186.01 526.93,186.07 526.87,186.13 526.82,186.18 526.76,186.24 526.71,186.29 526.66,186.34 526.61,186.39 526.56,186.43 526.52,186.48 526.47,186.53 526.43,186.57 526.39,186.61 526.35,186.65 526.31,186.69' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='552.88' y1='114.85' x2='553.37' y2='120.63' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='553.89,126.81 550.06,119.91 556.52,119.36' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='375,188 383.67,192.24 391.72,195.99 399.2,199.29 406.16,202.19 412.62,204.73 418.65,206.94 424.26,208.85 429.5,210.49 434.38,211.89 438.95,213.07 443.21,214.05 447.2,214.86 450.94,215.5 454.45,216 457.73,216.38 460.82,216.64 463.72,216.8 466.45,216.86 469.02,216.85 471.44,216.76 473.73,216.61 475.88,216.41 477.92,216.15 479.84,215.86 481.67,215.52 483.39,215.16 485.03,214.76 486.59,214.34 488.06,213.91 489.47,213.45 490.8,212.98 492.07,212.51 493.28,212.02 494.44,211.53 495.54,211.03 496.59,210.53 497.6,210.03 498.56,209.53 499.48,209.04 500.36,208.54 501.21,208.05 502.01,207.56 502.79,207.08 503.54,206.61 504.25,206.14 504.94,205.67 505.6,205.22 506.23,204.77 506.84,204.33 507.43,203.9 508,203.48 508.54,203.06 509.07,202.66 509.58,202.26 510.07,201.87 510.54,201.49 510.99,201.12 511.43,200.76 511.85,200.4 512.26,200.06 512.66,199.72 513.04,199.39 513.41,199.07 513.77,198.76 514.11,198.45 514.45,198.16 514.77,197.87 515.08,197.59 515.39,197.31 515.68,197.05 515.96,196.79 516.24,196.53 516.5,196.29 516.76,196.05 517.01,195.82 517.25,195.59 517.48,195.37 517.71,195.16 517.93,194.95 518.14,194.75 518.35,194.55 518.55,194.36 518.74,194.18 518.93,194 519.11,193.82 519.28,193.65 519.46,193.49 519.62,193.32 519.78,193.17 519.94,193.02 520.09,192.87 520.23,192.73 520.38,192.59 520.51,192.45 520.65,192.32 520.78,192.2 520.9,192.07 521.02,191.95 521.14,191.84 521.26,191.72 521.37,191.62 521.48,191.51 521.58,191.41 521.68,191.31 521.78,191.21 521.88,191.11 521.97,191.02 522.06,190.93 522.15,190.85 522.23,190.76 522.31,190.68 522.39,190.6 522.47,190.53 522.54,190.45 522.62,190.38 522.69,190.31 522.76,190.24 522.82,190.17 522.89,190.11 522.95,190.05 523.01,189.99 523.07,189.93 523.13,189.87 523.18,189.82 523.24,189.76 523.29,189.71 523.34,189.66 523.39,189.61 523.43,189.56 523.48,189.52 523.53,189.47 523.57,189.43 523.61,189.39 523.65,189.35 523.69,189.31' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='451.85' y1='215.88' x2='457.63' y2='216.37' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='463.81,216.89 456.36,219.52 456.91,213.06' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='525,338 520.76,329.33 517.01,321.28 513.71,313.8 510.81,306.84 508.27,300.38 506.06,294.35 504.15,288.74 502.51,283.5 501.11,278.62 499.93,274.05 498.95,269.79 498.14,265.8 497.5,262.06 497,258.55 496.62,255.27 496.36,252.18 496.2,249.28 496.14,246.55 496.15,243.98 496.24,241.56 496.39,239.27 496.59,237.12 496.85,235.08 497.14,233.16 497.48,231.33 497.84,229.61 498.24,227.97 498.66,226.41 499.09,224.94 499.55,223.53 500.02,222.2 500.49,220.93 500.98,219.72 501.47,218.56 501.97,217.46 502.47,216.41 502.97,215.4 503.47,214.44 503.96,213.52 504.46,212.64 504.95,211.79 505.44,210.99 505.92,210.21 506.39,209.46 506.86,208.75 507.33,208.06 507.78,207.4 508.23,206.77 508.67,206.16 509.1,205.57 509.52,205 509.94,204.46 510.34,203.93 510.74,203.42 511.13,202.93 511.51,202.46 511.88,202.01 512.24,201.57 512.6,201.15 512.94,200.74 513.28,200.34 513.61,199.96 513.93,199.59 514.24,199.23 514.55,198.89 514.84,198.55 515.13,198.23 515.41,197.92 515.69,197.61 515.95,197.32 516.21,197.04 516.47,196.76 516.71,196.5 516.95,196.24 517.18,195.99 517.41,195.75 517.63,195.52 517.84,195.29 518.05,195.07 518.25,194.86 518.45,194.65 518.64,194.45 518.82,194.26 519,194.07 519.18,193.89 519.35,193.72 519.51,193.54 519.68,193.38 519.83,193.22 519.98,193.06 520.13,192.91 520.27,192.77 520.41,192.62 520.55,192.49 520.68,192.35 520.8,192.22 520.93,192.1 521.05,191.98 521.16,191.86 521.28,191.74 521.38,191.63 521.49,191.52 521.59,191.42 521.69,191.32 521.79,191.22 521.89,191.12 521.98,191.03 522.07,190.94 522.15,190.85 522.24,190.77 522.32,190.69 522.4,190.61 522.47,190.53 522.55,190.46 522.62,190.38 522.69,190.31 522.76,190.24 522.83,190.18 522.89,190.11 522.95,190.05 523.01,189.99 523.07,189.93 523.13,189.87 523.18,189.82 523.24,189.76 523.29,189.71 523.34,189.66 523.39,189.61 523.44,189.57 523.48,189.52 523.53,189.47 523.57,189.43 523.61,189.39 523.65,189.35 523.69,189.31' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='497.12' y1='261.15' x2='496.63' y2='255.37' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='496.11,249.19 499.94,256.09 493.48,256.64' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='675,272 663.95,262.91 653.8,254.65 644.48,247.16 635.9,240.36 628.01,234.2 620.75,228.62 614.06,223.56 607.91,218.99 602.24,214.86 597.02,211.12 592.2,207.75 587.76,204.71 583.66,201.97 579.87,199.5 576.37,197.29 573.14,195.3 570.15,193.52 567.38,191.92 564.82,190.5 562.45,189.23 560.25,188.1 558.21,187.1 556.32,186.21 554.56,185.43 552.92,184.74 551.4,184.14 549.98,183.62 548.66,183.17 547.43,182.78 546.28,182.45 545.21,182.17 544.2,181.93 543.26,181.74 542.39,181.59 541.56,181.47 540.79,181.38 540.06,181.31 539.38,181.27 538.74,181.26 538.14,181.26 537.57,181.28 537.03,181.31 536.52,181.36 536.05,181.41 535.59,181.48 535.17,181.56 534.76,181.65 534.37,181.74 534.01,181.83 533.66,181.94 533.33,182.04 533.02,182.15 532.72,182.26 532.44,182.38 532.17,182.49 531.91,182.61 531.66,182.72 531.42,182.84 531.2,182.96 530.98,183.07 530.78,183.19 530.58,183.3 530.39,183.42 530.21,183.53 530.03,183.64 529.86,183.75 529.7,183.86 529.55,183.97 529.4,184.07 529.26,184.17 529.12,184.27 528.99,184.37 528.86,184.47 528.73,184.57 528.62,184.66 528.5,184.75 528.39,184.84 528.28,184.93 528.18,185.01 528.08,185.09 527.99,185.17 527.89,185.25 527.8,185.33 527.72,185.41 527.63,185.48 527.55,185.55 527.47,185.62 527.4,185.69 527.32,185.75 527.25,185.82 527.18,185.88 527.12,185.94 527.05,186 526.99,186.06 526.93,186.11 526.87,186.17 526.82,186.22 526.76,186.27 526.71,186.32 526.66,186.37 526.61,186.42 526.56,186.46 526.51,186.51 526.47,186.55 526.42,186.6 526.38,186.64 526.34,186.68 526.3,186.71' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='591.14' y1='206.97' x2='586.32' y2='203.75' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='581.16,200.3 588.95,201.61 585.35,207' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='441,38 450.09,49.05 458.35,59.2 465.84,68.52 472.64,77.1 478.8,84.99 484.38,92.25 489.44,98.94 494.01,105.09 498.14,110.76 501.88,115.98 505.25,120.8 508.29,125.24 511.03,129.34 513.5,133.13 515.71,136.63 517.7,139.86 519.48,142.85 521.08,145.62 522.5,148.18 523.77,150.55 524.9,152.75 525.9,154.79 526.79,156.68 527.57,158.44 528.26,160.08 528.86,161.6 529.38,163.02 529.83,164.34 530.22,165.57 530.55,166.72 530.83,167.79 531.07,168.8 531.26,169.74 531.41,170.61 531.53,171.44 531.62,172.21 531.69,172.94 531.73,173.62 531.74,174.26 531.74,174.86 531.72,175.43 531.69,175.97 531.64,176.48 531.59,176.95 531.52,177.41 531.44,177.83 531.35,178.24 531.26,178.63 531.17,178.99 531.06,179.34 530.96,179.67 530.85,179.98 530.74,180.28 530.62,180.56 530.51,180.83 530.39,181.09 530.28,181.34 530.16,181.58 530.04,181.8 529.93,182.02 529.81,182.22 529.7,182.42 529.58,182.61 529.47,182.79 529.36,182.97 529.25,183.14 529.14,183.3 529.03,183.45 528.93,183.6 528.83,183.74 528.73,183.88 528.63,184.01 528.53,184.14 528.43,184.27 528.34,184.38 528.25,184.5 528.16,184.61 528.07,184.72 527.99,184.82 527.91,184.92 527.83,185.01 527.75,185.11 527.67,185.2 527.59,185.28 527.52,185.37 527.45,185.45 527.38,185.53 527.31,185.6 527.25,185.68 527.18,185.75 527.12,185.82 527.06,185.88 527,185.95 526.94,186.01 526.89,186.07 526.83,186.13 526.78,186.18 526.73,186.24 526.68,186.29 526.63,186.34 526.58,186.39 526.54,186.44 526.49,186.49 526.45,186.53 526.4,186.58 526.36,186.62 526.32,186.66 526.29,186.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='506.03' y1='121.86' x2='509.25' y2='126.68' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='512.7,131.84 506,127.65 511.39,124.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='375,104 386.05,113.09 396.2,121.35 405.52,128.84 414.1,135.64 421.99,141.8 429.25,147.38 435.94,152.44 442.09,157.01 447.76,161.14 452.98,164.88 457.8,168.25 462.24,171.29 466.34,174.03 470.13,176.5 473.63,178.71 476.86,180.7 479.85,182.48 482.62,184.08 485.18,185.5 487.55,186.77 489.75,187.9 491.79,188.9 493.68,189.79 495.44,190.57 497.08,191.26 498.6,191.86 500.02,192.38 501.34,192.83 502.57,193.22 503.72,193.55 504.79,193.83 505.8,194.07 506.74,194.26 507.61,194.41 508.44,194.53 509.21,194.62 509.94,194.69 510.62,194.73 511.26,194.74 511.86,194.74 512.43,194.72 512.97,194.69 513.48,194.64 513.95,194.59 514.41,194.52 514.83,194.44 515.24,194.35 515.63,194.26 515.99,194.17 516.34,194.06 516.67,193.96 516.98,193.85 517.28,193.74 517.56,193.62 517.83,193.51 518.09,193.39 518.34,193.28 518.58,193.16 518.8,193.04 519.02,192.93 519.22,192.81 519.42,192.7 519.61,192.58 519.79,192.47 519.97,192.36 520.14,192.25 520.3,192.14 520.45,192.03 520.6,191.93 520.74,191.83 520.88,191.73 521.01,191.63 521.14,191.53 521.27,191.43 521.38,191.34 521.5,191.25 521.61,191.16 521.72,191.07 521.82,190.99 521.92,190.91 522.01,190.83 522.11,190.75 522.2,190.67 522.28,190.59 522.37,190.52 522.45,190.45 522.53,190.38 522.6,190.31 522.68,190.25 522.75,190.18 522.82,190.12 522.88,190.06 522.95,190 523.01,189.94 523.07,189.89 523.13,189.83 523.18,189.78 523.24,189.73 523.29,189.68 523.34,189.63 523.39,189.58 523.44,189.54 523.49,189.49 523.53,189.45 523.58,189.4 523.62,189.36 523.66,189.32 523.7,189.29' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='458.86' y1='169.03' x2='463.68' y2='172.25' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='468.84,175.7 461.05,174.39 464.65,169' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='609,338 599.91,326.95 591.65,316.8 584.16,307.48 577.36,298.9 571.2,291.01 565.62,283.75 560.56,277.06 555.99,270.91 551.86,265.24 548.12,260.02 544.75,255.2 541.71,250.76 538.97,246.66 536.5,242.87 534.29,239.37 532.3,236.14 530.52,233.15 528.92,230.38 527.5,227.82 526.23,225.45 525.1,223.25 524.1,221.21 523.21,219.32 522.43,217.56 521.74,215.92 521.14,214.4 520.62,212.98 520.17,211.66 519.78,210.43 519.45,209.28 519.17,208.21 518.93,207.2 518.74,206.26 518.59,205.39 518.47,204.56 518.38,203.79 518.31,203.06 518.27,202.38 518.26,201.74 518.26,201.14 518.28,200.57 518.31,200.03 518.36,199.52 518.41,199.05 518.48,198.59 518.56,198.17 518.65,197.76 518.74,197.37 518.83,197.01 518.94,196.66 519.04,196.33 519.15,196.02 519.26,195.72 519.38,195.44 519.49,195.17 519.61,194.91 519.72,194.66 519.84,194.42 519.96,194.2 520.07,193.98 520.19,193.78 520.3,193.58 520.42,193.39 520.53,193.21 520.64,193.03 520.75,192.86 520.86,192.7 520.97,192.55 521.07,192.4 521.17,192.26 521.27,192.12 521.37,191.99 521.47,191.86 521.57,191.73 521.66,191.62 521.75,191.5 521.84,191.39 521.93,191.28 522.01,191.18 522.09,191.08 522.17,190.99 522.25,190.89 522.33,190.8 522.41,190.72 522.48,190.63 522.55,190.55 522.62,190.47 522.69,190.4 522.75,190.32 522.82,190.25 522.88,190.18 522.94,190.12 523,190.05 523.06,189.99 523.11,189.93 523.17,189.87 523.22,189.82 523.27,189.76 523.32,189.71 523.37,189.66 523.42,189.61 523.46,189.56 523.51,189.51 523.55,189.47 523.6,189.42 523.64,189.38 523.68,189.34 523.71,189.3' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='543.97' y1='254.14' x2='540.75' y2='249.32' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='537.3,244.16 544,248.35 538.61,251.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='675,104 668.7,104.62 662.75,105.38 657.12,106.26 651.79,107.25 646.74,108.34 641.96,109.5 637.41,110.74 633.1,112.03 629,113.36 625.09,114.74 621.38,116.15 617.83,117.58 614.46,119.03 611.24,120.49 608.16,121.95 605.22,123.42 602.4,124.89 599.71,126.35 597.14,127.8 594.67,129.24 592.3,130.67 590.03,132.08 587.85,133.48 585.76,134.86 583.75,136.21 581.81,137.55 579.95,138.86 578.17,140.15 576.44,141.41 574.79,142.65 573.19,143.86 571.65,145.05 570.17,146.22 568.74,147.36 567.36,148.47 566.03,149.56 564.74,150.62 563.5,151.66 562.3,152.67 561.14,153.66 560.02,154.63 558.94,155.57 557.9,156.48 556.88,157.37 555.91,158.24 554.96,159.09 554.04,159.92 553.16,160.72 552.3,161.5 551.47,162.26 550.67,163 549.89,163.72 549.14,164.42 548.41,165.1 547.7,165.76 547.02,166.41 546.36,167.03 545.71,167.64 545.09,168.23 544.49,168.81 543.9,169.37 543.34,169.91 542.79,170.44 542.26,170.95 541.74,171.45 541.24,171.93 540.76,172.4 540.29,172.86 539.83,173.3 539.39,173.73 538.96,174.15 538.54,174.56 538.14,174.95 537.75,175.34 537.37,175.71 537,176.07 536.65,176.42 536.3,176.76 535.96,177.09 535.64,177.41 535.32,177.72 535.02,178.02 534.72,178.32 534.43,178.6 534.15,178.88 533.88,179.15 533.62,179.41 533.36,179.66 533.11,179.91 532.87,180.15 532.64,180.38 532.41,180.6 532.19,180.82 531.98,181.03 531.77,181.24 531.57,181.44 531.38,181.63 531.19,181.82 531.01,182 530.83,182.18 530.66,182.35 530.49,182.52 530.33,182.68 530.17,182.84 530.02,182.99 529.87,183.14 529.72,183.28 529.58,183.42 529.45,183.56 529.32,183.69 529.19,183.81 529.07,183.94 528.95,184.06 528.83,184.17 528.72,184.29 528.61,184.4 528.5,184.5 528.4,184.61 528.29,184.71 528.2,184.8 528.1,184.9 528.01,184.99 527.92,185.08 527.84,185.17 527.75,185.25 527.67,185.33 527.59,185.41 527.52,185.49 527.44,185.56 527.37,185.63 527.3,185.7 527.23,185.77 527.16,185.84 527.1,185.9 527.04,185.96 526.98,186.02 526.92,186.08 526.86,186.14 526.81,186.19 526.75,186.25 526.7,186.3 526.65,186.35 526.6,186.4 526.56,186.44 526.51,186.49 526.47,186.53 526.42,186.58 526.38,186.62 526.34,186.66 526.3,186.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='607.62' y1='122.05' x2='602.52' y2='124.82' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='597.08,127.78 601.86,121.5 604.95,127.19' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='375,272 381.3,271.38 387.25,270.62 392.88,269.74 398.21,268.75 403.26,267.66 408.04,266.5 412.59,265.26 416.9,263.97 421,262.64 424.91,261.26 428.62,259.85 432.17,258.42 435.54,256.97 438.76,255.51 441.84,254.05 444.78,252.58 447.6,251.11 450.29,249.65 452.86,248.2 455.33,246.76 457.7,245.33 459.97,243.92 462.15,242.52 464.24,241.14 466.25,239.79 468.19,238.45 470.05,237.14 471.83,235.85 473.56,234.59 475.21,233.35 476.81,232.14 478.35,230.95 479.83,229.78 481.26,228.64 482.64,227.53 483.97,226.44 485.26,225.38 486.5,224.34 487.7,223.33 488.86,222.34 489.98,221.37 491.06,220.43 492.1,219.52 493.12,218.63 494.09,217.76 495.04,216.91 495.96,216.08 496.84,215.28 497.7,214.5 498.53,213.74 499.33,213 500.11,212.28 500.86,211.58 501.59,210.9 502.3,210.24 502.98,209.59 503.64,208.97 504.29,208.36 504.91,207.77 505.51,207.19 506.1,206.63 506.66,206.09 507.21,205.56 507.74,205.05 508.26,204.55 508.76,204.07 509.24,203.6 509.71,203.14 510.17,202.7 510.61,202.27 511.04,201.85 511.46,201.44 511.86,201.05 512.25,200.66 512.63,200.29 513,199.93 513.35,199.58 513.7,199.24 514.04,198.91 514.36,198.59 514.68,198.28 514.98,197.98 515.28,197.68 515.57,197.4 515.85,197.12 516.12,196.85 516.38,196.59 516.64,196.34 516.89,196.09 517.13,195.85 517.36,195.62 517.59,195.4 517.81,195.18 518.02,194.97 518.23,194.76 518.43,194.56 518.62,194.37 518.81,194.18 518.99,194 519.17,193.82 519.34,193.65 519.51,193.48 519.67,193.32 519.83,193.16 519.98,193.01 520.13,192.86 520.28,192.72 520.42,192.58 520.55,192.44 520.68,192.31 520.81,192.19 520.93,192.06 521.05,191.94 521.17,191.83 521.28,191.71 521.39,191.6 521.5,191.5 521.6,191.39 521.71,191.29 521.8,191.2 521.9,191.1 521.99,191.01 522.08,190.92 522.16,190.83 522.25,190.75 522.33,190.67 522.41,190.59 522.48,190.51 522.56,190.44 522.63,190.37 522.7,190.3 522.77,190.23 522.84,190.16 522.9,190.1 522.96,190.04 523.02,189.98 523.08,189.92 523.14,189.86 523.19,189.81 523.25,189.75 523.3,189.7 523.35,189.65 523.4,189.6 523.44,189.56 523.49,189.51 523.53,189.47 523.58,189.42 523.62,189.38 523.66,189.34 523.7,189.3' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='442.38' y1='253.95' x2='447.48' y2='251.18' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='452.92,248.22 448.14,254.5 445.05,248.81' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='525' cy='188' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='175' y='380' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3ESpiral%3C/text%3E%3Crect x='25' y='392' width='300' height='300' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='25' y1='542' x2='325' y2='542' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='175' y1='392' x2='175' y2='692' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolyline points='325,542 320.3,537.64 315.25,533.54 309.87,529.73 304.22,526.19 298.34,522.92 292.26,519.93 286.02,517.21 279.66,514.76 273.21,512.56 266.71,510.63 260.19,508.94 253.68,507.5 247.2,506.29 240.78,505.31 234.45,504.54 228.23,503.98 222.14,503.62 216.2,503.45 210.42,503.46 204.83,503.64 199.43,503.97 194.24,504.45 189.27,505.06 184.52,505.81 180.01,506.66 175.74,507.62 171.72,508.68 167.94,509.81 164.42,511.03 161.14,512.3 158.12,513.64 155.35,515.02 152.82,516.43 150.54,517.88 148.5,519.34 146.69,520.82 145.11,522.31 143.76,523.8 142.62,525.28 141.69,526.74 140.95,528.19 140.41,529.61 140.05,531.01 139.87,532.37 139.84,533.69 139.98,534.97 140.26,536.21 140.67,537.4 141.21,538.55 141.87,539.64 142.63,540.68 143.49,541.66 144.43,542.59 145.46,543.46 146.55,544.27 147.71,545.03 148.91,545.73 150.17,546.37 151.45,546.96 152.77,547.49 154.1,547.96 155.45,548.38 156.8,548.75 158.16,549.07 159.51,549.34 160.85,549.56 162.17,549.74 163.47,549.87 164.75,549.96 165.99,550 167.21,550.02 168.39,549.99 169.52,549.93 170.62,549.85 171.67,549.73 172.67,549.58 173.63,549.41 174.53,549.22 175.39,549.01 176.19,548.78 176.94,548.53 177.64,548.27 178.29,548 178.88,547.71 179.43,547.42 179.92,547.12 180.36,546.82 180.75,546.51 181.1,546.2 181.4,545.9 181.65,545.59 181.86,545.28 182.03,544.98 182.15,544.68 182.24,544.39 182.29,544.1 182.31,543.83 182.29,543.56 182.25,543.29 182.17,543.04 182.07,542.8 181.94,542.57 181.79,542.35 181.62,542.14 181.43,541.95 181.22,541.76 181,541.59 180.76,541.43 180.51,541.28 180.26,541.14 179.99,541.01 179.72,540.9 179.45,540.8 179.17,540.7 178.88,540.62 178.6,540.55 178.32,540.49 178.04,540.44 177.77,540.4 177.49,540.37 177.23,540.35 176.96,540.34 176.71,540.33 176.46,540.34 176.22,540.35 175.99,540.36' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='294.27' y1='520.81' x2='288.95' y2='518.49' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='283.27,516.01 291.17,515.92 288.57,521.86' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='188.85' y1='504.98' x2='183.16' y2='506.06' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='177.06,507.22 183.53,502.7 184.74,509.06' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='25,542 29.7,546.36 34.75,550.46 40.13,554.27 45.78,557.81 51.66,561.08 57.74,564.07 63.98,566.79 70.34,569.24 76.79,571.44 83.29,573.37 89.81,575.06 96.32,576.5 102.8,577.71 109.22,578.69 115.55,579.46 121.77,580.02 127.86,580.38 133.8,580.55 139.58,580.54 145.17,580.36 150.57,580.03 155.76,579.55 160.73,578.94 165.48,578.19 169.99,577.34 174.26,576.38 178.28,575.32 182.06,574.19 185.58,572.97 188.86,571.7 191.88,570.36 194.65,568.98 197.18,567.57 199.46,566.12 201.5,564.66 203.31,563.18 204.89,561.69 206.24,560.2 207.38,558.72 208.31,557.26 209.05,555.81 209.59,554.39 209.95,552.99 210.13,551.63 210.16,550.31 210.02,549.03 209.74,547.79 209.33,546.6 208.79,545.45 208.13,544.36 207.37,543.32 206.51,542.34 205.57,541.41 204.54,540.54 203.45,539.73 202.29,538.97 201.09,538.27 199.83,537.63 198.55,537.04 197.23,536.51 195.9,536.04 194.55,535.62 193.2,535.25 191.84,534.93 190.49,534.66 189.15,534.44 187.83,534.26 186.53,534.13 185.25,534.04 184.01,534 182.79,533.98 181.61,534.01 180.48,534.07 179.38,534.15 178.33,534.27 177.33,534.42 176.37,534.59 175.47,534.78 174.61,534.99 173.81,535.22 173.06,535.47 172.36,535.73 171.71,536 171.12,536.29 170.57,536.58 170.08,536.88 169.64,537.18 169.25,537.49 168.9,537.8 168.6,538.1 168.35,538.41 168.14,538.72 167.97,539.02 167.85,539.32 167.76,539.61 167.71,539.9 167.69,540.17 167.71,540.44 167.75,540.71 167.83,540.96 167.93,541.2 168.06,541.43 168.21,541.65 168.38,541.86 168.57,542.05 168.78,542.24 169,542.41 169.24,542.57 169.49,542.72 169.74,542.86 170.01,542.99 170.28,543.1 170.55,543.2 170.83,543.3 171.12,543.38 171.4,543.45 171.68,543.51 171.96,543.56 172.23,543.6 172.51,543.63 172.77,543.65 173.04,543.66 173.29,543.67 173.54,543.66 173.78,543.65 174.01,543.64' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='55.73' y1='563.19' x2='61.05' y2='565.51' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='66.73,567.99 58.83,568.08 61.43,562.14' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='161.15' y1='579.02' x2='166.84' y2='577.94' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='172.94,576.78 166.47,581.3 165.26,574.94' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='175' cy='542' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='525' y='380' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3ECentre%3C/text%3E%3Crect x='375' y='392' width='300' height='300' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='375' y1='542' x2='675' y2='542' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='525' y1='392' x2='525' y2='692' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolyline points='552,542 551.95,545.24 551.81,548.46 551.56,551.67 551.23,554.84 550.79,557.96 550.27,561.02 549.65,564.02 548.95,566.94 548.16,569.76 547.28,572.49 546.33,575.11 545.3,577.61 544.19,579.98 543.02,582.21 541.78,584.3 540.49,586.24 539.13,588.01 537.73,589.63 536.28,591.07 534.78,592.33 533.26,593.41 531.7,594.31 530.12,595.02 528.52,595.54 526.91,595.86 525.29,596 523.67,595.93 522.06,595.68 520.45,595.23 518.87,594.59 517.3,593.76 515.76,592.74 514.26,591.54 512.79,590.16 511.37,588.61 510,586.89 508.68,585.01 507.42,582.98 506.22,580.8 505.09,578.48 504.03,576.02 503.05,573.45 502.15,570.76 501.33,567.96 500.59,565.08 499.94,562.11 499.38,559.07 498.92,555.97 498.55,552.81 498.27,549.62 498.09,546.4 498.01,543.17 498.02,539.93 498.13,536.69 498.34,533.48 498.64,530.3 499.04,527.16 499.53,524.07 500.11,521.05 500.79,518.1 501.55,515.24 502.39,512.48 503.32,509.82 504.32,507.28 505.4,504.86 506.55,502.58 507.76,500.43 509.04,498.44 510.38,496.61 511.76,494.93 513.2,493.43 514.68,492.1 516.19,490.96 517.74,489.99 519.31,489.21 520.9,488.63 522.51,488.23 524.13,488.03 525.75,488.02 527.36,488.21 528.97,488.59 530.57,489.16 532.14,489.92 533.69,490.87 535.21,492.01 536.69,493.32 538.12,494.81 539.52,496.47 540.85,498.29 542.14,500.27 543.36,502.4 544.51,504.67 545.6,507.08 546.61,509.61 547.54,512.26 548.39,515.02 549.16,517.87 549.84,520.81 550.43,523.83 550.92,526.91 551.33,530.05 551.64,533.23 551.86,536.44 551.97,539.67 552,542.91' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='548.73' y1='569.29' x2='546.52' y2='574.65' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='544.15,580.38 543.91,572.49 549.9,574.96' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='576,542 575.91,548.12 575.63,554.21 575.18,560.26 574.54,566.25 573.72,572.14 572.73,577.93 571.57,583.59 570.24,589.1 568.74,594.44 567.09,599.59 565.29,604.54 563.34,609.26 561.26,613.73 559.04,617.95 556.7,621.9 554.25,625.56 551.69,628.92 549.04,631.96 546.3,634.68 543.48,637.07 540.6,639.11 537.66,640.81 534.67,642.15 531.65,643.13 528.61,643.74 525.55,643.99 522.49,643.88 519.44,643.39 516.41,642.54 513.41,641.33 510.46,639.76 507.55,637.84 504.71,635.58 501.94,632.98 499.25,630.05 496.66,626.8 494.17,623.25 491.79,619.41 489.53,615.28 487.39,610.9 485.39,606.26 483.54,601.4 481.83,596.32 480.28,591.04 478.89,585.59 477.67,579.98 476.61,574.24 475.74,568.38 475.03,562.42 474.51,556.39 474.17,550.31 474.01,544.2 474.04,538.08 474.25,531.98 474.64,525.91 475.21,519.9 475.96,513.97 476.89,508.14 477.99,502.43 479.27,496.86 480.7,491.46 482.3,486.24 484.04,481.22 485.94,476.41 487.98,471.85 490.15,467.53 492.44,463.49 494.86,459.72 497.38,456.26 500,453.1 502.71,450.26 505.5,447.75 508.36,445.58 511.28,443.76 514.25,442.29 517.26,441.18 520.29,440.44 523.35,440.05 526.41,440.04 529.46,440.39 532.5,441.11 535.51,442.19 538.49,443.63 541.41,445.42 544.28,447.57 547.07,450.05 549.79,452.86 552.42,455.99 554.95,459.44 557.37,463.18 559.67,467.2 561.85,471.49 563.9,476.04 565.81,480.83 567.57,485.83 569.18,491.04 570.63,496.43 571.91,501.98 573.03,507.68 573.97,513.5 574.74,519.42 575.32,525.43 575.73,531.49 575.95,537.6 575.99,543.72' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='566.78' y1='600.94' x2='564.56' y2='606.3' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='562.2,612.03 561.95,604.14 567.94,606.61' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpolyline points='598.2,542 598.07,550.78 597.67,559.53 597.02,568.21 596.1,576.8 594.93,585.26 593.51,593.57 591.84,601.7 589.93,609.6 587.78,617.27 585.41,624.66 582.83,631.76 580.03,638.53 577.04,644.96 573.86,651.02 570.5,656.68 566.98,661.93 563.31,666.75 559.5,671.12 555.57,675.02 551.52,678.45 547.39,681.39 543.17,683.82 538.88,685.74 534.55,687.15 530.18,688.03 525.79,688.39 521.4,688.22 517.02,687.53 512.67,686.31 508.37,684.57 504.12,682.32 499.95,679.56 495.88,676.31 491.9,672.58 488.05,668.37 484.32,663.71 480.75,658.62 477.33,653.1 474.08,647.18 471.02,640.89 468.16,634.24 465.49,627.25 463.04,619.96 460.82,612.39 458.82,604.57 457.07,596.52 455.55,588.27 454.29,579.86 453.28,571.31 452.53,562.66 452.04,553.93 451.82,545.16 451.85,536.38 452.15,527.62 452.72,518.91 453.54,510.28 454.62,501.77 455.95,493.4 457.53,485.2 459.36,477.22 461.42,469.46 463.71,461.96 466.22,454.76 468.94,447.86 471.86,441.31 474.98,435.12 478.27,429.31 481.73,423.91 485.35,418.93 489.11,414.4 493,410.33 497.01,406.73 501.11,403.61 505.31,401 509.57,398.89 513.89,397.3 518.25,396.22 522.63,395.68 527.02,395.66 531.4,396.16 535.77,397.19 540.09,398.74 544.36,400.81 548.55,403.39 552.67,406.46 556.68,410.02 560.58,414.06 564.35,418.56 567.98,423.5 571.46,428.87 574.77,434.64 577.9,440.8 580.84,447.33 583.57,454.2 586.1,461.38 588.41,468.85 590.49,476.59 592.33,484.56 593.93,492.74 595.28,501.09 596.38,509.6 597.23,518.22 597.81,526.92 598.13,535.68 598.19,544.46' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cline x1='583.47' y1='630.21' x2='581.25' y2='635.58' stroke='%232a6fbb' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpolygon points='578.89,641.31 578.64,633.42 584.63,635.89' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='525' cy='542' r='4.5' fill='%232b2b2b'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Four phase portraits. The
+dashed lines in the first two are the lines of the eigenvectors, and
+each is marked with its eigenvalue.</figcaption>
+</figure>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Saucer</th>
+<th>Matrix</th>
+<th>Eigenvalues</th>
+<th>What a leaf does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Saddle</td>
+<td><span class="tex">\begin{pmatrix}1&amp;1\\4&amp;1\end{pmatrix}</span></td>
+<td><span class="tex">3</span>
+and
+<span class="tex">-1</span></td>
+<td>It comes nearer along one line and is carried off along the
+other</td>
+</tr>
+<tr>
+<td>Node</td>
+<td><span class="tex">\begin{pmatrix}-2&amp;1\\1&amp;-2\end{pmatrix}</span></td>
+<td><span class="tex">-1</span>
+and
+<span class="tex">-3</span></td>
+<td>It comes to the middle, as a rule at last along the slower line</td>
+</tr>
+<tr>
+<td>Spiral</td>
+<td><span class="tex">\begin{pmatrix}-1&amp;-4\\1&amp;-1\end{pmatrix}</span></td>
+<td><span class="tex">-1\pm2i</span></td>
+<td>It turns round the middle and comes in</td>
+</tr>
+<tr>
+<td>Centre</td>
+<td><span class="tex">\begin{pmatrix}0&amp;1\\-4&amp;0\end{pmatrix}</span></td>
+<td><span class="tex">\pm2i</span></td>
+<td>It goes round for ever and comes back to its start</td>
+</tr>
+</tbody>
+</table>
+<p>The reason stands in
+<span class="tex">e^{\lambda t}</span>.
+With a negative
+<span class="tex">\lambda</span>
+this number dies away, with a positive one it grows without end. If
+<span class="tex">\lambda</span>
+has a part with
+<span class="tex">i</span>,
+the number with
+<span class="tex">i^2=-1</span>
+from Chapter 8, then the eigenvectors have an
+<span class="tex">i</span>
+in them too. No line on the paper keeps its direction, and so the leaf
+must turn. The real part of
+<span class="tex">\lambda</span>
+decides whether it comes in, and the number before the
+<span class="tex">i</span>
+decides how fast it turns. If both eigenvalues of a node were positive,
+all its arrows would point the other way, and the leaves would run
+outwards.</p>
+<h2 id="a-lamp-needs-two-numbers">A lamp needs two numbers</h2>
+<p>The fourth saucer looked like a game, until somebody pushed the lamp
+above the table. It swung to and fro. What is the state of a lamp?
+Oliver said, the place where it is. But at the lowest point the lamp is
+sometimes on its way to the left and sometimes on its way to the right,
+and these are two different futures. One must know the place
+<span class="tex">x</span>
+and also the speed
+<span class="tex">v</span>.</p>
+<p>Then everything fits. The place changes as the speed says. The speed
+changes because the lamp is pulled back, and the farther out it is, the
+stronger the pull. As long as the lamp swings only a little, the pull is
+very nearly a fixed multiple of the place. For this lamp</p>
+<div class="tex-d">\begin{aligned}x'&amp;=v\\v'&amp;=-4x\end{aligned}\qquad\text{so}\qquad\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&amp;1\\-4&amp;0\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.</div>
+<p>That is the matrix of the fourth saucer. From
+<span class="tex">10</span>
+centimetres and at rest, the lamp moves as
+<span class="tex">x=10\cos2t</span>,
+with
+<span class="tex">t</span>
+in seconds, and is back after
+<span class="tex">3.14</span>
+seconds. The cosine is the first coordinate of a point that walks round
+a circle of radius
+<span class="tex">1</span>,
+so it goes to and fro between
+<span class="tex">1</span>
+and
+<span class="tex">-1</span>.
+One way round is
+<span class="tex">2\pi\approx6.28</span>
+long, and
+<span class="tex">2t</span>
+gets there when
+<span class="tex">t</span>
+is
+<span class="tex">3.14</span>.
+Give the speed a letter of its own, and every such swing becomes a
+system of our kind.</p>
+<figure>
+<img alt="Figure 6. The lamp, its place in time, and its path in the plane of place and speed. The four numbers mark the same four moments. The swing is drawn wider than it is. The scale for the speed is smaller, and so the long loop of the fourth saucer looks round here." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 600' width='700' height='600' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA lamp at four moments, the curve of its place in time, and a closed curve in the plane of place and speed%3C/title%3E%3Crect width='700' height='600' fill='%23fff'/%3E%3Cline x1='290' y1='30' x2='410' y2='30' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cg opacity='1'%3E%3Cline x1='350' y1='30' x2='428.4' y2='157.88' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cg transform='translate(428.4 157.9) rotate(-31.5)'%3E%3Cpolygon points='-9,0 9,0 24,26 -24,26' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='0' cy='31' r='7' fill='%23f7d774' stroke='%232b2b2b' stroke-width='1.5'/%3E%3C/g%3E%3C/g%3E%3Ctext x='472.4' y='187.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cg opacity='0.35'%3E%3Cline x1='350' y1='30' x2='350' y2='180' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cg transform='translate(350.0 180.0) rotate(-0.0)'%3E%3Cpolygon points='-9,0 9,0 24,26 -24,26' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='0' cy='31' r='7' fill='%23f7d774' stroke='%232b2b2b' stroke-width='1.5'/%3E%3C/g%3E%3C/g%3E%3Ctext x='350' y='242' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2, 4%3C/text%3E%3Cg opacity='0.35'%3E%3Cline x1='350' y1='30' x2='271.6' y2='157.88' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cg transform='translate(271.6 157.9) rotate(31.5)'%3E%3Cpolygon points='-9,0 9,0 24,26 -24,26' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='0' cy='31' r='7' fill='%23f7d774' stroke='%232b2b2b' stroke-width='1.5'/%3E%3C/g%3E%3C/g%3E%3Ctext x='227.6' y='187.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='60' y1='400' x2='308' y2='400' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='60' y1='290' x2='60' y2='510' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='60' y1='500' x2='308' y2='500' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='45' y='505' fill='%232b2b2b' text-anchor='end' font-size='14'%3E%E2%88%9210%3C/text%3E%3Cline x1='60' y1='300' x2='308' y2='300' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='45' y='305' fill='%232b2b2b' text-anchor='end' font-size='14'%3E10%3C/text%3E%3Ctext x='45' y='405' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='122' y='534' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='122' y1='396' x2='122' y2='404' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='184' y='534' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='184' y1='396' x2='184' y2='404' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='246' y='534' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='246' y1='396' x2='246' y2='404' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='308' y='534' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='308' y1='396' x2='308' y2='404' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='20' y='272' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eplace, cm%3C/text%3E%3Ctext x='184' y='560' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eseconds%3C/text%3E%3Cpolyline points='60,300 62.48,300.32 64.96,301.28 67.44,302.87 69.92,305.08 72.4,307.89 74.88,311.3 77.36,315.27 79.84,319.79 82.32,324.82 84.8,330.33 87.28,336.28 89.76,342.65 92.24,349.38 94.72,356.43 97.2,363.76 99.68,371.33 102.16,379.08 104.64,386.96 107.12,394.92 109.6,402.92 112.08,410.9 114.56,418.81 117.04,426.6 119.52,434.21 122,441.61 124.48,448.75 126.96,455.57 129.44,462.04 131.92,468.11 134.4,473.74 136.88,478.9 139.36,483.56 141.84,487.68 144.32,491.24 146.8,494.22 149.28,496.6 151.76,498.36 154.24,499.48 156.72,499.98 159.2,499.83 161.68,499.04 164.16,497.62 166.64,495.58 169.12,492.93 171.6,489.68 174.08,485.85 176.56,481.48 179.04,476.59 181.52,471.2 184,465.36 186.48,459.11 188.96,452.47 191.44,445.5 193.92,438.24 196.4,430.73 198.88,423.03 201.36,415.18 203.84,407.23 206.32,399.24 208.8,391.25 211.28,383.32 213.76,375.49 216.24,367.82 218.72,360.36 221.2,353.15 223.68,346.24 226.16,339.67 228.64,333.49 231.12,327.74 233.6,322.44 236.08,317.65 238.56,313.38 241.04,309.66 243.52,306.52 246,303.98 248.48,302.06 250.96,300.76 253.44,300.09 255.92,300.07 258.4,300.68 260.88,301.93 263.36,303.81 265.84,306.3 268.32,309.39 270.8,313.06 273.28,317.29 275.76,322.04 278.24,327.3 280.72,333.02 283.2,339.16 285.68,345.7 288.16,352.59 290.64,359.77 293.12,367.22 295.6,374.87 298.08,382.69 300.56,390.62 303.04,398.6 305.52,406.6 308,414.55' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='400' y1='400' x2='660' y2='400' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='530' y1='280' x2='530' y2='520' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolyline points='630,400 629.21,412.53 626.86,424.87 622.98,436.81 617.63,448.18 610.9,458.78 602.9,468.45 593.74,477.05 583.58,484.43 572.58,490.48 560.9,495.11 548.74,498.23 536.28,499.8 523.72,499.8 511.26,498.23 499.1,495.11 487.42,490.48 476.42,484.43 466.26,477.05 457.1,468.45 449.1,458.78 442.37,448.18 437.02,436.81 433.14,424.87 430.79,412.53 430,400 430.79,387.47 433.14,375.13 437.02,363.19 442.37,351.82 449.1,341.22 457.1,331.55 466.26,322.95 476.42,315.57 487.42,309.52 499.1,304.89 511.26,301.77 523.72,300.2 536.28,300.2 548.74,301.77 560.9,304.89 572.58,309.52 583.58,315.57 593.74,322.95 602.9,331.55 610.9,341.22 617.63,351.82 622.98,363.19 626.86,375.13 629.21,387.47 630,400' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='606.53' y1='465.23' x2='602.31' y2='469.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='597.8,473.45 600.82,466.16 605.26,470.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='453.47' y1='334.77' x2='457.69' y2='330.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='462.2,326.55 459.18,333.84 454.74,329.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='412' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%9210%3C/text%3E%3Ctext x='648' y='420' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Ctext x='546' y='520' fill='%232b2b2b' text-anchor='start' font-size='14'%3E%E2%88%9220%3C/text%3E%3Ctext x='546' y='292' fill='%232b2b2b' text-anchor='start' font-size='14'%3E20%3C/text%3E%3Ctext x='400' y='272' fill='%232b2b2b' text-anchor='start' font-size='15'%3Espeed, cm per second%3C/text%3E%3Ctext x='660' y='534' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eplace, cm%3C/text%3E%3Ccircle cx='60' cy='300' r='11' fill='%23d9730d'/%3E%3Ctext x='60' y='305.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='630' cy='400' r='11' fill='%23d9730d'/%3E%3Ctext x='630' y='405.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='108.69' cy='400' r='11' fill='%23d9730d'/%3E%3Ctext x='108.69' y='405.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='530' cy='500' r='11' fill='%23d9730d'/%3E%3Ctext x='530' y='505.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='157.39' cy='500' r='11' fill='%23d9730d'/%3E%3Ctext x='157.39' y='505.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='430' cy='400' r='11' fill='%23d9730d'/%3E%3Ctext x='430' y='405.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='206.08' cy='400' r='11' fill='%23d9730d'/%3E%3Ctext x='206.08' y='405.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='530' cy='300' r='11' fill='%23d9730d'/%3E%3Ctext x='530' y='305.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The lamp, its place in time,
+and its path in the plane of place and speed. The four numbers mark the
+same four moments. The swing is drawn wider than it is. The scale for
+the speed is smaller, and so the long loop of the fourth saucer looks
+round here.</figcaption>
+</figure>
+<h2 id="where-the-method-stops">Where the method stops</h2>
+<p>If the felt comes off, the room of
+<span class="tex">10</span>
+degrees joins in, and it pulls every vessel towards itself. That is a
+constant in the equations, and
+<span class="tex">\mathbf x'=A\mathbf x</span>
+has no constants. But one only has to count from the new place of rest.
+Measured in degrees above the room, the temperatures obey a system of
+the old kind, and the tea goes to
+<span class="tex">10</span>.</p>
+<figure>
+<img alt="Figure 7. The same vessels without felt. They still come together, and then both go down to the room." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo curves that come together and then both fall to 10 degrees%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Cline x1='60' y1='280' x2='630' y2='280' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='285' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='60' y1='222' x2='630' y2='222' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='227' fill='%232b2b2b' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='60' y1='164' x2='630' y2='164' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='169' fill='%232b2b2b' text-anchor='end' font-size='14'%3E40%3C/text%3E%3Cline x1='60' y1='106' x2='630' y2='106' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='111' fill='%232b2b2b' text-anchor='end' font-size='14'%3E60%3C/text%3E%3Cline x1='60' y1='48' x2='630' y2='48' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='53' fill='%232b2b2b' text-anchor='end' font-size='14'%3E80%3C/text%3E%3Ctext x='60' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='155' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Ctext x='250' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Ctext x='345' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Ctext x='440' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Ctext x='535' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E50%3C/text%3E%3Ctext x='630' y='302' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Ctext x='345' y='326' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eminutes%3C/text%3E%3Ctext x='26' y='30' fill='%232b2b2b' text-anchor='start' font-size='15'%3Edegrees%3C/text%3E%3Cline x1='60' y1='251' x2='630' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='630' y='269' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ethe room, 10 degrees%3C/text%3E%3Cpolyline points='60,48 62.38,56.73 64.75,64.83 67.12,72.36 69.5,79.35 71.88,85.86 74.25,91.92 76.62,97.57 79,102.84 81.38,107.76 83.75,112.36 86.12,116.67 88.5,120.71 90.88,124.5 93.25,128.07 95.62,131.42 98,134.57 100.38,137.55 102.75,140.36 105.12,143.02 107.5,145.54 109.88,147.93 112.25,150.2 114.62,152.36 117,154.41 119.38,156.37 121.75,158.24 124.12,160.03 126.5,161.75 128.88,163.39 131.25,164.97 133.62,166.49 136,167.95 138.38,169.36 140.75,170.72 143.12,172.04 145.5,173.31 147.88,174.54 150.25,175.73 152.62,176.89 155,178.02 157.38,179.11 159.75,180.17 162.12,181.21 164.5,182.22 166.88,183.21 169.25,184.17 171.62,185.11 174,186.03 176.38,186.93 178.75,187.81 181.12,188.68 183.5,189.52 185.88,190.35 188.25,191.17 190.62,191.96 193,192.75 195.38,193.52 197.75,194.27 200.12,195.02 202.5,195.75 204.88,196.47 207.25,197.18 209.62,197.87 212,198.56 214.38,199.23 216.75,199.89 219.12,200.55 221.5,201.19 223.88,201.83 226.25,202.45 228.62,203.07 231,203.68 233.38,204.28 235.75,204.87 238.12,205.45 240.5,206.03 242.88,206.59 245.25,207.15 247.62,207.7 250,208.25 252.38,208.78 254.75,209.31 257.12,209.84 259.5,210.35 261.88,210.86 264.25,211.36 266.62,211.86 269,212.35 271.38,212.83 273.75,213.31 276.12,213.78 278.5,214.24 280.88,214.7 283.25,215.15 285.62,215.6 288,216.04 290.38,216.48 292.75,216.91 295.12,217.33 297.5,217.75 299.88,218.17 302.25,218.57 304.62,218.98 307,219.38 309.38,219.77 311.75,220.16 314.12,220.54 316.5,220.92 318.88,221.3 321.25,221.66 323.62,222.03 326,222.39 328.38,222.75 330.75,223.1 333.12,223.44 335.5,223.79 337.88,224.12 340.25,224.46 342.62,224.79 345,225.11 347.38,225.44 349.75,225.75 352.12,226.07 354.5,226.38 356.88,226.68 359.25,226.99 361.62,227.28 364,227.58 366.38,227.87 368.75,228.16 371.12,228.44 373.5,228.72 375.88,229 378.25,229.27 380.62,229.54 383,229.81 385.38,230.07 387.75,230.33 390.12,230.59 392.5,230.84 394.88,231.09 397.25,231.34 399.62,231.58 402,231.83 404.38,232.06 406.75,232.3 409.12,232.53 411.5,232.76 413.88,232.99 416.25,233.21 418.62,233.43 421,233.65 423.38,233.87 425.75,234.08 428.12,234.29 430.5,234.5 432.88,234.7 435.25,234.9 437.62,235.1 440,235.3 442.38,235.5 444.75,235.69 447.12,235.88 449.5,236.07 451.88,236.25 454.25,236.44 456.62,236.62 459,236.8 461.38,236.97 463.75,237.15 466.12,237.32 468.5,237.49 470.88,237.66 473.25,237.82 475.62,237.99 478,238.15 480.38,238.31 482.75,238.46 485.12,238.62 487.5,238.77 489.88,238.93 492.25,239.08 494.62,239.22 497,239.37 499.38,239.51 501.75,239.66 504.12,239.8 506.5,239.94 508.88,240.07 511.25,240.21 513.62,240.34 516,240.48 518.38,240.61 520.75,240.74 523.12,240.86 525.5,240.99 527.88,241.11 530.25,241.24 532.62,241.36 535,241.48 537.38,241.6 539.75,241.71 542.12,241.83 544.5,241.94 546.88,242.06 549.25,242.17 551.62,242.28 554,242.38 556.38,242.49 558.75,242.6 561.12,242.7 563.5,242.8 565.88,242.91 568.25,243.01 570.62,243.11 573,243.2 575.38,243.3 577.75,243.4 580.12,243.49 582.5,243.58 584.88,243.68 587.25,243.77 589.62,243.86 592,243.95 594.38,244.03 596.75,244.12 599.12,244.21 601.5,244.29 603.88,244.37 606.25,244.46 608.62,244.54 611,244.62 613.38,244.7 615.75,244.77 618.12,244.85 620.5,244.93 622.88,245 625.25,245.08 627.62,245.15 630,245.22' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Cpolyline points='60,222 62.38,216.15 64.75,210.9 67.12,206.18 69.5,201.97 71.88,198.2 74.25,194.85 76.62,191.87 79,189.24 81.38,186.93 83.75,184.9 86.12,183.13 88.5,181.6 90.88,180.29 93.25,179.18 95.62,178.25 98,177.48 100.38,176.86 102.75,176.38 105.12,176.02 107.5,175.78 109.88,175.63 112.25,175.58 114.62,175.61 117,175.72 119.38,175.89 121.75,176.13 124.12,176.42 126.5,176.76 128.88,177.15 131.25,177.58 133.62,178.04 136,178.53 138.38,179.06 140.75,179.6 143.12,180.17 145.5,180.76 147.88,181.37 150.25,181.99 152.62,182.62 155,183.27 157.38,183.92 159.75,184.58 162.12,185.25 164.5,185.93 166.88,186.6 169.25,187.28 171.62,187.96 174,188.64 176.38,189.32 178.75,190 181.12,190.68 183.5,191.36 185.88,192.04 188.25,192.71 190.62,193.38 193,194.04 195.38,194.71 197.75,195.36 200.12,196.01 202.5,196.66 204.88,197.3 207.25,197.94 209.62,198.57 212,199.2 214.38,199.82 216.75,200.43 219.12,201.04 221.5,201.65 223.88,202.24 226.25,202.83 228.62,203.42 231,204 233.38,204.57 235.75,205.14 238.12,205.7 240.5,206.25 242.88,206.8 245.25,207.34 247.62,207.88 250,208.41 252.38,208.93 254.75,209.45 257.12,209.96 259.5,210.46 261.88,210.96 264.25,211.46 266.62,211.94 269,212.43 271.38,212.9 273.75,213.37 276.12,213.84 278.5,214.3 280.88,214.75 283.25,215.2 285.62,215.64 288,216.08 290.38,216.51 292.75,216.94 295.12,217.36 297.5,217.78 299.88,218.19 302.25,218.6 304.62,219 307,219.4 309.38,219.79 311.75,220.18 314.12,220.56 316.5,220.93 318.88,221.31 321.25,221.68 323.62,222.04 326,222.4 328.38,222.75 330.75,223.11 333.12,223.45 335.5,223.79 337.88,224.13 340.25,224.46 342.62,224.79 345,225.12 347.38,225.44 349.75,225.76 352.12,226.07 354.5,226.38 356.88,226.69 359.25,226.99 361.62,227.29 364,227.58 366.38,227.87 368.75,228.16 371.12,228.44 373.5,228.72 375.88,229 378.25,229.27 380.62,229.54 383,229.81 385.38,230.07 387.75,230.33 390.12,230.59 392.5,230.84 394.88,231.09 397.25,231.34 399.62,231.58 402,231.83 404.38,232.06 406.75,232.3 409.12,232.53 411.5,232.76 413.88,232.99 416.25,233.21 418.62,233.43 421,233.65 423.38,233.87 425.75,234.08 428.12,234.29 430.5,234.5 432.88,234.7 435.25,234.9 437.62,235.1 440,235.3 442.38,235.5 444.75,235.69 447.12,235.88 449.5,236.07 451.88,236.25 454.25,236.44 456.62,236.62 459,236.8 461.38,236.97 463.75,237.15 466.12,237.32 468.5,237.49 470.88,237.66 473.25,237.82 475.62,237.99 478,238.15 480.38,238.31 482.75,238.46 485.12,238.62 487.5,238.77 489.88,238.93 492.25,239.08 494.62,239.22 497,239.37 499.38,239.51 501.75,239.66 504.12,239.8 506.5,239.94 508.88,240.07 511.25,240.21 513.62,240.34 516,240.48 518.38,240.61 520.75,240.74 523.12,240.86 525.5,240.99 527.88,241.11 530.25,241.24 532.62,241.36 535,241.48 537.38,241.6 539.75,241.71 542.12,241.83 544.5,241.94 546.88,242.06 549.25,242.17 551.62,242.28 554,242.38 556.38,242.49 558.75,242.6 561.12,242.7 563.5,242.8 565.88,242.91 568.25,243.01 570.62,243.11 573,243.2 575.38,243.3 577.75,243.4 580.12,243.49 582.5,243.58 584.88,243.68 587.25,243.77 589.62,243.86 592,243.95 594.38,244.03 596.75,244.12 599.12,244.21 601.5,244.29 603.88,244.37 606.25,244.46 608.62,244.54 611,244.62 613.38,244.7 615.75,244.77 618.12,244.85 620.5,244.93 622.88,245 625.25,245.08 627.62,245.15 630,245.22' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Ctext x='107.5' y='100.2' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Efirst vessel%3C/text%3E%3Ctext x='93.25' y='222' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Esecond vessel%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The same vessels without felt.
+They still come together, and then both go down to the
+room.</figcaption>
+</figure>
+<p>It is worse if something grows with its own square,
+<span class="tex">x'=x^2</span>.
+Then twice the start does not give twice the result, so one may not
+divide the start into parts and add them. And look how it grows from
+<span class="tex">x=1</span>.
+It is at
+<span class="tex">2</span>
+after half a minute, at
+<span class="tex">4</span>
+after a quarter of a minute more, at
+<span class="tex">8</span>
+after an eighth more. Twice the size, twice the haste. All these times
+together never make more than one minute, so before the minute is over
+the thing has passed every number. No linear system can do that.</p>
+<h2 id="the-road-so-far">The road so far</h2>
+<figure>
+<img alt="Figure 8. From a speed to the whole future." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: speed, eigenvectors, divide, run, add, phase portrait%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESpeed%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ex%E2%80%B2 = Ax at each moment%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEigenvectors%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eparts that keep their line%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDivide the start%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emiddle and gap%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELet each part run%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etimes e to the %CE%BBt%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAdd%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe state at each moment%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPhase portrait%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eall starts at once%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From a speed to the whole
+future.</figcaption>
+</figure>
+<p>Oliver wrote the poem this time, with crumbs on it:</p>
+<div class="verse">
+<p><strong>How to Know the Tea</strong></p>
+<div class="line-block">The matrix tells how fast, not where.<br>
+    So take the start in two,<br>
+One part for every arrow there,<br>
+    And see what each will do.<br>
+<br>
+A part with minus fades from sight,<br>
+    A part with plus will grow,<br>
+With i it turns by day and night,<br>
+    With nought it does not go.<br>
+<br>
+Then lay the parts together. Look,<br>
+    There is the tea at three,<br>
+And not one moment in the book<br>
+    Was skipped by you or me.</div>
+</div>
+<p>It was a good method, but for each guest with a new pair of
+temperatures Alice had to begin again: divide, let run, add. The
+professor listened to the clock in the tower. A clock does not ask where
+you started. One turns its handle by five minutes, and it is five
+minutes later for everybody. Is there a machine like that for tea, one
+single matrix that takes every start to minute five?</p>
+<h2 id="the-mathematical-secret">The mathematical secret</h2>
+<blockquote>
+<p><strong>Linear system:</strong>
+<span class="tex">\mathbf x'=A\mathbf x</span>
+with a constant
+<span class="tex">n\times n</span>
+matrix
+<span class="tex">A</span>
+and a start
+<span class="tex">\mathbf x(0)=\mathbf x_0</span>.
+The matrix gives the speed at each state.</p>
+<p><strong>Solution along an eigenvector:</strong> if
+<span class="tex">A\mathbf v=\lambda\mathbf v</span>,
+then
+<span class="tex">\mathbf x(t)=e^{\lambda t}\mathbf v</span>
+is a solution.</p>
+<p><strong>All solutions:</strong> if
+<span class="tex">\mathbf v_1,\dots,\mathbf v_n</span>
+is a basis of eigenvectors and
+<span class="tex">\mathbf x_0=c_1\mathbf v_1+\dots+c_n\mathbf v_n</span>,
+then the only solution is
+<span class="tex">\mathbf x(t)=c_1e^{\lambda_1t}\mathbf v_1+\dots+c_ne^{\lambda_nt}\mathbf v_n</span>.</p>
+<p><strong>Two numbers, complex eigenvalues:</strong> if a real
+<span class="tex">2\times2</span>
+matrix has the eigenvalues
+<span class="tex">a\pm bi</span>
+with
+<span class="tex">b\ne0</span>,
+each solution turns about
+<span class="tex">\mathbf 0</span>.
+One turn takes the time
+<span class="tex">2\pi/|b|</span>,
+and after it the state is multiplied by
+<span class="tex">e^{2\pi a/|b|}</span>.</p>
+</blockquote>
+<p>The numbers
+<span class="tex">c_1,\dots,c_n</span>
+say how much of each eigenvector is in the start. The letter
+<span class="tex">i</span>
+is the number with
+<span class="tex">i^2=-1</span>.
+If a matrix has too few eigenvectors for a basis, the third sentence is
+not enough, and the next tale will help.</p>
+<h2 id="alices-notebook">Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">\mathbf x'=A\mathbf x</span></td>
+<td>A rod that carries less and less heat</td>
+<td>Describe a change that never stops to wait</td>
+</tr>
+<tr>
+<td>Solution along an eigenvector</td>
+<td>The gap that keeps its shape</td>
+<td>Turn a system into single numbers</td>
+</tr>
+<tr>
+<td>Divide, let run, add</td>
+<td>The middle and the gap</td>
+<td>Know the state at each moment</td>
+</tr>
+<tr>
+<td>Phase portrait</td>
+<td>A tea leaf in a saucer</td>
+<td>See all starts at once</td>
+</tr>
+<tr>
+<td>Place and speed</td>
+<td>A lamp on its way down</td>
+<td>Turn a swing into a system</td>
+</tr>
+</tbody>
+</table>
+<h2 id="think-about-it">Think about it</h2>
 <ol>
-<li>What do the two thermometers show at twenty to four?</li>
-<li>On another day, Clara’s hot tea has 90 degrees and the cold tea has
-10. What do they show at twenty past three?</li>
-<li>At 3:00 the difference is 60 degrees, and at 3:10 it is 30. Oliver
-says, “So at 3:05 it was 45.” Was it more or less?</li>
-<li>The thermometer in the cold pot has fallen on the floor. Can Alice
-still read the time from the hot pot alone?</li>
+<li>In another experiment the vessels start at
+<span class="tex">60</span>
+and
+<span class="tex">40</span>
+degrees. Which part is different from Clara’s tea, and which is the
+same?</li>
+<li>Does a gap of
+<span class="tex">30</span>
+degrees need longer to fall to
+<span class="tex">15</span>
+than a gap of
+<span class="tex">20</span>
+degrees needs to fall to
+<span class="tex">10</span>?</li>
+<li>In the saddle most leaves are carried off in the end. Is there any
+start from which a leaf comes to the middle?</li>
 </ol>
 <div class="answers">
-<p><strong>1.</strong> The difference is 3.75, half of it on each side
-of 50, so 51.875 and 48.125. <strong>2.</strong> The mean is 50 and the
-difference falls from 80 to 40 to 20. They show 60 and 40.
-<strong>3.</strong> Less. In each of the two periods of five minutes it
-keeps the same share, and twice this share must give a half. So the
-share is
-<span class="tex">1/\sqrt2</span>,
-and the difference was about 42.4. <strong>4.</strong> Yes, if she knows
-the start. The mean stays at 50, so 53¾ in the hot pot means half a
-difference of 3¾.</p>
+<p><strong>Answers.</strong> 1. The middle is again
+<span class="tex">50</span>,
+and the halving time is the same. Only the second part is smaller:
+<span class="tex">10</span>
+instead of
+<span class="tex">30</span>.
+After five minutes the first vessel is at
+<span class="tex">52.2</span>
+degrees. 2. No. Each gap needs
+<span class="tex">2.31</span>
+minutes to become one half of itself, whether it is large or small. 3.
+Yes, each start that lies exactly on the line of the eigenvalue
+<span class="tex">-1</span>.
+The smallest push to the side is enough to lose the way, because then a
+small part of the other eigenvector is in the start, and it grows.</p>
 </div>
-<h2 id="where-the-story-is-not-quite-true">Where the story is not quite
-true</h2>
-<p>A box with wool holds the heat well, but not perfectly, so in the
-long run both pots cool down to the temperature of the room. That is a
-third pot, and a very large one. The rod itself must also be warmed, and
-the tea in a pot doesn’t have the same temperature everywhere. The law
-that the speed is proportional to the difference is good for small
-differences, and poor for a glowing piece of iron. And a clock of this
-kind gets worse with time. At half past three, a mistake of a quarter of
-a degree in the difference costs half a minute. At four it costs more
-than three minutes.</p>
-<h2 id="on-the-landing">On the landing</h2>
-<p>Going home, they sang it against the rain, because Clara wanted to
-paint it on the lid.</p>
-<div class="verse">
-<div class="line-block">Ten minutes take the half away,<br>
-ten more take half of what will stay,<br>
-ten more take half of that again.<br>
-So count the halves, and you know when.</div>
-</div>
-<p>It was dark in Book Square, and the stalls were shut. Under the
-awning of the last one, somebody was sitting on a brown suitcase. The
-rain ran off the awning in front of him like a curtain of beads.</p>
-<p>“Good evening,” said Alice. “You’re still here?”</p>
-<p>“I was going to toss at four,” said Arthur. He held the coin between
-two fingers. “One has to wait for the stroke. I’m in no hurry.” He
-listened for a while to the dark. “But this is a long hour.”</p>
-<p>On the wall beside the tower door the baker’s basket hung from its
-rope, and there was a slip of paper in it. It had been written by
-somebody who took great care with the truth.</p>
-<p><em>I know what time it is. It is three. I’m afraid that it will stay
-three for some time. Something has broken, and I have it here in my
-hand. R.</em></p>
-<h2 id="two-cards-from-the-professors-drawer">Two cards from the
-professor’s drawer</h2>
-<p><em>Everything on a card is true. Everything else is a tale.</em></p>
-<div class="card">
-<p><strong>It really happened · A thermometer made of iron</strong></p>
-<p>How hot is a fire, if each thermometer melts in it? In 1701 a paper
-without a name appeared in the <em>Philosophical Transactions</em>. Its
-author was Isaac Newton. He heated a thick piece of iron until it was
-red, laid it in a cold place in the wind, and put small pieces of
-different metals on it. Then he noted when each of them became hard
-again. He supposed that in equal times the iron keeps equal shares of
-its extra heat, and so he counted back to the heat of the fire, as Alice
-counted back to three o’clock.</p>
-<p><em>Source: J. A. Ruffner, “Reinterpretation of the Genesis of
-Newton’s ‘Law of Cooling’”, Archive for History of Exact Sciences
-2.</em></p>
-</div>
-<div class="card">
-<p><strong>Who was it? · The prefect and the heat</strong></p>
-<p>Joseph Fourier was the son of a tailor in Auxerre, and at the age of
-ten he had lost both parents. He went to Egypt with Napoleon’s army as a
-scientific adviser. Afterwards Napoleon made him prefect in Grenoble,
-where he had swamps drained and a road to Turin built. There, beside his
-office, he worked on how heat spreads in solid bodies. In December 1807
-his memoir was read in Paris. Lagrange and Laplace were not convinced.
-In 1822 his work came out as a book, the <em>Analytical Theory of
-Heat</em>.</p>
+<h2 id="history-notes">History notes</h2>
+<p><strong>An official who studied heat.</strong> Joseph Fourier was the
+son of a tailor in Auxerre. He went to Egypt with Napoleon in 1798, and
+later he was the Prefect in Grenoble. Beside this office he worked on
+the way in which heat moves through solid bodies. On 21 December 1807
+his memoir was read in Paris. Lagrange and Laplace objected to one part
+of it: Fourier wrote functions as sums of sines and cosines. His book on
+the theory of heat came out in 1822. In a rod with felt round it, such a
+wave of heat keeps its shape and only becomes smaller, each wave at its
+own speed. It behaves like the gap in Alice’s sum.</p>
 <p><em>Source: J. J. O’Connor and E. F. Robertson, “Jean Baptiste Joseph
 Fourier”, MacTutor.</em></p>
-</div>
-<div class="links">
-<p><strong>Next tale:</strong> 9.5, <em>The Clock That Knew Only the
-Next Step</em>. Something has broken in the tower, and somebody would
-like it to stay broken.</p>
-<p><strong>Look back:</strong> 9.3, <em>The Four Islands and Their
-Pipes</em>, where water did what heat does here, and 8.1, for arrows
-that keep their direction.</p>
-<p><strong>A postcard from the station N22</strong> (The Evening Heat):
-<em>“Dear Clara, at noon our wall was hot in stripes, and by evening the
-stripes were gone. Please send us the rest of your raffle tickets.
-Edmund &amp; Sons, Lukewarm Branch.”</em></p>
-<p><strong>A postcard from the station N9</strong> (The Drum and the
-Heat): <em>“Dear Oliver, we have heated the middle of a drum and
-listened. The sound lives long, and the heat does not come back. Edmund
-&amp; Sons, Percussion Branch.”</em></p>
-<p><strong>In the Math3 Handbook:</strong> A1, section 9.4, propositions
-<code>prop:dyn-scalar</code>, <code>prop:dyn-eigen-solution</code> and
-<code>prop:dyn-diagonalizable</code>.</p>
-</div>
 </article>
-<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/09-03/">← 9.3 The Four Islands and Their Pipes</a><a href="/tales/#A1">All tales</a><a rel="next" href="/tales/read/A1/09-05/">9.5 The Clock That Knew Only the Next Step →</a></nav>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/09-03/">← 9.3 The Bridges That Grumbled</a><a href="/tales/#A1">All tales</a><a rel="next" href="/tales/read/A1/09-05/">9.5 The Clock That Was Right About Everything but the Time →</a></nav>
 </main>
 
 <footer class="colophon">
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.5, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

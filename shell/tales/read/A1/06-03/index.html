@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Account Book of the Gates: Math 3.0 Tales</title>
-<meta name="description" content="The Account Book of the Gates, a tale of Math 3.0. The Land of Arrows, chapter 6: The Hall of Gates.">
+<meta name="description" content="The Account Book of the Gates, a tale of Math 3.0. The Land of Arrows, chapter 6: The Strange Gates.">
 <meta name="author" content="Duc-Tam Nguyen">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="/katex/katex.css">
 <link rel="stylesheet" href="/css/math3.css">
 <link rel="stylesheet" href="/css/tales.css">
-<script src="/tales/js/tales.js" defer></script>
-<script src="/tales/js/A1/06-03.js" defer></script>
+
 </head>
 <body class="tale-page">
 <a class="skip" href="#main">Skip to the content</a>
@@ -36,476 +35,562 @@
 <main id="main">
 <article class="tale undergraduate">
 <header>
-<p class="kicker"><a href="/tales/#A1">A1 · The Land of Arrows</a> · Chapter 6. The Hall of Gates</p>
+<p class="kicker"><a href="/tales/#A1">A1 · The Land of Arrows</a> · Chapter 6. The Strange Gates</p>
 <h1>The Account Book of the Gates</h1>
 </header>
-<div class="sofar">
-<p><strong>The story so far.</strong> The shadow of Oliver has run away
-through a gate in the hall under Edmund’s shop, and nobody knows through
-which one. There are a hundred and twelve. Some of them forget a part of
-what goes through, and what is forgotten does not come back. The keeper
-has a large book. On Saturday at six the lantern goes out.</p>
-</div>
-<p>On Tuesday the book needed a table of its own.</p>
-<p>The keeper had to be asked three times. “It is only accounts,” said
-the keeper. “Nobody has ever wanted to look at it. The last visitor
-wanted to know if I had one with pictures.”</p>
-<p>The book smelled of candle and cellar. On each line stood the name of
-a gate, and behind the name stood three numbers.</p>
+<p>Edmund had an account book so heavy that it had once been used to
+hold down a tent. What went into the shop stood on the left, what came
+out stood on the right, and at the foot of each page the two sides had
+to agree. When they did not, Edmund could not eat.</p>
+<p>Now he had given the gates a page of their own. He did not count
+arrows, because there is no end to them. He counted directions.</p>
 <table>
+
+
+
+
+
+
 <thead>
 <tr>
 <th>Gate</th>
-<th>In</th>
-<th>Out</th>
-<th>Forgotten</th>
+<th>Went in</th>
+<th>Vanished</th>
+<th>Came out</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Window</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
+<td>Flattening,
+<span class="tex">(x,y,z)\mapsto(x,y)</span></td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
 </tr>
 <tr>
-<td>Balance</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
+<td>Scales,
+<span class="tex">(x,y)\mapsto x+y</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
 </tr>
 <tr>
-<td>Leaning gate</td>
-<td>2</td>
-<td>2</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Three slots</td>
-<td>3</td>
-<td>2</td>
-<td>1</td>
-</tr>
-<tr>
-<td>Bricked up</td>
-<td>2</td>
-<td>0</td>
-<td>2</td>
+<td>The gate at the window,
+<span class="tex">(x,y)\mapsto(x+y,\ 2x+2y)</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
 </tr>
 </tbody>
 </table>
-<p>“In,” said the keeper, with a finger on the first column, “is how
-many numbers one must give the gate. <em>Out</em> is how many numbers I
-need on the far side to say what has come out. And <em>forgotten</em> is
-how many numbers I need to say what comes out as nothing.”</p>
-<p>“At the window gate that’s one,” said Oliver. “How far up.”</p>
-<p>“What does the bricked one do?” asked Alice.</p>
-<p>“Nothing. Whatever you push into it, nothing comes out. It is very
-easy to look after.”</p>
-<p>Alice ran her finger down the page, and then down the next one. She
-did not read the names any more. “The first number is always the other
-two together,” she said.</p>
-<p>“Naturally,” said the keeper. “When it isn’t, I have miscounted, and
-I go back with the lantern.”</p>
-<p>“But why?”</p>
-<p>The keeper opened the mouth and closed it again. “It is a well-kept
-book,” said the keeper in the end.</p>
+<p>The first line was right, and so was the second. But the gate at the
+window had taken in two directions, it had swallowed one, and there was
+a hall with two directions on the far side of it. One direction too many
+had come out. Oliver looked for the hole through which it had crept in,
+and Edmund did not eat.</p>
+<p>Is there a mistake in the book, or a gate that makes something out of
+nothing?</p>
+<h2 id="how-to-count-directions">How to count directions</h2>
+<p>A line has one direction. With one arrow, stretched and turned round,
+you reach every place on it. A plane needs two arrows that do not lie on
+one line, and a room needs three. A set of arrows from which you can
+build every arrow of a space, and in which no arrow could be built from
+the others, is a <strong>basis</strong> of that space. All bases of one
+space have the same number of arrows, as tale 5.4 showed, and this
+number is the <strong>dimension</strong>,
+<span class="tex">\dim</span>.
+When Edmund said that three directions went in, he meant
+<span class="tex">\dim=3</span>.</p>
+<p>Alice went to the window with a pencil. The arrow
+<span class="tex">(1,0)</span>
+came out as
+<span class="tex">(1,2)</span>.
+The arrow
+<span class="tex">(0,1)</span>
+came out as
+<span class="tex">(1,2)</span>
+too.
+<span class="tex">(2,0)</span>
+came out as
+<span class="tex">(2,4)</span>,
+and
+<span class="tex">(3,1)</span>
+as
+<span class="tex">(4,8)</span>.
+She pushed for half an hour, and then she drew what she had seen.</p>
 <figure>
-<img alt="Figure 1. A page of the book. The keeper writes the three numbers and has never asked why they agree." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' width='760' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA large open book on a table. On five lines stand signs of gates with small green and gold tiles, and the numbers 2 1 1, 2 1 1, 2 2 0, 3 2 1 and 2 0 2. Oliver and Alice read, and the keeper stands beside the table%3C/title%3E%3Crect width='760' height='420' fill='%23fffdf7'/%3E%3Crect width='760' height='420' fill='%23e3dcc9'/%3E%3Crect y='330' width='760' height='90' fill='%23f4f0e4'/%3E%3Cline x1='-40.0' y1='330.0' x2='-250.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='30.0' y1='330.0' x2='-145.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='100.0' y1='330.0' x2='-40.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='170.0' y1='330.0' x2='65.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='240.0' y1='330.0' x2='170.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='310.0' y1='330.0' x2='275.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='380.0' y1='330.0' x2='380.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='450.0' y1='330.0' x2='485.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='520.0' y1='330.0' x2='590.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='590.0' y1='330.0' x2='695.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='660.0' y1='330.0' x2='800.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='730.0' y1='330.0' x2='905.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='800.0' y1='330.0' x2='1010.0' y2='420.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cpath d='M150.0 326.0 L600.0 326.0 L640.0 372.0 L110.0 372.0 Z' fill='%23b08a5b' opacity='1' stroke='%233b3a36' stroke-width='1.6'/%3E%3Crect x='134.0' y='372.0' width='14' height='48' fill='%237d5c33' opacity='1.0' /%3E%3Crect x='602.0' y='372.0' width='14' height='48' fill='%237d5c33' opacity='1.0' /%3E%3Cpath d='M375 332 Q260 312 172 330 V52 Q260 34 375 56 Q490 34 578 52 V330 Q490 312 375 332 Z' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2'/%3E%3Cline x1='375.0' y1='56.0' x2='375.0' y2='332.0' stroke='%23d8d2c2' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='400.0' y1='78.0' x2='417.6' y2='78.0' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='424.0,78.0 416.7,74.7 416.7,81.3' fill='%231d4ed8'/%3E%3Cline x1='430.0' y1='64.0' x2='430.0' y2='92.0' stroke='%23b98d3c' stroke-width='5' stroke-linecap='round' /%3E%3Cline x1='466.0' y1='64.0' x2='466.0' y2='92.0' stroke='%23b98d3c' stroke-width='5' stroke-linecap='round' /%3E%3Cline x1='472.0' y1='78.0' x2='489.6' y2='78.0' stroke='%234d7c5a' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='496.0,78.0 488.7,74.7 488.7,81.3' fill='%234d7c5a'/%3E%3Ccircle cx='542' cy='78' r='12' fill='none' stroke='%23c79a2b' stroke-width='3.4'/%3E%3Cline x1='392.0' y1='142.0' x2='566.0' y2='142.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='186.0' y1='142.0' x2='358.0' y2='142.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cg transform='translate(214 124)' fill='none' stroke='%23b98d3c' stroke-width='3.4'%3E%3Cpath d='M-13 14 V-16 H13 V14 M0 -16 V14 M-13 -4 H13'/%3E%3C/g%3E%3Crect x='248.0' y='112.0' width='26' height='22' fill='%234d7c5a' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='278.0' y='112.0' width='26' height='22' fill='%23c79a2b' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Ctext x='412.0' y='130.0' font-size='22' fill='%231d4ed8' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='484.0' y='130.0' font-size='22' fill='%234d7c5a' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='542.0' y='130.0' font-size='22' fill='%239a7415' text-anchor='middle' %3E1%3C/text%3E%3Cline x1='392.0' y1='186.0' x2='566.0' y2='186.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='186.0' y1='186.0' x2='358.0' y2='186.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cg transform='translate(214 168)' fill='none' stroke='%23b98d3c' stroke-width='3.4'%3E%3Cpath d='M0 14 V-15 M-19 -11 H19 M-19 -11 l-6 15 h12 Z M19 -11 l-6 15 h12 Z' stroke-width='2.6'/%3E%3Ccircle cy='-15' r='3' fill='%23b98d3c'/%3E%3C/g%3E%3Crect x='248.0' y='156.0' width='26' height='22' fill='%234d7c5a' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='278.0' y='156.0' width='26' height='22' fill='%23c79a2b' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Ctext x='412.0' y='174.0' font-size='22' fill='%231d4ed8' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='484.0' y='174.0' font-size='22' fill='%234d7c5a' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='542.0' y='174.0' font-size='22' fill='%239a7415' text-anchor='middle' %3E1%3C/text%3E%3Cline x1='392.0' y1='230.0' x2='566.0' y2='230.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='186.0' y1='230.0' x2='358.0' y2='230.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cg transform='translate(214 212)' fill='none' stroke='%23b98d3c' stroke-width='3.4'%3E%3Cpath d='M-20 14 L-6 -14 H20 L6 14 Z'/%3E%3C/g%3E%3Crect x='248.0' y='200.0' width='26' height='22' fill='%234d7c5a' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='278.0' y='200.0' width='26' height='22' fill='%234d7c5a' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Ctext x='412.0' y='218.0' font-size='22' fill='%231d4ed8' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='484.0' y='218.0' font-size='22' fill='%234d7c5a' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='542.0' y='218.0' font-size='22' fill='%239a7415' text-anchor='middle' %3E0%3C/text%3E%3Cline x1='392.0' y1='274.0' x2='566.0' y2='274.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='186.0' y1='274.0' x2='358.0' y2='274.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cg transform='translate(214 256)' fill='none' stroke='%23b98d3c' stroke-width='3.4'%3E%3Crect x='-14' y='-15' width='28' height='29'/%3E%3Cpath d='M-24 -8 H-14 M-24 0 H-14 M-24 8 H-14 M14 -5 H24 M14 5 H24'/%3E%3C/g%3E%3Crect x='248.0' y='244.0' width='26' height='22' fill='%234d7c5a' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='278.0' y='244.0' width='26' height='22' fill='%234d7c5a' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='308.0' y='244.0' width='26' height='22' fill='%23c79a2b' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Ctext x='412.0' y='262.0' font-size='22' fill='%231d4ed8' text-anchor='middle' %3E3%3C/text%3E%3Ctext x='484.0' y='262.0' font-size='22' fill='%234d7c5a' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='542.0' y='262.0' font-size='22' fill='%239a7415' text-anchor='middle' %3E1%3C/text%3E%3Cline x1='392.0' y1='318.0' x2='566.0' y2='318.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='186.0' y1='318.0' x2='358.0' y2='318.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cg transform='translate(214 300)' fill='none' stroke='%23b98d3c' stroke-width='3.4'%3E%3Cg stroke-width='1.6'%3E%3Crect x='-19' y='-15' width='38' height='29' fill='%23cf8f6f'/%3E%3Cpath d='M-19 -5 H19 M-19 4 H19 M-6 -15 V-5 M9 -15 V-5 M-12 -5 V4 M3 -5 V4 M-6 4 V14 M9 4 V14' stroke='%23fffdf7'/%3E%3C/g%3E%3C/g%3E%3Crect x='248.0' y='288.0' width='26' height='22' fill='%23c79a2b' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='278.0' y='288.0' width='26' height='22' fill='%23c79a2b' opacity='0.85' stroke='%233b3a36' stroke-width='1'/%3E%3Ctext x='412.0' y='306.0' font-size='22' fill='%231d4ed8' text-anchor='middle' %3E2%3C/text%3E%3Ctext x='484.0' y='306.0' font-size='22' fill='%234d7c5a' text-anchor='middle' %3E0%3C/text%3E%3Ctext x='542.0' y='306.0' font-size='22' fill='%239a7415' text-anchor='middle' %3E2%3C/text%3E%3Cg transform='translate(100 408) scale(1.25 1.25)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-50.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-50.4' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='38.9' cy='-50.4' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(676 410) scale(-1.2 1.2)'%3E%3Ccircle cx='46' cy='-74' r='40' fill='%23ffe9a8' opacity='.35'/%3E%3Ccircle cx='46' cy='-74' r='22' fill='%23ffe9a8' opacity='.45'/%3E%3Cpath d='M-7 -8 V-2 h7 M8 -8 V-2 h7' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z' fill='%238d8c88' stroke='%233b3a36' stroke-width='1.4'/%3E%3Cpath d='M3 -98 C5 -64 6 -34 6 -9' fill='none' stroke='%233b3a36' stroke-width='1.2' opacity='.5'/%3E%3Ccircle cx='1' cy='-118' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z' fill='%23f2efe6'/%3E%3Cpath d='M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z' fill='%238d8c88' stroke='%233b3a36' stroke-width='1.4'/%3E%3Ccircle cx='6' cy='-119' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='12.5' cy='-119' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M5 -110 h7' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M8 -90 L40 -92' stroke='%233b3a36' stroke-width='11.5' stroke-linecap='round'/%3E%3Cpath d='M8 -90 L40 -92' stroke='%238d8c88' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='45' cy='-92' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M39 -84 q7 -12 14 0' fill='none' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='37' y='-84' width='18' height='22' rx='3' fill='%23ffd95e' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M35 -84 h22 M35 -62 h22' stroke='%233b3a36' stroke-width='3'/%3E%3C/g%3E%3Cg transform='translate(34 414) scale(1.25 1.25)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='36.4' y2='-93.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='36.4' y2='-93.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='36.4' cy='-93.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 1. A page of the book. The keeper
-writes the three numbers and has never asked why they
-agree.</figcaption>
+<img alt="Figure 1. What the gate at the window gives out. The hall behind it is a plane, but all arrows land on one line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour arrows before the gate at the window, and their results, which all lie on one line in a plane%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cline x1='50' y1='310' x2='50' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='50' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='130' y1='310' x2='130' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='130' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='170' y1='310' x2='170' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='170' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='210' y1='310' x2='210' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='50' y1='310' x2='210' y2='310' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='315' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='50' y1='230' x2='210' y2='230' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='235' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='50' y1='190' x2='210' y2='190' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='195' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='50' y1='150' x2='210' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='80' y='155' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='50' y1='270' x2='221' y2='270' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='228,270 220,273.6 220,266.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='90' y1='310' x2='90' y2='139' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='90,132 93.6,140 86.4,140' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='80' y='290' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='446' y1='318' x2='446' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='446' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='494' y1='318' x2='494' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='494' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='542' y1='318' x2='542' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='542' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='590' y1='318' x2='590' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='590' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='446' y1='318' x2='590' y2='318' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='460' y='323' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='446' y1='222' x2='590' y2='222' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='460' y='227' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='446' y1='174' x2='590' y2='174' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='460' y='179' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='446' y1='126' x2='590' y2='126' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='460' y='131' fill='%238a8a8a' text-anchor='end' font-size='14'%3E6%3C/text%3E%3Cline x1='446' y1='78' x2='590' y2='78' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='460' y='83' fill='%238a8a8a' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='446' y1='270' x2='601' y2='270' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='608,270 600,273.6 600,266.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='470' y1='318' x2='470' y2='67' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='470,60 473.6,68 466.4,68' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='460' y='290' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='130' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebefore the gate%3C/text%3E%3Ctext x='518' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eafter the gate%3C/text%3E%3Cline x1='448.4' y1='313.2' x2='573.2' y2='63.6' stroke='%232a6fbb' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M272.0 270V178.0A28.0 28.0 0 0 1 328.0 178.0V270' fill='%23fbf3df' fill-opacity='1' stroke='%23b58b45' stroke-width='7' /%3E%3Cline x1='300' y1='266' x2='300' y2='156' stroke='%23b58b45' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='307' cy='219.6' r='3' fill='%23b58b45'/%3E%3Cline x1='90' y1='270' x2='160' y2='270' stroke='%23b58b45' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='170,270 159,274.95 159,265.05' fill='%23b58b45' fill-opacity='1'/%3E%3Cline x1='90' y1='270' x2='200.51' y2='233.16' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='210,230 201.13,238.17 198,228.78' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='90' y1='270' x2='90' y2='240' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='90,230 94.95,241 85.05,241' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='90' y1='270' x2='120' y2='270' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='130,270 119,274.95 119,265.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='494' cy='222' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='494' cy='222' r='6' fill='%23d9730d'/%3E%3Ccircle cx='566' cy='78' r='6' fill='%238a8a8a'/%3E%3Ccircle cx='518' cy='174' r='6' fill='%23b58b45'/%3E%3Ctext x='100' y='220' fill='%23d9730d' text-anchor='start' font-size='14'%3E(0, 1)%3C/text%3E%3Ctext x='200' y='218' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E(3, 1)%3C/text%3E%3Ctext x='124' y='308' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(1, 0)%3C/text%3E%3Ctext x='180' y='308' fill='%23b58b45' text-anchor='middle' font-size='14'%3E(2, 0)%3C/text%3E%3Ctext x='508' y='228' fill='%232b2b2b' text-anchor='start' font-size='14'%3E(1, 2), twice%3C/text%3E%3Ctext x='532' y='180' fill='%23b58b45' text-anchor='start' font-size='14'%3E(2, 4)%3C/text%3E%3Ctext x='580' y='94' fill='%238a8a8a' text-anchor='start' font-size='14'%3E(4, 8)%3C/text%3E%3Ctext x='498.8' y='253.2' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Ethe image: one line%3C/text%3E%3Ctext x='518' y='348' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Ethe hall: a whole plane%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. What the gate at the window
+gives out. The hall behind it is a plane, but all arrows land on one
+line.</figcaption>
 </figure>
-<h2 id="oliver-finds-a-mistake">Oliver finds a mistake</h2>
-<p>Oliver had found something better than a rule. He had found a line
-that was wrong.</p>
-<p>“Three slots,” he read. “In three, out two, forgotten one. Where is
-it?”</p>
-<p>It was a fat gate with three slots on the near side and two on the
-far side. On its back stood in small letters what it did: the first two
-numbers together, then the third one.</p>
-<div class="tex-d">T(x,y,z)=(x+y,\ z)</div>
-<p>“Give me any two numbers that ought to come out,” said Oliver.</p>
-<p>“Five and seven,” said the professor.</p>
-<p>Oliver put in 5, 0 and 7. Out came 5 and 7. For minus two and a half
-and a hundred he put in minus two and a half, nothing and a hundred.
-“You see? It can make <em>everything</em>. There’s no place on the far
-side that stays empty. So where is something supposed to be missing?” He
-took three rods, one step long each. “And I’ve tried it. One step in the
-first slot: something comes out. One step in the second slot: something
-comes out. One step in the third: something comes out. Three things
-sent, nothing lost. You must write a nought in the last column.”</p>
-<p>It sounded good. The keeper looked for the ink.</p>
-<p>Should the keeper write the nought? Everything that Oliver has seen
-is true. Perhaps you find a box of three rods that says something else.
-Try it before you read on.</p>
-<div id="ledger" class="play">
-<p><img alt="A box with the three rods (1, 0, 0), (0, 1, 0) and (0, 0, 1). Beside it is what comes out, (1, 0), (1, 0) and (0, 1), as arrows on squared paper. Two of the arrows are the same" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 292' width='460' height='292' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA box with the three rods (1, 0, 0), (0, 1, 0) and (0, 0, 1). Beside it is what comes out, (1, 0), (1, 0) and (0, 1), as arrows on squared paper. Two of the arrows are the same%3C/title%3E%3Crect width='460' height='292' fill='%23fffdf7'/%3E%3Crect width='460' height='292' fill='%23fffdf7'/%3E%3Crect x='12' y='20' width='120' height='166' rx='12' fill='%23b4434a'/%3E%3Crect x='239.0' y='20.0' width='210' height='252' fill='%23f4f0e4' opacity='1.0' /%3E%3Cline x1='260.0' y1='20.0' x2='260.0' y2='272.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='302.0' y1='20.0' x2='302.0' y2='272.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='344.0' y1='20.0' x2='344.0' y2='272.0' stroke='%23d8d2c2' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='386.0' y1='20.0' x2='386.0' y2='272.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='428.0' y1='20.0' x2='428.0' y2='272.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='239.0' y1='44.0' x2='449.0' y2='44.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='239.0' y1='86.0' x2='449.0' y2='86.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='239.0' y1='128.0' x2='449.0' y2='128.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='239.0' y1='170.0' x2='449.0' y2='170.0' stroke='%23d8d2c2' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='239.0' y1='212.0' x2='449.0' y2='212.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='239.0' y1='254.0' x2='449.0' y2='254.0' stroke='%23d9d2bf' stroke-width='1.2' stroke-linecap='round' /%3E%3Crect x='16' y='30' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='72.0' y='59.0' font-size='17' fill='%231d4ed8' text-anchor='middle' %3E(1, 0, 0)%3C/text%3E%3Crect x='16' y='80' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='72.0' y='109.0' font-size='17' fill='%23c2410c' text-anchor='middle' %3E(0, 1, 0)%3C/text%3E%3Crect x='16' y='130' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='72.0' y='159.0' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E(0, 0, 1)%3C/text%3E%3Cline x1='138.0' y1='52.0' x2='161.6' y2='52.0' stroke='%231d4ed8' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='168.0,52.0 160.7,48.7 160.7,55.3' fill='%231d4ed8'/%3E%3Cline x1='138.0' y1='102.0' x2='161.6' y2='102.0' stroke='%23c2410c' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='168.0,102.0 160.7,98.7 160.7,105.3' fill='%23c2410c'/%3E%3Cline x1='138.0' y1='152.0' x2='161.6' y2='152.0' stroke='%234d7c5a' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='168.0,152.0 160.7,148.7 160.7,155.3' fill='%234d7c5a'/%3E%3Ctext x='176.0' y='58.0' font-size='15' fill='%231d4ed8' text-anchor='start' %3E(1, 0)%3C/text%3E%3Ctext x='176.0' y='108.0' font-size='15' fill='%23c2410c' text-anchor='start' %3E(1, 0)%3C/text%3E%3Ctext x='176.0' y='158.0' font-size='15' fill='%234d7c5a' text-anchor='start' %3E(0, 1)%3C/text%3E%3Cline x1='344.0' y1='166.0' x2='377.2' y2='166.0' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='386.0,166.0 376.0,161.5 376.0,170.5' fill='%231d4ed8'/%3E%3Cline x1='344.0' y1='174.0' x2='377.2' y2='174.0' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='386.0,174.0 376.0,169.5 376.0,178.5' fill='%23c2410c'/%3E%3Cline x1='344.0' y1='170.0' x2='344.0' y2='136.8' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='344.0,128.0 339.5,138.0 348.5,138.0' fill='%234d7c5a'/%3E%3Ccircle cx='344.0' cy='170.0' r='5' fill='%23c79a2b' stroke='%233b3a36' stroke-width='1.4'/%3E%3C/svg%3E"></p>
-<p><strong>Keep the book.</strong> Choose a gate and lay three rods into
-the box. The play shows what comes out of each. Find a box that lets you
-write a true line, for each of the three gates. Some boxes look right
-and are not. On paper, take the gate
-<span class="tex">(x+y,z)</span>,
-write down what comes out of
+<p>The second number was always twice the first one. Behind the gate
+there was a whole plane, and the gate used one line of it. In the last
+column Edmund had written the size of the hall,
+<span class="tex">2</span>,
+instead of the size of that line,
+<span class="tex">1</span>.
+So the mistake was in the book.</p>
+<p>We need two words so that this does not happen again. The dimension
+of the image is the <strong>rank</strong> of the gate. The dimension of
+the kernel is its <strong>nullity</strong>. For the gate at the window
+the rank is
+<span class="tex">1</span>.
+The nullity is
+<span class="tex">1</span>
+as well, since exactly the arrows
+<span class="tex">(t,-t)</span>
+vanish. Then the line reads
+<span class="tex">2=1+1</span>,
+and it balances. For each linear gate that takes in a finite number of
+directions the same is true:</p>
+<div class="tex-d">\dim V=\text{nullity}+\text{rank}</div>
+<p>This is the <strong>rank-nullity theorem</strong>. The number of
+directions that vanish and the number of directions that come out add up
+to the number that went in. The size of the hall does not occur in it.
+Edmund had his supper.</p>
+<h2 id="why-the-book-always-balances">Why the book always balances</h2>
+<p>Oliver wanted to see it with a gate that is harder to read. The next
+one packed the first two numbers into one:</p>
+<div class="tex-d">Q(x,y,z)=(x+y,\ z)</div>
+<p>He sent the three axis arrows through,
 <span class="tex">(1,0,0)</span>,
 <span class="tex">(0,1,0)</span>
 and
-<span class="tex">(0,0,1)</span>,
-and look for two that are the same.</p>
-</div>
-<h2 id="two-that-come-out-as-one">Two that come out as one</h2>
-<p>“Wait,” said Alice. “Put in two, three and seven.”</p>
-<p>Oliver did it. Out came 5 and 7.</p>
-<p>“And now four, one and seven.”</p>
-<p>Out came 5 and 7.</p>
-<figure>
-<img alt="Figure 2. Two different things go into the gate with three slots, and one thing comes out. Every place on the far side is reached, and some are reached much too often." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 330' width='760' height='330' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA brass gate with three slots on the left and two on the right. The numbers 2, 3, 7 and the numbers 4, 1, 7 stand before it. Behind it come out 5 and 7 for both. Oliver and Alice look on%3C/title%3E%3Crect width='760' height='330' fill='%23fffdf7'/%3E%3Crect width='760' height='330' fill='%23e3dcc9'/%3E%3Crect y='270' width='760' height='60' fill='%23f4f0e4'/%3E%3Cline x1='0.0' y1='270.0' x2='760.0' y2='270.0' stroke='%23d9d2bf' stroke-width='2' stroke-linecap='round' /%3E%3Cg transform='translate(380 296) scale(1.42)'%3E%3Crect x='-58' y='-168' width='116' height='168' rx='12' fill='%23b98d3c' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='-44' y='-154' width='88' height='140' rx='8' fill='%23e7cf97' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='-70' y='-141' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='-70' y='-93' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='-70' y='-45' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='50' y='-117' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='50' y='-45' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Cpath d='M-46 -132 C-10 -132 -10 -108 46 -108 M-46 -84 C-10 -84 -10 -108 46 -108 M-46 -36 H46' fill='none' stroke='%23c2410c' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle cx='104' cy='108.56' r='19' fill='%23fffdf7' stroke='%231d4ed8' stroke-width='2.6'/%3E%3Ctext x='104.0' y='114.6' font-size='17' fill='%231d4ed8' text-anchor='middle' %3E2%3C/text%3E%3Ccircle cx='104' cy='176.72' r='19' fill='%23fffdf7' stroke='%231d4ed8' stroke-width='2.6'/%3E%3Ctext x='104.0' y='182.7' font-size='17' fill='%231d4ed8' text-anchor='middle' %3E3%3C/text%3E%3Ccircle cx='104' cy='244.88' r='19' fill='%23fffdf7' stroke='%231d4ed8' stroke-width='2.6'/%3E%3Ctext x='104.0' y='250.9' font-size='17' fill='%231d4ed8' text-anchor='middle' %3E7%3C/text%3E%3Crect x='78' y='80.56' width='52' height='192' rx='26' fill='none' stroke='%231d4ed8' stroke-width='1.6' stroke-dasharray='5 5'/%3E%3Ccircle cx='204' cy='108.56' r='19' fill='%23fffdf7' stroke='%23c2410c' stroke-width='2.6'/%3E%3Ctext x='204.0' y='114.6' font-size='17' fill='%23c2410c' text-anchor='middle' %3E4%3C/text%3E%3Ccircle cx='204' cy='176.72' r='19' fill='%23fffdf7' stroke='%23c2410c' stroke-width='2.6'/%3E%3Ctext x='204.0' y='182.7' font-size='17' fill='%23c2410c' text-anchor='middle' %3E1%3C/text%3E%3Ccircle cx='204' cy='244.88' r='19' fill='%23fffdf7' stroke='%23c2410c' stroke-width='2.6'/%3E%3Ctext x='204.0' y='250.9' font-size='17' fill='%23c2410c' text-anchor='middle' %3E7%3C/text%3E%3Crect x='178' y='80.56' width='52' height='192' rx='26' fill='none' stroke='%23c2410c' stroke-width='1.6' stroke-dasharray='5 5'/%3E%3Cline x1='240.0' y1='108.6' x2='266.8' y2='108.6' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='274.0,108.6 265.8,104.9 265.8,112.2' fill='%233b3a36'/%3E%3Cline x1='240.0' y1='176.7' x2='266.8' y2='176.7' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='274.0,176.7 265.8,173.1 265.8,180.4' fill='%233b3a36'/%3E%3Cline x1='240.0' y1='244.9' x2='266.8' y2='244.9' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='274.0,244.9 265.8,241.2 265.8,248.5' fill='%233b3a36'/%3E%3Cline x1='486.0' y1='142.6' x2='512.8' y2='142.6' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='520.0,142.6 511.8,139.0 511.8,146.3' fill='%233b3a36'/%3E%3Cline x1='486.0' y1='244.9' x2='512.8' y2='244.9' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='520.0,244.9 511.8,241.2 511.8,248.5' fill='%233b3a36'/%3E%3Ccircle cx='556' cy='142.64000000000001' r='21' fill='%23fffdf7' stroke='%234d7c5a' stroke-width='2.6'/%3E%3Ctext x='556.0' y='148.6' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E5%3C/text%3E%3Ccircle cx='556' cy='244.88' r='21' fill='%23fffdf7' stroke='%234d7c5a' stroke-width='2.6'/%3E%3Ctext x='556.0' y='250.9' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E7%3C/text%3E%3Cg transform='translate(656 316) scale(-1.15 1.15)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='37.0' y2='-92.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='37.0' y2='-92.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='37.0' cy='-92.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(720 318) scale(-1.15 1.15)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='36.4' y2='-45.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='36.4' y2='-45.0' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='36.4' cy='-45.0' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 2. Two different things go into
-the gate with three slots, and one thing comes out. Every place on the
-far side is reached, and some are reached much too often.</figcaption>
-</figure>
-<p>“That place isn’t empty,” said Alice. “It’s <em>crowded</em>. You
-looked if there’s somebody at each place. You didn’t look if there are
-two.”</p>
-<p>“But none of my three rods was forgotten.”</p>
-<p>“No,” said Alice, and frowned at the rods. The first one had come out
-as one step to the right. The second one had also come out as one step
-to the right. They lay beside each other on the far side, and nobody
-could have said which was which. “Your first and your second one do the
-same. So take one forwards and the other one backwards.”</p>
-<p>She put in one, minus one and nothing. The gate hummed politely, and
-nothing came out.</p>
-<p>“<em>There</em> it is,” said the keeper, and put away the ink.</p>
-<p>“So it all depends on which rods one takes,” said Oliver. “With mine
-nobody is lost, and with yours somebody is. Then a book like this is
-worth nothing.”</p>
-<p>“It depends on whether one takes them <em>cleverly</em>,” said Alice.
-And because she had something in her head and was afraid that it would
-go away again, she sat down on the floor and asked for the chalk.</p>
-<h2 id="the-box-is-sorted">The box is sorted</h2>
-<p>The red velvet box stood beside her, shut. It had to stay shut,
-because otherwise nobody in the village got into their house. So Alice
-drew three squares on a stone, as hollows.</p>
-<p>“In the box from the village,” she said, “each key belongs to the box
-only if it can’t be made from the others. If it can, the velvet throws
-it out. And when the box is full, one can make everything from it. We
-don’t have velvet, so we have to watch out ourselves.”</p>
-<p>“Three hollows,” said Oliver, “because one needs three numbers to go
-in.”</p>
-<p>“Yes. But now I don’t just put in any three. First I put in what the
-gate <em>forgets</em>. As many as fit.” She laid down the rod for
-<span class="tex">(1,-1,0)</span>.
-“One. A second one doesn’t fit. All the other forgotten things are only
-longer or shorter, or they point backwards, and the velvet would throw
-them out.”</p>
-<p>“And two hollows are empty,” said Oliver.</p>
-<p>“I fill them up. With anything that the velvet puts up with. That’s
-always possible, it was the same in the village.” She took
-<span class="tex">(1,0,0)</span>
-and
 <span class="tex">(0,0,1)</span>.
-“Full. And now I send the whole box through.”</p>
-<p>The first rod became nothing. The second one came out as one step to
-the right, and the third one as one step up.</p>
-<figure>
-<img alt="Figure 3. Above, Oliver’s box: three things come out, but two of them are the same. Below, Alice’s box: first what is forgotten, and then the rest. Now one can count." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 400' width='760' height='400' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo boxes with three rods each go through the gate with three slots. From the box of Oliver come three arrows, and two of them are the same. His numbers 3 and 0 are crossed out. From the box of Alice come two different arrows and one nothing. Her numbers are 2 and 1%3C/title%3E%3Crect width='760' height='400' fill='%23fffdf7'/%3E%3Crect width='760' height='400' fill='%23fffdf7'/%3E%3Cline x1='20.0' y1='200.0' x2='740.0' y2='200.0' stroke='%23d9d2bf' stroke-width='2' stroke-linecap='round' /%3E%3Cg transform='translate(48 182) scale(1.15 1.15)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='38.9' y2='-87.6' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='38.9' y2='-87.6' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='38.9' cy='-87.6' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='100' y='18' width='136' height='166' rx='12' fill='%23b4434a' opacity='.9'/%3E%3Crect x='112' y='27' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='168.0' y='56.0' font-size='17' fill='%231d4ed8' text-anchor='middle' %3E(1, 0, 0)%3C/text%3E%3Crect x='112' y='79' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='168.0' y='108.0' font-size='17' fill='%23c2410c' text-anchor='middle' %3E(0, 1, 0)%3C/text%3E%3Crect x='112' y='131' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='168.0' y='160.0' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E(0, 0, 1)%3C/text%3E%3Cg transform='translate(340 182) scale(0.92)'%3E%3Crect x='-58' y='-168' width='116' height='168' rx='12' fill='%23b98d3c' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='-44' y='-154' width='88' height='140' rx='8' fill='%23e7cf97' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='-70' y='-141' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='-70' y='-93' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='-70' y='-45' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='50' y='-117' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='50' y='-45' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Cpath d='M-46 -132 C-10 -132 -10 -108 46 -108 M-46 -84 C-10 -84 -10 -108 46 -108 M-46 -36 H46' fill='none' stroke='%23c2410c' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='240.0' y1='49.0' x2='262.8' y2='49.0' stroke='%231d4ed8' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='270.0,49.0 261.8,45.3 261.8,52.7' fill='%231d4ed8'/%3E%3Cline x1='240.0' y1='101.0' x2='262.8' y2='101.0' stroke='%23c2410c' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='270.0,101.0 261.8,97.3 261.8,104.7' fill='%23c2410c'/%3E%3Cline x1='240.0' y1='153.0' x2='262.8' y2='153.0' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='270.0,153.0 261.8,149.3 261.8,156.7' fill='%234d7c5a'/%3E%3Crect x='525.2' y='14.0' width='179.8' height='174' fill='%23f4f0e4' opacity='1.0' /%3E%3Cline x1='560.0' y1='14.0' x2='560.0' y2='188.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='618.0' y1='14.0' x2='618.0' y2='188.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='676.0' y1='14.0' x2='676.0' y2='188.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='525.2' y1='150.0' x2='705.0' y2='150.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='525.2' y1='92.0' x2='705.0' y2='92.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='525.2' y1='34.0' x2='705.0' y2='34.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='560.0' y1='150.0' x2='560.0' y2='102.4' stroke='%234d7c5a' stroke-width='4.4' stroke-linecap='round' /%3E%3Cpolygon points='560.0,92.0 554.7,103.9 565.3,103.9' fill='%234d7c5a'/%3E%3Cline x1='560.0' y1='145.0' x2='607.6' y2='145.0' stroke='%231d4ed8' stroke-width='4.4' stroke-linecap='round' /%3E%3Cpolygon points='618.0,145.0 606.1,139.7 606.1,150.3' fill='%231d4ed8'/%3E%3Cline x1='560.0' y1='155.0' x2='607.6' y2='155.0' stroke='%23c2410c' stroke-width='4.4' stroke-linecap='round' /%3E%3Cpolygon points='618.0,155.0 606.1,149.7 606.1,160.3' fill='%23c2410c'/%3E%3Ccircle cx='456' cy='66' r='17' fill='%23fffdf7' stroke='%234d7c5a' stroke-width='2.6'/%3E%3Ctext x='456.0' y='72.0' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E3%3C/text%3E%3Ccircle cx='456' cy='134' r='17' fill='%23fffdf7' stroke='%239a7415' stroke-width='2.6'/%3E%3Ctext x='456.0' y='140.0' font-size='17' fill='%239a7415' text-anchor='middle' %3E0%3C/text%3E%3Cpath d='M436 46 L476 154 M476 46 L436 154' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' opacity='.75'/%3E%3Ccircle cx='560.0' cy='150.0' r='5' fill='%23c79a2b' stroke='%233b3a36' stroke-width='1.4'/%3E%3Cg transform='translate(48 382) scale(1.15 1.15)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-73.6' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-73.6' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='38.9' cy='-73.6' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='100' y='218' width='136' height='166' rx='12' fill='%23b4434a' opacity='.9'/%3E%3Crect x='112' y='227' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='168.0' y='256.0' font-size='17' fill='%239a7415' text-anchor='middle' %3E(1, %E2%88%921, 0)%3C/text%3E%3Crect x='112' y='279' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='168.0' y='308.0' font-size='17' fill='%231d4ed8' text-anchor='middle' %3E(1, 0, 0)%3C/text%3E%3Crect x='112' y='331' width='112' height='44' rx='10' fill='%23fff' stroke='%23d8d2c2' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='168.0' y='360.0' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E(0, 0, 1)%3C/text%3E%3Cg transform='translate(340 382) scale(0.92)'%3E%3Crect x='-58' y='-168' width='116' height='168' rx='12' fill='%23b98d3c' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='-44' y='-154' width='88' height='140' rx='8' fill='%23e7cf97' stroke='%233b3a36' stroke-width='1'/%3E%3Crect x='-70' y='-141' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='-70' y='-93' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='-70' y='-45' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='50' y='-117' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Crect x='50' y='-45' width='20' height='18' rx='4' fill='%233b3a36'/%3E%3Cpath d='M-46 -132 C-10 -132 -10 -108 46 -108 M-46 -84 C-10 -84 -10 -108 46 -108 M-46 -36 H46' fill='none' stroke='%23c2410c' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='240.0' y1='249.0' x2='262.8' y2='249.0' stroke='%239a7415' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='270.0,249.0 261.8,245.3 261.8,252.7' fill='%239a7415'/%3E%3Cline x1='240.0' y1='301.0' x2='262.8' y2='301.0' stroke='%231d4ed8' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='270.0,301.0 261.8,297.3 261.8,304.7' fill='%231d4ed8'/%3E%3Cline x1='240.0' y1='353.0' x2='262.8' y2='353.0' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='270.0,353.0 261.8,349.3 261.8,356.7' fill='%234d7c5a'/%3E%3Crect x='525.2' y='214.0' width='179.8' height='174' fill='%23f4f0e4' opacity='1.0' /%3E%3Cline x1='560.0' y1='214.0' x2='560.0' y2='388.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='618.0' y1='214.0' x2='618.0' y2='388.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='676.0' y1='214.0' x2='676.0' y2='388.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='525.2' y1='350.0' x2='705.0' y2='350.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='525.2' y1='292.0' x2='705.0' y2='292.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='525.2' y1='234.0' x2='705.0' y2='234.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='560.0' y1='350.0' x2='560.0' y2='302.4' stroke='%234d7c5a' stroke-width='4.4' stroke-linecap='round' /%3E%3Cpolygon points='560.0,292.0 554.7,303.9 565.3,303.9' fill='%234d7c5a'/%3E%3Cline x1='560.0' y1='350.0' x2='607.6' y2='350.0' stroke='%231d4ed8' stroke-width='4.4' stroke-linecap='round' /%3E%3Cpolygon points='618.0,350.0 606.1,344.7 606.1,355.3' fill='%231d4ed8'/%3E%3Ccircle cx='560' cy='350' r='12' fill='none' stroke='%23c79a2b' stroke-width='4'/%3E%3Ccircle cx='456' cy='266' r='17' fill='%23fffdf7' stroke='%234d7c5a' stroke-width='2.6'/%3E%3Ctext x='456.0' y='272.0' font-size='17' fill='%234d7c5a' text-anchor='middle' %3E2%3C/text%3E%3Ccircle cx='456' cy='334' r='17' fill='%23fffdf7' stroke='%239a7415' stroke-width='2.6'/%3E%3Ctext x='456.0' y='340.0' font-size='17' fill='%239a7415' text-anchor='middle' %3E1%3C/text%3E%3Ccircle cx='560.0' cy='350.0' r='5' fill='%23c79a2b' stroke='%233b3a36' stroke-width='1.4'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 3. Above, Oliver’s box: three
-things come out, but two of them are the same. Below, Alice’s box: first
-what is forgotten, and then the rest. Now one can count.</figcaption>
-</figure>
-<p>“With these two one can make everything that comes out,” said Alice.
-“Because everything that goes in is made from the three, and the first
-one drops out. So the <em>out</em> is two, or less.”</p>
-<p>“Why should it be less?” asked Oliver.</p>
-<p>“If the two of them were doing the same work again. Like yours.”</p>
-<p>They both looked at the far side for a while. Then it was so quiet
-that one could hear the lantern burn.</p>
-<p>“They can’t,” said Alice. “Suppose that I could mix these two so that
-nothing comes out. Then the mixture would be forgotten. But I’ve put
-everything that’s forgotten into the first hollow already! So the
-mixture would be made from the first rod, and then the box would have
-one rod too many, and the velvet wouldn’t have stood for it.”</p>
-<p>“So not one of them falls away,” said Oliver slowly, “and no two of
-them become one. Each rod in the box is either forgotten or it comes out
-and is needed.”</p>
-<p>“And that’s why it agrees.” Alice laid her hand flat on the page. “It
-isn’t three numbers at all. It is <em>one</em> box. The keeper counts
-how many rods are in it. Then the keeper sorts them into two heaps and
-counts the heaps.”</p>
-<p>The keeper had listened with the pen in the air. For forty years the
-numbers had agreed, and it had been thought a merit of the book.</p>
-<p>“It would have agreed anyway?” asked the keeper.</p>
-<p>“Yes,” said Alice. She saw the keeper’s face. “But not so neatly,”
-she added.</p>
-<h2 id="thin-but-not-a-line">Thin, but not a line</h2>
-<p>It was Oliver who had the next idea, and he had it because he was
-still a little cross about his nought.</p>
-<p>“My shadow is flat,” he said. “In: two. If I knew how many came out,
-I would know how much of it is lost. I don’t need to know the gate at
-all!”</p>
-<p>“And how do you want to know how many came out?” asked the
-professor.</p>
-<p>“I’d have to see it.”</p>
-<p>The keeper thought about this for a moment. Then the keeper went to
-the middle of the hall and lifted the lantern above the grey hood, as
-high as an old arm goes. The light ran along the floor and over gates
-that they had never seen, farther and farther, and at the very end it
-climbed up a wall. The wall was so far away that it was no bigger than a
-stamp.</p>
-<p>On the stamp stood a shadow with its hand up.</p>
-<p>It was not a pretty sight. It leaned to the right as if it stood in a
-storm, and the arm was much too long. The feet were not where one keeps
-one’s feet.</p>
-<p>“It’s crooked!” said Oliver.</p>
-<p>“It’s thin,” said Alice. “But it isn’t a <em>line</em>. Look, the
-hand isn’t on the way from the feet to the head. If the gate had let
-only one number through, the whole of you would lie on one street, like
-that hair on Monday. But one needs two numbers to say where your thumb
-is. So two came out.”</p>
-<p>“In two,” said Oliver. “Out two.” He did it on his fingers, although
-there was no need. “Forgotten nought. <em>Nothing!</em> It’s all still
-there!”</p>
-<figure>
-<img alt="Figure 4. The far wall, as large as if one stood before it. The shadow is bent and thin, but it does not lie on one line. Two numbers went in and two came out." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' width='760' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EA lit wall with squares. On it stands the bent shadow of a boy with a raised hand. The feet are at (2, 1), the head at (5, 4) and the hand at (6, 4). Two dashed lines from the feet to the head and to the hand go in different directions%3C/title%3E%3Crect width='760' height='420' fill='%23fffdf7'/%3E%3Crect width='760' height='420' fill='%23cdc6b4'/%3E%3Crect x='118' y='24' width='489' height='332' fill='%23fbf5df'/%3E%3Cline x1='144.0' y1='24.0' x2='144.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='196.0' y1='24.0' x2='196.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='248.0' y1='24.0' x2='248.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='300.0' y1='24.0' x2='300.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='352.0' y1='24.0' x2='352.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='404.0' y1='24.0' x2='404.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='456.0' y1='24.0' x2='456.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='508.0' y1='24.0' x2='508.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='560.0' y1='24.0' x2='560.0' y2='356.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='118.0' y1='330.0' x2='606.8' y2='330.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='118.0' y1='278.0' x2='606.8' y2='278.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='118.0' y1='226.0' x2='606.8' y2='226.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='118.0' y1='174.0' x2='606.8' y2='174.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='118.0' y1='122.0' x2='606.8' y2='122.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Cline x1='118.0' y1='70.0' x2='606.8' y2='70.0' stroke='%23d9d2bf' stroke-width='1.4' stroke-linecap='round' /%3E%3Crect y='356' width='760' height='64' fill='%23f4f0e4'/%3E%3Cline x1='0.0' y1='356.0' x2='760.0' y2='356.0' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cpath d='M472.6 123.0 L476.7 118.1 L476.9 115.4 L473.2 115.2 L466.0 117.5 L456.0 122.0 L444.2 128.4 L431.6 136.0 L419.7 144.0 L409.4 151.7 L401.9 158.4 L397.9 163.3 L397.7 166.0 L401.4 166.3 L408.5 164.0 L418.6 159.4 L430.4 153.1 L442.9 145.5 L454.9 137.4 L465.1 129.7 Z M397.2 176.1 L416.0 166.7 L434.2 148.5 L415.4 157.9 Z M372.8 186.5 L447.7 149.0 L380.6 213.0 L318.2 244.2 Z M321.8 241.1 L348.9 227.6 L293.8 281.1 L271.9 292.0 Z M355.1 224.4 L382.2 210.9 L328.1 264.0 L306.2 274.9 Z M436.2 154.8 L429.0 164.6 L503.8 126.2 L512.2 117.8 Z M372.8 186.5 L383.2 184.4 L311.4 243.7 L299.0 248.9 Z' fill='%2355524b' opacity='0.82' /%3E%3Ccircle cx='196.0' cy='330.0' r='5' fill='%23c79a2b' stroke='%233b3a36' stroke-width='1.4'/%3E%3Cline x1='300.0' y1='278.0' x2='456.0' y2='122.0' stroke='%23c2410c' stroke-width='2.4' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Cline x1='300.0' y1='278.0' x2='508.0' y2='122.0' stroke='%231d4ed8' stroke-width='2.4' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Ccircle cx='300' cy='278' r='6' fill='%233b3a36' stroke='%23fffdf7' stroke-width='2'/%3E%3Ccircle cx='456' cy='122' r='6' fill='%23c2410c' stroke='%23fffdf7' stroke-width='2'/%3E%3Ccircle cx='508' cy='122' r='6' fill='%231d4ed8' stroke='%23fffdf7' stroke-width='2'/%3E%3Ctext x='290.0' y='304.0' font-size='16' fill='%233b3a36' text-anchor='middle' %3E(2, 1)%3C/text%3E%3Ctext x='422.0' y='82.0' font-size='16' fill='%23c2410c' text-anchor='middle' %3E(5, 4)%3C/text%3E%3Ctext x='544.0' y='110.0' font-size='16' fill='%231d4ed8' text-anchor='middle' %3E(6, 4)%3C/text%3E%3Cg transform='translate(58 398) scale(.6)'%3E%3Cpath d='M-7 6 q7 -12 14 0' fill='none' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='-9' y='6' width='18' height='22' rx='3' fill='%23ffd95e' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M-11 6 h22 M-11 28 h22' stroke='%233b3a36' stroke-width='3'/%3E%3C/g%3E%3Cg transform='translate(690 408) scale(-0.62 0.62)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='33.0' y2='-97.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='33.0' y2='-97.9' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='33.0' cy='-97.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(724 408) scale(-0.62 0.62)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-50.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-50.4' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='38.9' cy='-50.4' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 4. The far wall, as large as if
-one stood before it. The shadow is bent and thin, but it does not lie on
-one line. Two numbers went in and two came out.</figcaption>
-</figure>
-<p>“Say again what you said this morning,” said the professor. “What you
-wanted a nought for.”</p>
-<p>“That it makes everything on the far side, so nothing is lost,” said
-Oliver. “But that was wrong.”</p>
-<p>“At that gate,” said the professor.</p>
-<p>Alice was the first to see it. “In three and two places to go: then
-something <em>must</em> be forgotten, whatever the gate does. But if
-just as many go in as there are on the far side, then he’s right. If it
-makes everything, then the <em>out</em> is as large as the <em>in</em>,
-and there’s nothing left over for the last column. And the other way
-round too.” She turned to Oliver. “It was a good sentence. You only said
-it to the wrong gate.”</p>
-<p>Oliver thought that this was very decent of her. He also thought that
-he would have liked to say it himself.</p>
-<p>“How far is it to the wall?” he asked.</p>
-<p>“An hour and a half, for a visitor,” said the keeper. “And we close
-in twenty minutes. Come tomorrow at nine. Before you go there, you
-should know which gate it was. One should know what one wants to
-undo.”</p>
-<p>“Do <em>you</em> know which one it was?” asked Alice.</p>
-<p>“It is in the book,” said the keeper. “Somewhere.”</p>
-<p>The keeper let the lantern sink, and the stamp went out.</p>
-<p>That was when they heard it. It came from far down in the hall, from
-beyond the wall, if there was a beyond. It was a thin sound, a kind of
-trickling, which stopped, moved on a bit and began again. Everybody has
-heard it on a summer evening. Somebody was going along a row with a
-watering can.</p>
-<p>“Who waters the flowers here?” asked Alice.</p>
-<p>“There are no plants here,” said the keeper, and shut the book.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
-<p>Let
-<span class="tex">T</span>
-be a linear map from a space
-<span class="tex">V</span>
-to a space
-<span class="tex">W</span>,
-and let
-<span class="tex">V</span>
-have finite dimension. The number of keys that one needs for the image
-is the <strong>rank</strong> of
-<span class="tex">T</span>,
-and the number of keys that one needs for the kernel is the
-<strong>nullity</strong>. The book of the keeper is this theorem:</p>
-<div class="tex-d">\dim V=\dim\operatorname{im}T+\dim\ker T</div>
-<p>In is out plus forgotten. The proof is Alice’s box. Take a basis
-<span class="tex">\mathbf{k}_1,\dots,\mathbf{k}_q</span>
-of the kernel and fill it up with
-<span class="tex">\mathbf{v}_1,\dots,\mathbf{v}_r</span>
-to a basis of
-<span class="tex">V</span>.
-Each thing that comes out is made from
-<span class="tex">T(\mathbf{v}_1),\dots,T(\mathbf{v}_r)</span>,
-because the
-<span class="tex">\mathbf{k}</span>
-drop out. And none of these is one too many: if a mixture of them came
-out as nothing, then the same mixture of the
-<span class="tex">\mathbf{v}</span>
-would lie in the kernel and would be made from the
-<span class="tex">\mathbf{k}</span>,
-and that cannot happen in a basis. So the rank is
-<span class="tex">r</span>,
-the nullity is
-<span class="tex">q</span>,
+They came out as
+<span class="tex">(1,0)</span>,
+<span class="tex">(1,0)</span>
 and
-<span class="tex">\dim V=r+q</span>.</p>
-<p>For the gate with three slots this is</p>
-<div class="tex-d">3=2+1,\qquad\ker T=\{(t,-t,0)\}</div>
-<p>The count forbids many things before one has seen the gate.</p>
+<span class="tex">(0,1)</span>.
+Not one of them had come out as zero.</p>
+<p>“So nothing vanishes here,” he said, “and three directions come out
+into a plane.”</p>
+<p>A plane has no room for three. The trouble is that the direction
+which vanishes,
+<span class="tex">(1,-1,0)</span>,
+lies slantwise between the axes, and none of the three arrows points
+along it. Alice therefore chose her arrows with the gate in mind. She
+began with the one that vanishes. Then she added others until she could
+build the whole room:</p>
 <table>
+<thead>
+<tr>
+<th>Arrow of the basis</th>
+<th>What becomes of it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(1,-1,0)</span></td>
+<td><span class="tex">(0,0)</span>,
+it vanishes</td>
+</tr>
+<tr>
+<td><span class="tex">(1,0,0)</span></td>
+<td><span class="tex">(1,0)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(0,0,1)</span></td>
+<td><span class="tex">(0,1)</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 2. A basis chosen for the gate. The first arrow vanishes, and the other two become a basis of the image." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree arrows of a basis before the gate Q, one of which becomes a dot and two of which become arrows of a plane%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cline x1='180' y1='190' x2='99.02' y2='255.31' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='93.57,259.7 97.54,251.88 102.06,257.48' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='81.57' y='267.7' fill='%238a8a8a' text-anchor='middle' font-size='15' font-style='italic'%3Ex%3C/text%3E%3Cline x1='180' y1='190' x2='296' y2='190' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='303,190 295,193.6 295,186.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='315' y='194' fill='%238a8a8a' text-anchor='middle' font-size='15' font-style='italic'%3Ey%3C/text%3E%3Cline x1='180' y1='190' x2='180' y2='65.8' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpolygon points='180,58.8 183.6,66.8 176.4,66.8' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='192' y='62.8' fill='%238a8a8a' text-anchor='middle' font-size='15' font-style='italic'%3Ez%3C/text%3E%3Ctext x='190' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebefore the gate%3C/text%3E%3Ctext x='570' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eafter the gate%3C/text%3E%3Cline x1='180' y1='190' x2='58.63' y2='227.46' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='47.16,231 57.86,221.58 61.31,232.76' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='180' y1='190' x2='138.5' y2='223.47' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='129.16,231 135.61,218.29 142.95,227.39' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='180' y1='190' x2='180' y2='120' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='180,108 185.85,121 174.15,121' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='51.16' y='253' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3E(1, %E2%88%921, 0)%3C/text%3E%3Ctext x='141.16' y='245' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3E(1, 0, 0)%3C/text%3E%3Ctext x='190' y='112' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E(0, 0, 1)%3C/text%3E%3Cpath d='M350.0 230V134.0A30.0 30.0 0 0 1 410.0 134.0V230' fill='%23fbf3df' fill-opacity='1' stroke='%23b58b45' stroke-width='7' /%3E%3Cline x1='380' y1='226' x2='380' y2='110' stroke='%23b58b45' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='387' cy='177.08' r='3' fill='%23b58b45'/%3E%3Ctext x='380' y='258' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EQ%3C/text%3E%3Cline x1='578' y1='230' x2='578' y2='74' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='656' y1='230' x2='656' y2='74' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='500' y1='152' x2='656' y2='152' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='500' y1='74' x2='656' y2='74' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='500' y1='230' x2='667' y2='230' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='674,230 666,233.6 666,226.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='500' y1='230' x2='500' y2='63' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='500,56 503.6,64 496.4,64' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='500' y1='230' x2='566' y2='230' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='578,230 565,235.85 565,224.15' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='500' y1='230' x2='500' y2='164' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='500,152 505.85,165 494.15,165' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='500' cy='230' r='9' fill='%23d9730d'/%3E%3Ctext x='500' y='262' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3E(0, 0) vanishes%3C/text%3E%3Ctext x='586' y='218' fill='%232a6fbb' text-anchor='middle' font-size='15' font-weight='600'%3E(1, 0)%3C/text%3E%3Ctext x='512' y='156' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E(0, 1)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. A basis chosen for the gate.
+The first arrow vanishes, and the other two become a basis of the
+image.</figcaption>
+</figure>
+<p>Now the count can be read off. Three arrows went in, one vanished,
+and two came out in two different directions. This works for every gate.
+Take a basis of the kernel, say of
+<span class="tex">k</span>
+arrows, and add
+<span class="tex">r</span>
+more until you have a basis of the start space. (Tale 5.3 made a basis
+in this way: as long as there is a place that you cannot reach, add an
+arrow that goes there.) The first
+<span class="tex">k</span>
+come out as zero. We must see that the other
+<span class="tex">r</span>
+come out as a basis of the image, and there are two things to check.</p>
+<p>First, the
+<span class="tex">r</span>
+results are enough. Everything that goes in is a mixture of all the
+arrows. The kernel part of the mixture vanishes, so what comes out is a
+mixture of the
+<span class="tex">r</span>
+others. In our gate,
+<span class="tex">(2,3,7)</span>
+is
+<span class="tex">-3(1,-1,0)+5(1,0,0)+7(0,0,1)</span>,
+and it comes out as
+<span class="tex">5(1,0)+7(0,1)=(5,7)</span>.</p>
+<p>Second, none of them is superfluous. This is the harder half, so we
+try it with
+<span class="tex">Q</span>,
+and in a way that works for every gate. Suppose that some mixture of the
+two results were zero,
+<span class="tex">a\,Q(1,0,0)+b\,Q(0,0,1)=(0,0)</span>,
+and that
+<span class="tex">a</span>
+and
+<span class="tex">b</span>
+were not both
+<span class="tex">0</span>.
+Mix the two arrows in the same way before the gate, and you get
+<span class="tex">a(1,0,0)+b(0,0,1)=(a,0,b)</span>.
+By the two rules this arrow comes out as zero. So it lies in the kernel,
+where every arrow is some
+<span class="tex">c(1,-1,0)=(c,-c,0)</span>.
+Compare the second numbers:
+<span class="tex">c</span>
+is
+<span class="tex">0</span>.
+Then
+<span class="tex">a</span>
+and
+<span class="tex">b</span>
+are
+<span class="tex">0</span>
+too, and we had supposed that they are not.</p>
+<p>With more arrows the steps are the same. If a mixture of the
+<span class="tex">r</span>
+results is zero, then the same mixture of the
+<span class="tex">r</span>
+arrows lies in the kernel. So it can also be built from the first
+<span class="tex">k</span>
+arrows. If its numbers were not all
+<span class="tex">0</span>,
+one arrow of the basis could then be built from the others, and in a
+basis this cannot happen.</p>
+<p>So
+<span class="tex">k</span>
+directions vanish,
+<span class="tex">r</span>
+come out, and
+<span class="tex">k+r</span>
+is the dimension of what went in.</p>
+<h2 id="what-the-book-knows-in-advance">What the book knows in
+advance</h2>
+<p>Edmund found that he could now fill in a line of the book before he
+had seen the gate do anything.</p>
+<figure>
+<img alt="Figure 3. Each bar is what goes in. The dark part vanishes, and the light part comes out. The dashed frame is the size of the hall on the far side." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour bars that are divided into a part that vanishes and a part that comes out, each with a dashed frame%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='194' y='53' fill='%232b2b2b' text-anchor='end' font-size='15'%3EFlattening%3C/text%3E%3Crect x='210' y='30' width='130' height='36' rx='0' fill='%23d9730d' fill-opacity='0.75' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='54' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Crect x='340' y='30' width='260' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.25' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='470' y='54' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Cpath d='M337 26h266v44h-266z' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 5'/%3E%3Ctext x='690' y='54' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E3 = 1 + 2%3C/text%3E%3Ctext x='194' y='109' fill='%232b2b2b' text-anchor='end' font-size='15'%3EScales%3C/text%3E%3Crect x='210' y='86' width='130' height='36' rx='0' fill='%23d9730d' fill-opacity='0.75' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='110' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Crect x='340' y='86' width='130' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.25' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='405' y='110' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Cpath d='M337 82h136v44h-136z' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 5'/%3E%3Ctext x='690' y='110' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E2 = 1 + 1%3C/text%3E%3Ctext x='194' y='165' fill='%232b2b2b' text-anchor='end' font-size='15'%3EDrawing on the floor%3C/text%3E%3Crect x='210' y='142' width='260' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.25' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='340' y='166' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Cpath d='M207 138h396v44h-396z' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 5'/%3E%3Ctext x='690' y='166' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E2 = 0 + 2%3C/text%3E%3Ctext x='194' y='221' fill='%232b2b2b' text-anchor='end' font-size='15'%3EGate at the window%3C/text%3E%3Crect x='210' y='198' width='130' height='36' rx='0' fill='%23d9730d' fill-opacity='0.75' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275' y='222' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Crect x='340' y='198' width='130' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.25' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='405' y='222' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Cpath d='M337 194h266v44h-266z' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 5'/%3E%3Ctext x='690' y='222' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E2 = 1 + 1%3C/text%3E%3Crect x='90' y='262' width='26' height='16' rx='0' fill='%23d9730d' fill-opacity='0.75' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='124' y='276' fill='%232b2b2b' text-anchor='start' font-size='14'%3Evanishes%3C/text%3E%3Crect x='250' y='262' width='26' height='16' rx='0' fill='%232a6fbb' fill-opacity='0.25' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='284' y='276' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ecomes out%3C/text%3E%3Cpath d='M400 262h26v16h-26z' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-dasharray='6 5'/%3E%3Ctext x='434' y='276' fill='%232b2b2b' text-anchor='start' font-size='14'%3Edimension of the far side%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Each bar is what goes in. The
+dark part vanishes, and the light part comes out. The dashed frame is
+the size of the hall on the far side.</figcaption>
+</figure>
+<p>From a room into a plane at least one direction must vanish, because
+only two can come out. From a plane into a room at least one direction
+of the room stays empty, because only two went in. If somebody tells you
+that a gate takes in lists of
+<span class="tex">100</span>
+numbers and that its results fill
+<span class="tex">30</span>
+directions, you know that
+<span class="tex">70</span>
+directions vanish, and you have not seen a single one of them.</p>
+<p>Best of all is a gate whose two sides have the same size
+<span class="tex">n</span>.
+If nothing vanishes, then all
+<span class="tex">n</span>
+directions come out, and so they fill the far side. If the far side is
+filled, then
+<span class="tex">n</span>
+directions came out, and nothing is left that could vanish. For such a
+gate <strong>injective</strong> and <strong>surjective</strong> are the
+same thing, and you need to check only one of them. If the sizes are
+different, this is false. The gate that lays a drawing on the floor of a
+room loses nothing and still leaves most of the room empty.</p>
+<h2 id="a-curve-through-three-points">A curve through three points</h2>
+<p>Here is something the book can do for you. Is there always a curve
+<span class="tex">y=a+bx+cx^2</span>
+through three given points, for example over the places
+<span class="tex">0</span>,
+<span class="tex">1</span>
+and
+<span class="tex">2</span>?
+The gate takes the curve
+<span class="tex">p</span>
+and gives out the three heights
+<span class="tex">(p(0),p(1),p(2))</span>.
+It is linear, because the heights of a sum of two curves are the sums of
+their heights. Curves of this kind are given by three numbers, so three
+directions go in, and three heights are on the far side. The sizes
+agree.</p>
+<p>What vanishes? A curve whose heights at
+<span class="tex">0</span>,
+<span class="tex">1</span>
+and
+<span class="tex">2</span>
+are all
+<span class="tex">0</span>.
+The height at
+<span class="tex">0</span>
+is
+<span class="tex">a</span>,
+so
+<span class="tex">a=0</span>.
+Then the heights at
+<span class="tex">1</span>
+and
+<span class="tex">2</span>
+are
+<span class="tex">b+c</span>
+and
+<span class="tex">2b+4c</span>.
+Take the first of them twice away from the second, and
+<span class="tex">2c=0</span>
+is left. So
+<span class="tex">c=0</span>,
+and then
+<span class="tex">b=0</span>.
+Nothing vanishes but the flat line
+<span class="tex">y=0</span>,
+which is the zero of this space. The nullity is
+<span class="tex">0</span>
+and the rank is
+<span class="tex">3</span>,
+and every set of three heights comes out for exactly one curve. We know
+that the answer exists before we look for it. For the heights
+<span class="tex">1</span>,
+<span class="tex">0</span>,
+<span class="tex">3</span>
+it is
+<span class="tex">y=1-3x+2x^2</span>.</p>
+<figure>
+<img alt="Figure 4. The only curve of this kind through the three points." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe curve y = 1 %E2%88%92 3x + 2x%C2%B2 through the points (0, 1), (1, 0) and (2, 3)%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cline x1='320' y1='230' x2='320' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='320' y='250' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='420' y1='230' x2='420' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='420' y='250' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='520' y1='230' x2='520' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='520' y='250' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='220' y1='184' x2='520' y2='184' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='189' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='220' y1='138' x2='520' y2='138' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='143' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='220' y1='92' x2='520' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='97' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='220' y1='46' x2='520' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='51' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='220' y1='230' x2='531' y2='230' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='538,230 530,233.6 530,226.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='220' y1='230' x2='220' y2='35' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='220,28 223.6,36 216.4,36' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='210' y='250' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='370' y='274' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Eplace x%3C/text%3E%3Ctext x='230' y='30' fill='%238a8a8a' text-anchor='start' font-size='14'%3Eheight%3C/text%3E%3Cpolyline points='205,161.23 207.5,165.31 210,169.28 212.5,173.13 215,176.87 217.5,180.49 220,184 222.5,187.39 225,190.67 227.5,193.83 230,196.88 232.5,199.81 235,202.63 237.5,205.33 240,207.92 242.5,210.39 245,212.75 247.5,214.99 250,217.12 252.5,219.13 255,221.03 257.5,222.81 260,224.48 262.5,226.03 265,227.47 267.5,228.79 270,230 272.5,231.09 275,232.07 277.5,232.93 280,233.68 282.5,234.31 285,234.83 287.5,235.23 290,235.52 292.5,235.69 295,235.75 297.5,235.69 300,235.52 302.5,235.23 305,234.83 307.5,234.31 310,233.68 312.5,232.93 315,232.07 317.5,231.09 320,230 322.5,228.79 325,227.47 327.5,226.03 330,224.48 332.5,222.81 335,221.03 337.5,219.13 340,217.12 342.5,214.99 345,212.75 347.5,210.39 350,207.92 352.5,205.33 355,202.63 357.5,199.81 360,196.88 362.5,193.83 365,190.67 367.5,187.39 370,184 372.5,180.49 375,176.87 377.5,173.13 380,169.28 382.5,165.31 385,161.23 387.5,157.03 390,152.72 392.5,148.29 395,143.75 397.5,139.09 400,134.32 402.5,129.43 405,124.43 407.5,119.31 410,114.08 412.5,108.73 415,103.27 417.5,97.69 420,92 422.5,86.19 425,80.27 427.5,74.23 430,68.08 432.5,61.81 435,55.43' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='220' cy='184' r='7' fill='%23d9730d'/%3E%3Ctext x='234' y='190' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3E(0, 1)%3C/text%3E%3Ccircle cx='320' cy='230' r='7' fill='%23d9730d'/%3E%3Ctext x='320' y='214' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3E(1, 0)%3C/text%3E%3Ccircle cx='420' cy='92' r='7' fill='%23d9730d'/%3E%3Ctext x='434' y='98' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3E(2, 3)%3C/text%3E%3Ctext x='449' y='156.4' fill='%232a6fbb' text-anchor='start' font-size='17' font-weight='600'%3Ey = 1 %E2%88%92 3x + 2x%C2%B2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The only curve of this kind
+through the three points.</figcaption>
+</figure>
+<h2 id="the-queue-without-an-end">The queue without an end</h2>
+<p>Edmund was so pleased with his book that he wanted to use it for the
+queue in front of the shop as well. On most days that would have been
+all right. On this day the queue had a beginning but no end.</p>
+<div class="verse">
+<p><strong>The Endless Queue</strong></p>
+<div class="line-block">There once was a queue without end at a
+door,<br>
+And in came a gentleman, wanting one more.<br>
+“Let each,” said the keeper, “go back by one place.”<br>
+So everyone stepped, and in front was a space.<br>
+<br>
+Not one had gone missing, not one had gone in,<br>
+And still there was room where the queue should begin.<br>
+So count any queue, and the count will be right,<br>
+As long as the last man in line is in sight.</div>
+</div>
+<p>The gate in the verse takes an endless list of numbers and pushes it
+back by one place:
+<span class="tex">(x_1,x_2,x_3,\ldots)</span>
+becomes
+<span class="tex">(0,x_1,x_2,\ldots)</span>.
+You may add two lists and then step back, or step back and then add, and
+the result is the same. With stretching it is the same too, so both
+rules hold. Only the zero list vanishes, and the two sides are the same
+space. Yet the far side is not filled, since every result has
+<span class="tex">0</span>
+in front. Here a gate loses nothing and still leaves a place empty. The
+proof began with a basis that you can count to the end, and here there
+is none. So the theorem asks for a start space of finite dimension.</p>
+<figure>
+<img alt="Figure 5. Everyone steps back by one place. Nobody is lost, and the first place is free." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA row of people before and after everyone steps back by one place%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='12' y='24' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ebefore%3C/text%3E%3Cline x1='10' y1='140' x2='640' y2='140' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='70' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cg transform='translate(70 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='23.0' y2='-32.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='23.0' y2='-32.0' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-32.0' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='156' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cg transform='translate(156 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='242' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cg transform='translate(242 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%237a4a72' stroke='%237a4a72' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='26.7' y2='-44.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='26.7' y2='-44.9' stroke='%237a4a72' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-44.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23a9a39a'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23a9a39a'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='328' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cg transform='translate(328 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -23.0 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -23.0 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -100.0 L11 -100.0 L15 -19.0 L-15 -19.0 Z' fill='%232f6b5e' stroke='%232f6b5e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-94.0' x2='26.7' y2='-56.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-94.0' x2='26.7' y2='-56.9' stroke='%232f6b5e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-56.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-119.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-2 -84.0 L12 -84.0 L14 -21.0 L-6 -21.0 Z' fill='%23f3ecd9'/%3E%3Ccircle cx='-13' cy='-133.0' r='8' fill='%23a8492e'/%3E%3Cpath d='M-15.5 -115.0 C-20 -137.0 12 -143.0 15 -124.0 C6 -125.0 -4 -127.0 -15.5 -115.0 Z' fill='%23a8492e'/%3E%3Cline x1='-14' y1='-117.0' x2='6' y2='-127.0' stroke='%23c79a2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -113.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='414' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cg transform='translate(414 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -20.8 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -20.8 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -84.0 L11 -84.0 L15 -16.8 L-15 -16.8 Z' fill='%2326365e' stroke='%2326365e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-78.0' x2='26.7' y2='-40.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-78.0' x2='26.7' y2='-40.9' stroke='%2326365e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-40.9' r='4.6' fill='%23b98058'/%3E%3Ccircle cx='0' cy='-103.0' r='15.5' fill='%23b98058'/%3E%3Ccircle cx='1' cy='-74.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='1' cy='-62.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='1' cy='-50.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='9' cy='-74.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='9' cy='-62.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='9' cy='-50.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-16 -97.0 C-20 -111.0 -14 -117.0 -4 -113.0 L-7 -101.0 C-9 -95.0 -13 -93.0 -16 -97.0 Z' fill='%2326211f'/%3E%3Cpath d='M-17 -111.0 C-18 -127.0 14 -129.0 14 -112.0 Z' fill='%23fff' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -112.0 L20 -110.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-104.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-104.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -97.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='500' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cg transform='translate(500 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%2355753a' stroke='%2355753a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='26.7' y2='-48.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='26.7' y2='-48.9' stroke='%2355753a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-48.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%2355753a' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='586' y='160' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Cg transform='translate(586 138) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -22.5 L-6 -3 L0 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.5 L7 -3 L13 -3' fill='none' stroke='%235a4632' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -96.0 L11 -96.0 L15 -18.5 L-15 -18.5 Z' fill='%238a7a55' stroke='%238a7a55' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-90.0' x2='26.7' y2='-52.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-90.0' x2='26.7' y2='-52.9' stroke='%238a7a55' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-52.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-115.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -98.0 L11 -98.0 L14 -32.5 L-4 -32.5 Z' fill='%239b2f3f'/%3E%3Ccircle cx='6' cy='-86.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-72.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='6' cy='-58.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-15 -111.0 C-19 -118.0 -16 -124.0 -9 -125.0 C-8 -119.0 -10 -114.0 -15 -111.0 Z' fill='%235a4632'/%3E%3Cpath d='M-13 -123.0 L-10 -142.0 C-4 -146.0 8 -146.0 12 -141.0 L13 -123.0 Z' fill='%235a4632'/%3E%3Cpath d='M-13 -127.0 L13 -127.0' stroke='%23c79a2b' stroke-width='4'/%3E%3Cpath d='M-23 -123.0 L23 -123.0' stroke='%235a4632' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M0 -107.0 C3 -112.0 6 -111.0 8 -109.0 C10 -111.0 14 -112.0 18 -108.0' fill='none' stroke='%235a4632' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-116.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Ccircle cx='650' cy='110' r='3' fill='%232b2b2b'/%3E%3Ccircle cx='664' cy='110' r='3' fill='%232b2b2b'/%3E%3Ccircle cx='678' cy='110' r='3' fill='%232b2b2b'/%3E%3Ctext x='12' y='184' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eafter%3C/text%3E%3Cline x1='10' y1='300' x2='640' y2='300' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='70' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Crect x='42' y='214' width='56' height='82' rx='0' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2'/%3E%3Ctext x='70' y='260' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Efree%3C/text%3E%3Ctext x='156' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cg transform='translate(156 298) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='23.0' y2='-32.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='23.0' y2='-32.0' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-32.0' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='96' y1='192' x2='135' y2='192' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpolygon points='142,192 134,195.6 134,188.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='242' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cg transform='translate(242 298) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='182' y1='192' x2='221' y2='192' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpolygon points='228,192 220,195.6 220,188.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='328' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cg transform='translate(328 298) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%237a4a72' stroke='%237a4a72' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='26.7' y2='-44.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='26.7' y2='-44.9' stroke='%237a4a72' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-44.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23a9a39a'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23a9a39a'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='268' y1='192' x2='307' y2='192' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpolygon points='314,192 306,195.6 306,188.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='414' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cg transform='translate(414 298) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -23.0 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -23.0 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -100.0 L11 -100.0 L15 -19.0 L-15 -19.0 Z' fill='%232f6b5e' stroke='%232f6b5e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-94.0' x2='26.7' y2='-56.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-94.0' x2='26.7' y2='-56.9' stroke='%232f6b5e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-56.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-119.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-2 -84.0 L12 -84.0 L14 -21.0 L-6 -21.0 Z' fill='%23f3ecd9'/%3E%3Ccircle cx='-13' cy='-133.0' r='8' fill='%23a8492e'/%3E%3Cpath d='M-15.5 -115.0 C-20 -137.0 12 -143.0 15 -124.0 C6 -125.0 -4 -127.0 -15.5 -115.0 Z' fill='%23a8492e'/%3E%3Cline x1='-14' y1='-117.0' x2='6' y2='-127.0' stroke='%23c79a2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-120.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -113.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='354' y1='192' x2='393' y2='192' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpolygon points='400,192 392,195.6 392,188.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='500' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cg transform='translate(500 298) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -20.8 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -20.8 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -84.0 L11 -84.0 L15 -16.8 L-15 -16.8 Z' fill='%2326365e' stroke='%2326365e' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-78.0' x2='26.7' y2='-40.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-78.0' x2='26.7' y2='-40.9' stroke='%2326365e' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-40.9' r='4.6' fill='%23b98058'/%3E%3Ccircle cx='0' cy='-103.0' r='15.5' fill='%23b98058'/%3E%3Ccircle cx='1' cy='-74.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='1' cy='-62.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='1' cy='-50.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='9' cy='-74.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='9' cy='-62.0' r='1.8' fill='%23c79a2b'/%3E%3Ccircle cx='9' cy='-50.0' r='1.8' fill='%23c79a2b'/%3E%3Cpath d='M-16 -97.0 C-20 -111.0 -14 -117.0 -4 -113.0 L-7 -101.0 C-9 -95.0 -13 -93.0 -16 -97.0 Z' fill='%2326211f'/%3E%3Cpath d='M-17 -111.0 C-18 -127.0 14 -129.0 14 -112.0 Z' fill='%23fff' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -112.0 L20 -110.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='4' cy='-104.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-104.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -97.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='440' y1='192' x2='479' y2='192' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpolygon points='486,192 478,195.6 478,188.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='586' y='320' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Cg transform='translate(586 298) scale(-0.74 0.74)'%3E%3Cpath d='M-6 -21.9 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.9 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -92.0 L11 -92.0 L15 -17.9 L-15 -17.9 Z' fill='%2355753a' stroke='%2355753a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-86.0' x2='26.7' y2='-48.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-86.0' x2='26.7' y2='-48.9' stroke='%2355753a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-48.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-111.0' r='15.5' fill='%23f0cba8'/%3E%3Ccircle cx='7' cy='-84.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-71.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-58.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='7' cy='-45.0' r='2' fill='%23c79a2b'/%3E%3Ccircle cx='-13' cy='-107.0' r='7' fill='%238d8a86'/%3E%3Cpath d='M-16 -108.0 C-19 -119.0 -14 -124.0 -5 -122.0 L-7 -110.0 Z' fill='%238d8a86'/%3E%3Cpath d='M-19 -121.0 C-22 -136.0 16 -138.0 17 -121.0 Z' fill='%2355753a' stroke='%233b3a36' stroke-width='1.3'/%3E%3Cpath d='M-17 -120.0 L22 -118.0' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-127.0' r='3' fill='%23c79a2b'/%3E%3Ccircle cx='4' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-112.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -105.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='526' y1='192' x2='565' y2='192' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpolygon points='572,192 564,195.6 564,188.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='650' cy='270' r='3' fill='%232b2b2b'/%3E%3Ccircle cx='664' cy='270' r='3' fill='%232b2b2b'/%3E%3Ccircle cx='678' cy='270' r='3' fill='%232b2b2b'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Everyone steps back by one
+place. Nobody is lost, and the first place is free.</figcaption>
+</figure>
+<h2 id="the-road-so-far">The road so far</h2>
+<figure>
+<img alt="Figure 6. A line in the account book, for every linear gate that takes in a finite number of directions." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA balance sheet: dim V on the left, nullity and rank on the right, with 3 = 1 + 2 as example%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Crect x='40' y='16' width='620' height='150' rx='6' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='350' y1='16' x2='350' y2='166' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='195' y='46' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Ewent in%3C/text%3E%3Ctext x='195' y='92' fill='%232b2b2b' text-anchor='middle' font-size='24' font-weight='600'%3Edim V%3C/text%3E%3Ctext x='195' y='142' fill='%232b2b2b' text-anchor='middle' font-size='18'%3Efor Q: 3%3C/text%3E%3Ctext x='428' y='46' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Evanished%3C/text%3E%3Ctext x='428' y='92' fill='%23d9730d' text-anchor='middle' font-size='22' font-weight='600'%3Enullity%3C/text%3E%3Ctext x='428' y='142' fill='%23d9730d' text-anchor='middle' font-size='18'%3E1%3C/text%3E%3Ctext x='505' y='92' fill='%232b2b2b' text-anchor='middle' font-size='24'%3E+%3C/text%3E%3Ctext x='505' y='142' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E+%3C/text%3E%3Ctext x='580' y='46' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Ecame out%3C/text%3E%3Ctext x='580' y='92' fill='%232a6fbb' text-anchor='middle' font-size='22' font-weight='600'%3Erank%3C/text%3E%3Ctext x='580' y='142' fill='%232a6fbb' text-anchor='middle' font-size='18'%3E2%3C/text%3E%3Crect x='337' y='74' width='26' height='26' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='94' fill='%232b2b2b' text-anchor='middle' font-size='24' font-weight='600'%3E=%3C/text%3E%3Crect x='337' y='124' width='26' height='26' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='143' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E=%3C/text%3E%3Ctext x='350' y='204' fill='%232b2b2b' text-anchor='middle' font-size='16' font-style='italic'%3Ecount directions, not the hall%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. A line in the account book, for
+every linear gate that takes in a finite number of
+directions.</figcaption>
+</figure>
+<p>Edmund crossed out the
+<span class="tex">2</span>
+in the last column and wrote a
+<span class="tex">1</span>,
+very neatly, and underneath he let Alice write:</p>
+<div class="verse">
+<p><strong>The Balance</strong></p>
+<div class="line-block">Count what goes in before the gate.<br>
+Count what it swallows, small or great.<br>
+Then count what reached the farther side,<br>
+But not the hall, however wide.<br>
+The last two make the first again,<br>
+For two or three, for five or ten.<br>
+If sizes match, and nothing fell<br>
+Away, the hall is full as well.</div>
+</div>
+<p>After supper Edmund had a new idea. He would write a catalogue in
+which one could look up, for each arrow, what a gate makes of it. By the
+evening he had filled three books, and he was still at the arrows of
+length one. Is there a way to write a whole gate on a small piece of
+paper?</p>
+<h2 id="the-mathematical-secret">The mathematical secret</h2>
+<blockquote>
+<p><strong>Rank and nullity.</strong> For a linear map
+<span class="tex">T:V\to W</span>,
+the <strong>rank</strong> is
+<span class="tex">\operatorname{rank}T=\dim(\operatorname{im}T)</span>
+and the <strong>nullity</strong> is
+<span class="tex">\dim(\ker T)</span>.</p>
+<p><strong>Rank-nullity theorem.</strong> If
+<span class="tex">V</span>
+has finite dimension, then</p>
+<div class="tex-d">\dim V=\dim(\ker T)+\dim(\operatorname{im}T).</div>
+<p><strong>Consequences.</strong> If
+<span class="tex">\dim V&gt;\dim W</span>,
+then
+<span class="tex">T</span>
+is not injective. If
+<span class="tex">\dim V&lt;\dim W</span>,
+then
+<span class="tex">T</span>
+is not surjective. If
+<span class="tex">\dim V=\dim W</span>
+and both are finite, then
+<span class="tex">T</span>
+is injective exactly when it is surjective.</p>
+</blockquote>
+<p>Here
+<span class="tex">V</span>
+is the space of things that go in,
+<span class="tex">W</span>
+is the hall on the far side,
+<span class="tex">\ker T</span>
+is all that comes out as zero, and
+<span class="tex">\operatorname{im}T</span>
+is all that comes out. The size of
+<span class="tex">W</span>
+does not occur in the theorem. It only sets a limit, because the image
+lies inside
+<span class="tex">W</span>.</p>
+<h2 id="alices-notebook">Alice’s notebook</h2>
+<table>
+
 
 
 
 
 <thead>
 <tr>
-<th>In, and room on the far side</th>
-<th>What follows for each gate that keeps the two rules</th>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>more in than room</td>
-<td>something is forgotten</td>
+<td>Dimension</td>
+<td>How many arrows build the space</td>
+<td>Count what cannot be counted arrow by arrow</td>
 </tr>
 <tr>
-<td>less in than room</td>
-<td>some places stay empty</td>
+<td>Rank</td>
+<td>One line in a wide hall</td>
+<td>How much really comes out</td>
 </tr>
 <tr>
-<td>the same number</td>
-<td>nothing is forgotten exactly when each place is reached</td>
+<td>Nullity</td>
+<td>The dark part of the bar</td>
+<td>How much is lost</td>
+</tr>
+<tr>
+<td>The theorem</td>
+<td>A page of the book that balances</td>
+<td>Know one number from the other</td>
+</tr>
+<tr>
+<td>Equal sizes</td>
+<td>Bar and frame of the same length</td>
+<td>Check one thing, get two</td>
+</tr>
+<tr>
+<td>Endless spaces</td>
+<td>A queue that steps back</td>
+<td>Remember that the count needs an end</td>
 </tr>
 </tbody>
 </table>
-<p>The last line is Oliver’s sentence at the right gate. To know both,
-one needs to check only one.</p>
-<h2 id="try-it-at-home-three-pencils-and-one-flat-sheet">Try it at home:
-three pencils and one flat sheet</h2>
-<p>Stick three pencils into a lump of clay or an old potato so that they
-point in three different directions, not all in one plane, like the
-corner of a room. The sun is a gate that takes in three numbers and
-gives out two, because a sheet of paper is flat.</p>
-<figure>
-<img alt="Figure 5. Left: one pencil points at the sun and is forgotten, and the other two make the whole sheet. Right: all three have a shadow, and still only two are needed." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 370' width='760' height='370' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo times a potato with three pencils stands in the sun over a sheet of paper. On the left one pencil points at the sun and only two shadows can be seen. On the right there are three shadows%3C/title%3E%3Crect width='760' height='370' fill='%23fffdf7'/%3E%3Crect width='760' height='370' fill='%23fffdf7'/%3E%3Cpath d='M-10.2 344.2 L279.8 344.2 L376.4 247.6 L86.4 247.6 Z' fill='%23fff' opacity='1' stroke='%23d8d2c2' stroke-width='2'/%3E%3Cline x1='156.6' y1='296.4' x2='156.6' y2='296.4' stroke='%2355524b' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cline x1='156.6' y1='296.4' x2='47.5' y2='298.2' stroke='%2355524b' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cline x1='156.6' y1='296.4' x2='116.1' y2='336.9' stroke='%2355524b' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cellipse cx='156.6' cy='296.4' rx='22' ry='10' fill='%2355524b' opacity='.6'/%3E%3Cline x1='190.2' y1='231.8' x2='236.6' y2='142.7' stroke='%23c79a2b' stroke-width='7' stroke-linecap='round' /%3E%3Cline x1='190.2' y1='231.8' x2='104.3' y2='188.9' stroke='%231d4ed8' stroke-width='7' stroke-linecap='round' /%3E%3Cellipse cx='190.2' cy='231.8' rx='21' ry='16' fill='%23c9a77a' stroke='%233b3a36' stroke-width='1.6'/%3E%3Cline x1='190.2' y1='231.8' x2='153.9' y2='264.3' stroke='%234d7c5a' stroke-width='7' stroke-linecap='round' /%3E%3Ccircle cx='294.0' cy='32.2' r='17' fill='%23ffd95e' stroke='%23c79a2b' stroke-width='2'/%3E%3Cline x1='236.6' y1='142.7' x2='294.0' y2='32.2' stroke='%23c79a2b' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cpath d='M369.8 344.2 L659.8 344.2 L756.4 247.6 L466.4 247.6 Z' fill='%23fff' opacity='1' stroke='%23d8d2c2' stroke-width='2'/%3E%3Cline x1='536.6' y1='296.4' x2='544.9' y2='267.2' stroke='%2355524b' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cline x1='536.6' y1='296.4' x2='427.0' y2='301.3' stroke='%2355524b' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cline x1='536.6' y1='296.4' x2='498.3' y2='324.0' stroke='%2355524b' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cellipse cx='536.6' cy='296.4' rx='22' ry='10' fill='%2355524b' opacity='.6'/%3E%3Cline x1='570.2' y1='231.8' x2='610.3' y2='141.4' stroke='%23c79a2b' stroke-width='7' stroke-linecap='round' /%3E%3Cline x1='570.2' y1='231.8' x2='474.1' y2='210.8' stroke='%231d4ed8' stroke-width='7' stroke-linecap='round' /%3E%3Cellipse cx='570.2' cy='231.8' rx='21' ry='16' fill='%23c9a77a' stroke='%233b3a36' stroke-width='1.6'/%3E%3Cline x1='570.2' y1='231.8' x2='570.8' y2='184.7' stroke='%234d7c5a' stroke-width='7' stroke-linecap='round' /%3E%3Ccircle cx='674.0' cy='32.2' r='17' fill='%23ffd95e' stroke='%23c79a2b' stroke-width='2'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 5. Left: one pencil points at the
-sun and is forgotten, and the other two make the whole sheet. Right: all
-three have a shadow, and still only two are needed.</figcaption>
-</figure>
-<p>Turn the potato until one pencil has lost its shadow. The other two
-have one each, and the two shadows point in different directions: out
-two, forgotten one. Now try to make two pencils disappear at once. You
-will not manage it. Then turn it so that all three have a shadow. It
-looks as if nothing were forgotten. But draw round the three shadows,
-and you will find that you can walk to the tip of the third one with
-steps along the first two. That is Oliver’s box, and it has one too
-many.</p>
-<h2 id="puzzles">Puzzles</h2>
+<h2 id="think-about-it">Think about it</h2>
 <ol>
-<li>A machine takes in a hundred numbers and keeps the two rules.
-Someone has found out that thirty numbers are enough to describe all
-that comes out. Nobody has seen inside. How many numbers does one need
-to describe what it forgets?</li>
-<li>A gate sends
-<span class="tex">(x,y)</span>
-to
-<span class="tex">(x+2y,\ 2x+4y)</span>.
-Name something that comes out as nothing. Write the line in the book. Is
-there a place on the far side that nobody reaches?</li>
-<li>Somebody offers the keeper a gate that takes in five numbers, gives
-out three and forgets nothing. The price is good. What should the keeper
-say?</li>
+<li>A gate takes in lists of five numbers and gives out lists of three.
+What are the smallest and the largest possible nullity?</li>
+<li>The slope gate takes the cubics
+<span class="tex">a+bx+cx^2+dx^3</span>
+to cubics again. What is its rank, and what is its nullity? What happens
+to the two numbers if you take the slope of the slope, and so on?</li>
+<li>Could you hide a secret by a linear gate from a room into a plane,
+in such a way that a friend who knows the gate can always find it
+again?</li>
 </ol>
 <div class="answers">
-<p><strong>1.</strong> Seventy, because
-<span class="tex">100-30=70</span>.
-There are seventy independent ways to change the input, and the machine
-does not notice. <strong>2.</strong> For example
-<span class="tex">(2,-1)</span>.
-In 2, out 1, forgotten 1. All that comes out has a second number that is
-twice the first one, so nobody ever reaches
-<span class="tex">(1,0)</span>.
-<strong>3.</strong> “No, thank you.” At most three can come out, so at
-least two are forgotten. Either the seller has miscounted or the gate
-does not keep the two rules.</p>
+<p><strong>Answers.</strong> 1. The rank is at least
+<span class="tex">0</span>
+and at most
+<span class="tex">3</span>,
+so the nullity is at most
+<span class="tex">5</span>
+and at least
+<span class="tex">2</span>.
+The nullity
+<span class="tex">5</span>
+belongs to the gate that swallows everything. 2. Four directions go in.
+The constants vanish, so the nullity is
+<span class="tex">1</span>
+and the rank is
+<span class="tex">3</span>.
+For the slope of the slope they are
+<span class="tex">2</span>
+and
+<span class="tex">2</span>,
+then
+<span class="tex">3</span>
+and
+<span class="tex">1</span>,
+and after the fourth time everything has vanished:
+<span class="tex">4</span>
+and
+<span class="tex">0</span>.
+The sum is always
+<span class="tex">4</span>.
+3. No. At least one direction vanishes, so different secrets come out as
+the same thing, and nobody can know which one it was. To be safe for
+your friend a gate must be injective, and then the far side needs at
+least three directions.</p>
 </div>
-<h2 id="where-the-story-is-not-quite-true">Where the story is not quite
-true</h2>
-<p>The three numbers in the book do not count things. The window gate
-forgets endlessly many rods, and the leaning gate lets endlessly many
-through. They count how many keys one needs, and this is what we called
-the dimension in Chapter 5. It also works only as long as one can count
-to the end. Think of a gate that takes in an endless list of numbers,
-throws away the first one and moves all the others up. It forgets one
-number, and still each endless list comes out. The keeper would write
-“endlessly many, endlessly many, one”, and with such a line one can no
-longer see if one has miscounted.</p>
-<h2 id="on-the-landing">On the landing</h2>
-<p>Alice still had chalk on her nose when they came down to the
-river.</p>
-<p>Edmund sat on the bench and was doing his accounts too, on the back
-of a sugar bag. For the third time he had a different sum. “How do
-people keep it in their heads?” he asked.</p>
-<p>“You have to say it aloud while you do it,” said Alice, “then nobody
-can talk to you.” She thought for a bit, tapped the time on the bench,
-and then she had it.</p>
-<div class="verse">
-<div class="line-block">Count what goes in at the door in the
-wall,<br>
-count what comes out at the end of the hall.<br>
-What you don’t find there, however you fret,<br>
-is just what the gate on its way will forget.</div>
-</div>
-<p>“That is good for gates,” said Edmund. “With sugar it’s the boy.”</p>
-<p>Oliver was not listening. He had been very quiet since the hall, and
-not because of the shadow.</p>
-<p>“If there are no plants down there,” he said, “what was it that
-somebody was watering?”</p>
-<h2 id="two-cards-from-the-professors-drawer">Two cards from the
-professor’s drawer</h2>
-<p><em>Everything on a card is true. Everything else is a tale.</em></p>
-<div class="card">
-<p><strong>In their own words · A gimbal for Christmas</strong></p>
-<p>On 20 July 1969, a little more than two hours after the first landing
-on the Moon, Houston warned Michael Collins, who was alone in the
-orbiter, that he was “very close to gimbal lock”. His navigation
-platform hung in three rings, one inside the other. When two of the
-rings turn round the same line, three rings can make only two kinds of
-turn, and one direction is lost. Collins answered: “How about sending me
-a fourth gimbal for Christmas.” Neil Armstrong said later that this was
-“Mike at his best”. The older Gemini spacecraft had had four rings.</p>
-<p><em>Source: E. M. Jones and P. Fjeld, “Gimbal Angles, Gimbal Lock,
-and a Fourth Gimbal for Christmas”, Apollo Lunar Surface
-Journal.</em></p>
-</div>
-<div class="card">
-<p><strong>Who was it? · The teacher and the nothing</strong></p>
-<p>The kernel of a matrix is also called its null space. The first to
-write this word in 1884, as far as is known, was Arthur Buchheim, a
-young teacher at Manchester Grammar School. In the same year James
-Joseph Sylvester gave the “nullity” its name, in the American Journal of
-Mathematics. Buchheim had studied in Oxford and in Leipzig. He taught
-for five years, and besides this he wrote papers about matrices that are
-still cited. Then he became ill and had to give up the school. He died
-in 1888 and was not yet thirty.</p>
-<p><em>Source: Nicholas Higham, “Arthur Buchheim (1859-1888)”,
-nhigham.com, and “Earliest Known Uses of Some of the Words of
-Mathematics (N)”, MacTutor.</em></p>
-</div>
-<div class="links">
-<p><strong>Next tale:</strong> 6.4, <em>The Book That Was Too
-Thick</em>, where a gate for curves gets a plate, and the shadow gets a
-pattern of pins.</p>
-<p><strong>Look back:</strong> 6.2, <em>The Kingdom of the
-Forgotten</em>. There we saw what a gate forgets. Now we know how
-much.</p>
-<p><strong>A postcard from the station A13</strong> (Algebraic
-K-Theory): <em>“Dear Alice, here we no longer trade in goods, only in
-receipts. If a thing is made of two parts, its receipt is worth the
-receipts of the two parts together. Your keeper would like it. The queue
-is long. Edmund &amp; Sons, Exchange Branch.”</em></p>
-<p><strong>In the Math3 Handbook:</strong> A1, section 6.3, definitions
-<code>def:rank-of-map</code> and <code>def:nullity</code>, theorem
-<code>thm:rank-nullity-maps</code>, corollaries
-<code>cor:dimension-bounds</code> and
-<code>cor:injective-iff-surjective</code>.</p>
-</div>
+<h2 id="history-notes">History notes</h2>
+<p><strong>Two words in one year.</strong> The word <em>nullity</em>
+appeared in 1884, in lectures that James Joseph Sylvester published in
+the American Journal of Mathematics. In the same year Arthur Buchheim,
+writing about a theorem of Sylvester, gave the name <em>null space</em>
+to all that a matrix sends to zero, and he said how many dimensions it
+has. Buchheim taught at Manchester Grammar School. He wrote 24 papers
+and died in 1888, at the age of 29. The dark part of the bars in this
+tale is what he and Sylvester were counting.</p>
+<p><em>Source: Jeff Miller and others, “Earliest Known Uses of Some of
+the Words of Mathematics (N)”, MacTutor History of Mathematics Archive;
+N. Higham, “Arthur Buchheim (1859-1888)”, nhigham.com, 2013.</em></p>
+<p><strong>A mathematician on book-keeping.</strong> Arthur Cayley
+worked as a lawyer in London for 14 years, and he wrote about 250
+mathematical papers in that time. Later he was a professor in Cambridge.
+In 1894, near the end of his life, he published a booklet for sixpence,
+<em>The Principles of Book-Keeping by Double Entry</em>. In a book of
+that kind each amount is written down twice, so that the two sides must
+agree.</p>
+<p><em>Source: J. J. O’Connor and E. F. Robertson, “Arthur Cayley”,
+MacTutor History of Mathematics Archive.</em></p>
 </article>
-<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/06-02/">← 6.2 The Kingdom of the Forgotten</a><a href="/tales/#A1">All tales</a><a rel="next" href="/tales/read/A1/06-04/">6.4 The Book That Was Too Thick →</a></nav>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A1/06-02/">← 6.2 Things That Vanish at the Gate</a><a href="/tales/#A1">All tales</a><a rel="next" href="/tales/read/A1/06-04/">6.4 The Book That Was Too Thick →</a></nav>
 </main>
 
 <footer class="colophon">
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.3.5, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>
