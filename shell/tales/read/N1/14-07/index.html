@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Curve with Five Handles: Math 3.0 Tales</title>
+<meta name="description" content="The Curve with Five Handles, a tale of Math 3.0. The River That Never Stops, chapter 14: The Valley in Plaster.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/N1/14-07/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/N1/14-07/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/N1/14-07/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/N1/14-07/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/N1/14-07/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/N1/">N1 · The River That Never Stops</a> · Chapter 14. The Valley in Plaster</p>
+<h1>The Curve with Five Handles</h1>
+</header>
+<div class="motto">
+<p>I pulled at one handle, and the whole curve came along. At home I
+have a tablecloth that does the same.</p>
+<p>Professor Abel, at the machine</p>
+</div>
+<p>The machine that was to cut the hills for the schools arrived in a
+crate, and Vessolm the model maker unpacked it with a crowbar. It had
+five handles on the front, at the places
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">\frac14</span>,</span>
+<span class="keep"><span class="tex">\frac12</span>,</span>
+<span class="tex">\frac34</span>
+and
+<span class="tex">1</span>
+of a board one metre long. Each handle could be pushed up and down, and
+behind them a wire showed the curve that would be cut.</p>
+<p>On the lid stood what the machine can do: <em>Polynomials only.</em>
+With five handles these are the curves
+<span class="keep"><span class="tex">a+bx+cx^2+dx^3+ex^4</span>.</span>
+More handles could be plugged in, and
+<span class="tex">n+1</span>
+handles give polynomials of degree at most
+<span class="keep"><span class="tex">n</span>.</span></p>
+<p>As a first test Vessolm chose no hill, but a valley with a sharp
+bottom. Its height at the place
+<span class="tex">x</span>
+is
+<span class="tex">|x-\frac12|</span>
+metres. Oliver pushed the five handles onto the valley. The wire
+followed, but not all the way.</p>
+<table>
+<thead>
+<tr>
+<th>Place
+<span class="tex">x</span></th>
+<th>0</th>
+<th>0.25</th>
+<th>0.5</th>
+<th>0.75</th>
+<th>1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Height of the handle (m)</td>
+<td>0.5</td>
+<td>0.25</td>
+<td>0</td>
+<td>0.25</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Height of the wire (m)</td>
+<td>0.5</td>
+<td>0.277</td>
+<td>0.188</td>
+<td>0.277</td>
+<td>0.5</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 1. The valley, the five handles on it, and the wire. Only at the two ends does the wire touch its handles." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA valley with a sharp bottom and five handles on it. The wire is a round bowl that touches only the outer two handles and stays above the bottom%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cline x1='70' y1='300' x2='530' y2='300' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='305' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='175' x2='530' y2='175' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='180' fill='%23666' text-anchor='end' font-size='14'%3E0.25%3C/text%3E%3Cline x1='70' y1='50' x2='530' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='55' fill='%23666' text-anchor='end' font-size='14'%3E0.5%3C/text%3E%3Cline x1='70' y1='300' x2='70' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='185' y1='300' x2='185' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='185' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='300' y1='300' x2='300' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='300' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='415' y1='300' x2='415' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='415' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='530' y1='300' x2='530' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='530' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='300' x2='530' y2='300' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='300' x2='70' y2='44' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='300' y='342' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplace x (m)%3C/text%3E%3Ctext x='40' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight (m)%3C/text%3E%3Cpolyline points='70,50 300,300 530,50' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,50 72.3,52.5 74.6,55 76.9,57.5 79.2,59.99 81.5,62.48 83.8,64.97 86.1,67.46 88.4,69.94 90.7,72.41 93,74.88 95.3,77.34 97.6,79.79 99.9,82.23 102.2,84.67 104.5,87.09 106.8,89.51 109.1,91.91 111.4,94.3 113.7,96.68 116,99.05 118.3,101.4 120.6,103.74 122.9,106.07 125.2,108.38 127.5,110.67 129.8,112.95 132.1,115.21 134.4,117.45 136.7,119.67 139,121.88 141.3,124.06 143.6,126.23 145.9,128.38 148.2,130.5 150.5,132.61 152.8,134.69 155.1,136.75 157.4,138.79 159.7,140.81 162,142.8 164.3,144.77 166.6,146.71 168.9,148.63 171.2,150.52 173.5,152.39 175.8,154.23 178.1,156.05 180.4,157.83 182.7,159.6 185,161.33 187.3,163.03 189.6,164.71 191.9,166.36 194.2,167.97 196.5,169.56 198.8,171.12 201.1,172.65 203.4,174.15 205.7,175.61 208,177.05 210.3,178.45 212.6,179.83 214.9,181.17 217.2,182.47 219.5,183.75 221.8,184.99 224.1,186.2 226.4,187.38 228.7,188.52 231,189.63 233.3,190.7 235.6,191.74 237.9,192.75 240.2,193.72 242.5,194.65 244.8,195.55 247.1,196.42 249.4,197.25 251.7,198.04 254,198.8 256.3,199.52 258.6,200.21 260.9,200.86 263.2,201.47 265.5,202.05 267.8,202.59 270.1,203.09 272.4,203.56 274.7,203.99 277,204.38 279.3,204.73 281.6,205.05 283.9,205.33 286.2,205.58 288.5,205.78 290.8,205.95 293.1,206.08 295.4,206.18 297.7,206.23 300,206.25 302.3,206.23 304.6,206.18 306.9,206.08 309.2,205.95 311.5,205.78 313.8,205.58 316.1,205.33 318.4,205.05 320.7,204.73 323,204.38 325.3,203.99 327.6,203.56 329.9,203.09 332.2,202.59 334.5,202.05 336.8,201.47 339.1,200.86 341.4,200.21 343.7,199.52 346,198.8 348.3,198.04 350.6,197.25 352.9,196.42 355.2,195.55 357.5,194.65 359.8,193.72 362.1,192.75 364.4,191.74 366.7,190.7 369,189.63 371.3,188.52 373.6,187.38 375.9,186.2 378.2,184.99 380.5,183.75 382.8,182.47 385.1,181.17 387.4,179.83 389.7,178.45 392,177.05 394.3,175.61 396.6,174.15 398.9,172.65 401.2,171.12 403.5,169.56 405.8,167.97 408.1,166.36 410.4,164.71 412.7,163.03 415,161.33 417.3,159.6 419.6,157.83 421.9,156.05 424.2,154.23 426.5,152.39 428.8,150.52 431.1,148.63 433.4,146.71 435.7,144.77 438,142.8 440.3,140.81 442.6,138.79 444.9,136.75 447.2,134.69 449.5,132.61 451.8,130.5 454.1,128.38 456.4,126.23 458.7,124.06 461,121.88 463.3,119.67 465.6,117.45 467.9,115.21 470.2,112.95 472.5,110.67 474.8,108.38 477.1,106.07 479.4,103.74 481.7,101.4 484,99.05 486.3,96.68 488.6,94.3 490.9,91.91 493.2,89.51 495.5,87.09 497.8,84.67 500.1,82.23 502.4,79.79 504.7,77.34 507,74.88 509.3,72.41 511.6,69.94 513.9,67.46 516.2,64.97 518.5,62.48 520.8,59.99 523.1,57.5 525.4,55 527.7,52.5 530,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='70' cy='50' r='6' fill='%23d9730d'/%3E%3Ccircle cx='185' cy='175' r='6' fill='%23d9730d'/%3E%3Ccircle cx='300' cy='300' r='6' fill='%23d9730d'/%3E%3Ccircle cx='415' cy='175' r='6' fill='%23d9730d'/%3E%3Ccircle cx='530' cy='50' r='6' fill='%23d9730d'/%3E%3Cline x1='560' y1='110' x2='584' y2='110' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='594' y='115' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe valley%3C/text%3E%3Cline x1='560' y1='132' x2='584' y2='132' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='594' y='137' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe wire%3C/text%3E%3Cline x1='560' y1='154' x2='584' y2='154' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='594' y='159' fill='%232b2b2b' text-anchor='start' font-size='15'%3E5 handles%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The valley, the five handles on
+it, and the wire. Only at the two ends does the wire touch its
+handles.</figcaption>
+</figure>
+<h2 id="a-wire-that-has-to-go-through">A wire that has to go
+through</h2>
+<p>“It misses the handles,” said Oliver. “That is a fault. A good curve
+goes through all its handles, and then one only needs enough of
+them.”</p>
+<p>Such a curve exists: through five points with different places there
+is exactly one polynomial of degree at most 4. Oliver worked it out, and
+it was better than the wire. He worked it out for 11 handles on the
+valley, then for 17 and 21.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Handles on the valley</th>
+<th>Largest gap, curve through all handles
+(m)</th>
+<th>Largest gap, wire of the machine (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>about 0.074</td>
+<td>0.188</td>
+</tr>
+<tr>
+<td>11</td>
+<td>about 0.33</td>
+<td>0.123</td>
+</tr>
+<tr>
+<td>17</td>
+<td>about 5.6</td>
+<td>0.098</td>
+</tr>
+<tr>
+<td>21</td>
+<td>about 48</td>
+<td>0.088</td>
+</tr>
+</tbody>
+</table>
+<p>With 21 handles his curve touches the valley at 21 places, and close
+to the ends, between two handles, it shoots up to the height of a church
+tower. The wire touches almost nothing, but it gets better each
+time.</p>
+<figure>
+<img alt="Figure 2. Eleven handles. The curve through all of them swings out near the ends, the wire stays calm." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe valley with eleven handles. The curve through all of them swings up and down near the two ends. The wire is a calm bowl above the valley%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cline x1='70' y1='300' x2='510' y2='300' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='305' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='216.67' x2='510' y2='216.67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='221.67' fill='%23666' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='70' y1='133.33' x2='510' y2='133.33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='138.33' fill='%23666' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='70' y1='50' x2='510' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='55' fill='%23666' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='70' y1='300' x2='70' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='180' y1='300' x2='180' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='180' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='290' y1='300' x2='290' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='290' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='400' y1='300' x2='400' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='400' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='510' y1='300' x2='510' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='510' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='300' x2='510' y2='300' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='300' x2='70' y2='44' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='290' y='342' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplace x (m)%3C/text%3E%3Ctext x='40' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight (m)%3C/text%3E%3Cpolyline points='70,91.67 290,300 510,91.67' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,91.67 72.2,93.75 74.4,95.83 76.6,97.92 78.8,100 81,102.08 83.2,104.17 85.4,106.25 87.6,108.33 89.8,110.42 92,112.5 94.2,114.58 96.4,116.67 98.6,118.75 100.8,120.83 103,122.91 105.2,125 107.4,127.08 109.6,129.16 111.8,131.24 114,133.32 116.2,135.4 118.4,137.48 120.6,139.55 122.8,141.63 125,143.7 127.2,145.78 129.4,147.85 131.6,149.91 133.8,151.98 136,154.04 138.2,156.1 140.4,158.15 142.6,160.2 144.8,162.25 147,164.29 149.2,166.32 151.4,168.35 153.6,170.37 155.8,172.38 158,174.39 160.2,176.39 162.4,178.38 164.6,180.35 166.8,182.32 169,184.28 171.2,186.22 173.4,188.15 175.6,190.07 177.8,191.97 180,193.86 182.2,195.73 184.4,197.59 186.6,199.42 188.8,201.24 191,203.04 193.2,204.81 195.4,206.57 197.6,208.3 199.8,210.01 202,211.69 204.2,213.35 206.4,214.98 208.6,216.59 210.8,218.17 213,219.71 215.2,221.23 217.4,222.71 219.6,224.17 221.8,225.59 224,226.97 226.2,228.32 228.4,229.64 230.6,230.91 232.8,232.15 235,233.35 237.2,234.51 239.4,235.63 241.6,236.71 243.8,237.75 246,238.74 248.2,239.69 250.4,240.6 252.6,241.46 254.8,242.28 257,243.05 259.2,243.77 261.4,244.45 263.6,245.07 265.8,245.65 268,246.18 270.2,246.67 272.4,247.1 274.6,247.48 276.8,247.81 279,248.09 281.2,248.32 283.4,248.5 285.6,248.63 287.8,248.7 290,248.73 292.2,248.7 294.4,248.63 296.6,248.5 298.8,248.32 301,248.09 303.2,247.81 305.4,247.48 307.6,247.1 309.8,246.67 312,246.18 314.2,245.65 316.4,245.07 318.6,244.45 320.8,243.77 323,243.05 325.2,242.28 327.4,241.46 329.6,240.6 331.8,239.69 334,238.74 336.2,237.75 338.4,236.71 340.6,235.63 342.8,234.51 345,233.35 347.2,232.15 349.4,230.91 351.6,229.64 353.8,228.32 356,226.97 358.2,225.59 360.4,224.17 362.6,222.71 364.8,221.23 367,219.71 369.2,218.17 371.4,216.59 373.6,214.98 375.8,213.35 378,211.69 380.2,210.01 382.4,208.3 384.6,206.57 386.8,204.81 389,203.04 391.2,201.24 393.4,199.42 395.6,197.59 397.8,195.73 400,193.86 402.2,191.97 404.4,190.07 406.6,188.15 408.8,186.22 411,184.28 413.2,182.32 415.4,180.35 417.6,178.38 419.8,176.39 422,174.39 424.2,172.38 426.4,170.37 428.6,168.35 430.8,166.32 433,164.29 435.2,162.25 437.4,160.2 439.6,158.15 441.8,156.1 444,154.04 446.2,151.98 448.4,149.91 450.6,147.85 452.8,145.78 455,143.7 457.2,141.63 459.4,139.55 461.6,137.48 463.8,135.4 466,133.32 468.2,131.24 470.4,129.16 472.6,127.08 474.8,125 477,122.91 479.2,120.83 481.4,118.75 483.6,116.67 485.8,114.58 488,112.5 490.2,110.42 492.4,108.33 494.6,106.25 496.8,104.17 499,102.08 501.2,100 503.4,97.92 505.6,95.83 507.8,93.75 510,91.67' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cpolyline points='70,91.67 71.1,119.24 72.2,143.23 73.3,163.93 74.4,181.61 75.5,196.54 76.6,208.95 77.7,219.07 78.8,227.12 79.9,233.3 81,237.79 82.1,240.77 83.2,242.41 84.3,242.85 85.4,242.24 86.5,240.71 87.6,238.38 88.7,235.36 89.8,231.77 90.9,227.68 92,223.2 93.1,218.41 94.2,213.37 95.3,208.16 96.4,202.83 97.5,197.45 98.6,192.06 99.7,186.7 100.8,181.42 101.9,176.26 103,171.24 104.1,166.39 105.2,161.73 106.3,157.3 107.4,153.09 108.5,149.13 109.6,145.43 110.7,141.99 111.8,138.83 112.9,135.94 114,133.33 115.1,131.01 116.2,128.96 117.3,127.19 118.4,125.69 119.5,124.45 120.6,123.48 121.7,122.76 122.8,122.28 123.9,122.05 125,122.04 126.1,122.24 127.2,122.65 128.3,123.26 129.4,124.06 130.5,125.03 131.6,126.16 132.7,127.44 133.8,128.86 134.9,130.41 136,132.08 137.1,133.85 138.2,135.72 139.3,137.67 140.4,139.7 141.5,141.79 142.6,143.94 143.7,146.13 144.8,148.35 145.9,150.6 147,152.87 148.1,155.15 149.2,157.43 150.3,159.71 151.4,161.97 152.5,164.22 153.6,166.44 154.7,168.64 155.8,170.8 156.9,172.92 158,175 159.1,177.03 160.2,179.01 161.3,180.94 162.4,182.82 163.5,184.63 164.6,186.39 165.7,188.09 166.8,189.72 167.9,191.3 169,192.81 170.1,194.26 171.2,195.64 172.3,196.97 173.4,198.23 174.5,199.43 175.6,200.58 176.7,201.66 177.8,202.7 178.9,203.68 180,204.6 181.1,205.48 182.2,206.32 183.3,207.11 184.4,207.85 185.5,208.56 186.6,209.24 187.7,209.88 188.8,210.49 189.9,211.08 191,211.64 192.1,212.18 193.2,212.71 194.3,213.22 195.4,213.72 196.5,214.21 197.6,214.7 198.7,215.19 199.8,215.68 200.9,216.17 202,216.67 203.1,217.17 204.2,217.69 205.3,218.23 206.4,218.78 207.5,219.35 208.6,219.94 209.7,220.56 210.8,221.2 211.9,221.86 213,222.56 214.1,223.28 215.2,224.04 216.3,224.82 217.4,225.65 218.5,226.5 219.6,227.39 220.7,228.32 221.8,229.28 222.9,230.27 224,231.31 225.1,232.38 226.2,233.48 227.3,234.62 228.4,235.79 229.5,237 230.6,238.24 231.7,239.51 232.8,240.82 233.9,242.15 235,243.52 236.1,244.91 237.2,246.32 238.3,247.76 239.4,249.22 240.5,250.7 241.6,252.2 242.7,253.71 243.8,255.24 244.9,256.78 246,258.33 247.1,259.89 248.2,261.45 249.3,263.01 250.4,264.58 251.5,266.14 252.6,267.69 253.7,269.23 254.8,270.77 255.9,272.29 257,273.79 258.1,275.28 259.2,276.74 260.3,278.18 261.4,279.6 262.5,280.98 263.6,282.34 264.7,283.65 265.8,284.94 266.9,286.18 268,287.38 269.1,288.54 270.2,289.66 271.3,290.72 272.4,291.74 273.5,292.7 274.6,293.61 275.7,294.47 276.8,295.27 277.9,296.01 279,296.69 280.1,297.31 281.2,297.87 282.3,298.37 283.4,298.8 284.5,299.16 285.6,299.46 286.7,299.7 287.8,299.87 288.9,299.97 290,300 291.1,299.97 292.2,299.87 293.3,299.7 294.4,299.46 295.5,299.16 296.6,298.8 297.7,298.37 298.8,297.87 299.9,297.31 301,296.69 302.1,296.01 303.2,295.27 304.3,294.47 305.4,293.61 306.5,292.7 307.6,291.74 308.7,290.72 309.8,289.66 310.9,288.54 312,287.38 313.1,286.18 314.2,284.94 315.3,283.65 316.4,282.34 317.5,280.98 318.6,279.6 319.7,278.18 320.8,276.74 321.9,275.28 323,273.79 324.1,272.29 325.2,270.77 326.3,269.23 327.4,267.69 328.5,266.14 329.6,264.58 330.7,263.01 331.8,261.45 332.9,259.89 334,258.33 335.1,256.78 336.2,255.24 337.3,253.71 338.4,252.2 339.5,250.7 340.6,249.22 341.7,247.76 342.8,246.32 343.9,244.91 345,243.52 346.1,242.15 347.2,240.82 348.3,239.51 349.4,238.24 350.5,237 351.6,235.79 352.7,234.62 353.8,233.48 354.9,232.38 356,231.31 357.1,230.27 358.2,229.28 359.3,228.32 360.4,227.39 361.5,226.5 362.6,225.65 363.7,224.82 364.8,224.04 365.9,223.28 367,222.56 368.1,221.86 369.2,221.2 370.3,220.56 371.4,219.94 372.5,219.35 373.6,218.78 374.7,218.23 375.8,217.69 376.9,217.17 378,216.67 379.1,216.17 380.2,215.68 381.3,215.19 382.4,214.7 383.5,214.21 384.6,213.72 385.7,213.22 386.8,212.71 387.9,212.18 389,211.64 390.1,211.08 391.2,210.49 392.3,209.88 393.4,209.24 394.5,208.56 395.6,207.85 396.7,207.11 397.8,206.32 398.9,205.48 400,204.6 401.1,203.68 402.2,202.7 403.3,201.66 404.4,200.58 405.5,199.43 406.6,198.23 407.7,196.97 408.8,195.64 409.9,194.26 411,192.81 412.1,191.3 413.2,189.72 414.3,188.09 415.4,186.39 416.5,184.63 417.6,182.82 418.7,180.94 419.8,179.01 420.9,177.03 422,175 423.1,172.92 424.2,170.8 425.3,168.64 426.4,166.44 427.5,164.22 428.6,161.97 429.7,159.71 430.8,157.43 431.9,155.15 433,152.87 434.1,150.6 435.2,148.35 436.3,146.13 437.4,143.94 438.5,141.79 439.6,139.7 440.7,137.67 441.8,135.72 442.9,133.85 444,132.08 445.1,130.41 446.2,128.86 447.3,127.44 448.4,126.16 449.5,125.03 450.6,124.06 451.7,123.26 452.8,122.65 453.9,122.24 455,122.04 456.1,122.05 457.2,122.28 458.3,122.76 459.4,123.48 460.5,124.45 461.6,125.69 462.7,127.19 463.8,128.96 464.9,131.01 466,133.33 467.1,135.94 468.2,138.83 469.3,141.99 470.4,145.43 471.5,149.13 472.6,153.09 473.7,157.3 474.8,161.73 475.9,166.39 477,171.24 478.1,176.26 479.2,181.42 480.3,186.7 481.4,192.06 482.5,197.45 483.6,202.83 484.7,208.16 485.8,213.37 486.9,218.41 488,223.2 489.1,227.68 490.2,231.77 491.3,235.36 492.4,238.38 493.5,240.71 494.6,242.24 495.7,242.85 496.8,242.41 497.9,240.77 499,237.79 500.1,233.3 501.2,227.12 502.3,219.07 503.4,208.95 504.5,196.54 505.6,181.61 506.7,163.93 507.8,143.23 508.9,119.24 510,91.67' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='70' cy='91.67' r='5' fill='%23d9730d'/%3E%3Ccircle cx='114' cy='133.33' r='5' fill='%23d9730d'/%3E%3Ccircle cx='158' cy='175' r='5' fill='%23d9730d'/%3E%3Ccircle cx='202' cy='216.67' r='5' fill='%23d9730d'/%3E%3Ccircle cx='246' cy='258.33' r='5' fill='%23d9730d'/%3E%3Ccircle cx='290' cy='300' r='5' fill='%23d9730d'/%3E%3Ccircle cx='334' cy='258.33' r='5' fill='%23d9730d'/%3E%3Ccircle cx='378' cy='216.67' r='5' fill='%23d9730d'/%3E%3Ccircle cx='422' cy='175' r='5' fill='%23d9730d'/%3E%3Ccircle cx='466' cy='133.33' r='5' fill='%23d9730d'/%3E%3Ccircle cx='510' cy='91.67' r='5' fill='%23d9730d'/%3E%3Cline x1='530' y1='110' x2='554' y2='110' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='564' y='115' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe valley%3C/text%3E%3Cline x1='530' y1='132' x2='554' y2='132' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='564' y='137' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe wire%3C/text%3E%3Cline x1='530' y1='154' x2='554' y2='154' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='564' y='159' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethrough all%3C/text%3E%3Cline x1='530' y1='176' x2='554' y2='176' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='564' y='181' fill='%232b2b2b' text-anchor='start' font-size='15'%3E11 handles%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Eleven handles. The curve
+through all of them swings out near the ends, the wire stays
+calm.</figcaption>
+</figure>
+<p>Taylor’s polynomials (Chapter 9) are no help here. They are made from
+slopes at one place, and the valley has no slope at its bottom. The
+museum’s second hill has none anywhere (Tale 14.6).</p>
+<h2 id="what-the-threads-do">What the threads do</h2>
+<p>Behind the front plate Alice found threads. Choose a place, say
+<span class="keep"><span class="tex">x=\frac12</span>.</span>
+A thread runs from each handle to the next one, and on each thread sits
+a bead at the middle. Between the four beads run three new threads, with
+beads at the middle again. So it goes on until one bead is left, and
+this bead carries the wire.</p>
+<figure>
+<img alt="Figure 3. The threads at the place one half. Five handles, four beads, three, two, one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive handles joined by threads, with four beads in the middle of the threads, then three, two and one bead. The last bead lies on the wire%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cline x1='70' y1='300' x2='530' y2='300' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='305' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='175' x2='530' y2='175' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='180' fill='%23666' text-anchor='end' font-size='14'%3E0.25%3C/text%3E%3Cline x1='70' y1='50' x2='530' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='55' fill='%23666' text-anchor='end' font-size='14'%3E0.5%3C/text%3E%3Cline x1='70' y1='300' x2='70' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='185' y1='300' x2='185' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='185' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='300' y1='300' x2='300' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='300' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='415' y1='300' x2='415' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='415' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='530' y1='300' x2='530' y2='305' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='530' y='321' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='300' x2='530' y2='300' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='300' x2='70' y2='44' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='300' y='342' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplace x (m)%3C/text%3E%3Ctext x='40' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight (m)%3C/text%3E%3Cpolyline points='70,50 72.3,52.5 74.6,55 76.9,57.5 79.2,59.99 81.5,62.48 83.8,64.97 86.1,67.46 88.4,69.94 90.7,72.41 93,74.88 95.3,77.34 97.6,79.79 99.9,82.23 102.2,84.67 104.5,87.09 106.8,89.51 109.1,91.91 111.4,94.3 113.7,96.68 116,99.05 118.3,101.4 120.6,103.74 122.9,106.07 125.2,108.38 127.5,110.67 129.8,112.95 132.1,115.21 134.4,117.45 136.7,119.67 139,121.88 141.3,124.06 143.6,126.23 145.9,128.38 148.2,130.5 150.5,132.61 152.8,134.69 155.1,136.75 157.4,138.79 159.7,140.81 162,142.8 164.3,144.77 166.6,146.71 168.9,148.63 171.2,150.52 173.5,152.39 175.8,154.23 178.1,156.05 180.4,157.83 182.7,159.6 185,161.33 187.3,163.03 189.6,164.71 191.9,166.36 194.2,167.97 196.5,169.56 198.8,171.12 201.1,172.65 203.4,174.15 205.7,175.61 208,177.05 210.3,178.45 212.6,179.83 214.9,181.17 217.2,182.47 219.5,183.75 221.8,184.99 224.1,186.2 226.4,187.38 228.7,188.52 231,189.63 233.3,190.7 235.6,191.74 237.9,192.75 240.2,193.72 242.5,194.65 244.8,195.55 247.1,196.42 249.4,197.25 251.7,198.04 254,198.8 256.3,199.52 258.6,200.21 260.9,200.86 263.2,201.47 265.5,202.05 267.8,202.59 270.1,203.09 272.4,203.56 274.7,203.99 277,204.38 279.3,204.73 281.6,205.05 283.9,205.33 286.2,205.58 288.5,205.78 290.8,205.95 293.1,206.08 295.4,206.18 297.7,206.23 300,206.25 302.3,206.23 304.6,206.18 306.9,206.08 309.2,205.95 311.5,205.78 313.8,205.58 316.1,205.33 318.4,205.05 320.7,204.73 323,204.38 325.3,203.99 327.6,203.56 329.9,203.09 332.2,202.59 334.5,202.05 336.8,201.47 339.1,200.86 341.4,200.21 343.7,199.52 346,198.8 348.3,198.04 350.6,197.25 352.9,196.42 355.2,195.55 357.5,194.65 359.8,193.72 362.1,192.75 364.4,191.74 366.7,190.7 369,189.63 371.3,188.52 373.6,187.38 375.9,186.2 378.2,184.99 380.5,183.75 382.8,182.47 385.1,181.17 387.4,179.83 389.7,178.45 392,177.05 394.3,175.61 396.6,174.15 398.9,172.65 401.2,171.12 403.5,169.56 405.8,167.97 408.1,166.36 410.4,164.71 412.7,163.03 415,161.33 417.3,159.6 419.6,157.83 421.9,156.05 424.2,154.23 426.5,152.39 428.8,150.52 431.1,148.63 433.4,146.71 435.7,144.77 438,142.8 440.3,140.81 442.6,138.79 444.9,136.75 447.2,134.69 449.5,132.61 451.8,130.5 454.1,128.38 456.4,126.23 458.7,124.06 461,121.88 463.3,119.67 465.6,117.45 467.9,115.21 470.2,112.95 472.5,110.67 474.8,108.38 477.1,106.07 479.4,103.74 481.7,101.4 484,99.05 486.3,96.68 488.6,94.3 490.9,91.91 493.2,89.51 495.5,87.09 497.8,84.67 500.1,82.23 502.4,79.79 504.7,77.34 507,74.88 509.3,72.41 511.6,69.94 513.9,67.46 516.2,64.97 518.5,62.48 520.8,59.99 523.1,57.5 525.4,55 527.7,52.5 530,50' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='70,50 185,175 300,300 415,175 530,50' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='127.5,112.5 242.5,237.5 357.5,237.5 472.5,112.5' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='127.5' cy='112.5' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='242.5' cy='237.5' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='357.5' cy='237.5' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='472.5' cy='112.5' r='5' fill='%232a6fbb'/%3E%3Cpolyline points='185,175 300,237.5 415,175' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='185' cy='175' r='5' fill='%23d9730d'/%3E%3Ccircle cx='300' cy='237.5' r='5' fill='%23d9730d'/%3E%3Ccircle cx='415' cy='175' r='5' fill='%23d9730d'/%3E%3Cpolyline points='242.5,206.25 357.5,206.25' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='242.5' cy='206.25' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='357.5' cy='206.25' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='300' cy='206.25' r='7' fill='%23c2410c'/%3E%3Ccircle cx='70' cy='50' r='7' fill='%23d9730d'/%3E%3Ccircle cx='185' cy='175' r='7' fill='%23d9730d'/%3E%3Ccircle cx='300' cy='300' r='7' fill='%23d9730d'/%3E%3Ccircle cx='415' cy='175' r='7' fill='%23d9730d'/%3E%3Ccircle cx='530' cy='50' r='7' fill='%23d9730d'/%3E%3Cline x1='560' y1='110' x2='584' y2='110' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='594' y='115' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe wire%3C/text%3E%3Cline x1='560' y1='132' x2='584' y2='132' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='594' y='137' fill='%232b2b2b' text-anchor='start' font-size='15'%3E5 handles%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The threads at the place one
+half. Five handles, four beads, three, two, one.</figcaption>
+</figure>
+<p>In numbers:
+<span class="tex">0.5,\ 0.25,\ 0,\ 0.25,\ 0.5</span>
+becomes
+<span class="keep"><span class="tex">0.375,\ 0.125,\ 0.125,\ 0.375</span>,</span>
+then
+<span class="keep"><span class="tex">0.25,\ 0.125,\ 0.25</span>,</span>
+then
+<span class="keep"><span class="tex">0.1875,\ 0.1875</span>,</span>
+and finally
+<span class="keep"><span class="tex">0.1875</span>.</span>
+At another place
+<span class="tex">x</span>
+the beads do not sit in the middle, but at the part
+<span class="tex">x</span>
+of each thread. For
+<span class="tex">x=0.3</span>
+they have gone three tenths of the way from the left end of the thread
+to its right end.</p>
+<p>So the height of the wire is an average of the heights of the
+handles, and each handle has a weight in it. Each bead takes the share
+<span class="tex">1-x</span>
+of its height from the left end of its thread and the share
+<span class="tex">x</span>
+from the right end. Now read the threads backwards. A traveller starts
+at the last bead and walks towards the handles. At each bead he goes
+left with the chance
+<span class="tex">1-x</span>
+and right with the chance
+<span class="keep"><span class="tex">x</span>,</span>
+and after 4 steps he reaches a handle. Along a way his chances are
+multiplied, and different ways are added, just as the shares are. So the
+weight of a handle is his chance to arrive there. The middle handle
+needs 2 steps to the right and 2 to the left. There are 6 such ways, and
+at
+<span class="tex">x=0.3</span>
+its weight is
+<span class="keep"><span class="tex">6\cdot0.3^2\cdot0.7^2</span>,</span>
+about 0.26. All five weights are there about
+<span class="keep"><span class="tex">0.24</span>,</span>
+<span class="keep"><span class="tex">0.41</span>,</span>
+<span class="keep"><span class="tex">0.26</span>,</span>
+<span class="tex">0.08</span>
+and
+<span class="keep"><span class="tex">0.01</span>.</span>
+Together they are 1.</p>
+<p>The curve that is made in this way is the <strong>Bernstein
+polynomial</strong> of the valley, of degree at most 4. With
+<span class="tex">n+1</span>
+handles it has degree at most
+<span class="keep"><span class="tex">n</span>.</span></p>
+<h2 id="why-the-wire-comes-close">Why the wire comes close</h2>
+<p>After
+<span class="tex">n</span>
+steps with the chance
+<span class="tex">x</span>
+the traveller has gone right about
+<span class="tex">nx</span>
+times. So he arrives near the place
+<span class="keep"><span class="tex">x</span>,</span>
+and the more steps, the more sharply he does so. The wire listens mainly
+to the handles that stand nearby.</p>
+<figure>
+<img alt="Figure 4. The weights of the handles at the place 0.3, for 5, 17 and 65 handles. Blue handles are less than 0.1 away. The bars get lower, because more handles share the weight 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree bar charts of weights at the place 0.3. With more handles the weights crowd around 0.3%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Ctext x='122' y='26' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5 handles%3C/text%3E%3Cline x1='24' y1='220' x2='220' y2='220' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Crect x='15' y='133.56' width='18' height='86.44' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='64' y='71.82' width='18' height='148.18' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='113' y='124.74' width='18' height='95.26' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='162' y='192.78' width='18' height='27.22' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='211' y='217.08' width='18' height='2.92' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='24' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='82.8' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E0.3%3C/text%3E%3Ctext x='220' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='122' y='266' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Efar ones: 0.59%3C/text%3E%3Ctext x='350' y='26' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E17 handles%3C/text%3E%3Cline x1='252' y1='220' x2='448' y2='220' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Crect x='247.31' y='218.8' width='9.38' height='1.2' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='259.56' y='211.8' width='9.38' height='8.2' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='271.81' y='193.63' width='9.38' height='26.37' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='284.06' y='167.26' width='9.38' height='52.74' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='296.31' y='146.54' width='9.38' height='73.46' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='308.56' y='144.44' width='9.38' height='75.56' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='320.81' y='160.63' width='9.38' height='59.37' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='333.06' y='183.65' width='9.38' height='36.35' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='345.31' y='202.48' width='9.38' height='17.52' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='357.56' y='213.32' width='9.38' height='6.68' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='369.81' y='218' width='9.38' height='2' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='382.06' y='219.53' width='9.38' height='0.47' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='252' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='310.8' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E0.3%3C/text%3E%3Ctext x='448' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='350' y='266' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Efar ones: 0.42%3C/text%3E%3Ctext x='578' y='26' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E65 handles%3C/text%3E%3Cline x1='480' y1='220' x2='676' y2='220' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Crect x='503.33' y='219.78' width='2.34' height='0.22' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='506.39' y='219.41' width='2.34' height='0.59' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='509.45' y='218.61' width='2.34' height='1.39' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='512.52' y='217.07' width='2.34' height='2.93' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='515.58' y='214.46' width='2.34' height='5.54' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='518.64' y='210.51' width='2.34' height='9.49' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='521.7' y='205.18' width='2.34' height='14.82' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='524.77' y='198.83' width='2.34' height='21.17' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='527.83' y='192.21' width='2.34' height='27.79' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='530.89' y='186.38' width='2.34' height='33.62' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='533.95' y='182.37' width='2.34' height='37.63' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='537.02' y='180.96' width='2.34' height='39.04' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='540.08' y='182.35' width='2.34' height='37.65' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='543.14' y='186.19' width='2.34' height='33.81' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='546.2' y='191.68' width='2.34' height='28.32' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='549.27' y='197.84' width='2.34' height='22.16' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='552.33' y='203.77' width='2.34' height='16.23' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='555.39' y='208.87' width='2.34' height='11.13' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='558.45' y='212.85' width='2.34' height='7.15' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='561.52' y='215.69' width='2.34' height='4.31' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='564.58' y='217.56' width='2.34' height='2.44' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='567.64' y='218.7' width='2.34' height='1.3' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='570.7' y='219.35' width='2.34' height='0.65' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='573.77' y='219.69' width='2.34' height='0.31' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='480' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='538.8' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E0.3%3C/text%3E%3Ctext x='676' y='242' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='578' y='266' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Efar ones: 0.08%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The weights of the handles at
+the place 0.3, for 5, 17 and 65 handles. Blue handles are less than 0.1
+away. The bars get lower, because more handles share the weight
+1.</figcaption>
+</figure>
+<p>How close is close enough? Let a gap be given, and divide it into two
+halves. We sort the handles into near ones and far ones.</p>
+<p><em>Near handles.</em> The board has two ends, and they belong to it.
+So for a hill without a jump one width
+<span class="tex">d</span>
+serves the whole board: any two places less than
+<span class="tex">d</span>
+apart differ in height by less than half the gap. Chapter 6 called this
+uniform continuity. All handles nearer than
+<span class="tex">d</span>
+therefore stand almost at the right height, and their average is wrong
+by less than half the gap.</p>
+<p><em>Far handles.</em> They may stand at quite wrong heights, but the
+error of each is at most twice the largest height of the hill, and a
+largest height exists (Chapter 6). What saves us is that they weigh
+little. Take the distance from
+<span class="tex">x</span>
+to the handle where the traveller arrives, and square it. The average of
+this square is
+<span class="keep"><span class="tex">\frac{x(1-x)}n</span>.</span>
+We take this formula on trust here.</p>
+<p>Try it with
+<span class="tex">n=100</span>
+at
+<span class="keep"><span class="tex">x=\frac12</span>.</span>
+The average square is
+<span class="keep"><span class="tex">\frac{0.25}{100}=0.0025</span>.</span>
+Call a handle far if it is at least
+<span class="tex">0.1</span>
+away. Its square is then at least
+<span class="keep"><span class="tex">0.01</span>.</span>
+If the far handles had the weight
+<span class="tex">W</span>
+together, they alone would bring at least
+<span class="tex">W\cdot0.01</span>
+into the average. But the whole average is only
+<span class="keep"><span class="tex">0.0025</span>,</span>
+so
+<span class="tex">W</span>
+is at most
+<span class="keep"><span class="tex">\frac14</span>.</span>
+With
+<span class="tex">n=1000</span>
+it is at most
+<span class="keep"><span class="tex">\frac1{40}</span>.</span></p>
+<p>In general the average square is at most
+<span class="keep"><span class="tex">\frac1{4n}</span>,</span>
+because
+<span class="tex">x(1-x)</span>
+is largest in the middle, where it is
+<span class="keep"><span class="tex">\frac14</span>.</span>
+A far handle has a square of at least
+<span class="keep"><span class="tex">d^2</span>.</span>
+So the weight of all far handles together is at most</p>
+<div class="tex-d">\frac1{4nd^2}.</div>
+<p>Their part of the error is at most this weight times twice the
+largest height. With
+<span class="tex">n</span>
+large enough, that is less than the second half of the gap. Neither
+<span class="tex">d</span>
+nor
+<span class="tex">\frac1{4nd^2}</span>
+depends on
+<span class="keep"><span class="tex">x</span>,</span>
+so the same
+<span class="tex">n</span>
+serves all places. That is a common day, and the wires converge
+<strong>uniformly</strong> to the hill.</p>
+<p>We have used nothing about the hill except that it has no jump on a
+board with both its ends. So each such hill, even the one that is smooth
+nowhere, has a polynomial as close to it as one likes, at all places at
+once. This is <strong>Weierstrass’s approximation theorem</strong>.</p>
+<figure>
+<img alt="Figure 5. The hill with no smooth place and two of its wires, with 17 and with 257 handles." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 410' width='700' height='410' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe hill with bumps on bumps and two smooth curves that follow it. The curve with 257 handles is nearer than the one with 17%3C/title%3E%3Crect width='700' height='410' fill='%23fff'/%3E%3Cline x1='70' y1='340' x2='530' y2='340' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='345' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='267.5' x2='530' y2='267.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='272.5' fill='%23666' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='70' y1='195' x2='530' y2='195' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='200' fill='%23666' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='70' y1='122.5' x2='530' y2='122.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='127.5' fill='%23666' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='70' y1='50' x2='530' y2='50' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='61' y='55' fill='%23666' text-anchor='end' font-size='14'%3E0.8%3C/text%3E%3Cline x1='70' y1='340' x2='70' y2='345' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='361' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='185' y1='340' x2='185' y2='345' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='185' y='361' fill='%23666' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='300' y1='340' x2='300' y2='345' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='300' y='361' fill='%23666' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='415' y1='340' x2='415' y2='345' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='415' y='361' fill='%23666' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='530' y1='340' x2='530' y2='345' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='530' y='361' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='340' x2='530' y2='340' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='340' x2='70' y2='44' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='300' y='382' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplace x (m)%3C/text%3E%3Ctext x='40' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight (m)%3C/text%3E%3Cpolyline points='70,340 70.9,333.63 71.8,328.67 72.7,323.72 73.59,320.18 74.49,315.22 75.39,311.68 76.29,308.14 77.19,306.02 78.09,301.06 78.98,297.52 79.88,293.98 80.78,291.86 81.68,288.32 82.58,286.19 83.48,284.07 84.38,283.36 85.27,278.4 86.17,274.86 87.07,271.32 87.97,269.2 88.87,265.66 89.77,263.54 90.66,261.41 91.56,260.7 92.46,257.16 93.36,255.04 94.26,252.92 95.16,252.21 96.05,250.08 96.95,249.38 97.85,248.67 98.75,249.38 99.65,244.42 100.55,240.88 101.45,237.34 102.34,235.21 103.24,231.67 104.14,229.55 105.04,227.43 105.94,226.72 106.84,223.18 107.73,221.05 108.63,218.93 109.53,218.22 110.43,216.1 111.33,215.39 112.23,214.68 113.12,215.39 114.02,211.85 114.92,209.73 115.82,207.6 116.72,206.89 117.62,204.77 118.52,204.06 119.41,203.35 120.31,204.06 121.21,201.94 122.11,201.23 123.01,200.52 123.91,201.23 124.8,200.52 125.7,201.23 126.6,201.94 127.5,204.06 128.4,199.11 129.3,195.57 130.2,192.03 131.09,189.9 131.99,186.36 132.89,184.24 133.79,182.11 134.69,181.41 135.59,177.87 136.48,175.74 137.38,173.62 138.28,172.91 139.18,170.79 140.08,170.08 140.98,169.37 141.88,170.08 142.77,166.54 143.67,164.41 144.57,162.29 145.47,161.58 146.37,159.46 147.27,158.75 148.16,158.04 149.06,158.75 149.96,156.63 150.86,155.92 151.76,155.21 152.66,155.92 153.55,155.21 154.45,155.92 155.35,156.63 156.25,158.75 157.15,155.21 158.05,153.09 158.95,150.96 159.84,150.25 160.74,148.13 161.64,147.42 162.54,146.71 163.44,147.42 164.34,145.3 165.23,144.59 166.13,143.88 167.03,144.59 167.93,143.88 168.83,144.59 169.73,145.3 170.62,147.42 171.52,145.3 172.42,144.59 173.32,143.88 174.22,144.59 175.12,143.88 176.02,144.59 176.91,145.3 177.81,147.42 178.71,146.71 179.61,147.42 180.51,148.13 181.41,150.25 182.3,150.96 183.2,153.09 184.1,155.21 185,158.75 185.9,153.79 186.8,150.25 187.7,146.71 188.59,144.59 189.49,141.05 190.39,138.93 191.29,136.8 192.19,136.09 193.09,132.55 193.98,130.43 194.88,128.31 195.78,127.6 196.68,125.47 197.58,124.77 198.48,124.06 199.38,124.77 200.27,121.23 201.17,119.1 202.07,116.98 202.97,116.27 203.87,114.15 204.77,113.44 205.66,112.73 206.56,113.44 207.46,111.31 208.36,110.61 209.26,109.9 210.16,110.61 211.05,109.9 211.95,110.61 212.85,111.31 213.75,113.44 214.65,109.9 215.55,107.77 216.45,105.65 217.34,104.94 218.24,102.82 219.14,102.11 220.04,101.4 220.94,102.11 221.84,99.99 222.73,99.28 223.63,98.57 224.53,99.28 225.43,98.57 226.33,99.28 227.23,99.99 228.12,102.11 229.02,99.99 229.92,99.28 230.82,98.57 231.72,99.28 232.62,98.57 233.52,99.28 234.41,99.99 235.31,102.11 236.21,101.4 237.11,102.11 238.01,102.82 238.91,104.94 239.8,105.65 240.7,107.77 241.6,109.9 242.5,113.44 243.4,109.9 244.3,107.77 245.2,105.65 246.09,104.94 246.99,102.82 247.89,102.11 248.79,101.4 249.69,102.11 250.59,99.99 251.48,99.28 252.38,98.57 253.28,99.28 254.18,98.57 255.08,99.28 255.98,99.99 256.88,102.11 257.77,99.99 258.67,99.28 259.57,98.57 260.47,99.28 261.37,98.57 262.27,99.28 263.16,99.99 264.06,102.11 264.96,101.4 265.86,102.11 266.76,102.82 267.66,104.94 268.55,105.65 269.45,107.77 270.35,109.9 271.25,113.44 272.15,111.31 273.05,110.61 273.95,109.9 274.84,110.61 275.74,109.9 276.64,110.61 277.54,111.31 278.44,113.44 279.34,112.73 280.23,113.44 281.13,114.15 282.03,116.27 282.93,116.98 283.83,119.1 284.73,121.23 285.62,124.77 286.52,124.06 287.42,124.77 288.32,125.47 289.22,127.6 290.12,128.31 291.02,130.43 291.91,132.55 292.81,136.09 293.71,136.8 294.61,138.93 295.51,141.05 296.41,144.59 297.3,146.71 298.2,150.25 299.1,153.79 300,158.75 300.9,153.79 301.8,150.25 302.7,146.71 303.59,144.59 304.49,141.05 305.39,138.93 306.29,136.8 307.19,136.09 308.09,132.55 308.98,130.43 309.88,128.31 310.78,127.6 311.68,125.47 312.58,124.77 313.48,124.06 314.38,124.77 315.27,121.23 316.17,119.1 317.07,116.98 317.97,116.27 318.87,114.15 319.77,113.44 320.66,112.73 321.56,113.44 322.46,111.31 323.36,110.61 324.26,109.9 325.16,110.61 326.05,109.9 326.95,110.61 327.85,111.31 328.75,113.44 329.65,109.9 330.55,107.77 331.45,105.65 332.34,104.94 333.24,102.82 334.14,102.11 335.04,101.4 335.94,102.11 336.84,99.99 337.73,99.28 338.63,98.57 339.53,99.28 340.43,98.57 341.33,99.28 342.23,99.99 343.12,102.11 344.02,99.99 344.92,99.28 345.82,98.57 346.72,99.28 347.62,98.57 348.52,99.28 349.41,99.99 350.31,102.11 351.21,101.4 352.11,102.11 353.01,102.82 353.91,104.94 354.8,105.65 355.7,107.77 356.6,109.9 357.5,113.44 358.4,109.9 359.3,107.77 360.2,105.65 361.09,104.94 361.99,102.82 362.89,102.11 363.79,101.4 364.69,102.11 365.59,99.99 366.48,99.28 367.38,98.57 368.28,99.28 369.18,98.57 370.08,99.28 370.98,99.99 371.88,102.11 372.77,99.99 373.67,99.28 374.57,98.57 375.47,99.28 376.37,98.57 377.27,99.28 378.16,99.99 379.06,102.11 379.96,101.4 380.86,102.11 381.76,102.82 382.66,104.94 383.55,105.65 384.45,107.77 385.35,109.9 386.25,113.44 387.15,111.31 388.05,110.61 388.95,109.9 389.84,110.61 390.74,109.9 391.64,110.61 392.54,111.31 393.44,113.44 394.34,112.73 395.23,113.44 396.13,114.15 397.03,116.27 397.93,116.98 398.83,119.1 399.73,121.23 400.62,124.77 401.52,124.06 402.42,124.77 403.32,125.47 404.22,127.6 405.12,128.31 406.02,130.43 406.91,132.55 407.81,136.09 408.71,136.8 409.61,138.93 410.51,141.05 411.41,144.59 412.3,146.71 413.2,150.25 414.1,153.79 415,158.75 415.9,155.21 416.8,153.09 417.7,150.96 418.59,150.25 419.49,148.13 420.39,147.42 421.29,146.71 422.19,147.42 423.09,145.3 423.98,144.59 424.88,143.88 425.78,144.59 426.68,143.88 427.58,144.59 428.48,145.3 429.38,147.42 430.27,145.3 431.17,144.59 432.07,143.88 432.97,144.59 433.87,143.88 434.77,144.59 435.66,145.3 436.56,147.42 437.46,146.71 438.36,147.42 439.26,148.13 440.16,150.25 441.05,150.96 441.95,153.09 442.85,155.21 443.75,158.75 444.65,156.63 445.55,155.92 446.45,155.21 447.34,155.92 448.24,155.21 449.14,155.92 450.04,156.63 450.94,158.75 451.84,158.04 452.73,158.75 453.63,159.46 454.53,161.58 455.43,162.29 456.33,164.41 457.23,166.54 458.12,170.08 459.02,169.37 459.92,170.08 460.82,170.79 461.72,172.91 462.62,173.62 463.52,175.74 464.41,177.87 465.31,181.41 466.21,182.11 467.11,184.24 468.01,186.36 468.91,189.9 469.8,192.03 470.7,195.57 471.6,199.11 472.5,204.06 473.4,201.94 474.3,201.23 475.2,200.52 476.09,201.23 476.99,200.52 477.89,201.23 478.79,201.94 479.69,204.06 480.59,203.35 481.48,204.06 482.38,204.77 483.28,206.89 484.18,207.6 485.08,209.73 485.98,211.85 486.88,215.39 487.77,214.68 488.67,215.39 489.57,216.1 490.47,218.22 491.37,218.93 492.27,221.05 493.16,223.18 494.06,226.72 494.96,227.43 495.86,229.55 496.76,231.67 497.66,235.21 498.55,237.34 499.45,240.88 500.35,244.42 501.25,249.38 502.15,248.67 503.05,249.38 503.95,250.08 504.84,252.21 505.74,252.92 506.64,255.04 507.54,257.16 508.44,260.7 509.34,261.41 510.23,263.54 511.13,265.66 512.03,269.2 512.93,271.32 513.83,274.86 514.73,278.4 515.62,283.36 516.52,284.07 517.42,286.19 518.32,288.32 519.22,291.86 520.12,293.98 521.02,297.52 521.91,301.06 522.81,306.02 523.71,308.14 524.61,311.68 525.51,315.22 526.41,320.18 527.3,323.72 528.2,328.67 529.1,333.63 530,340' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='70,340 72.3,332.88 74.6,326.02 76.9,319.4 79.2,313 81.5,306.81 83.8,300.82 86.1,295.03 88.4,289.41 90.7,283.97 93,278.7 95.3,273.59 97.6,268.63 99.9,263.82 102.2,259.15 104.5,254.62 106.8,250.22 109.1,245.95 111.4,241.81 113.7,237.78 116,233.86 118.3,230.06 120.6,226.36 122.9,222.77 125.2,219.27 127.5,215.88 129.8,212.57 132.1,209.36 134.4,206.24 136.7,203.2 139,200.24 141.3,197.36 143.6,194.56 145.9,191.84 148.2,189.19 150.5,186.61 152.8,184.1 155.1,181.66 157.4,179.28 159.7,176.97 162,174.73 164.3,172.55 166.6,170.43 168.9,168.37 171.2,166.37 173.5,164.43 175.8,162.55 178.1,160.73 180.4,158.96 182.7,157.25 185,155.6 187.3,154 189.6,152.46 191.9,150.97 194.2,149.54 196.5,148.16 198.8,146.83 201.1,145.55 203.4,144.33 205.7,143.15 208,142.03 210.3,140.95 212.6,139.93 214.9,138.95 217.2,138.02 219.5,137.13 221.8,136.29 224.1,135.5 226.4,134.74 228.7,134.03 231,133.36 233.3,132.73 235.6,132.14 237.9,131.59 240.2,131.07 242.5,130.59 244.8,130.14 247.1,129.72 249.4,129.33 251.7,128.97 254,128.64 256.3,128.33 258.6,128.05 260.9,127.8 263.2,127.56 265.5,127.35 267.8,127.16 270.1,126.99 272.4,126.83 274.7,126.69 277,126.57 279.3,126.46 281.6,126.37 283.9,126.29 286.2,126.22 288.5,126.16 290.8,126.11 293.1,126.08 295.4,126.05 297.7,126.04 300,126.03 302.3,126.04 304.6,126.05 306.9,126.08 309.2,126.11 311.5,126.16 313.8,126.22 316.1,126.29 318.4,126.37 320.7,126.46 323,126.57 325.3,126.69 327.6,126.83 329.9,126.99 332.2,127.16 334.5,127.35 336.8,127.56 339.1,127.8 341.4,128.05 343.7,128.33 346,128.64 348.3,128.97 350.6,129.33 352.9,129.72 355.2,130.14 357.5,130.59 359.8,131.07 362.1,131.59 364.4,132.14 366.7,132.73 369,133.36 371.3,134.03 373.6,134.74 375.9,135.5 378.2,136.29 380.5,137.13 382.8,138.02 385.1,138.95 387.4,139.93 389.7,140.95 392,142.03 394.3,143.15 396.6,144.33 398.9,145.55 401.2,146.83 403.5,148.16 405.8,149.54 408.1,150.97 410.4,152.46 412.7,154 415,155.6 417.3,157.25 419.6,158.96 421.9,160.73 424.2,162.55 426.5,164.43 428.8,166.37 431.1,168.37 433.4,170.43 435.7,172.55 438,174.73 440.3,176.97 442.6,179.28 444.9,181.66 447.2,184.1 449.5,186.61 451.8,189.19 454.1,191.84 456.4,194.56 458.7,197.36 461,200.24 463.3,203.2 465.6,206.24 467.9,209.36 470.2,212.57 472.5,215.88 474.8,219.27 477.1,222.77 479.4,226.36 481.7,230.06 484,233.86 486.3,237.78 488.6,241.81 490.9,245.95 493.2,250.22 495.5,254.62 497.8,259.15 500.1,263.82 502.4,268.63 504.7,273.59 507,278.7 509.3,283.97 511.6,289.41 513.9,295.03 516.2,300.82 518.5,306.81 520.8,313 523.1,319.4 525.4,326.02 527.7,332.88 530,340' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpolyline points='70,340 72.3,327.2 74.6,316.56 76.9,307.18 79.2,298.69 81.5,290.85 83.8,283.49 86.1,276.56 88.4,270.07 90.7,263.98 93,258.23 95.3,252.69 97.6,247.27 99.9,241.93 102.2,236.7 104.5,231.66 106.8,226.88 109.1,222.42 111.4,218.29 113.7,214.48 116,210.92 118.3,207.55 120.6,204.24 122.9,200.92 125.2,197.52 127.5,193.98 129.8,190.33 132.1,186.58 134.4,182.8 136.7,179.06 139,175.43 141.3,171.98 143.6,168.74 145.9,165.74 148.2,163 150.5,160.52 152.8,158.28 155.1,156.27 157.4,154.5 159.7,152.93 162,151.58 164.3,150.4 166.6,149.38 168.9,148.48 171.2,147.65 173.5,146.81 175.8,145.92 178.1,144.9 180.4,143.69 182.7,142.25 185,140.56 187.3,138.61 189.6,136.42 191.9,134.03 194.2,131.48 196.5,128.84 198.8,126.16 201.1,123.5 203.4,120.92 205.7,118.45 208,116.13 210.3,113.99 212.6,112.05 214.9,110.31 217.2,108.79 219.5,107.48 221.8,106.38 224.1,105.48 226.4,104.77 228.7,104.22 231,103.82 233.3,103.53 235.6,103.35 237.9,103.23 240.2,103.18 242.5,103.17 244.8,103.2 247.1,103.29 249.4,103.44 251.7,103.66 254,103.99 256.3,104.44 258.6,105.03 260.9,105.79 263.2,106.72 265.5,107.84 267.8,109.14 270.1,110.63 272.4,112.29 274.7,114.09 277,116.02 279.3,118.03 281.6,120.07 283.9,122.09 286.2,124.03 288.5,125.82 290.8,127.4 293.1,128.7 295.4,129.68 297.7,130.28 300,130.48 302.3,130.28 304.6,129.68 306.9,128.7 309.2,127.4 311.5,125.82 313.8,124.03 316.1,122.09 318.4,120.07 320.7,118.03 323,116.02 325.3,114.09 327.6,112.29 329.9,110.63 332.2,109.14 334.5,107.84 336.8,106.72 339.1,105.79 341.4,105.03 343.7,104.44 346,103.99 348.3,103.66 350.6,103.44 352.9,103.29 355.2,103.2 357.5,103.17 359.8,103.18 362.1,103.23 364.4,103.35 366.7,103.53 369,103.82 371.3,104.22 373.6,104.77 375.9,105.48 378.2,106.38 380.5,107.48 382.8,108.79 385.1,110.31 387.4,112.05 389.7,113.99 392,116.13 394.3,118.45 396.6,120.92 398.9,123.5 401.2,126.16 403.5,128.84 405.8,131.48 408.1,134.03 410.4,136.42 412.7,138.61 415,140.56 417.3,142.25 419.6,143.69 421.9,144.9 424.2,145.92 426.5,146.81 428.8,147.65 431.1,148.48 433.4,149.38 435.7,150.4 438,151.58 440.3,152.93 442.6,154.5 444.9,156.27 447.2,158.28 449.5,160.52 451.8,163 454.1,165.74 456.4,168.74 458.7,171.98 461,175.43 463.3,179.06 465.6,182.8 467.9,186.58 470.2,190.33 472.5,193.98 474.8,197.52 477.1,200.92 479.4,204.24 481.7,207.55 484,210.92 486.3,214.48 488.6,218.29 490.9,222.42 493.2,226.88 495.5,231.66 497.8,236.7 500.1,241.93 502.4,247.27 504.7,252.69 507,258.23 509.3,263.98 511.6,270.07 513.9,276.56 516.2,283.49 518.5,290.85 520.8,298.69 523.1,307.18 525.4,316.56 527.7,327.2 530,340' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cline x1='552' y1='110' x2='576' y2='110' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='586' y='115' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe hill%3C/text%3E%3Cline x1='552' y1='132' x2='576' y2='132' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='586' y='137' fill='%232b2b2b' text-anchor='start' font-size='15'%3E257 handles%3C/text%3E%3Cline x1='552' y1='154' x2='576' y2='154' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='586' y='159' fill='%232b2b2b' text-anchor='start' font-size='15'%3E17 handles%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The hill with no smooth place
+and two of its wires, with 17 and with 257 handles.</figcaption>
+</figure>
+<h2 id="the-price-and-the-edge-of-the-board">The price, and the edge of
+the board</h2>
+<p>The wire is reliable, but it is not fast. For the valley the largest
+gap is at the bottom: 0.188 metres with
+<span class="keep"><span class="tex">n=4</span>,</span>
+then 0.098 with
+<span class="keep"><span class="tex">n=16</span>,</span>
+0.050 with
+<span class="tex">n=64</span>
+and 0.025 with
+<span class="keep"><span class="tex">n=256</span>.</span>
+Four times as many handles halve the gap. For the hill it is worse. With
+257 handles the wire is still wrong by about 8 centimetres, and the
+museum had asked for one millimetre. The theorem says that a millimetre
+can be reached. It does not say at what price: even with 16 million
+handles the wire is more than a millimetre too high at the middle of the
+hill.</p>
+<p>There are thriftier polynomials. Oliver’s curve through all points
+becomes good if the points stand closer together towards both ends, in
+the right way. For the valley with 21 points the largest gap is then 1.5
+centimetres instead of 48 metres. For the hill with 257 points it is
+just under 1 centimetre.</p>
+<p>The condition about the ends is needed. Take the height
+<span class="tex">\frac1x</span>
+on the board from 0 to 1 without the place 0. It has no jump, but it
+rises beyond every number near 0. A polynomial stays below some height
+on the whole board. So somewhere the gap between them is more than one
+metre, whatever polynomial one takes.</p>
+<p>What the wire is good at is being led. Professor Abel, who had come
+to see the machine, pulled at one handle, and the whole curve followed
+softly. If the handles may also move sideways, a few of them make a
+rounded shape. Many drawing programs work like this, and so are the
+outlines of letters on a screen described, with three or four handles
+for each piece. Take that on trust, or open a drawing program and look
+for the handles.</p>
+<figure>
+<img alt="Figure 6. One arch of a letter, made with four handles. The threads are drawn for one place." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EAn arch drawn with four handles, two at its feet and two above. Threads and beads lead to one point of the arch%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cpolyline points='210,270 209.43,266.57 208.9,263.16 208.43,259.79 208,256.45 207.63,253.14 207.3,249.87 207.02,246.62 206.79,243.41 206.61,240.23 206.47,237.08 206.38,233.97 206.34,230.88 206.34,227.83 206.39,224.81 206.48,221.82 206.61,218.86 206.79,215.94 207.01,213.05 207.27,210.19 207.58,207.36 207.93,204.57 208.32,201.8 208.75,199.07 209.22,196.38 209.73,193.71 210.28,191.08 210.86,188.48 211.49,185.91 212.16,183.38 212.86,180.88 213.6,178.41 214.37,175.97 215.18,173.57 216.03,171.2 216.91,168.87 217.83,166.56 218.78,164.29 219.77,162.05 220.79,159.85 221.84,157.68 222.92,155.54 224.04,153.44 225.19,151.37 226.37,149.33 227.58,147.33 228.81,145.36 230.08,143.42 231.38,141.52 232.71,139.65 234.06,137.81 235.45,136.01 236.85,134.24 238.29,132.51 239.75,130.81 241.24,129.14 242.76,127.51 244.3,125.91 245.86,124.35 247.45,122.82 249.06,121.32 250.69,119.86 252.35,118.43 254.03,117.04 255.73,115.68 257.45,114.35 259.2,113.06 260.96,111.81 262.74,110.59 264.55,109.4 266.37,108.25 268.21,107.13 270.07,106.05 271.94,105 273.83,103.99 275.74,103.01 277.67,102.06 279.61,101.16 281.56,100.28 283.53,99.44 285.52,98.64 287.52,97.87 289.53,97.14 291.56,96.44 293.59,95.78 295.64,95.15 297.7,94.56 299.78,94 301.86,93.48 303.95,92.99 306.05,92.54 308.16,92.13 310.28,91.75 312.41,91.4 314.55,91.1 316.69,90.82 318.84,90.59 321,90.39 323.16,90.22 325.33,90.09 327.5,90 329.68,89.94 331.86,89.92 334.04,89.94 336.23,89.99 338.42,90.08 340.61,90.2 342.81,90.36 345,90.56 347.2,90.79 349.4,91.06 351.59,91.36 353.79,91.7 355.98,92.08 358.18,92.5 360.37,92.95 362.56,93.44 364.74,93.96 366.93,94.53 369.11,95.12 371.28,95.76 373.45,96.43 375.61,97.14 377.77,97.89 379.92,98.67 382.07,99.49 384.21,100.35 386.34,101.24 388.46,102.18 390.58,103.15 392.68,104.15 394.78,105.2 396.86,106.28 398.94,107.4 401,108.55 403.06,109.75 405.1,110.98 407.13,112.25 409.15,113.55 411.15,114.9 413.14,116.28 415.12,117.7 417.08,119.16 419.02,120.65 420.95,122.19 422.87,123.76 424.77,125.37 426.65,127.02 428.51,128.7 430.36,130.43 432.19,132.19 434,133.99 435.79,135.83 437.56,137.7 439.31,139.62 441.04,141.57 442.75,143.57 444.43,145.6 446.1,147.67 447.74,149.77 449.36,151.92 450.96,154.11 452.53,156.33 454.08,158.59 455.6,160.89 457.1,163.23 458.57,165.61 460.02,168.03 461.44,170.49 462.83,172.99 464.19,175.52 465.53,178.1 466.84,180.71 468.12,183.36 469.37,186.06 470.59,188.79 471.78,191.56 472.93,194.37 474.06,197.22 475.16,200.11 476.22,203.04 477.25,206.01 478.25,209.02 479.21,212.07 480.14,215.15 481.04,218.28 481.9,221.45 482.72,224.66 483.51,227.9 484.26,231.19 484.98,234.52 485.66,237.88 486.3,241.29 486.9,244.74 487.46,248.23 487.98,251.76 488.47,255.32 488.91,258.93 489.32,262.58 489.68,266.27 490,270' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='5' stroke-linejoin='round'/%3E%3Cpolyline points='210,270 170,40 470,20 490,270' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='194,178 290,32 478,120' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='194' cy='178' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='290' cy='32' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='478' cy='120' r='5' fill='%232a6fbb'/%3E%3Cpolyline points='232.4,119.6 365.2,67.2' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='232.4' cy='119.6' r='5' fill='%23d9730d'/%3E%3Ccircle cx='365.2' cy='67.2' r='5' fill='%23d9730d'/%3E%3Ccircle cx='285.52' cy='98.64' r='7' fill='%23c2410c'/%3E%3Ccircle cx='210' cy='270' r='8' fill='%23d9730d'/%3E%3Ccircle cx='170' cy='40' r='8' fill='%23d9730d'/%3E%3Ccircle cx='470' cy='20' r='8' fill='%23d9730d'/%3E%3Ccircle cx='490' cy='270' r='8' fill='%23d9730d'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. One arch of a letter, made with
+four handles. The threads are drawn for one place.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Wire</strong></p>
+<div class="line-block">It does not touch all those it hears,<br>
+    It bends to each a bit.<br>
+The near ones shout into its ears,<br>
+    The far ones talk to it.<br>
+<br>
+More handles, and at every place<br>
+    The gap gets small at last.<br>
+The wire comes at its own pace,<br>
+    And that is not so fast.</div>
+</div>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The gap has two parts. The near handles need a hill without a jump and a board with ends, the far handles need many steps." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 178' width='700' height='178' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA map: the average divides into near handles and far handles, and both parts lead to one number n for all places%3C/title%3E%3Crect width='700' height='178' fill='%23fff'/%3E%3Crect x='12' y='56' width='204' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='114' y='84' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EAn average%3C/text%3E%3Ctext x='114' y='106' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eof all the handles%3C/text%3E%3Crect x='248' y='12' width='204' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='40' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3ENear handles%3C/text%3E%3Ctext x='350' y='62' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone width d for the board%3C/text%3E%3Crect x='248' y='100' width='204' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='128' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EFar handles%3C/text%3E%3Ctext x='350' y='150' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Elittle weight if n is large%3C/text%3E%3Crect x='484' y='56' width='204' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='586' y='84' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EOne n for all places%3C/text%3E%3Ctext x='586' y='106' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea polynomial close by%3C/text%3E%3Cline x1='219' y1='89' x2='239.91' y2='53.61' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='245,45 243.67,56.99 235.14,51.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='219' y1='89' x2='239.91' y2='124.39' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='245,133 235.14,126.05 243.67,121.01' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='455' y1='45' x2='475.91' y2='80.39' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='481,89 471.14,82.05 479.67,77.01' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='455' y1='133' x2='475.91' y2='97.61' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='481,89 479.67,100.99 471.14,95.95' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The gap has two parts. The near
+handles need a hill without a jump and a board with ends, the far
+handles need many steps.</figcaption>
+</figure>
+<p>The schools got hills cut along Oliver’s curve with 257 points, and
+the museum got an honest letter. “The gap is one centimetre, not one
+millimetre,” wrote Vessolm. “A polynomial for your millimetre exists. It
+needs more handles than my machine can hold.”</p>
+<p>Seven boards now hang in the workshop. Oliver walked past them and
+said that from now on he would name a common day for every hill that
+anybody showed him. “Good,” said Alice, and she picked up a pencil. “I
+choose the hill, you name the day. Do you think I can still find a late
+place?”</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Def.</strong> For a function
+<span class="tex">f</span>
+on
+<span class="tex">[0,1]</span>
+and
+<span class="tex">n\ge1</span>
+the <strong>Bernstein polynomial</strong> is
+<span class="keep"><span class="tex">B_nf(x)=\sum_{k=0}^nf\big(\tfrac kn\big)\binom nkx^k(1-x)^{n-k}</span>.</span></p>
+<p><strong>Weierstrass’s theorem.</strong> If
+<span class="tex">f</span>
+is continuous on
+<span class="keep"><span class="tex">[a,b]</span>,</span>
+then for each
+<span class="tex">\varepsilon&gt;0</span>
+there is a polynomial
+<span class="tex">p</span>
+with
+<span class="tex">|f(x)-p(x)|&lt;\varepsilon</span>
+for all
+<span class="keep"><span class="tex">x\in[a,b]</span>.</span>
+On
+<span class="keep"><span class="tex">[0,1]</span>:</span>
+<span class="tex">B_nf\to f</span>
+uniformly.</p>
+<p><strong>Reason.</strong> Let
+<span class="keep"><span class="tex">|f|\le M</span>,</span>
+and let
+<span class="tex">\delta</span>
+belong to
+<span class="tex">\frac\varepsilon2</span>
+in the uniform continuity of
+<span class="keep"><span class="tex">f</span>.</span>
+Then for all
+<span class="tex">x\in[0,1]</span>
+</p>
+<div class="tex-d">|B_nf(x)-f(x)|\le\underbrace{\frac\varepsilon2}_{\text{near}}+\underbrace{2M\cdot\frac1{4n\delta^2}}_{\text{far}}.</div>
+</blockquote>
+<p><span class="tex">f\big(\frac kn\big)</span>
+is the height of the handle with number
+<span class="keep"><span class="tex">k</span>,</span>
+counted from 0.
+<span class="tex">\binom nk</span>
+counts the ways with
+<span class="tex">k</span>
+steps to the right, and
+<span class="tex">\binom nkx^k(1-x)^{n-k}</span>
+is the weight. The weights are not negative and their sum is 1. The
+Greek letter
+<span class="tex">\varepsilon</span>
+is the allowed gap, and
+<span class="tex">\delta</span>
+is the width
+<span class="tex">d</span>
+of the story. For
+<span class="tex">n&gt;\frac M{\varepsilon\delta^2}</span>
+the right side is less than
+<span class="keep"><span class="tex">\varepsilon</span>.</span>
+A board from
+<span class="tex">a</span>
+to
+<span class="tex">b</span>
+is first stretched or squeezed to the length 1. When
+<span class="tex">n</span>
+grows, the constant term stays
+<span class="keep"><span class="tex">f(0)</span>,</span>
+but the other coefficients change in general. So the polynomials
+<span class="tex">B_nf</span>
+are in general not the partial sums of one power series.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Through all points is not close</td>
+<td>The curve as high as a church tower</td>
+<td>Ask about the places between the points</td>
+</tr>
+<tr>
+<td>Threads and beads</td>
+<td>Five, four, three, two, one</td>
+<td>Calculate a Bernstein polynomial by averages only</td>
+</tr>
+<tr>
+<td>Weights</td>
+<td>A traveller who goes right with the chance
+<span class="tex">x</span></td>
+<td>See which handles count</td>
+</tr>
+<tr>
+<td>Near and far</td>
+<td>Blue handles and orange handles</td>
+<td>Split a gap into two halves</td>
+</tr>
+<tr>
+<td>Closed board, no jump</td>
+<td><span class="tex">\frac1x</span>
+climbs away at the edge</td>
+<td>Know when the theorem holds</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Three handles stand on the valley
+<span class="keep"><span class="tex">|x-\frac12|</span>,</span>
+at
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="tex">\frac12</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Find the height of the wire at
+<span class="tex">x=\frac12</span>
+with the threads.</li>
+<li>All handles stand at the same height
+<span class="keep"><span class="tex">c</span>.</span>
+What does the wire do? And if the handles stand on a straight line?</li>
+<li>The wires for
+<span class="tex">n=4,16,64,\ldots</span>
+have a slope everywhere, and they converge uniformly to the valley. Why
+has the valley none at its bottom, and does this contradict Tale
+14.3?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="tex">\frac12,0,\frac12</span>
+becomes
+<span class="tex">\frac14,\frac14</span>
+and then
+<span class="keep"><span class="tex">\frac14</span>.</span>
+The wire is
+<span class="tex">\frac14</span>
+metre high there.</li>
+<li>All beads have the height
+<span class="keep"><span class="tex">c</span>,</span>
+so the wire is level at the height
+<span class="keep"><span class="tex">c</span>.</span>
+On a straight line the beads stay on the line too, and the wire is this
+line.</li>
+<li>Uniform convergence passes on continuity, and the valley is
+continuous. It does not pass on slopes (Tale 14.4). There is no
+contradiction.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Old and young.</strong> Karl Weierstrass published his
+approximation theorem in 1885, when he was 70 years old. Several others
+soon found proofs of their own. One of them was Henri Lebesgue, a
+student of 23 at the École Normale Supérieure in Paris. In 1898 he made
+it his first paper, and he began with the simplest hill that has a
+corner,
+<span class="keep"><span class="tex">|x|</span>.</span>
+The proof with the traveller is by Sergei Bernstein, from the years 1912
+and 1913. He came to it from the theory of chance.</p>
+<p><strong>A curve for the body of a car.</strong> Paul de Casteljau
+began to work for Citroën on 1 April 1958. In the following winter he
+wrote an internal report on curves that are led by points, and in March
+1959 it was registered at the French patent office. “Instead of drawing
+the curve that represented an equation, we had to find the equation that
+defined a form!” he wrote later. The Citroën GS was the first model
+whose whole body was described by mathematics.</p>
+<div class="source">
+<p>Source: A. Pinkus, “Weierstrass and approximation theory” (2000); A.
+Müller on Paul de Casteljau, Computer Aided Geometric Design 113 (2024),
+102366.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/N1/14-06/">← 14.6 The Hill with No Smooth Place</a><a href="/tales/read/N1/">The tales of N1</a><a rel="next" href="/tales/read/N1/14-08/">14.8 The Workshop on Sweeping Day →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.6.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
