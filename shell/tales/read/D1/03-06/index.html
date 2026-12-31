@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Stair in Winter Light: Math 3.0 Tales</title>
+<meta name="description" content="The Stair in Winter Light, a tale of Math 3.0. The City of Bridges, chapter 3: The Stair of Adding Stones.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/03-06/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/03-06/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/03-06/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/03-06/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/03-06/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 3. The Stair of Adding Stones</p>
+<h1>The Stair in Winter Light</h1>
+</header>
+<div class="motto">
+<p>Wet paint on the odd stones. Cats are asked to use the even ones.</p>
+<p>Notice on the harbour stair in December</p>
+</div>
+<p>One tin of white paint was left, and on its lid stood “enough for 250
+stones”. Every December the harbour is pumped dry for a week of repairs,
+and the boats wait outside. Then the stair stands free down to step
+<span class="keep"><span class="tex">31</span>,</span>
+and the keeper paints its odd stones white. When the water is back, the
+boats find the stair by them in the early dark. But is one tin enough?
+The top
+<span class="tex">32</span>
+steps have
+<span class="tex">1+2+3+\dots+32=528</span>
+stones.</p>
+<p>“I never write down how many are odd,” she said. “I only see at the
+end that the paint is gone.”</p>
+<p>Alice had asked herself already which stones are odd. Oliver
+sharpened a pencil and wanted to calculate all
+<span class="tex">528</span>
+numbers. The numbers on step
+<span class="tex">31</span>
+have up to nine digits.</p>
+<h2 id="the-rule-of-adding-for-lazy-people">The rule of adding for lazy
+people</h2>
+<p>One need not know the numbers. Each stone is the sum of the two above
+it, and for a sum one can tell odd from even without calculating. Odd
+and odd make even, even and even make even, and only an odd and an even
+one make odd. The stones at the edge are
+<span class="keep"><span class="tex">1</span>,</span>
+so they are odd. This is called calculating <strong>modulo 2</strong>:
+of each number one keeps only the remainder on division by
+<span class="keep"><span class="tex">2</span>,</span>
+which is
+<span class="tex">1</span>
+for an odd and
+<span class="tex">0</span>
+for an even number.</p>
+<figure>
+<img alt="Figure 1. The first eight steps. White stones are odd, dark stones are even." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 326' width='700' height='326' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe first eight steps with white odd stones and dark even stones%3C/title%3E%3Crect width='700' height='326' fill='%23fff'/%3E%3Crect x='0' y='0' width='700' height='326' rx='0' fill='%23dfe5ec' fill-opacity='1'/%3E%3Ctext x='24' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 0%3C/text%3E%3Crect x='354' y='12' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='385' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='73' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 1%3C/text%3E%3Crect x='318' y='51' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='349' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='390' y='51' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='421' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='112' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 2%3C/text%3E%3Crect x='282' y='90' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='313' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='354' y='90' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='385' y='112' fill='%23fff' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='426' y='90' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='457' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='151' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 3%3C/text%3E%3Crect x='246' y='129' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='277' y='151' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='318' y='129' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='349' y='151' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='390' y='129' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='421' y='151' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='462' y='129' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='493' y='151' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='190' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 4%3C/text%3E%3Crect x='210' y='168' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='241' y='190' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='282' y='168' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='313' y='190' fill='%23fff' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='354' y='168' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='385' y='190' fill='%23fff' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='426' y='168' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='457' y='190' fill='%23fff' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='498' y='168' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='529' y='190' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='229' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 5%3C/text%3E%3Crect x='174' y='207' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='205' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='246' y='207' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='277' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Crect x='318' y='207' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='349' y='229' fill='%23fff' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='390' y='207' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='421' y='229' fill='%23fff' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='462' y='207' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='493' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Crect x='534' y='207' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='565' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='268' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 6%3C/text%3E%3Crect x='138' y='246' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='169' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='210' y='246' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='241' y='268' fill='%23fff' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='282' y='246' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='313' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='354' y='246' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='385' y='268' fill='%23fff' text-anchor='middle' font-size='16'%3E20%3C/text%3E%3Crect x='426' y='246' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='457' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='498' y='246' width='62' height='32' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='529' y='268' fill='%23fff' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='570' y='246' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='601' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='24' y='307' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 7%3C/text%3E%3Crect x='102' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='133' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='174' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='205' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='246' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='277' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E21%3C/text%3E%3Crect x='318' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='349' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E35%3C/text%3E%3Crect x='390' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='421' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E35%3C/text%3E%3Crect x='462' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='493' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E21%3C/text%3E%3Crect x='534' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='565' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='606' y='285' width='62' height='32' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='637' y='307' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The first eight steps. White
+stones are odd, dark stones are even.</figcaption>
+</figure>
+<p>So they went down with brush and pencil. Step
+<span class="tex">3</span>
+is all white. Step
+<span class="tex">4</span>
+is almost all dark, because odd next to odd makes even everywhere, and
+only the two ends are white. Then the white grows again from both ends,
+until step
+<span class="tex">7</span>
+is all white. And step
+<span class="tex">8</span>
+has two white stones and seven dark ones.</p>
+<h2 id="a-stair-that-copies-itself">A stair that copies itself</h2>
+<p>“It begins again,” said Alice, and that is exactly what happens. Look
+at step
+<span class="keep"><span class="tex">4</span>.</span>
+Its two white ends stand far apart, with dark stones between them. Below
+each of them the rule of adding has the same start as at the top of the
+stair: a single odd stone with nothing but even ones around it. So below
+each of the two ends the top four steps must grow once more. The two
+copies do not touch each other before step
+<span class="keep"><span class="tex">7</span>.</span>
+There they stand side by side, and each is as wide as step
+<span class="keep"><span class="tex">3</span>,</span>
+which is all white.</p>
+<figure>
+<img alt="Figure 2. Steps 4 to 7 hold two copies of steps 0 to 3, with a dark triangle between them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 334' width='700' height='334' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESteps 4 to 7 as two copies of steps 0 to 3%3C/title%3E%3Crect width='700' height='334' fill='%23fff'/%3E%3Cpath d='M350.0 24L257.0 132L443.0 132Z' fill='%23c5daf3' fill-opacity='1' stroke='%23c5daf3' stroke-width='34' stroke-linejoin='round'/%3E%3Cpath d='M226.0 168L133.0 276L319.0 276Z' fill='%23f8d9bd' fill-opacity='1' stroke='%23f8d9bd' stroke-width='34' stroke-linejoin='round'/%3E%3Cpath d='M474.0 168L381.0 276L567.0 276Z' fill='%23f8d9bd' fill-opacity='1' stroke='%23f8d9bd' stroke-width='34' stroke-linejoin='round'/%3E%3Crect x='326' y='11' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='29' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 0%3C/text%3E%3Crect x='295' y='47' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='357' y='47' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='65' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 1%3C/text%3E%3Crect x='264' y='83' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='326' y='83' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='388' y='83' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='101' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 2%3C/text%3E%3Crect x='233' y='119' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='295' y='119' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='357' y='119' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='419' y='119' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='137' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 3%3C/text%3E%3Crect x='202' y='155' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='264' y='155' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='326' y='155' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='388' y='155' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='450' y='155' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='173' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 4%3C/text%3E%3Crect x='171' y='191' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='233' y='191' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='295' y='191' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='357' y='191' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='419' y='191' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='481' y='191' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='209' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 5%3C/text%3E%3Crect x='140' y='227' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='202' y='227' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='264' y='227' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='326' y='227' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='388' y='227' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='450' y='227' width='48' height='26' rx='5' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Crect x='512' y='227' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='245' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 6%3C/text%3E%3Crect x='109' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='171' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='233' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='295' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='357' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='419' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='481' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='543' y='263' width='48' height='26' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='20' y='281' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep 7%3C/text%3E%3Ctext x='500' y='50' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Esteps 0 to 3%3C/text%3E%3Ctext x='145' y='170' fill='%23d9730d' text-anchor='end' font-size='15' font-weight='600'%3Ecopy%3C/text%3E%3Ctext x='556' y='170' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Ecopy%3C/text%3E%3Ctext x='350' y='320' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eonly even: 3 + 2 + 1 = 6%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Steps 4 to 7 hold two copies of
+steps 0 to 3, with a dark triangle between them.</figcaption>
+</figure>
+<p>This reason can be used again. Step
+<span class="tex">7</span>
+is all white, so step
+<span class="tex">8</span>
+is dark but for its ends. So the top eight steps grow twice below it,
+side by side, until step
+<span class="tex">15</span>
+is all white. Then come sixteen steps, then thirty-two. Every time the
+stair doubles its height, it has the same picture three times: once at
+the top and twice below, round a dark triangle standing on its tip.</p>
+<p>Now the paint can be counted. The top two steps have
+<span class="tex">3</span>
+white stones. The top four have
+<span class="keep"><span class="tex">3\cdot3=9</span>,</span>
+the top eight
+<span class="keep"><span class="tex">27</span>,</span>
+the top sixteen
+<span class="keep"><span class="tex">81</span>.</span></p>
+<table>
+<thead>
+<tr>
+<th>Steps</th>
+<th>All stones</th>
+<th>White stones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>top
+<span class="tex">2</span></td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">3</span></td>
+</tr>
+<tr>
+<td>top
+<span class="tex">4</span></td>
+<td><span class="tex">10</span></td>
+<td><span class="tex">9</span></td>
+</tr>
+<tr>
+<td>top
+<span class="tex">8</span></td>
+<td><span class="tex">36</span></td>
+<td><span class="tex">27</span></td>
+</tr>
+<tr>
+<td>top
+<span class="tex">16</span></td>
+<td><span class="tex">136</span></td>
+<td><span class="tex">81</span></td>
+</tr>
+<tr>
+<td>top
+<span class="tex">32</span></td>
+<td><span class="tex">528</span></td>
+<td><span class="tex">243</span></td>
+</tr>
+</tbody>
+</table>
+<p>There are
+<span class="tex">243</span>
+white stones. The tin is enough, and paint for seven stones is left.</p>
+<figure>
+<img alt="Figure 3. The top 32 steps from above. Only the 243 odd stones are drawn." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 408' width='700' height='408' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe 243 odd stones of the top 32 steps%3C/title%3E%3Crect width='700' height='408' fill='%23fff'/%3E%3Crect x='0' y='0' width='700' height='408' rx='0' fill='%2326384f' fill-opacity='1'/%3E%3Cpath d='M344.6 13.6h10.8v8.8h-10.8zM337.9 25.6h10.8v8.8h-10.8zM351.3 25.6h10.8v8.8h-10.8zM331.2 37.6h10.8v8.8h-10.8zM358.0 37.6h10.8v8.8h-10.8zM324.5 49.6h10.8v8.8h-10.8zM337.9 49.6h10.8v8.8h-10.8zM351.3 49.6h10.8v8.8h-10.8zM364.7 49.6h10.8v8.8h-10.8zM317.8 61.6h10.8v8.8h-10.8zM371.4 61.6h10.8v8.8h-10.8zM311.1 73.6h10.8v8.8h-10.8zM324.5 73.6h10.8v8.8h-10.8zM364.7 73.6h10.8v8.8h-10.8zM378.1 73.6h10.8v8.8h-10.8zM304.4 85.6h10.8v8.8h-10.8zM331.2 85.6h10.8v8.8h-10.8zM358.0 85.6h10.8v8.8h-10.8zM384.8 85.6h10.8v8.8h-10.8zM297.7 97.6h10.8v8.8h-10.8zM311.1 97.6h10.8v8.8h-10.8zM324.5 97.6h10.8v8.8h-10.8zM337.9 97.6h10.8v8.8h-10.8zM351.3 97.6h10.8v8.8h-10.8zM364.7 97.6h10.8v8.8h-10.8zM378.1 97.6h10.8v8.8h-10.8zM391.5 97.6h10.8v8.8h-10.8zM291.0 109.6h10.8v8.8h-10.8zM398.2 109.6h10.8v8.8h-10.8zM284.3 121.6h10.8v8.8h-10.8zM297.7 121.6h10.8v8.8h-10.8zM391.5 121.6h10.8v8.8h-10.8zM404.9 121.6h10.8v8.8h-10.8zM277.6 133.6h10.8v8.8h-10.8zM304.4 133.6h10.8v8.8h-10.8zM384.8 133.6h10.8v8.8h-10.8zM411.6 133.6h10.8v8.8h-10.8zM270.9 145.6h10.8v8.8h-10.8zM284.3 145.6h10.8v8.8h-10.8zM297.7 145.6h10.8v8.8h-10.8zM311.1 145.6h10.8v8.8h-10.8zM378.1 145.6h10.8v8.8h-10.8zM391.5 145.6h10.8v8.8h-10.8zM404.9 145.6h10.8v8.8h-10.8zM418.3 145.6h10.8v8.8h-10.8zM264.2 157.6h10.8v8.8h-10.8zM317.8 157.6h10.8v8.8h-10.8zM371.4 157.6h10.8v8.8h-10.8zM425.0 157.6h10.8v8.8h-10.8zM257.5 169.6h10.8v8.8h-10.8zM270.9 169.6h10.8v8.8h-10.8zM311.1 169.6h10.8v8.8h-10.8zM324.5 169.6h10.8v8.8h-10.8zM364.7 169.6h10.8v8.8h-10.8zM378.1 169.6h10.8v8.8h-10.8zM418.3 169.6h10.8v8.8h-10.8zM431.7 169.6h10.8v8.8h-10.8zM250.8 181.6h10.8v8.8h-10.8zM277.6 181.6h10.8v8.8h-10.8zM304.4 181.6h10.8v8.8h-10.8zM331.2 181.6h10.8v8.8h-10.8zM358.0 181.6h10.8v8.8h-10.8zM384.8 181.6h10.8v8.8h-10.8zM411.6 181.6h10.8v8.8h-10.8zM438.4 181.6h10.8v8.8h-10.8zM244.1 193.6h10.8v8.8h-10.8zM257.5 193.6h10.8v8.8h-10.8zM270.9 193.6h10.8v8.8h-10.8zM284.3 193.6h10.8v8.8h-10.8zM297.7 193.6h10.8v8.8h-10.8zM311.1 193.6h10.8v8.8h-10.8zM324.5 193.6h10.8v8.8h-10.8zM337.9 193.6h10.8v8.8h-10.8zM351.3 193.6h10.8v8.8h-10.8zM364.7 193.6h10.8v8.8h-10.8zM378.1 193.6h10.8v8.8h-10.8zM391.5 193.6h10.8v8.8h-10.8zM404.9 193.6h10.8v8.8h-10.8zM418.3 193.6h10.8v8.8h-10.8zM431.7 193.6h10.8v8.8h-10.8zM445.1 193.6h10.8v8.8h-10.8zM237.4 205.6h10.8v8.8h-10.8zM451.8 205.6h10.8v8.8h-10.8zM230.7 217.6h10.8v8.8h-10.8zM244.1 217.6h10.8v8.8h-10.8zM445.1 217.6h10.8v8.8h-10.8zM458.5 217.6h10.8v8.8h-10.8zM224.0 229.6h10.8v8.8h-10.8zM250.8 229.6h10.8v8.8h-10.8zM438.4 229.6h10.8v8.8h-10.8zM465.2 229.6h10.8v8.8h-10.8zM217.3 241.6h10.8v8.8h-10.8zM230.7 241.6h10.8v8.8h-10.8zM244.1 241.6h10.8v8.8h-10.8zM257.5 241.6h10.8v8.8h-10.8zM431.7 241.6h10.8v8.8h-10.8zM445.1 241.6h10.8v8.8h-10.8zM458.5 241.6h10.8v8.8h-10.8zM471.9 241.6h10.8v8.8h-10.8zM210.6 253.6h10.8v8.8h-10.8zM264.2 253.6h10.8v8.8h-10.8zM425.0 253.6h10.8v8.8h-10.8zM478.6 253.6h10.8v8.8h-10.8zM203.9 265.6h10.8v8.8h-10.8zM217.3 265.6h10.8v8.8h-10.8zM257.5 265.6h10.8v8.8h-10.8zM270.9 265.6h10.8v8.8h-10.8zM418.3 265.6h10.8v8.8h-10.8zM431.7 265.6h10.8v8.8h-10.8zM471.9 265.6h10.8v8.8h-10.8zM485.3 265.6h10.8v8.8h-10.8zM197.2 277.6h10.8v8.8h-10.8zM224.0 277.6h10.8v8.8h-10.8zM250.8 277.6h10.8v8.8h-10.8zM277.6 277.6h10.8v8.8h-10.8zM411.6 277.6h10.8v8.8h-10.8zM438.4 277.6h10.8v8.8h-10.8zM465.2 277.6h10.8v8.8h-10.8zM492.0 277.6h10.8v8.8h-10.8zM190.5 289.6h10.8v8.8h-10.8zM203.9 289.6h10.8v8.8h-10.8zM217.3 289.6h10.8v8.8h-10.8zM230.7 289.6h10.8v8.8h-10.8zM244.1 289.6h10.8v8.8h-10.8zM257.5 289.6h10.8v8.8h-10.8zM270.9 289.6h10.8v8.8h-10.8zM284.3 289.6h10.8v8.8h-10.8zM404.9 289.6h10.8v8.8h-10.8zM418.3 289.6h10.8v8.8h-10.8zM431.7 289.6h10.8v8.8h-10.8zM445.1 289.6h10.8v8.8h-10.8zM458.5 289.6h10.8v8.8h-10.8zM471.9 289.6h10.8v8.8h-10.8zM485.3 289.6h10.8v8.8h-10.8zM498.7 289.6h10.8v8.8h-10.8zM183.8 301.6h10.8v8.8h-10.8zM291.0 301.6h10.8v8.8h-10.8zM398.2 301.6h10.8v8.8h-10.8zM505.4 301.6h10.8v8.8h-10.8zM177.1 313.6h10.8v8.8h-10.8zM190.5 313.6h10.8v8.8h-10.8zM284.3 313.6h10.8v8.8h-10.8zM297.7 313.6h10.8v8.8h-10.8zM391.5 313.6h10.8v8.8h-10.8zM404.9 313.6h10.8v8.8h-10.8zM498.7 313.6h10.8v8.8h-10.8zM512.1 313.6h10.8v8.8h-10.8zM170.4 325.6h10.8v8.8h-10.8zM197.2 325.6h10.8v8.8h-10.8zM277.6 325.6h10.8v8.8h-10.8zM304.4 325.6h10.8v8.8h-10.8zM384.8 325.6h10.8v8.8h-10.8zM411.6 325.6h10.8v8.8h-10.8zM492.0 325.6h10.8v8.8h-10.8zM518.8 325.6h10.8v8.8h-10.8zM163.7 337.6h10.8v8.8h-10.8zM177.1 337.6h10.8v8.8h-10.8zM190.5 337.6h10.8v8.8h-10.8zM203.9 337.6h10.8v8.8h-10.8zM270.9 337.6h10.8v8.8h-10.8zM284.3 337.6h10.8v8.8h-10.8zM297.7 337.6h10.8v8.8h-10.8zM311.1 337.6h10.8v8.8h-10.8zM378.1 337.6h10.8v8.8h-10.8zM391.5 337.6h10.8v8.8h-10.8zM404.9 337.6h10.8v8.8h-10.8zM418.3 337.6h10.8v8.8h-10.8zM485.3 337.6h10.8v8.8h-10.8zM498.7 337.6h10.8v8.8h-10.8zM512.1 337.6h10.8v8.8h-10.8zM525.5 337.6h10.8v8.8h-10.8zM157.0 349.6h10.8v8.8h-10.8zM210.6 349.6h10.8v8.8h-10.8zM264.2 349.6h10.8v8.8h-10.8zM317.8 349.6h10.8v8.8h-10.8zM371.4 349.6h10.8v8.8h-10.8zM425.0 349.6h10.8v8.8h-10.8zM478.6 349.6h10.8v8.8h-10.8zM532.2 349.6h10.8v8.8h-10.8zM150.3 361.6h10.8v8.8h-10.8zM163.7 361.6h10.8v8.8h-10.8zM203.9 361.6h10.8v8.8h-10.8zM217.3 361.6h10.8v8.8h-10.8zM257.5 361.6h10.8v8.8h-10.8zM270.9 361.6h10.8v8.8h-10.8zM311.1 361.6h10.8v8.8h-10.8zM324.5 361.6h10.8v8.8h-10.8zM364.7 361.6h10.8v8.8h-10.8zM378.1 361.6h10.8v8.8h-10.8zM418.3 361.6h10.8v8.8h-10.8zM431.7 361.6h10.8v8.8h-10.8zM471.9 361.6h10.8v8.8h-10.8zM485.3 361.6h10.8v8.8h-10.8zM525.5 361.6h10.8v8.8h-10.8zM538.9 361.6h10.8v8.8h-10.8zM143.6 373.6h10.8v8.8h-10.8zM170.4 373.6h10.8v8.8h-10.8zM197.2 373.6h10.8v8.8h-10.8zM224.0 373.6h10.8v8.8h-10.8zM250.8 373.6h10.8v8.8h-10.8zM277.6 373.6h10.8v8.8h-10.8zM304.4 373.6h10.8v8.8h-10.8zM331.2 373.6h10.8v8.8h-10.8zM358.0 373.6h10.8v8.8h-10.8zM384.8 373.6h10.8v8.8h-10.8zM411.6 373.6h10.8v8.8h-10.8zM438.4 373.6h10.8v8.8h-10.8zM465.2 373.6h10.8v8.8h-10.8zM492.0 373.6h10.8v8.8h-10.8zM518.8 373.6h10.8v8.8h-10.8zM545.6 373.6h10.8v8.8h-10.8zM136.9 385.6h10.8v8.8h-10.8zM150.3 385.6h10.8v8.8h-10.8zM163.7 385.6h10.8v8.8h-10.8zM177.1 385.6h10.8v8.8h-10.8zM190.5 385.6h10.8v8.8h-10.8zM203.9 385.6h10.8v8.8h-10.8zM217.3 385.6h10.8v8.8h-10.8zM230.7 385.6h10.8v8.8h-10.8zM244.1 385.6h10.8v8.8h-10.8zM257.5 385.6h10.8v8.8h-10.8zM270.9 385.6h10.8v8.8h-10.8zM284.3 385.6h10.8v8.8h-10.8zM297.7 385.6h10.8v8.8h-10.8zM311.1 385.6h10.8v8.8h-10.8zM324.5 385.6h10.8v8.8h-10.8zM337.9 385.6h10.8v8.8h-10.8zM351.3 385.6h10.8v8.8h-10.8zM364.7 385.6h10.8v8.8h-10.8zM378.1 385.6h10.8v8.8h-10.8zM391.5 385.6h10.8v8.8h-10.8zM404.9 385.6h10.8v8.8h-10.8zM418.3 385.6h10.8v8.8h-10.8zM431.7 385.6h10.8v8.8h-10.8zM445.1 385.6h10.8v8.8h-10.8zM458.5 385.6h10.8v8.8h-10.8zM471.9 385.6h10.8v8.8h-10.8zM485.3 385.6h10.8v8.8h-10.8zM498.7 385.6h10.8v8.8h-10.8zM512.1 385.6h10.8v8.8h-10.8zM525.5 385.6h10.8v8.8h-10.8zM538.9 385.6h10.8v8.8h-10.8zM552.3 385.6h10.8v8.8h-10.8z' fill='%23fff' fill-opacity='1' stroke='none' stroke-width='0' /%3E%3Ctext x='24' y='30' fill='%23fff' text-anchor='start' font-size='15'%3Estep 0%3C/text%3E%3Ctext x='24' y='396' fill='%23fff' text-anchor='start' font-size='15'%3Estep 31%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The top 32 steps from above.
+Only the 243 odd stones are drawn.</figcaption>
+</figure>
+<p>When the last stone was dry, they climbed up again. The sun stood low
+over the harbour, and from the top the stair lay below them as you see
+it here. Three small triangles make a larger one, three of those make
+the next, and so on. This figure is known as the <strong>Sierpiński
+triangle</strong>.</p>
+<div class="verse">
+<p><strong>White Paint</strong></p>
+<div class="line-block">Odd and odd is even: dark.<br>
+Odd and even leaves a mark.<br>
+One white stone begins to grow<br>
+Till a step is white as snow.<br>
+Then all fades but at the ends,<br>
+And from two the white descends.<br>
+Three times what we had before,<br>
+Three times that, and then once more.</div>
+</div>
+<h2 id="which-stones-of-step-10">Which stones of step 10?</h2>
+<p>Step
+<span class="tex">10</span>
+has four white stones:
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">45</span>,</span>
+<span class="tex">45</span>
+and
+<span class="keep"><span class="tex">1</span>,</span>
+at places
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">8</span>
+and
+<span class="keep"><span class="tex">10</span>.</span>
+Both steps and places are counted from
+<span class="keep"><span class="tex">0</span>.</span>
+Can one see these places in the number ten itself?</p>
+<p>Begin with step
+<span class="keep"><span class="tex">8</span>.</span>
+It is white only at the places
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">8</span>,</span>
+and under each of these two stones a copy of the stair begins. Step
+<span class="tex">10</span>
+comes two steps later. So in each copy it is step
+<span class="keep"><span class="tex">2</span>.</span></p>
+<p>Step
+<span class="tex">2</span>
+is
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">1</span>,</span>
+and it is white at the places
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">2</span>.</span>
+The left copy begins at place
+<span class="keep"><span class="tex">0</span>,</span>
+so it gives step
+<span class="tex">10</span>
+the white places
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">2</span>.</span>
+The right copy begins at place
+<span class="keep"><span class="tex">8</span>,</span>
+so there one has to add
+<span class="keep"><span class="tex">8</span>.</span>
+That gives the places
+<span class="tex">8+0=8</span>
+and
+<span class="keep"><span class="tex">8+2=10</span>.</span>
+These are all four.</p>
+<figure>
+<img alt="Figure 4. First add 8 or not, then add 2 or not. This gives the four white places of step 10." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 262' width='700' height='262' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo doublings for step 10%3C/title%3E%3Crect width='700' height='262' fill='%23fff'/%3E%3Ctext x='24' y='34' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Eplaces%3C/text%3E%3Ctext x='24' y='100' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Ewith 8?%3C/text%3E%3Ctext x='24' y='188' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Ewith 2?%3C/text%3E%3Cline x1='388' y1='50' x2='269.31' y2='96.36' stroke='%238a8a8a' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='260,100 268.44,91.39 272.05,100.61' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='314' y='77' fill='%232b2b2b' text-anchor='end' font-size='16'%3E+ 0%3C/text%3E%3Cline x1='412' y1='50' x2='530.69' y2='96.36' stroke='%23d9730d' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='540,100 527.95,100.61 531.56,91.39' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='486' y='77' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3E+ 8%3C/text%3E%3Cline x1='248' y1='144' x2='197.57' y2='187.47' stroke='%238a8a8a' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='190,194 195.1,183.07 201.56,190.57' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='209' y='171' fill='%232b2b2b' text-anchor='end' font-size='16'%3E+ 0%3C/text%3E%3Cline x1='272' y1='144' x2='322.43' y2='187.47' stroke='%23d9730d' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='330,194 318.44,190.57 324.9,183.07' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='311' y='171' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3E+ 2%3C/text%3E%3Cline x1='528' y1='144' x2='477.57' y2='187.47' stroke='%238a8a8a' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='470,194 475.1,183.07 481.56,190.57' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='489' y='171' fill='%232b2b2b' text-anchor='end' font-size='16'%3E+ 0%3C/text%3E%3Cline x1='552' y1='144' x2='602.43' y2='187.47' stroke='%23d9730d' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='610,194 598.44,190.57 604.9,183.07' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='591' y='171' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3E+ 2%3C/text%3E%3Crect x='372' y='12' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='400' y='36' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='232' y='106' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='260' y='130' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='512' y='106' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='540' y='130' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='162' y='200' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='190' y='224' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='302' y='200' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='330' y='224' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='442' y='200' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='470' y='224' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='582' y='200' width='56' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='610' y='224' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E10%3C/text%3E%3Ctext x='400' y='256' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Estep 10: 1, 45, 45, 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. First add 8 or not, then add 2
+or not. This gives the four white places of step 10.</figcaption>
+</figure>
+<p>So the four places come from the two parts of ten:</p>
+<div class="tex-d">10=8+2.</div>
+<p>The same can be done for every step. Use only the numbers
+<span class="keep"><span class="tex">1,2,4,8,16,\dots</span>,</span>
+where each is twice the one before. Take away the largest one that fits,
+and go on with what is left. With each part one can choose: add it or
+leave it out. So each part doubles the number of white stones. Step
+<span class="tex">31=16+8+4+2+1</span>
+has five parts and
+<span class="tex">2\cdot2\cdot2\cdot2\cdot2=32</span>
+white stones, so it is all white. Step
+<span class="tex">32</span>
+has one part and two white stones.</p>
+<p>A computer writes numbers in just this way. It goes through the parts
+<span class="tex">8,4,2,1</span>
+and writes a
+<span class="tex">1</span>
+if the part is there and a
+<span class="tex">0</span>
+if it is missing. In ten there is an
+<span class="keep"><span class="tex">8</span>,</span>
+no
+<span class="keep"><span class="tex">4</span>,</span>
+a
+<span class="tex">2</span>
+and no
+<span class="keep"><span class="tex">1</span>.</span>
+So ten is
+<span class="tex">1010</span>
+in <strong>binary</strong>.</p>
+<p>“Step 100, place 37,” said the keeper. It is a number with
+<span class="tex">28</span>
+digits, and nobody wrote it down. We have
+<span class="tex">100=64+32+4</span>
+and
+<span class="keep"><span class="tex">37=32+4+1</span>.</span>
+The
+<span class="tex">1</span>
+is not among the parts of
+<span class="keep"><span class="tex">100</span>,</span>
+so
+<span class="tex">37</span>
+cannot be made of them. The stone is even. Its neighbour at place
+<span class="tex">36=32+4</span>
+is odd.</p>
+<h2 id="other-remainders">Other remainders</h2>
+<p>Must it be two? One can also ask which stones are divisible by
+<span class="keep"><span class="tex">3</span>,</span>
+or by
+<span class="keep"><span class="tex">7</span>.</span>
+Step
+<span class="tex">7</span>
+is a pleasure:</p>
+<div class="tex-d">1,\ 7,\ 21,\ 35,\ 35,\ 21,\ 7,\ 1.</div>
+<p>Everything between the two ends is divisible by
+<span class="keep"><span class="tex">7</span>.</span>
+Oliver guessed that each step is divisible inside by its own number. But
+step
+<span class="tex">4</span>
+has a
+<span class="tex">6</span>
+in the middle, and
+<span class="tex">4</span>
+does not divide
+<span class="keep"><span class="tex">6</span>.</span></p>
+<p>The helmsman from the quay knows the difference. One can choose a
+crew of three out of seven and then a helmsman, or first the helmsman
+and then two of the six others. So
+<span class="keep"><span class="tex">3\cdot35=7\cdot15</span>.</span>
+The
+<span class="tex">7</span>
+divides the right side, and so it divides
+<span class="keep"><span class="tex">3\cdot35</span>.</span>
+Now
+<span class="tex">7</span>
+is a <strong>prime number</strong>, and a prime that divides a product
+must divide one of the factors (F1 Chapter 9). It does not divide
+<span class="keep"><span class="tex">3</span>,</span>
+so it divides
+<span class="keep"><span class="tex">35</span>.</span>
+For step
+<span class="tex">4</span>
+the same count gives
+<span class="keep"><span class="tex">2\cdot6=4\cdot3</span>.</span>
+But
+<span class="tex">4</span>
+is no prime. The product
+<span class="tex">2\cdot6=12</span>
+is divisible by
+<span class="keep"><span class="tex">4</span>,</span>
+because the
+<span class="tex">2</span>
+and the
+<span class="tex">6</span>
+each bring one factor
+<span class="keep"><span class="tex">2</span>.</span>
+Alone, neither
+<span class="tex">2</span>
+nor
+<span class="tex">6</span>
+is divisible by
+<span class="keep"><span class="tex">4</span>.</span></p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Stones between the ends</th>
+<th>Divided by the number of the step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">5</span></td>
+<td><span class="tex">5,\ 10,\ 10,\ 5</span></td>
+<td><span class="tex">1,\ 2,\ 2,\ 1</span></td>
+</tr>
+<tr>
+<td><span class="tex">7</span></td>
+<td><span class="tex">7,\ 21,\ 35,\ 35,\ 21,\ 7</span></td>
+<td><span class="tex">1,\ 3,\ 5,\ 5,\ 3,\ 1</span></td>
+</tr>
+<tr>
+<td><span class="tex">4</span></td>
+<td><span class="tex">4,\ 6,\ 4</span></td>
+<td><span class="keep"><span class="tex">1</span>,</span>
+not possible,
+<span class="tex">1</span></td>
+</tr>
+</tbody>
+</table>
+<p>So for each prime
+<span class="tex">p</span>
+step
+<span class="tex">p</span>
+is empty inside, if one keeps only the remainders on division by
+<span class="keep"><span class="tex">p</span>.</span></p>
+<p>What comes below? Take the remainders on division by
+<span class="keep"><span class="tex">3</span>.</span>
+Step
+<span class="tex">3</span>
+is
+<span class="keep"><span class="tex">1,0,0,1</span>,</span>
+and under its two ends the top three steps begin again, side by side.
+Step
+<span class="tex">5</span>
+is
+<span class="keep"><span class="tex">1,2,1,1,2,1</span>.</span>
+In its middle two ones meet, and
+<span class="keep"><span class="tex">1+1=2</span>.</span>
+So step
+<span class="tex">6</span>
+is
+<span class="keep"><span class="tex">1,0,0,2,0,0,1</span>,</span>
+and three copies begin there. In the middle copy every number is
+doubled:
+<span class="tex">1</span>
+becomes
+<span class="keep"><span class="tex">2</span>,</span>
+and
+<span class="tex">2</span>
+becomes
+<span class="keep"><span class="tex">4</span>,</span>
+which leaves
+<span class="keep"><span class="tex">1</span>.</span>
+That is why its two colours are exchanged in the picture. So the top
+nine steps hold the top three
+<span class="tex">1+2+3=6</span>
+times.</p>
+<figure>
+<img alt="Figure 5. The top 27 steps with the remainders on division by 3. The empty places are divisible by 3. In the middle copies the two colours are exchanged." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 372' width='700' height='372' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe top 27 steps modulo 3%3C/title%3E%3Crect width='700' height='372' fill='%23fff'/%3E%3Cpath d='M343.6 11.0h12.8v10h-12.8zM335.8 24.4h12.8v10h-12.8zM351.4 24.4h12.8v10h-12.8zM328.0 37.8h12.8v10h-12.8zM359.2 37.8h12.8v10h-12.8zM320.2 51.2h12.8v10h-12.8zM367.0 51.2h12.8v10h-12.8zM312.4 64.6h12.8v10h-12.8zM328.0 64.6h12.8v10h-12.8zM359.2 64.6h12.8v10h-12.8zM374.8 64.6h12.8v10h-12.8zM304.6 78.0h12.8v10h-12.8zM335.8 78.0h12.8v10h-12.8zM351.4 78.0h12.8v10h-12.8zM382.6 78.0h12.8v10h-12.8zM296.8 91.4h12.8v10h-12.8zM390.4 91.4h12.8v10h-12.8zM289.0 104.8h12.8v10h-12.8zM304.6 104.8h12.8v10h-12.8zM382.6 104.8h12.8v10h-12.8zM398.2 104.8h12.8v10h-12.8zM281.2 118.2h12.8v10h-12.8zM312.4 118.2h12.8v10h-12.8zM343.6 118.2h12.8v10h-12.8zM374.8 118.2h12.8v10h-12.8zM406.0 118.2h12.8v10h-12.8zM273.4 131.6h12.8v10h-12.8zM413.8 131.6h12.8v10h-12.8zM265.6 145.0h12.8v10h-12.8zM281.2 145.0h12.8v10h-12.8zM406.0 145.0h12.8v10h-12.8zM421.6 145.0h12.8v10h-12.8zM257.8 158.4h12.8v10h-12.8zM289.0 158.4h12.8v10h-12.8zM398.2 158.4h12.8v10h-12.8zM429.4 158.4h12.8v10h-12.8zM250.0 171.8h12.8v10h-12.8zM296.8 171.8h12.8v10h-12.8zM390.4 171.8h12.8v10h-12.8zM437.2 171.8h12.8v10h-12.8zM242.2 185.2h12.8v10h-12.8zM257.8 185.2h12.8v10h-12.8zM289.0 185.2h12.8v10h-12.8zM304.6 185.2h12.8v10h-12.8zM382.6 185.2h12.8v10h-12.8zM398.2 185.2h12.8v10h-12.8zM429.4 185.2h12.8v10h-12.8zM445.0 185.2h12.8v10h-12.8zM234.4 198.6h12.8v10h-12.8zM265.6 198.6h12.8v10h-12.8zM281.2 198.6h12.8v10h-12.8zM312.4 198.6h12.8v10h-12.8zM374.8 198.6h12.8v10h-12.8zM406.0 198.6h12.8v10h-12.8zM421.6 198.6h12.8v10h-12.8zM452.8 198.6h12.8v10h-12.8zM226.6 212.0h12.8v10h-12.8zM320.2 212.0h12.8v10h-12.8zM367.0 212.0h12.8v10h-12.8zM460.6 212.0h12.8v10h-12.8zM218.8 225.4h12.8v10h-12.8zM234.4 225.4h12.8v10h-12.8zM312.4 225.4h12.8v10h-12.8zM328.0 225.4h12.8v10h-12.8zM359.2 225.4h12.8v10h-12.8zM374.8 225.4h12.8v10h-12.8zM452.8 225.4h12.8v10h-12.8zM468.4 225.4h12.8v10h-12.8zM211.0 238.8h12.8v10h-12.8zM242.2 238.8h12.8v10h-12.8zM273.4 238.8h12.8v10h-12.8zM304.6 238.8h12.8v10h-12.8zM335.8 238.8h12.8v10h-12.8zM351.4 238.8h12.8v10h-12.8zM382.6 238.8h12.8v10h-12.8zM413.8 238.8h12.8v10h-12.8zM445.0 238.8h12.8v10h-12.8zM476.2 238.8h12.8v10h-12.8zM203.2 252.2h12.8v10h-12.8zM484.0 252.2h12.8v10h-12.8zM195.4 265.6h12.8v10h-12.8zM211.0 265.6h12.8v10h-12.8zM476.2 265.6h12.8v10h-12.8zM491.8 265.6h12.8v10h-12.8zM187.6 279.0h12.8v10h-12.8zM218.8 279.0h12.8v10h-12.8zM343.6 279.0h12.8v10h-12.8zM468.4 279.0h12.8v10h-12.8zM499.6 279.0h12.8v10h-12.8zM179.8 292.4h12.8v10h-12.8zM226.6 292.4h12.8v10h-12.8zM460.6 292.4h12.8v10h-12.8zM507.4 292.4h12.8v10h-12.8zM172.0 305.8h12.8v10h-12.8zM187.6 305.8h12.8v10h-12.8zM218.8 305.8h12.8v10h-12.8zM234.4 305.8h12.8v10h-12.8zM452.8 305.8h12.8v10h-12.8zM468.4 305.8h12.8v10h-12.8zM499.6 305.8h12.8v10h-12.8zM515.2 305.8h12.8v10h-12.8zM164.2 319.2h12.8v10h-12.8zM195.4 319.2h12.8v10h-12.8zM211.0 319.2h12.8v10h-12.8zM242.2 319.2h12.8v10h-12.8zM320.2 319.2h12.8v10h-12.8zM367.0 319.2h12.8v10h-12.8zM445.0 319.2h12.8v10h-12.8zM476.2 319.2h12.8v10h-12.8zM491.8 319.2h12.8v10h-12.8zM523.0 319.2h12.8v10h-12.8zM156.4 332.6h12.8v10h-12.8zM250.0 332.6h12.8v10h-12.8zM343.6 332.6h12.8v10h-12.8zM437.2 332.6h12.8v10h-12.8zM530.8 332.6h12.8v10h-12.8zM148.6 346.0h12.8v10h-12.8zM164.2 346.0h12.8v10h-12.8zM242.2 346.0h12.8v10h-12.8zM257.8 346.0h12.8v10h-12.8zM335.8 346.0h12.8v10h-12.8zM351.4 346.0h12.8v10h-12.8zM429.4 346.0h12.8v10h-12.8zM445.0 346.0h12.8v10h-12.8zM523.0 346.0h12.8v10h-12.8zM538.6 346.0h12.8v10h-12.8zM140.8 359.4h12.8v10h-12.8zM172.0 359.4h12.8v10h-12.8zM203.2 359.4h12.8v10h-12.8zM234.4 359.4h12.8v10h-12.8zM265.6 359.4h12.8v10h-12.8zM296.8 359.4h12.8v10h-12.8zM328.0 359.4h12.8v10h-12.8zM359.2 359.4h12.8v10h-12.8zM390.4 359.4h12.8v10h-12.8zM421.6 359.4h12.8v10h-12.8zM452.8 359.4h12.8v10h-12.8zM484.0 359.4h12.8v10h-12.8zM515.2 359.4h12.8v10h-12.8zM546.4 359.4h12.8v10h-12.8z' fill='%232a6fbb' fill-opacity='1' stroke='none' stroke-width='0' /%3E%3Cpath d='M343.6 37.8h12.8v10h-12.8zM320.2 78.0h12.8v10h-12.8zM367.0 78.0h12.8v10h-12.8zM343.6 91.4h12.8v10h-12.8zM335.8 104.8h12.8v10h-12.8zM351.4 104.8h12.8v10h-12.8zM296.8 118.2h12.8v10h-12.8zM328.0 118.2h12.8v10h-12.8zM359.2 118.2h12.8v10h-12.8zM390.4 118.2h12.8v10h-12.8zM273.4 158.4h12.8v10h-12.8zM413.8 158.4h12.8v10h-12.8zM250.0 198.6h12.8v10h-12.8zM296.8 198.6h12.8v10h-12.8zM390.4 198.6h12.8v10h-12.8zM437.2 198.6h12.8v10h-12.8zM273.4 212.0h12.8v10h-12.8zM413.8 212.0h12.8v10h-12.8zM265.6 225.4h12.8v10h-12.8zM281.2 225.4h12.8v10h-12.8zM406.0 225.4h12.8v10h-12.8zM421.6 225.4h12.8v10h-12.8zM226.6 238.8h12.8v10h-12.8zM257.8 238.8h12.8v10h-12.8zM289.0 238.8h12.8v10h-12.8zM320.2 238.8h12.8v10h-12.8zM367.0 238.8h12.8v10h-12.8zM398.2 238.8h12.8v10h-12.8zM429.4 238.8h12.8v10h-12.8zM460.6 238.8h12.8v10h-12.8zM343.6 252.2h12.8v10h-12.8zM335.8 265.6h12.8v10h-12.8zM351.4 265.6h12.8v10h-12.8zM203.2 279.0h12.8v10h-12.8zM328.0 279.0h12.8v10h-12.8zM359.2 279.0h12.8v10h-12.8zM484.0 279.0h12.8v10h-12.8zM320.2 292.4h12.8v10h-12.8zM367.0 292.4h12.8v10h-12.8zM312.4 305.8h12.8v10h-12.8zM328.0 305.8h12.8v10h-12.8zM359.2 305.8h12.8v10h-12.8zM374.8 305.8h12.8v10h-12.8zM179.8 319.2h12.8v10h-12.8zM226.6 319.2h12.8v10h-12.8zM304.6 319.2h12.8v10h-12.8zM335.8 319.2h12.8v10h-12.8zM351.4 319.2h12.8v10h-12.8zM382.6 319.2h12.8v10h-12.8zM460.6 319.2h12.8v10h-12.8zM507.4 319.2h12.8v10h-12.8zM203.2 332.6h12.8v10h-12.8zM296.8 332.6h12.8v10h-12.8zM390.4 332.6h12.8v10h-12.8zM484.0 332.6h12.8v10h-12.8zM195.4 346.0h12.8v10h-12.8zM211.0 346.0h12.8v10h-12.8zM289.0 346.0h12.8v10h-12.8zM304.6 346.0h12.8v10h-12.8zM382.6 346.0h12.8v10h-12.8zM398.2 346.0h12.8v10h-12.8zM476.2 346.0h12.8v10h-12.8zM491.8 346.0h12.8v10h-12.8zM156.4 359.4h12.8v10h-12.8zM187.6 359.4h12.8v10h-12.8zM218.8 359.4h12.8v10h-12.8zM250.0 359.4h12.8v10h-12.8zM281.2 359.4h12.8v10h-12.8zM312.4 359.4h12.8v10h-12.8zM343.6 359.4h12.8v10h-12.8zM374.8 359.4h12.8v10h-12.8zM406.0 359.4h12.8v10h-12.8zM437.2 359.4h12.8v10h-12.8zM468.4 359.4h12.8v10h-12.8zM499.6 359.4h12.8v10h-12.8zM530.8 359.4h12.8v10h-12.8z' fill='%23d9730d' fill-opacity='1' stroke='none' stroke-width='0' /%3E%3Crect x='24' y='16' width='18' height='14' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='52' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eremainder 1%3C/text%3E%3Crect x='24' y='44' width='18' height='14' rx='2' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='52' y='56' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eremainder 2%3C/text%3E%3Ctext x='676' y='28' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eempty: divisible by 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The top 27 steps with the
+remainders on division by 3. The empty places are divisible by 3. In the
+middle copies the two colours are exchanged.</figcaption>
+</figure>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. Step 11 has three parts, 8, 2 and 1. So it has 2 · 2 · 2 = 8 white stones, and under each stands the sum that gives its place." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 176' width='700' height='176' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe twelve numbers of step 11 and the sums under its eight odd stones%3C/title%3E%3Crect width='700' height='176' fill='%23fff'/%3E%3Ctext x='24' y='32' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Estep 11 = 8 + 2 + 1%3C/text%3E%3Crect x='22' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='47' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='47' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='77.1' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='102.1' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Ctext x='102.1' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='132.2' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='157.2' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E55%3C/text%3E%3Ctext x='157.2' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='187.3' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='212.3' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E165%3C/text%3E%3Ctext x='212.3' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='212.3' y='138' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E+ 1%3C/text%3E%3Crect x='242.4' y='56' width='50' height='36' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='267.4' y='80' fill='%23fff' text-anchor='middle' font-size='16'%3E330%3C/text%3E%3Crect x='297.5' y='56' width='50' height='36' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='322.5' y='80' fill='%23fff' text-anchor='middle' font-size='16'%3E462%3C/text%3E%3Crect x='352.6' y='56' width='50' height='36' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='377.6' y='80' fill='%23fff' text-anchor='middle' font-size='16'%3E462%3C/text%3E%3Crect x='407.7' y='56' width='50' height='36' rx='6' fill='%238d99ab' fill-opacity='1' stroke='%238d99ab' stroke-width='1.5'/%3E%3Ctext x='432.7' y='80' fill='%23fff' text-anchor='middle' font-size='16'%3E330%3C/text%3E%3Crect x='462.8' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='487.8' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E165%3C/text%3E%3Ctext x='487.8' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Crect x='517.9' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='542.9' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E55%3C/text%3E%3Ctext x='542.9' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Ctext x='542.9' y='138' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E+ 1%3C/text%3E%3Crect x='573' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='598' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Ctext x='598' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Ctext x='598' y='138' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E+ 2%3C/text%3E%3Crect x='628.1' y='56' width='50' height='36' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='653.1' y='80' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='653.1' y='118' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Ctext x='653.1' y='138' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E+ 2%3C/text%3E%3Ctext x='653.1' y='158' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E+ 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Step 11 has three parts, 8, 2
+and 1. So it has 2 · 2 · 2 = 8 white stones, and under each stands the
+sum that gives its place.</figcaption>
+</figure>
+<p>The keeper closed the tin. With the paint for the last seven stones
+she painted her front door, and then she hung up the notice for the
+cats. Euclid read it by walking over it.</p>
+<p>It got dark, and the white stones were still to be seen for a long
+time. Alice now knew of
+<span class="tex">528</span>
+stones which were odd, and she had calculated hardly any of their
+numbers. What else would you like to know about a stone without its
+number?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Modulo.</strong> Two whole numbers are <strong>congruent
+modulo</strong>
+<span class="tex">p</span>
+if they leave the same remainder on division by
+<span class="keep"><span class="tex">p</span>.</span>
+One writes
+<span class="keep"><span class="tex">a\equiv b\pmod p</span>.</span></p>
+<p><strong>The step of a prime.</strong> If
+<span class="tex">p</span>
+is a prime number and
+<span class="keep"><span class="tex">0&lt;k&lt;p</span>,</span>
+then
+<span class="tex">p</span>
+divides
+<span class="keep"><span class="tex">\binom pk</span>.</span>
+These are the numbers in front of
+<span class="tex">x,x^2,\dots,x^{p-1}</span>
+in
+<span class="keep"><span class="tex">(1+x)^p</span>.</span>
+Modulo
+<span class="tex">p</span>
+they are all
+<span class="keep"><span class="tex">0</span>,</span>
+and only the two ends are left:</p>
+<div class="tex-d">(1+x)^p\equiv1+x^p\pmod p.</div>
+<p><strong>Two copies.</strong> Let
+<span class="keep"><span class="tex">0\le r&lt;2^m</span>.</span>
+On step
+<span class="tex">2^m+r</span>
+the odd stones stand at the places
+<span class="tex">k</span>
+and
+<span class="keep"><span class="tex">2^m+k</span>,</span>
+where
+<span class="tex">k</span>
+runs through the places of the odd stones on step
+<span class="keep"><span class="tex">r</span>.</span></p>
+<p><strong>Number of odd stones.</strong> If the binary form of
+<span class="tex">n</span>
+has
+<span class="tex">s</span>
+ones, then exactly
+<span class="tex">2^s</span>
+stones on step
+<span class="tex">n</span>
+are odd.</p>
+<p><strong>Which stones are odd?</strong> The number
+<span class="tex">\binom nk</span>
+is odd if and only if
+<span class="tex">n</span>
+has a one in its binary form at each place where
+<span class="tex">k</span>
+has one.</p>
+<p><strong>Lucas’s theorem.</strong> Let
+<span class="tex">p</span>
+be a prime number. Write
+<span class="tex">n</span>
+and
+<span class="tex">k</span>
+in base
+<span class="keep"><span class="tex">p</span>.</span>
+Let
+<span class="tex">n_0</span>
+and
+<span class="tex">k_0</span>
+be the digits at the ones,
+<span class="tex">n_1</span>
+and
+<span class="tex">k_1</span>
+the digits one place higher, and so on up to
+<span class="tex">n_m</span>
+and
+<span class="keep"><span class="tex">k_m</span>.</span>
+If
+<span class="tex">k</span>
+has fewer digits, put zeros in front. Then</p>
+<div class="tex-d">\binom nk\equiv\binom{n_0}{k_0}\binom{n_1}{k_1}\cdots\binom{n_m}{k_m}\pmod p.</div>
+<p>The sign
+<span class="tex">a\equiv b\pmod p</span>
+is read
+“<span class="tex">a</span>
+is congruent to
+<span class="tex">b</span>
+modulo
+<span class="keep"><span class="tex">p</span>”.</span>
+In base
+<span class="tex">p</span>
+one uses the digits
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">p-1</span>,</span>
+and the places are worth
+<span class="keep"><span class="tex">1,p,p^2,\dots</span>.</span>
+If a digit of
+<span class="tex">k</span>
+is larger than the digit of
+<span class="tex">n</span>
+at the same place, then this factor is
+<span class="keep"><span class="tex">0</span>,</span>
+and
+<span class="tex">p</span>
+divides
+<span class="keep"><span class="tex">\binom nk</span>.</span>
+For example take base
+<span class="keep"><span class="tex">3</span>,</span>
+and write the digits as usual, with the highest place first. Then
+<span class="tex">10=9+1</span>
+has
+<span class="keep"><span class="tex">1,0,1</span>,</span>
+and
+<span class="tex">4=3+1</span>
+has
+<span class="keep"><span class="tex">0,1,1</span>.</span>
+In the middle
+<span class="tex">1</span>
+is larger than
+<span class="keep"><span class="tex">0</span>.</span>
+So
+<span class="tex">3</span>
+divides
+<span class="keep"><span class="tex">\binom{10}4=210</span>.</span>
+The story shows Lucas’s theorem for
+<span class="keep"><span class="tex">p=2</span>.</span>
+For the other primes it is stated here without proof. The proof begins
+with
+<span class="keep"><span class="tex">(1+x)^p\equiv1+x^p</span>,</span>
+where the numbers in front of each power of
+<span class="tex">x</span>
+are compared one by one.</p>
+</blockquote>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Calculating modulo
+<span class="tex">2</span></td>
+<td>White stones and dark stones</td>
+<td>It colours the stair without its numbers</td>
+</tr>
+<tr>
+<td>Two copies</td>
+<td>Two ends, two new stairs</td>
+<td>It explains the pattern for all steps</td>
+</tr>
+<tr>
+<td>Binary form</td>
+<td><span class="keep"><span class="tex">10=8+2</span>,</span>
+two parts</td>
+<td>It counts the odd stones of a step</td>
+</tr>
+<tr>
+<td>Step of a prime</td>
+<td>Step
+<span class="tex">7</span>
+is empty inside</td>
+<td>It finds numbers divisible by a prime</td>
+</tr>
+<tr>
+<td>Lucas’s theorem</td>
+<td>Compare digit by digit</td>
+<td>It gives the remainder of one stone without the stone</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>How many stones on step
+<span class="tex">12</span>
+are odd, and at which places are they?</li>
+<li>Are more or fewer than half of the stones white if the stair gets
+longer and longer? Look at the top
+<span class="tex">32</span>
+steps, and then at the top
+<span class="keep"><span class="tex">64</span>.</span></li>
+<li>Why is
+<span class="tex">2^7-2</span>
+divisible by
+<span class="keep"><span class="tex">7</span>?</span>
+Add up step
+<span class="keep"><span class="tex">7</span>.</span></li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>We have
+<span class="keep"><span class="tex">12=8+4</span>,</span>
+and that is two parts. So four stones are odd, at places
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="tex">8</span>
+and
+<span class="keep"><span class="tex">12</span>.</span></li>
+<li>In the top
+<span class="tex">32</span>
+steps it is
+<span class="tex">243</span>
+of
+<span class="keep"><span class="tex">528</span>,</span>
+already fewer than half. In the top
+<span class="tex">64</span>
+there are
+<span class="tex">3\cdot243=729</span>
+white stones among
+<span class="keep"><span class="tex">64\cdot65:2=2080</span>,</span>
+which is about a third. With each doubling the white stones become three
+times as many, but all stones become nearly four times as many. So each
+doubling leaves only about three quarters of the white share, and in the
+end it comes as near to
+<span class="tex">0</span>
+as you like.</li>
+<li>The sum of step
+<span class="tex">7</span>
+is
+<span class="keep"><span class="tex">2^7=128</span>.</span>
+The two ends give
+<span class="keep"><span class="tex">2</span>,</span>
+and everything between them is divisible by
+<span class="keep"><span class="tex">7</span>.</span>
+So
+<span class="keep"><span class="tex">128-2=126=7\cdot18</span>.</span>
+This works for each prime.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Digits and carries.</strong> In 1852 Ernst Kummer found a way
+to tell how many times the number on a stone can be divided by a prime
+number
+<span class="keep"><span class="tex">p</span>.</span>
+One writes
+<span class="tex">k</span>
+and
+<span class="tex">n-k</span>
+in base
+<span class="keep"><span class="tex">p</span>,</span>
+adds them as at school, and counts how often one has to carry. That is
+how many factors
+<span class="tex">p</span>
+there are in
+<span class="keep"><span class="tex">\binom nk</span>.</span>
+Édouard Lucas gave his rule with the digits in 1878. In 1899 James
+Glaisher counted the odd stones of a step and found the doubling with
+each one in the binary form.</p>
+<div class="source">
+<p>Source: Andrew Granville, “Arithmetic Properties of Binomial
+Coefficients”, https://dms.umontreal.ca/~andrew/Binomial/intro.html, and
+OEIS A001316, https://oeis.org/A001316</p>
+</div>
+<p><strong>A triangle in old art.</strong> Wacław Sierpiński described
+the triangle of triangles in 1915 in a paper of four pages. He was
+interested in it as a curve with a branch at every point. Patterns of
+this kind are much older. They can be found in Italian art of the 13th
+century, of course with only a few sizes of triangle.</p>
+<div class="source">
+<p>Source: MathWorld, “Sierpiński Sieve”,
+https://mathworld.wolfram.com/SierpinskiSieve.html</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/03-05/">← 3.5 Always Ahead</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/03-07/">3.7 The Keeper&#x27;s Kitchen Table →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.8.1, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
