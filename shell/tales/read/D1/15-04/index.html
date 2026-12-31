@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What One May Expect: Math 3.0 Tales</title>
+<meta name="description" content="What One May Expect, a tale of Math 3.0. The City of Bridges, chapter 15: Will It Rain on Saturday?.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/15-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/15-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/15-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/15-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/15-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 15. Will It Rain on Saturday?</p>
+<h1>What One May Expect</h1>
+</header>
+<div class="motto">
+<p>On average one of us gets home on the right head. Tonight it was not
+me.</p>
+<p>One of ten black hats</p>
+</div>
+<p>The hat stand of the weather house stood beside the window, which had
+been a mistake for sixty years. On Wednesday evening the mistake was
+multiplied by ten. A gust had put out the lamp and swept ten black hats
+onto the floor, and the matches lay in a puddle of tea.</p>
+<p>So each of the ten councillors picked up a hat in the dark, put it
+on, and went down the hill with as much dignity as the hat allowed. They
+were ten hats of the same make, with the owner’s name inside. Under the
+street lamp at the bridge they looked. By then nine councillors had
+already found that their heads had changed size. The tallest wore his
+hat like a lid, and another one had to be led by the elbow, because his
+came down to his chin.</p>
+<p>Oliver, who had gone along to hold the elbow, came back with the
+count: one right hat in ten. Was that good luck or bad luck? Alice
+wanted to know how many right hats one may expect on such an
+evening.</p>
+<p>“That depends on who took whose,” said Oliver. “If Mr Ash has the hat
+of Mr Birch, then Mr Birch can’t have it. And then he takes somebody
+else’s, and so on.” He had begun to draw arrows between ten names, and
+after the fourth name one could not see the paper any more.</p>
+<h2 id="three-hats">Three hats</h2>
+<p>So Alice made it smaller. Three councillors, Ash, Birch and Cole, and
+three hats. There are six ways to hand them out. In the dark the hats
+feel alike, so there is no reason to give one way more weight than
+another. Each gets
+<span class="keep"><span class="tex">\frac16</span>.</span>
+She made a mark, a
+<span class="keep"><span class="tex">1</span>,</span>
+for each man with his own hat.</p>
+<table>
+<thead>
+<tr>
+<th>Hats taken by Ash, Birch, Cole</th>
+<th>Ash</th>
+<th>Birch</th>
+<th>Cole</th>
+<th>Own hats</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A, B, C</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td><strong>3</strong></td>
+</tr>
+<tr>
+<td>A, C, B</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>B, A, C</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>B, C, A</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>C, A, B</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>C, B, A</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The last column gives a number to each outcome. Such a rule is called
+a <strong>random variable</strong>. The name sounds more restless than
+the thing: the numbers stand still in the column, and chance decides
+only which row you get. Now multiply each value by its weight, and
+add:</p>
+<div class="tex-d">3\cdot\frac16+1\cdot\frac36+0\cdot\frac26=1</div>
+<p>This is the <strong>expectation</strong> of the random variable, or
+its mean value: values times weights, and then the sum. If the
+councillors lost their hats on very many evenings, about one hat per
+evening would come out right. (Why one may trust this, and how far, is
+the subject of 15.5.)</p>
+<figure>
+<img alt="Figure 1. The values 0, 1 and 3 with their weights on a beam. The beam is level if you hold it at the expectation 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA beam with blocks 2/6 at 0, 3/6 at 1 and 1/6 at 3, level on a support at 1%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Crect x='100' y='150' width='60' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='130' y='174' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/6%3C/text%3E%3Crect x='100' y='112' width='60' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='130' y='136' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/6%3C/text%3E%3Ctext x='130' y='218' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='245' y='150' width='60' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='275' y='174' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/6%3C/text%3E%3Crect x='245' y='112' width='60' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='275' y='136' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/6%3C/text%3E%3Crect x='245' y='74' width='60' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='275' y='98' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/6%3C/text%3E%3Ctext x='275' y='218' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='420' y='218' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='535' y='150' width='60' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='565' y='174' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/6%3C/text%3E%3Ctext x='565' y='218' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='70' y1='190' x2='625' y2='190' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cpolygon points='275,228 249,268 301,268' fill='%23d9730d' fill-opacity='0.5' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ctext x='315' y='256' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eheld at 1%3C/text%3E%3Ctext x='470' y='256' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eright hats%3C/text%3E%3Ctext x='60' y='40' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eweight%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The values 0, 1 and 3 with
+their weights on a beam. The beam is level if you hold it at the
+expectation 1.</figcaption>
+</figure>
+<p>Do not expect the expectation. For three hats the outcome
+<span class="tex">2</span>
+never comes, because if two men have their own hats, the third hat is
+the right one as well. And a die has the expectation
+<span class="keep"><span class="tex">(1+2+3+4+5+6)/6=3.5</span>,</span>
+although nobody has ever thrown three and a half. It is only the point
+where the beam is level.</p>
+<h2 id="down-instead-of-across">Down instead of across</h2>
+<p>For ten hats, the first man can take any of ten hats, the second any
+of the nine that are left, and so on. So the table would have
+<span class="tex">10\cdot9\cdot8\cdots2\cdot1=3\,628\,800</span>
+rows, and Oliver’s paper was already full. But look once more at the
+marks in the small table. There are six of them. Alice had added them
+across, row by row. What if you go down?</p>
+<figure>
+<img alt="Figure 2. The same six marks, added across and added down. No mark is lost and none is new." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table with six marks; the sums of the rows are 3, 1, 1, 0, 0, 1 and the sums of the columns 2, 2, 2%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Ctext x='260' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAsh%3C/text%3E%3Ctext x='350' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBirch%3C/text%3E%3Ctext x='440' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECole%3C/text%3E%3Ctext x='120' y='34' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehats taken%3C/text%3E%3Ctext x='560' y='34' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eacross%3C/text%3E%3Ctext x='120' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EA, B, C%3C/text%3E%3Crect x='222' y='48' width='76' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='260' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='312' y='48' width='76' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='350' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='402' y='48' width='76' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='440' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='494' y1='66' x2='516' y2='66' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,66 515,70.95 515,61.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='560' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='120' y='115' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EA, C, B%3C/text%3E%3Crect x='222' y='90' width='76' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='260' y='114' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='312' y='90' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='114' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='402' y='90' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='440' y='114' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cline x1='494' y1='108' x2='516' y2='108' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,108 515,112.95 515,103.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='560' y='115' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='120' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EB, A, C%3C/text%3E%3Crect x='222' y='132' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='260' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='312' y='132' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='402' y='132' width='76' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='440' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='494' y1='150' x2='516' y2='150' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,150 515,154.95 515,145.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='560' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='120' y='199' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EB, C, A%3C/text%3E%3Crect x='222' y='174' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='260' y='198' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='312' y='174' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='198' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='402' y='174' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='440' y='198' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cline x1='494' y1='192' x2='516' y2='192' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,192 515,196.95 515,187.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='560' y='199' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='120' y='241' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EC, A, B%3C/text%3E%3Crect x='222' y='216' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='260' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='312' y='216' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='402' y='216' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='440' y='240' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cline x1='494' y1='234' x2='516' y2='234' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,234 515,238.95 515,229.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='560' y='241' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='120' y='283' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EC, B, A%3C/text%3E%3Crect x='222' y='258' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='260' y='282' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='312' y='258' width='76' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='350' y='282' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='402' y='258' width='76' height='36' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='440' y='282' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cline x1='494' y1='276' x2='516' y2='276' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,276 515,280.95 515,271.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='560' y='283' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='260' y1='302' x2='260' y2='316' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='260,326 255.05,315 264.95,315' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='260' y='350' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='350' y1='302' x2='350' y2='316' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='350,326 345.05,315 354.95,315' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='350' y='350' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='440' y1='302' x2='440' y2='316' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='440,326 435.05,315 444.95,315' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='440' y='350' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='120' y='350' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Edown%3C/text%3E%3Ctext x='560' y='350' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6 marks%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The same six marks, added
+across and added down. No mark is lost and none is new.</figcaption>
+</figure>
+<p>In the column of Ash there are two marks. Two rows of six: that is
+the chance
+<span class="tex">\frac13</span>
+that Ash gets his own hat. Birch has
+<span class="tex">\frac13</span>
+too, and so has Cole. Together:</p>
+<div class="tex-d">\frac13+\frac13+\frac13=1</div>
+<p>It is the same
+<span class="keep"><span class="tex">1</span>,</span>
+because they are the same six marks.</p>
+<p>And now look at what you did <em>not</em> need. In the column of Ash
+you never asked what Birch was wearing. Who takes whose hat decides in
+which rows the marks stand. But the column of Ash only counts how often
+Ash is right. So for the sum it makes no difference whether the men have
+anything to do with each other.</p>
+<p>Does that also hold if the rows do not weigh the same? Suppose that a
+little moonlight had come through the window, so that the right order
+had the weight
+<span class="keep"><span class="tex">\frac12</span>,</span>
+and the five others
+<span class="tex">\frac1{10}</span>
+each. Then each mark counts with the weight of its row.</p>
+<table>
+<thead>
+<tr>
+<th>Hats taken</th>
+<th>Weight</th>
+<th>Own hats times weight</th>
+<th>Ash</th>
+<th>Birch</th>
+<th>Cole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A, B, C</td>
+<td>0.5</td>
+<td>1.5</td>
+<td>0.5</td>
+<td>0.5</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>A, C, B</td>
+<td>0.1</td>
+<td>0.1</td>
+<td>0.1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>B, A, C</td>
+<td>0.1</td>
+<td>0.1</td>
+<td>0</td>
+<td>0</td>
+<td>0.1</td>
+</tr>
+<tr>
+<td>B, C, A</td>
+<td>0.1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>C, A, B</td>
+<td>0.1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>C, B, A</td>
+<td>0.1</td>
+<td>0.1</td>
+<td>0</td>
+<td>0.1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><strong>Sum</strong></td>
+<td><strong>1</strong></td>
+<td><strong>1.8</strong></td>
+<td><strong>0.6</strong></td>
+<td><strong>0.6</strong></td>
+<td><strong>0.6</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Across you get
+<span class="keep"><span class="tex">1.8</span>,</span>
+and down
+<span class="keep"><span class="tex">0.6+0.6+0.6=1.8</span>.</span>
+So for any two random variables on the same outcomes, whether they are
+strangers or brothers,</p>
+<div class="tex-d">E(X+Y)=E(X)+E(Y)</div>
+<p>Here
+<span class="tex">E</span>
+stands for the expectation. In words: <strong>the expectation of a sum
+is the sum of the expectations</strong>, and there is no condition. If
+every value is multiplied by the same number, say by
+<span class="keep"><span class="tex">40</span>,</span>
+then the expectation is multiplied by
+<span class="tex">40</span>
+too, because this factor stands in each product of the sum.</p>
+<div class="verse">
+<p><strong>Ten Black Hats</strong></p>
+<div class="line-block">Ten hats went sailing to the floor,<br>
+    The lamp went out as well.<br>
+Ten gentlemen went through the door<br>
+    With hats they couldn’t tell.<br>
+<br>
+“My hat has shrunk!” “My hat has grown!”<br>
+    They cried beside the stream.<br>
+And only one had on his own,<br>
+    And thought it was a dream.<br>
+<br>
+Each had one chance in ten, no more,<br>
+    To take his own black hat.<br>
+Ten times a tenth is one. The score,<br>
+    On average, is that.</div>
+</div>
+<h2 id="ten-hats-and-a-million">Ten hats, and a million</h2>
+<p>Now the ten councillors take one line. Look at one of them alone. He
+holds one of ten hats that all feel alike, so his own has the chance
+<span class="keep"><span class="tex">\frac1{10}</span>.</span>
+There are ten of him:</p>
+<div class="tex-d">10\cdot\frac1{10}=1</div>
+<p>So the evening had been an average one. And for a million people with
+a million hats? Each has one chance in a million, and there are a
+million of them. The answer is again
+<span class="keep"><span class="tex">1</span>.</span>
+A whole city throws its hats into the air, and on average one single hat
+comes home on the right head.</p>
+<figure>
+<img alt="Figure 3. For 3, 10 or a million hats: a smaller chance for each head, and more heads. The pieces together stay 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree bars of the same length, cut into 3 parts, 10 parts and a million parts%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='30' y='34' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E3 hats%3C/text%3E%3Ctext x='670' y='34' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1/3 for each head%3C/text%3E%3Crect x='30' y='44' width='640' height='38' rx='0' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='243.33' y1='44' x2='243.33' y2='82' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='456.67' y1='44' x2='456.67' y2='82' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='30' y='118' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E10 hats%3C/text%3E%3Ctext x='670' y='118' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1/10 for each head%3C/text%3E%3Crect x='30' y='128' width='640' height='38' rx='0' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='94' y1='128' x2='94' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='158' y1='128' x2='158' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='222' y1='128' x2='222' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='286' y1='128' x2='286' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='350' y1='128' x2='350' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='414' y1='128' x2='414' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='478' y1='128' x2='478' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='542' y1='128' x2='542' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='606' y1='128' x2='606' y2='166' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='30' y='202' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E1 000 000 hats%3C/text%3E%3Ctext x='670' y='202' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1/1 000 000 for each head%3C/text%3E%3Crect x='30' y='212' width='640' height='38' rx='0' fill='%232a6fbb' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='30' y1='262' x2='670' y2='262' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='30' y1='256' x2='30' y2='268' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='670' y1='256' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='284' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. For 3, 10 or a million hats: a
+smaller chance for each head, and more heads. The pieces together stay
+1.</figcaption>
+</figure>
+<p>Do not read more into this than there is. The
+<span class="tex">1</span>
+is a mean value, and a single evening can be far from it. With ten hats,
+the chance that not one of them is right is
+<span class="keep"><span class="tex">\frac{1334961}{3628800}</span>,</span>
+about
+<span class="keep"><span class="tex">0.368</span>.</span>
+(How to count these
+<span class="tex">1334961</span>
+ways is told in Chapter 5.) More than one evening in three sends all ten
+men down the hill under wrong hats.</p>
+<figure>
+<img alt="Figure 4. Ten hats: the chances for 0, 1, 2 and more right hats, rounded. No hat and one hat are about equally likely, and the mean is 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars of the chances for the number of right hats among ten: 0.368, 0.368, 0.184, 0.061, 0.015%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Crect x='80' y='63.42' width='64' height='176.58' rx='2' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Ctext x='112' y='54.42' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.368%3C/text%3E%3Ctext x='112' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='180' y='63.42' width='64' height='176.58' rx='2' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Ctext x='212' y='54.42' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.368%3C/text%3E%3Ctext x='212' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='280' y='151.71' width='64' height='88.29' rx='2' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Ctext x='312' y='142.71' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.184%3C/text%3E%3Ctext x='312' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='380' y='210.57' width='64' height='29.43' rx='2' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Ctext x='412' y='201.57' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.061%3C/text%3E%3Ctext x='412' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='480' y='232.64' width='64' height='7.36' rx='2' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Ctext x='512' y='223.64' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.015%3C/text%3E%3Ctext x='512' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='580' y='238.53' width='64' height='1.5' rx='2' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Ctext x='612' y='229.53' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0.003%3C/text%3E%3Ctext x='612' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Cline x1='60' y1='240' x2='670' y2='240' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='365' y='294' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Enumber of right hats%3C/text%3E%3Ctext x='60' y='30' fill='%232b2b2b' text-anchor='start' font-size='15'%3Echance%3C/text%3E%3Cpolygon points='212,274 199,294 225,294' fill='%23d9730d' fill-opacity='0.5' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Ten hats: the chances for 0, 1,
+2 and more right hats, rounded. No hat and one hat are about equally
+likely, and the mean is 1.</figcaption>
+</figure>
+<h2 id="where-strangers-matter-again">Where strangers matter again</h2>
+<p>Oliver had put down his pencil. If sums are so kind, are products
+kind too?</p>
+<p>Multiply the mark of Ash by the mark of Birch. The product is
+<span class="tex">1</span>
+only if both are right. That happens in one row of six, the first, so
+its expectation is
+<span class="keep"><span class="tex">\frac16</span>.</span>
+But the product of the two expectations is
+<span class="keep"><span class="tex">\frac13\cdot\frac13=\frac19</span>.</span>
+These are not equal. If Ash has his own hat, only two hats are left for
+Birch, and his chance rises from
+<span class="tex">\frac13</span>
+to
+<span class="keep"><span class="tex">\frac12</span>.</span>
+The product notices such things.</p>
+<p>For independent random variables the rule for products does hold.
+Take a red die and a blue one. If red shows
+<span class="keep"><span class="tex">1</span>,</span>
+the mean of the product is
+<span class="keep"><span class="tex">1\cdot3.5</span>,</span>
+if red shows
+<span class="keep"><span class="tex">2</span>,</span>
+it is
+<span class="keep"><span class="tex">2\cdot3.5</span>,</span>
+and so on, because the blue die does not care what the red one shows.
+The mean over the six red numbers is then
+<span class="keep"><span class="tex">3.5\cdot3.5=12.25</span>.</span></p>
+<figure>
+<img alt="Figure 5. The mean of the sum is the sum of the means. The mean of the product is not the product of the means." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe marks of Ash and Birch in six rows, with their sum and their product, and the means below%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Ctext x='175' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAsh%3C/text%3E%3Ctext x='285' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBirch%3C/text%3E%3Ctext x='425' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esum%3C/text%3E%3Ctext x='575' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eproduct%3C/text%3E%3Crect x='130' y='42' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='175' y='63.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='240' y='42' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='285' y='63.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='380' y='42' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='425' y='63.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='530' y='42' width='90' height='31' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='575' y='63.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='130' y='78' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='175' y='99.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='240' y='78' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='285' y='99.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='380' y='78' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='425' y='99.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='530' y='78' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='575' y='99.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='130' y='114' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='175' y='135.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='240' y='114' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='285' y='135.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='380' y='114' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='425' y='135.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='530' y='114' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='575' y='135.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='130' y='150' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='175' y='171.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='240' y='150' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='285' y='171.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='380' y='150' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='425' y='171.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='530' y='150' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='575' y='171.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='130' y='186' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='175' y='207.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='240' y='186' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='285' y='207.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='380' y='186' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='425' y='207.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='530' y='186' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='575' y='207.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='130' y='222' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='175' y='243.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='240' y='222' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='285' y='243.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='380' y='222' width='90' height='31' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='425' y='243.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='530' y='222' width='90' height='31' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='575' y='243.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cline x1='30' y1='268' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='24' y='298' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emean%3C/text%3E%3Ctext x='175' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1/3%3C/text%3E%3Ctext x='285' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1/3%3C/text%3E%3Ctext x='425' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2/3%3C/text%3E%3Ctext x='575' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/6%3C/text%3E%3Ctext x='425' y='330' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E= 1/3 + 1/3%3C/text%3E%3Ctext x='575' y='330' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%89%A0 1/3 %C2%B7 1/3 = 1/9%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The mean of the sum is the sum
+of the means. The mean of the product is not the product of the
+means.</figcaption>
+</figure>
+<p>The keeper liked the sums best. On each rainy morning she lends forty
+dry towels, one to everybody who runs into her hall out of the rain. How
+many rainy mornings may she expect from Monday to Friday? Neighbouring
+days are no strangers, as the wind had shown, but for the sum this does
+not matter. Each day has the chance
+<span class="keep"><span class="tex">0.1</span>,</span>
+so she expects
+<span class="tex">5\cdot0.1=0.5</span>
+rainy mornings, and
+<span class="tex">40\cdot0.5=20</span>
+towels. Twenty towels a week is a number with which one can go to the
+laundry. It is as good as her estimate of one in ten, and no better.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From a table of hats to a rule for all sums." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 218' width='700' height='218' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix boxes with arrows: random variable, expectation, two directions, sums, ten hats, products%3C/title%3E%3Crect width='700' height='218' fill='%23fff'/%3E%3Crect x='12' y='14' width='204' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='114' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERandom variable%3C/text%3E%3Ctext x='114' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea number for each row%3C/text%3E%3Cline x1='220' y1='48' x2='234' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='244,48 233,52.95 233,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='248' y='14' width='204' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EExpectation%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Evalues times weights%3C/text%3E%3Cline x1='456' y1='48' x2='470' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='480,48 469,52.95 469,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='484' y='14' width='204' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='586' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo directions%3C/text%3E%3Ctext x='586' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eacross or down: the same%3C/text%3E%3Cline x1='586' y1='86' x2='586' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='586,128 581.05,117 590.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='484' y='132' width='204' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='586' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESums%3C/text%3E%3Ctext x='586' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno condition is needed%3C/text%3E%3Cline x1='480' y1='166' x2='466' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='456,166 467,161.05 467,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='248' y='132' width='204' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETen hats%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10 times 1/10 is 1%3C/text%3E%3Cline x1='244' y1='166' x2='230' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='220,166 231,161.05 231,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='204' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='114' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EProducts%3C/text%3E%3Ctext x='114' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eonly for independent ones%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From a table of hats to a rule
+for all sums.</figcaption>
+</figure>
+<p>Down at the bridge the hats had long been exchanged, and the tallest
+councillor could bow again without holding on to anything. Alice folded
+Oliver’s arrows into a small hat for the cat, who did not expect it.
+Inside she had written:</p>
+<div class="verse">
+<p><strong>Across and Down</strong></p>
+<div class="line-block">The marks are standing in a square.<br>
+    Add rows, or columns too:<br>
+You count the same marks that are there,<br>
+    Whichever way you do.<br>
+<br>
+A column looks at one alone,<br>
+    And not at who knows whom.<br>
+Find each man’s mean, his very own,<br>
+    And add them in the gloom.<br>
+<br>
+But if you multiply, first ask<br>
+    If one brings news of two.<br>
+With strangers it’s an easy task,<br>
+    With friends it may not do.</div>
+</div>
+<p>“One, on average,” said Professor Abel, and held the lamp higher,
+because by now they had found dry matches. “Suppose that in some other
+town each evening brings exactly one right hat. And in a third town it
+is all ten hats on one evening, and no right hat for nine evenings after
+it. They have the same average as we have.” Alice tried to imagine the
+three towns. What does an average hide?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>A <strong>random variable</strong> on a finite probability space is a
+function
+<span class="tex">X</span>
+that gives a number
+<span class="tex">X(\omega)</span>
+to each outcome
+<span class="keep"><span class="tex">\omega</span>.</span>
+Its <strong>expectation</strong> is</p>
+<div class="tex-d">E(X)=\sum_{\omega\in\Omega}p(\omega)\,X(\omega)=\sum_{x}x\cdot P(X=x)</div>
+<p><strong>Linearity:</strong> for all random variables
+<span class="tex">X,Y</span>
+on the same space and all numbers
+<span class="keep"><span class="tex">a,b</span>,</span></p>
+<div class="tex-d">E(aX+bY)=a\,E(X)+b\,E(Y)</div>
+<p>No independence is necessary, and the same is true for sums of more
+than two.</p>
+<p><strong>Marks:</strong> if
+<span class="tex">X</span>
+is
+<span class="tex">1</span>
+when
+<span class="tex">A</span>
+happens and
+<span class="tex">0</span>
+when not, then
+<span class="keep"><span class="tex">E(X)=P(A)</span>.</span></p>
+<p><strong>Products:</strong> if
+<span class="tex">X</span>
+and
+<span class="tex">Y</span>
+are independent, then
+<span class="keep"><span class="tex">E(XY)=E(X)\,E(Y)</span>.</span>
+Without this condition it can fail.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\Omega</span>
+is the set of all outcomes,
+<span class="tex">p(\omega)</span>
+is the weight of one of them, and the big sign means “add over all”.
+<span class="tex">P(X=x)</span>
+is the chance that
+<span class="tex">X</span>
+has the value
+<span class="keep"><span class="tex">x</span>.</span>
+<span class="tex">X</span>
+and
+<span class="tex">Y</span>
+are independent if each value of
+<span class="tex">X</span>
+is independent of each value of
+<span class="keep"><span class="tex">Y</span>.</span>
+Why linearity holds: in
+<span class="tex">\sum p(\omega)\,(aX(\omega)+bY(\omega))</span>
+one may add the part with
+<span class="tex">X</span>
+first and the part with
+<span class="tex">Y</span>
+after it.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Random variable</td>
+<td>The number at the end of a row</td>
+<td>To count something in each outcome</td>
+</tr>
+<tr>
+<td>Expectation</td>
+<td>The beam is level at 1</td>
+<td>One number for the whole table</td>
+</tr>
+<tr>
+<td>It need not happen</td>
+<td>No die shows 3.5</td>
+<td>Not to wait for it</td>
+</tr>
+<tr>
+<td>The sum rule</td>
+<td>The same marks, across and down</td>
+<td>To find a mean without who knows whom</td>
+</tr>
+<tr>
+<td>Marks of 0 and 1</td>
+<td>Own hat or not</td>
+<td>To turn a hard count into small chances</td>
+</tr>
+<tr>
+<td>The product rule</td>
+<td>Ash and Birch, 1/6 and 1/9</td>
+<td>A warning: only for independent ones</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Twenty-three guests are invited. Each comes with the chance
+<span class="keep"><span class="tex">0.9</span>,</span>
+but the married ones come together or not at all. How many guests may
+the cook expect?</li>
+<li>Two dice are thrown. Find the expectation of the sum with the rule,
+and then from the
+<span class="tex">36</span>
+squares of the first tale. Which was less work?</li>
+<li>Oliver says: “The expectation of a die is
+<span class="keep"><span class="tex">3.5</span>,</span>
+so the expectation of its square is
+<span class="keep"><span class="tex">3.5^2=12.25</span>.”</span>
+The true value is
+<span class="keep"><span class="tex">\frac{91}6</span>,</span>
+about
+<span class="keep"><span class="tex">15.17</span>.</span>
+Why does the product rule not help him?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="tex">23\cdot0.9=20.7</span>
+guests. That the couples come together changes how the evenings turn
+out, but not the mean.</li>
+<li><span class="keep"><span class="tex">3.5+3.5=7</span>.</span>
+From the squares:
+<span class="keep"><span class="tex">2\cdot1+3\cdot2+4\cdot3+\dots+12\cdot1=252</span>,</span>
+and
+<span class="keep"><span class="tex">252/36=7</span>.</span>
+The rule needs one line.</li>
+<li>The square is the die times itself, and nothing is less of a
+stranger to a die than the die. If the first factor is
+<span class="keep"><span class="tex">6</span>,</span>
+the second one is
+<span class="tex">6</span>
+too.
+<span class="keep"><span class="tex">(1+4+9+16+25+36)/6=\frac{91}6</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Three shillings and seven.</strong> In 1657 the Dutch
+scientist Christiaan Huygens published a small book on games of chance.
+He begins with two hands. In one there are
+<span class="tex">3</span>
+shillings and in the other
+<span class="keep"><span class="tex">7</span>,</span>
+you do not know which, and you may choose. That, he says, is worth as
+much to you as
+<span class="tex">5</span>
+shillings. In an English translation of 1714 the rule reads: “If I
+expect a or b, and have an equal chance of gaining either of them, my
+Expectation is worth” the half of
+<span class="keep"><span class="tex">a+b</span>.</span>
+In neither hand are there five shillings.</p>
+<div class="source">
+<p>Source: Christiaan Huygens, “The Value of all Chances in Games of
+Fortune”, London 1714, reprint on the pages of Dartmouth College.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/15-03/">← 15.3 What the Coin Does Not Know</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/15-05/">15.5 How Far from the Middle →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Cable Less Than Islands: Math 3.0 Tales</title>
+<meta name="description" content="One Cable Less Than Islands, a tale of Math 3.0. The City of Bridges, chapter 11: The Cheapest Light.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/11-01/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/11-01/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/11-01/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/11-01/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/11-01/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 11. The Cheapest Light</p>
+<h1>One Cable Less Than Islands</h1>
+</header>
+<div class="motto">
+<p>Seven people signed for me, and not one of them could say where I was
+to go.</p>
+<p>The seventh cable, still in its box</p>
+</div>
+<p>The seven Outer Islands have seven mayors, and the mayors agree about
+nothing, which they have put in writing. Only on one point have they
+never quarrelled. If something is given out, each island gets one, and
+no island gets more.</p>
+<p>So it was with the light. On the island of Fyr the tide turns a great
+wheel, the wheel makes electric light, and Fyr had been bright for a
+year. Now the six others wanted to be bright as well: Arn, Bor, Cal,
+Dun, Eld and Gor. Dallisk the ropemaker, a large calm woman who has
+never been seen to hurry, said that a cable is only a rope with
+something to do, and that she would make as many as they liked. A cable
+lies on the bed of the sea between two islands. The light runs through
+it in both directions, and on each island it goes on into every other
+cable that begins there.</p>
+<p>Each mayor signed for one cable. Oliver, who kept the order book,
+added up the signatures, wrote <em>7 cables</em>, and drew a line under
+it with a ruler. It looked very fair.</p>
+<h2 id="six-evenings">Six evenings</h2>
+<p>Dallisk laid one cable each evening. Alice made a map for it, with
+one dot for each island and one line for each cable. She did not trouble
+about the shape of the coast or the length of the way. Two islands that
+had a cable never got a second one beside it, for Dallisk said that one
+storm would take them both. Such a map is called a
+<strong>graph</strong>: a graph is dots and lines, and only one thing
+counts, namely which dots are joined. If you push the dots about on the
+paper, it is still the same graph.</p>
+<figure>
+<img alt="Figure 1. The six evenings. A letter is the first letter of an island. Yellow islands have light, grey islands are dark." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 416' width='700' height='416' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix small maps of the seven islands, one for each evening. The parts fall from 6 to 1, and all islands are bright on Saturday%3C/title%3E%3Crect width='700' height='416' fill='%23fff'/%3E%3Crect x='8' y='8' width='220' height='196' rx='9' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='118' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMonday%3C/text%3E%3Cline x1='150.5' y1='60.75' x2='147.25' y2='134.69' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='33.5' cy='66.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='33.5' y='71.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='88.8' cy='60.8' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='88.75' y='66.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='150.5' cy='60.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='150.5' y='66.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='43.2' cy='146.1' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='43.25' y='151.56' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='101.8' cy='140.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='101.75' y='145.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='147.2' cy='134.7' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='147.25' y='140.19' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='202.5' cy='100.6' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='202.5' y='106.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='118' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6 parts%3C/text%3E%3Crect x='240' y='8' width='220' height='196' rx='9' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETuesday%3C/text%3E%3Cline x1='382.5' y1='60.75' x2='379.25' y2='134.69' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='265.5' y1='66.44' x2='320.75' y2='60.75' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='265.5' cy='66.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='265.5' y='71.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='320.8' cy='60.8' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='320.75' y='66.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='382.5' cy='60.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='382.5' y='66.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='275.2' cy='146.1' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275.25' y='151.56' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='333.8' cy='140.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='333.75' y='145.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='379.2' cy='134.7' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='379.25' y='140.19' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='434.5' cy='100.6' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='434.5' y='106.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='350' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5 parts%3C/text%3E%3Crect x='472' y='8' width='220' height='196' rx='9' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='582' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EWednesday%3C/text%3E%3Cline x1='614.5' y1='60.75' x2='611.25' y2='134.69' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='497.5' y1='66.44' x2='552.75' y2='60.75' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='611.25' y1='134.69' x2='666.5' y2='100.56' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='497.5' cy='66.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='497.5' y='71.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='552.8' cy='60.8' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='552.75' y='66.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='614.5' cy='60.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='614.5' y='66.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='507.2' cy='146.1' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='507.25' y='151.56' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='565.8' cy='140.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='565.75' y='145.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='611.2' cy='134.7' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='611.25' y='140.19' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='666.5' cy='100.6' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='666.5' y='106.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='582' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4 parts%3C/text%3E%3Crect x='8' y='214' width='220' height='196' rx='9' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='118' y='238' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThursday%3C/text%3E%3Cline x1='150.5' y1='266.75' x2='147.25' y2='340.69' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='33.5' y1='272.44' x2='88.75' y2='266.75' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='147.25' y1='340.69' x2='202.5' y2='306.56' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='43.25' y1='352.06' x2='101.75' y2='346.38' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='33.5' cy='272.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='33.5' y='277.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='88.8' cy='266.8' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='88.75' y='272.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='150.5' cy='266.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='150.5' y='272.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='43.2' cy='352.1' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='43.25' y='357.56' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='101.8' cy='346.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='101.75' y='351.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='147.2' cy='340.7' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='147.25' y='346.19' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='202.5' cy='306.6' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='202.5' y='312.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='118' y='394' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3 parts%3C/text%3E%3Crect x='240' y='214' width='220' height='196' rx='9' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='350' y='238' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFriday%3C/text%3E%3Cline x1='382.5' y1='266.75' x2='379.25' y2='340.69' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='265.5' y1='272.44' x2='320.75' y2='266.75' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='379.25' y1='340.69' x2='434.5' y2='306.56' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='275.25' y1='352.06' x2='333.75' y2='346.38' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='320.75' y1='266.75' x2='333.75' y2='346.38' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='265.5' cy='272.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='265.5' y='277.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='320.8' cy='266.8' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='320.75' y='272.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='382.5' cy='266.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='382.5' y='272.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='275.2' cy='352.1' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='275.25' y='357.56' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='333.8' cy='346.4' r='12' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='333.75' y='351.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='379.2' cy='340.7' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='379.25' y='346.19' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='434.5' cy='306.6' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='434.5' y='312.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='350' y='394' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2 parts%3C/text%3E%3Crect x='472' y='214' width='220' height='196' rx='9' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='582' y='238' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESaturday%3C/text%3E%3Cline x1='614.5' y1='266.75' x2='611.25' y2='340.69' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='497.5' y1='272.44' x2='552.75' y2='266.75' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='611.25' y1='340.69' x2='666.5' y2='306.56' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='507.25' y1='352.06' x2='565.75' y2='346.38' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='552.75' y1='266.75' x2='565.75' y2='346.38' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='565.75' y1='346.38' x2='611.25' y2='340.69' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='497.5' cy='272.4' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='497.5' y='277.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='552.8' cy='266.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='552.75' y='272.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='614.5' cy='266.8' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='614.5' y='272.25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='507.2' cy='352.1' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='507.25' y='357.56' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='565.8' cy='346.4' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='565.75' y='351.88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='611.2' cy='340.7' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='611.25' y='346.19' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='666.5' cy='306.6' r='12' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='666.5' y='312.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='582' y='394' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1 part%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The six evenings. A letter is
+the first letter of an island. Yellow islands have light, grey islands
+are dark.</figcaption>
+</figure>
+<p>On Monday the cable from Cal to Fyr went into the water, and Cal was
+bright. On Tuesday the mayor of Arn put on his good coat, for now it was
+his turn. The cable from Arn to Bor was laid, the mayor turned the
+switch, and nothing happened. “I have signed for it and I have got it,”
+he said into the dark, “so where is it?” Arn now hung together with Bor,
+but Bor hung together with nothing else, and so there was no light for
+the cable to carry.</p>
+<p>Alice therefore wrote down another number each evening. She counted
+the <strong>parts</strong> of the map. Two islands belong to the same
+part if one can get from one to the other along cables. An island
+without a cable is a part by itself, so on Sunday there had been seven
+parts.</p>
+<table>
+<thead>
+<tr>
+<th>Evening</th>
+<th>Cable</th>
+<th>Parts</th>
+<th>Islands with light</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sunday</td>
+<td>none</td>
+<td>7</td>
+<td>F</td>
+</tr>
+<tr>
+<td>Monday</td>
+<td>C to F</td>
+<td>6</td>
+<td>C, F</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>A to B</td>
+<td>5</td>
+<td>C, F</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td>F to G</td>
+<td>4</td>
+<td>C, F, G</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>D to E</td>
+<td>3</td>
+<td>C, F, G</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>B to E</td>
+<td>2</td>
+<td>C, F, G</td>
+</tr>
+<tr>
+<td>Saturday</td>
+<td>E to F</td>
+<td>1</td>
+<td>all seven</td>
+</tr>
+</tbody>
+</table>
+<p>On Saturday, at ten in the evening, one cable lit four islands at one
+stroke. The people of Arn, Bor, Dun and Eld stood at their doors and
+looked at their own hands. Everybody had light. And in the shed on Fyr
+there was still a box with a cable in it.</p>
+<div class="verse">
+<p><strong>The Week of the Mayors</strong></p>
+<div class="line-block">On Monday one more lamp was lit,<br>
+    On Tuesday there was none.<br>
+On Wednesday Gor could read in bed,<br>
+    On Thursday, still not one.<br>
+<br>
+On Friday Arn’s proud mayor sulked.<br>
+    On Saturday, at ten,<br>
+One cable lit up four at once,<br>
+    And no one sulked again.</div>
+</div>
+<h2 id="why-six-and-why-not-five">Why six, and why not five</h2>
+<p>Was it luck that six were enough? And might a cleverer ropemaker have
+managed with five?</p>
+<p>Look at the column with the parts. A cable has two ends. So it
+touches at most two parts, and it can make one part out of these two. It
+can never join three. That is why the number of parts falls by at most
+one for each cable. From seven parts down to one it has to fall six
+times, so nobody can light seven islands with fewer than six cables,
+however clever she is. The same holds for every number of islands. If
+there are
+<span class="tex">n</span>
+of them, one needs at least
+<span class="tex">n-1</span>
+cables.</p>
+<p>Now for the box. Each of the seven mayors was sure that the cable in
+it was his. Oliver looked for a place where it would be of use, and he
+tried Arn and Dun on the map, because they lie side by side and have no
+cable between them. No new window would become bright, since there was
+no dark one left. But something else happened: one could now start on
+Arn, go to Bor, to Eld, to Dun, and come home to Arn, over four
+different cables and without visiting an island twice on the way. Such a
+round trip is called a <strong>cycle</strong>. We shall mostly say
+<em>ring</em>.</p>
+<figure>
+<img alt="Figure 2. The seventh cable between Arn and Dun closes a ring." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 240' width='700' height='240' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe tree of Saturday and a seventh cable from A to D, which closes the ring A, B, E, D%3C/title%3E%3Crect width='700' height='240' fill='%23fff'/%3E%3Cline x1='450' y1='40' x2='440' y2='170' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='90' y1='50' x2='260' y2='40' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='440' y1='170' x2='610' y2='110' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='120' y1='190' x2='300' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='260' y1='40' x2='300' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='300' y1='180' x2='440' y2='170' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='90' y1='50' x2='120' y2='190' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='90.0' cy='50.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='90' y='55.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='260.0' cy='40.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='260' y='45.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='450.0' cy='40.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='450' y='45.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='120.0' cy='190.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='120' y='195.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='300.0' cy='180.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='300' y='185.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='440.0' cy='170.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='440' y='175.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='610.0' cy='110.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='610' y='115.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='116' y='125' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eseventh cable%3C/text%3E%3Ctext x='116' y='146' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ering A-B-E-D%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The seventh cable between Arn
+and Dun closes a ring.</figcaption>
+</figure>
+<p>It would have been the same anywhere else. A cable that is laid
+inside one part finds a way already there between its two ends, and
+together with this way it makes a ring. Let us call it a <em>spare</em>
+cable. A cable between two parts lowers the number of parts by one, and
+a spare cable leaves it as it is. So for every map of islands and
+cables</p>
+<div class="tex-d">\text{parts}=\text{islands}-\text{cables}+\text{spare cables}.</div>
+<p>After the seventh cable this is
+<span class="keep"><span class="tex">1=7-7+1</span>.</span>
+And there is a ring on the map exactly when there is a spare cable. We
+have just seen one half of this. For the other half, take any ring and
+ask which of its cables was laid last. At that moment its two ends
+already hung together, along the rest of the ring. So it was a spare
+one.</p>
+<h2 id="a-tree-without-a-trunk">A tree without a trunk</h2>
+<p>A graph that hangs together, so that it is one part, and that has no
+ring, is called a <strong>tree</strong>. The six cables of that week are
+a tree. In mathematics a tree needs no trunk and no top. It has the name
+because its branches part and never grow together again, and in this it
+is stricter than some trees in the professor’s garden. A single island
+without a cable is a tree too, the smallest one. (No island at all does
+not count as a tree. One has to draw the line somewhere.)</p>
+<p>If there is no ring, but perhaps several parts, one speaks of a
+<strong>forest</strong>, and each of its parts is a tree. A forest has
+no spare cables, so our rule becomes shorter. With
+<span class="tex">n</span>
+islands,
+<span class="tex">m</span>
+cables and
+<span class="tex">c</span>
+parts:</p>
+<div class="tex-d">c=n-m\qquad\text{and for a tree, where }c=1,\qquad m=n-1.</div>
+<p>This is worth more than it seems, for one can count parts without a
+map. In the drawer of the harbour office lies a report about some
+islands farther out: <em>twenty islands, seventeen cables, no ring
+anywhere.</em> Alice had never seen these islands, and yet she could say
+that they fall into
+<span class="tex">20-17=3</span>
+parts.</p>
+<figure>
+<img alt="Figure 3. One of the many forests with 20 islands and 17 cables. However one draws it without a ring, it has three parts." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA forest of 20 islands and 17 cables in three parts with 9, 7 and 4 islands%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Cline x1='50' y1='60' x2='110' y2='110' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='110' y1='110' x2='60' y2='170' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='110' y1='110' x2='170' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='110' y1='110' x2='180' y2='150' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='180' y1='150' x2='240' y2='100' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='180' y1='150' x2='235' y2='195' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='180' y1='150' x2='130' y2='210' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='240' y1='100' x2='290' y2='45' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='50.0' cy='60.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='110.0' cy='110.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='60.0' cy='170.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='170.0' cy='60.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='180.0' cy='150.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='240.0' cy='100.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='235.0' cy='195.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='130.0' cy='210.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='290.0' cy='45.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='370' y1='60' x2='420' y2='120' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='420' y1='120' x2='380' y2='190' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='420' y1='120' x2='480' y2='70' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='420' y1='120' x2='490' y2='170' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='490' y1='170' x2='440' y2='215' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='480' y1='70' x2='545' y2='115' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='370.0' cy='60.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='420.0' cy='120.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='380.0' cy='190.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='480.0' cy='70.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='490.0' cy='170.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='440.0' cy='215.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='545.0' cy='115.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='620' y1='60' x2='650' y2='130' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='650' y1='130' x2='600' y2='190' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='650' y1='130' x2='670' y2='205' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='620.0' cy='60.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='650.0' cy='130.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='600.0' cy='190.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='670.0' cy='205.0' r='10' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. One of the many forests with 20
+islands and 17 cables. However one draws it without a ring, it has three
+parts.</figcaption>
+</figure>
+<p>Oliver was delighted and made a rule of his own. <em>Count the
+islands, count the cables, and if there is one cable less, everybody has
+light.</em> There was no need to go and look. The next day Alice gave
+him a map with seven islands and six cables, and he said, without
+looking, that it was bright everywhere.</p>
+<figure>
+<img alt="Figure 4. Seven islands, six cables, and four islands in the dark." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 240' width='700' height='240' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESeven islands and six cables: a ring on A, B, E, D, and a second part C, F, G with the light%3C/title%3E%3Crect width='700' height='240' fill='%23fff'/%3E%3Cline x1='90' y1='50' x2='260' y2='40' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='260' y1='40' x2='300' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='120' y1='190' x2='300' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='90' y1='50' x2='120' y2='190' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Cline x1='450' y1='40' x2='440' y2='170' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='440' y1='170' x2='610' y2='110' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='90.0' cy='50.0' r='16' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='90' y='55.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='260.0' cy='40.0' r='16' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='260' y='45.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='450.0' cy='40.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='450' y='45.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='120.0' cy='190.0' r='16' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='120' y='195.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='300.0' cy='180.0' r='16' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='300' y='185.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='440.0' cy='170.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='440' y='175.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='610.0' cy='110.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='610' y='115.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='116' y='125' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Espare%3C/text%3E%3Cline x1='320' y1='179' x2='420' y2='171' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='5 7'/%3E%3Ctext x='370' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Emissing here%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Seven islands, six cables, and
+four islands in the dark.</figcaption>
+</figure>
+<p>One of the six cables was a spare one. It had closed a ring on the
+left, and it was missing between Eld and Fyr. The rule says it too:
+<span class="tex">7-6+1=2</span>
+parts. So the number alone proves nothing. But put three signs side by
+side: <em>one part</em>, <em>no ring</em>, <em>one cable less than
+islands</em>. As soon as you know two of them, the rule
+<span class="tex">c=n-m+\text{spare}</span>
+gives you the third. In the last two lines of the table
+<span class="tex">m=n-1</span>
+is known, and that is the same as
+<span class="keep"><span class="tex">n-m=1</span>.</span></p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>You know</th>
+<th>The rule says</th>
+<th>So you also have</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One part, no ring</td>
+<td><span class="keep"><span class="tex">1=n-m+0</span>,</span>
+so
+<span class="tex">n-m=1</span></td>
+<td><span class="tex">m=n-1</span></td>
+</tr>
+<tr>
+<td>One part,
+<span class="tex">m=n-1</span></td>
+<td><span class="keep"><span class="tex">1=1+\text{spare}</span>,</span>
+so
+<span class="tex">\text{spare}=0</span></td>
+<td>no ring</td>
+</tr>
+<tr>
+<td>No ring,
+<span class="tex">m=n-1</span></td>
+<td><span class="keep"><span class="tex">c=1+0</span>,</span>
+so
+<span class="tex">c=1</span></td>
+<td>one part</td>
+</tr>
+</tbody>
+</table>
+<h2 id="one-way-and-no-other">One way, and no other</h2>
+<p>Alice sent a finger for a walk on the map of Saturday, from Arn to
+Gor. It went by Bor, Eld and Fyr. She looked for a second way that
+visits no island twice, and there was none.</p>
+<p>There cannot be one in a tree. Suppose that there were two different
+ways from one island to another. They start together, and at some island
+they part. Both have the same goal, so sooner or later they meet again.
+Follow the one way from the parting to the first island that also lies
+on the other. Between the parting and this meeting the two pieces make a
+ring, and a tree has no ring. At least one way there is, because a tree
+hangs together. So <strong>between any two islands of a tree there is
+exactly one way</strong> that visits no island twice. And it also goes
+backwards: if a map has exactly one way between each two islands, it
+hangs together, and it has no ring, because on a ring there would be two
+ways round.</p>
+<figure>
+<img alt="Figure 5. Left: two ways that part at P and meet again at Q make a ring. Right: in the tree of Saturday there is one way from A to G." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ELeft: two ways that part at P and meet at Q. Right: the one way A, B, E, F, G in the tree of Saturday%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Cline x1='20' y1='135' x2='75' y2='135' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M75 135C110 40 220 40 255 135' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='6' /%3E%3Cpath d='M75 135C110 230 220 230 255 135' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='6' /%3E%3Cline x1='255' y1='135' x2='310' y2='135' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='75.0' cy='135.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='75' y='140.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EP%3C/text%3E%3Ccircle cx='255.0' cy='135.0' r='16' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='255' y='140.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EQ%3C/text%3E%3Ccircle cx='20.0' cy='135.0' r='9' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='310.0' cy='135.0' r='9' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='130.0' cy='74.0' r='9' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='200.0' cy='74.0' r='9' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ccircle cx='165.0' cy='206.0' r='9' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='165' y='141' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ering%3C/text%3E%3Cline x1='584.4' y1='82.8' x2='578.7' y2='156.9' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='379.2' y1='88.5' x2='476.1' y2='82.8' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Cline x1='578.7' y1='156.9' x2='675.6' y2='122.7' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Cline x1='396.3' y1='168.3' x2='498.9' y2='162.6' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='476.1' y1='82.8' x2='498.9' y2='162.6' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Cline x1='498.9' y1='162.6' x2='578.7' y2='156.9' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='379.2' cy='88.5' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='379.2' y='94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='476.1' cy='82.8' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='476.1' y='88.3' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='584.4' cy='82.8' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='584.4' y='88.3' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='396.3' cy='168.3' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='396.3' y='173.8' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='498.9' cy='162.6' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='498.9' y='168.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='578.7' cy='156.9' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='578.7' y='162.4' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='675.6' cy='122.7' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='675.6' y='128.2' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Ctext x='510' y='235' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eone way: A-B-E-F-G%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Left: two ways that part at P
+and meet again at Q make a ring. Right: in the tree of Saturday there is
+one way from A to G.</figcaption>
+</figure>
+<p>This has two consequences, and for the mayors they were the important
+part. If you cut a cable of a tree, its two ends lose their only way to
+each other, and the tree falls into two parts. And if you lay a cable
+between two islands that have none, you close a ring. So one cable less,
+and the tree falls apart. One cable more, and it is no longer without a
+ring.</p>
+<p>Both signs also work backwards. If a net hangs together and falls
+apart with each cable that is cut, no cable lies on a ring, so there is
+no ring. And if there is no ring, but each new cable would close one,
+then every two islands hang together already, so there is only one part.
+In both cases the net is a tree.</p>
+<figure>
+<img alt="Figure 6. The cable from B to E breaks. Without the seventh cable, two islands are dark. With it, none." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe cable from B to E is broken. Without the cable A to D the islands A and B are dark, with it all are bright%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Cline x1='240.2' y1='74.4' x2='234.6' y2='147.2' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='38.6' y1='80' x2='133.8' y2='74.4' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='234.6' y1='147.2' x2='329.8' y2='113.6' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='55.4' y1='158.4' x2='156.2' y2='152.8' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='156.2' y1='152.8' x2='234.6' y2='147.2' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='38.6' cy='80.0' r='14' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='38.6' y='85.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='133.8' cy='74.4' r='14' fill='%23c4c8ce' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='133.8' y='79.9' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='240.2' cy='74.4' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='240.2' y='79.9' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='55.4' cy='158.4' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='55.4' y='163.9' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='156.2' cy='152.8' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='156.2' y='158.3' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='234.6' cy='147.2' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='234.6' y='152.7' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='329.8' cy='113.6' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='329.8' y='119.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Cline x1='137.8' y1='91.4' x2='140.8' y2='102.4' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='152.2' y1='135.8' x2='149.2' y2='124.8' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='163' y='118.6' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ebroken%3C/text%3E%3Ctext x='185' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ewithout the seventh cable%3C/text%3E%3Cline x1='590.2' y1='74.4' x2='584.6' y2='147.2' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='388.6' y1='80' x2='483.8' y2='74.4' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='584.6' y1='147.2' x2='679.8' y2='113.6' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='405.4' y1='158.4' x2='506.2' y2='152.8' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='506.2' y1='152.8' x2='584.6' y2='147.2' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='388.6' y1='80' x2='405.4' y2='158.4' stroke='%23d9730d' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='388.6' cy='80.0' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='388.6' y='85.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='483.8' cy='74.4' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='483.8' y='79.9' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Ccircle cx='590.2' cy='74.4' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590.2' y='79.9' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='405.4' cy='158.4' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='405.4' y='163.9' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Ccircle cx='506.2' cy='152.8' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='506.2' y='158.3' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='584.6' cy='147.2' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='584.6' y='152.7' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='679.8' cy='113.6' r='14' fill='%23f6c945' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='679.8' y='119.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EG%3C/text%3E%3Cline x1='487.8' y1='91.4' x2='490.8' y2='102.4' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='502.2' y1='135.8' x2='499.2' y2='124.8' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='513' y='118.6' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ebroken%3C/text%3E%3Ctext x='535' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ewith the seventh cable%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The cable from B to E breaks.
+Without the seventh cable, two islands are dark. With it,
+none.</figcaption>
+</figure>
+<p>“Then every storm that breaks a cable makes somebody dark,” said the
+mayor of Bor, who thinks about storms even in June. He was right. On a
+tree there is no way round. If the seventh cable lay between Arn and
+Dun, any one cable of its ring could break, and nobody would lose the
+light. That is all it can do. If a second cable of the ring breaks
+before the first is mended, somebody is dark. If the cable from Eld to
+Fyr breaks, the ring is of no use, and four islands are dark. So the
+seventh cable makes the net dearer and a little safer, and mathematics
+does not say whether an island should want it.</p>
+<p>The mayors voted on it. Four were for the box and three were for the
+ring. So the seventh cable stayed in its box, and it was entered in the
+books as the property of all seven, who are to look after it by
+turns.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The way of this tale." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: parts, a cable, a spare cable, tree, number of lines, one way%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EParts%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewhat hangs together%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA cable%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone part less at most%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA spare cable%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecloses a ring%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETree%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone part, no ring%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3En dots, n - 1 lines%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eas few as can be%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne way%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebetween any two dots%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The way of this
+tale.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>One Line Too Few</strong></p>
+<div class="line-block">One piece, no ring: the name is tree,<br>
+    With lines just one too few<br>
+To match the dots. From dot to dot<br>
+    There’s one way, never two.<br>
+<br>
+So cut a line, and one part falls<br>
+    Away into the night.<br>
+Lay one line more, you get a ring,<br>
+    And no new lamp burns bright.</div>
+</div>
+<p>In October the cables have to come out of the sea again, before the
+ice comes and crushes them. Dallisk does not cut them. She winds them up
+one by one, and the islands that are still in the net must keep their
+light to the end. Is there always an island where she can begin?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>A <strong>graph</strong> has vertices (dots) and edges (lines), and
+each edge joins two different vertices, with at most one edge for each
+pair. A graph is <strong>connected</strong> if there is a path between
+each two of its vertices. A <strong>cycle</strong> is a round trip over
+at least three vertices that visits no vertex twice and comes back to
+its start.</p>
+<p>A <strong>forest</strong> is a graph without a cycle. A
+<strong>tree</strong> is a connected graph with at least one vertex and
+without a cycle.</p>
+<p>A graph with
+<span class="tex">n</span>
+vertices,
+<span class="tex">m</span>
+edges and
+<span class="tex">c</span>
+connected components has
+<span class="keep"><span class="tex">m\ge n-c</span>,</span>
+and
+<span class="tex">m=n-c</span>
+exactly when it is a forest.</p>
+<p>For a graph with
+<span class="tex">n\ge1</span>
+vertices these sentences say the same:</p>
+<ol>
+<li>it is a tree,</li>
+<li>between each two vertices there is exactly one path,</li>
+<li>it is connected and
+<span class="keep"><span class="tex">m=n-1</span>,</span></li>
+<li>it has no cycle and
+<span class="keep"><span class="tex">m=n-1</span>,</span></li>
+<li>it is connected, and it falls apart as soon as any one edge is
+removed,</li>
+<li>it has no cycle, and it gets one as soon as any one edge is added
+between two vertices that are not joined.</li>
+</ol>
+</blockquote>
+<p>Read
+<span class="tex">m=n-c</span>
+as “edges are vertices less parts”. A vertex is an island, an edge is a
+cable, a component is a part, and a path is a way that visits no vertex
+twice.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A cable joins at most two parts</td>
+<td>Six evenings from seven to one</td>
+<td>Shows that fewer than
+<span class="tex">n-1</span>
+cables are never enough</td>
+</tr>
+<tr>
+<td>Parts = islands - cables + spare cables</td>
+<td>The seventh cable in its box</td>
+<td>Counts parts or rings without a map</td>
+</tr>
+<tr>
+<td>Tree</td>
+<td>A net in one piece without a ring</td>
+<td>Holds everything together with as few cables as possible</td>
+</tr>
+<tr>
+<td>Exactly one way</td>
+<td>Two ways that part and meet make a ring</td>
+<td>Says which islands go dark when a cable breaks</td>
+</tr>
+<tr>
+<td>Two signs give the third</td>
+<td>Oliver, who did not look</td>
+<td>A quick test, and its trap</td>
+</tr>
+<tr>
+<td>A ring guards its own cables, against one break</td>
+<td>The mayor who thinks of storms</td>
+<td>Says what the seventh cable is good for</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>After one cable was laid on an evening, the number of parts was the
+same as before. What do you know about the map now, although you did not
+see it?</li>
+<li>What if the seven islands had been joined in another order, or with
+other cables, and always without a ring? Could the light have been
+complete on Friday?</li>
+<li>Fifty islands have
+<span class="tex">42</span>
+cables, and there is no ring. How many more cables are needed at least
+before everybody hangs together, and why is this number also
+enough?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The cable was a spare one. Both its ends lay in the same part
+already, so the map now has at least one ring.</li>
+<li>No. Each evening lowers the number of parts by at most one. After
+five evenings there are at least two parts, whatever the order, and only
+one of them has the wheel.</li>
+<li>There are
+<span class="tex">50-42=8</span>
+parts. Each cable lowers the number by at most one, so at least seven
+are needed. Seven are enough, because as long as there are two parts,
+one can lay the next cable between them.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The name.</strong> The word “tree” is older in the garden,
+but in mathematics it has a date. In a paper of 1857 Arthur Cayley
+wanted to write down the results of operations that are done one after
+the other, and he found that he had no good notation for it. So he drew
+figures, called them trees, and named their pieces the root, the
+branches and the knots. He did not stop for a definition: the inspection
+of the figures, he wrote, “will at once show what is meant”. Our dots
+are his knots, and in this tale we needed no root.</p>
+<div class="source">
+<p>Source: A. Cayley, “On the theory of the analytical forms called
+trees” (1857), in The Collected Mathematical Papers, vol. 3, pp. 242 and
+243, archive.org, opened on 31 December 2026.</p>
+</div>
+<p><strong>Before the name.</strong> Ten years earlier, trees were
+already at work without being called so. In 1847 the physicist Gustav
+Kirchhoff studied electric currents in a net of wires, and in such a net
+the current can run round in rings. He looked at the smaller nets inside
+it that reach every point and have no ring. For them he gave a formula
+that says how many there are. The nets in his paper carried electricity,
+like the one of the seven mayors. The formula comes back in tale
+11.7.</p>
+<div class="source">
+<p>Source: M. Kozdron, L. Richards and D. Stroock, “Determinants, their
+applications to Markov processes, and a random walk proof of Kirchhoff’s
+matrix tree theorem”, arXiv 1306.2059, page 1, opened on 31 December
+2026.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/10-08/">← 10.8 A Day without a Boat</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/11-02/">11.2 Begin at a Leaf →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

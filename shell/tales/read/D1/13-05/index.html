@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islands Minus Bridges Plus Waters: Math 3.0 Tales</title>
+<meta name="description" content="Islands Minus Bridges Plus Waters, a tale of Math 3.0. The City of Bridges, chapter 13: The Painters&#x27; Timetable.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/13-05/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/13-05/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/13-05/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/13-05/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/13-05/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 13. The Painters&#x27; Timetable</p>
+<h1>Islands Minus Bridges Plus Waters</h1>
+</header>
+<div class="motto">
+<p>Ordered: twelve cups of blue. Used: thirteen. The cat walked through
+one of them.</p>
+<p>The painter’s account book</p>
+</div>
+<p>The plan of the town came at eight o’clock with the milk boat, rolled
+up like a carpet. The twelve cups of blue had been standing on the
+kitchen table since six. Yesterday the painter had only known two
+numbers, twenty islands and thirty bridges, and from these he had made
+twelve stretches of water. Now four hands and one cat held the paper
+flat, and everybody could look.</p>
+<p>Each stretch of water gets one cup. Oliver pointed with a dry brush
+and counted aloud. One in the middle, five round about it, and five more
+outside these. “Eleven,” he said. “One cup too many.”</p>
+<p>The painter took the twelfth cup, went to the edge of the sheet, and
+began to paint the open sea.</p>
+<p>So twelve was right, and Oliver was angry with himself for a minute.
+But the riddle was still there. A town with twenty islands and thirty
+bridges can be drawn in many ways, and this plan had been on the milk
+boat all night. How can one know the number of its waters before one has
+seen it?</p>
+<figure>
+<img alt="Figure 1. The plan of the town, with twenty islands and thirty bridges. Euclid holds the corner." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table with a large plan of twenty islands and thirty bridges. The painter, Oliver and Alice stand around it, and the cat sits on a corner of the paper. Beside it are cups of blue paint%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cg transform='translate(64 300) scale(1.05 1.05)'%3E%3Cg transform='translate(0 0) scale(1 1)'%3E%3Cpath d='M-6 -22.8 L-6 -3 L0 -3' fill='none' stroke='%23cfc6b0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.8 L7 -3 L13 -3' fill='none' stroke='%23cfc6b0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -98.0 L11 -98.0 L15 -18.8 L-15 -18.8 Z' fill='%23e4dcc8' stroke='%23e4dcc8' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-92.0' x2='47.4' y2='-103.6' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-92.0' x2='47.4' y2='-103.6' stroke='%23e4dcc8' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='47.4' cy='-103.6' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-117.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -86.0 L12 -86.0 L15 -19.8 L-4 -19.8 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -110.0 C-21 -119.0 -18 -128.0 -11 -129.0 C-9 -122.0 -10 -115.0 -15 -110.0 Z' fill='%237a6248'/%3E%3Cpath d='M7 -113.0 C2 -114.0 -2 -110.0 -5 -105.0 C1 -105.0 5 -108.0 8 -110.0 C11 -108.0 16 -105.0 20 -106.0 C18 -111.0 13 -114.0 7 -113.0 Z' fill='%237a6248'/%3E%3Ccircle cx='4' cy='-118.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-118.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Ccircle cx='-8' cy='-66' r='5' fill='%23cf4a3c'/%3E%3Ccircle cx='6' cy='-52' r='4' fill='%232a6fbb'/%3E%3Ccircle cx='-9' cy='-38' r='4' fill='%23f3c63b'/%3E%3Ccircle cx='8' cy='-30' r='5' fill='%23f4a9c0'/%3E%3Ccircle cx='-2' cy='-50' r='3' fill='%23cf4a3c'/%3E%3Ccircle cx='-6' cy='-14' r='3' fill='%232a6fbb'/%3E%3Ccircle cx='9' cy='-14' r='3' fill='%23f3c63b'/%3E%3Ccircle cx='-4' cy='-82' r='3' fill='%232a6fbb'/%3E%3Cpath d='M-17 -124 L-2 -146 L17 -124 Z' fill='%23fbf8ee' stroke='%232b2b2b' stroke-width='1.4' stroke-linejoin='round'/%3E%3Cpath d='M-20 -124 H20' stroke='%232b2b2b' stroke-width='2.4'/%3E%3C/g%3E%3Cg transform='translate(612 300) scale(-1.02 1.02)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='38.5' y2='-88.7' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='38.5' y2='-88.7' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='38.5' cy='-88.7' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(668 304) scale(-0.98 0.98)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-50.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='38.9' y2='-50.4' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='38.9' cy='-50.4' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpolygon points='120,214 580,214 650,372 50,372' fill='%23b98a55' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cpolygon points='50,372 650,372 650,388 50,388' fill='%238a6238' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='140' y='14' width='420' height='322' rx='0' fill='%23fff' fill-opacity='1' stroke='%23b9a77c' stroke-width='2'/%3E%3Crect x='150' y='24' width='400' height='302' rx='0' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='350' y1='51.1' x2='485.05' y2='144.31' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='485.05' y1='144.31' x2='433.47' y2='295.14' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='433.47' y1='295.14' x2='266.53' y2='295.14' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='266.53' y1='295.14' x2='214.95' y2='144.31' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='214.95' y1='144.31' x2='350' y2='51.1' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='350' y1='51.1' x2='350' y2='91.57' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='485.05' y1='144.31' x2='444.54' y2='156.82' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='433.47' y1='295.14' x2='408.43' y2='262.4' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='266.53' y1='295.14' x2='291.57' y2='262.4' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='214.95' y1='144.31' x2='255.46' y2='156.82' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='350' y1='91.57' x2='394.24' y2='128.16' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='444.54' y1='156.82' x2='421.58' y2='208.09' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='408.43' y1='262.4' x2='350' y2='257.5' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='291.57' y1='262.4' x2='278.42' y2='208.09' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='255.46' y1='156.82' x2='305.76' y2='128.16' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='394.24' y1='128.16' x2='444.54' y2='156.82' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='421.58' y1='208.09' x2='408.43' y2='262.4' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='350' y1='257.5' x2='291.57' y2='262.4' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='278.42' y1='208.09' x2='255.46' y2='156.82' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='305.76' y1='128.16' x2='350' y2='91.57' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='394.24' y1='128.16' x2='372.54' y2='156.53' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='421.58' y1='208.09' x2='386.46' y2='197.26' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='350' y1='257.5' x2='350' y2='222.42' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='278.42' y1='208.09' x2='313.54' y2='197.26' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='305.76' y1='128.16' x2='327.46' y2='156.53' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='372.54' y1='156.53' x2='386.46' y2='197.26' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='386.46' y1='197.26' x2='350' y2='222.42' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='350' y1='222.42' x2='313.54' y2='197.26' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='313.54' y1='197.26' x2='327.46' y2='156.53' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='327.46' y1='156.53' x2='372.54' y2='156.53' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='350.0' cy='51.1' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='485.1' cy='144.3' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='433.5' cy='295.1' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='266.5' cy='295.1' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='214.9' cy='144.3' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='350.0' cy='91.6' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='444.5' cy='156.8' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='408.4' cy='262.4' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='291.6' cy='262.4' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='255.5' cy='156.8' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='394.2' cy='128.2' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='421.6' cy='208.1' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='350.0' cy='257.5' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='278.4' cy='208.1' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='305.8' cy='128.2' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='372.5' cy='156.5' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='386.5' cy='197.3' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='350.0' cy='222.4' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='313.5' cy='197.3' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='327.5' cy='156.5' r='7' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cg transform='translate(528 338) scale(0.82 0.82)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Cpolygon points='77,350 95,350 92,364 80,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='86' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='125,350 143,350 140,364 128,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='134' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='173,350 191,350 188,364 176,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='182' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='221,350 239,350 236,364 224,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='230' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='269,350 287,350 284,364 272,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='278' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='317,350 335,350 332,364 320,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='326' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='365,350 383,350 380,364 368,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='374' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='413,350 431,350 428,364 416,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='422' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='461,350 479,350 476,364 464,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='470' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='509,350 527,350 524,364 512,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='518' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='557,350 575,350 572,364 560,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='566' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cpolygon points='605,350 623,350 620,364 608,364' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cellipse cx='614' cy='350' rx='9' ry='3.2' fill='%232a6fbb' stroke='%232b2b2b' stroke-width='1.5'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The plan of the town, with
+twenty islands and thirty bridges. Euclid holds the corner.</figcaption>
+</figure>
+<h2 id="what-does-the-duck-say">What does the duck say?</h2>
+<p>Think of a duck that never swims under a bridge. On the plan an
+island is only a dot, and the duck can go around it if no bridge is in
+the way. Two spots belong to the same <strong>water</strong> if this
+duck can swim from one to the other. The open sea around the town is a
+water too, for the duck does not care that it has no end. Forgetting the
+sea is the most common mistake, and it always makes the count too small
+by one.</p>
+<p>The duck needs a plan on which no bridge crosses another one. The
+letter had promised that. A map that can be drawn without crossings is
+called <strong>planar</strong>. The drawing that one has may be a
+tangle, if only a better one is possible. Four islands that are all
+joined look bad when they stand in a square, because the two long
+bridges cross. If one moves one island into the middle of the other
+three, the same six bridges do not cross at all.</p>
+<figure>
+<img alt="Figure 2. Four islands, all joined, drawn in two ways. On the right no bridge crosses another one, and there are four waters." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour islands, all joined. On the left in a square, where two bridges cross. On the right one island in the middle of the other three, with the numbers 1 to 4 in the waters%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Crect x='10' y='10' width='330' height='240' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Crect x='360' y='10' width='330' height='240' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='95' y1='50' x2='255' y2='50' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='255' y1='50' x2='255' y2='210' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='255' y1='210' x2='95' y2='210' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='95' y1='210' x2='95' y2='50' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='95' y1='50' x2='255' y2='210' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='255' y1='50' x2='95' y2='210' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='95.0' cy='50.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='255.0' cy='50.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='255.0' cy='210.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='95.0' cy='210.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cline x1='525' y1='36' x2='425' y2='210' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='425' y1='210' x2='625' y2='210' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='625' y1='210' x2='525' y2='36' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='525' y1='36' x2='525' y2='146' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='425' y1='210' x2='525' y2='146' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='625' y1='210' x2='525' y2='146' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='525.0' cy='36.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='425.0' cy='210.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='625.0' cy='210.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='525.0' cy='146.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='492' y='134' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='558' y='134' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ctext x='525' y='194' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ctext x='400' y='66' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Cg transform='translate(640 74) scale(1.0)' stroke='%232b2b2b' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M-14 0Q-12 10 0 10Q14 10 16 -4L6 -2Q-2 -6 -14 0Z' fill='%23fff'/%3E%3Ccircle cx='-12' cy='-7' r='6.5' fill='%23fff'/%3E%3Cpath d='M-18 -8L-26 -5L-18 -3Z' fill='%23e9a23b'/%3E%3Ccircle cx='-14' cy='-8.5' r='1.1' fill='%232b2b2b'/%3E%3C/g%3E%3Ctext x='175' y='280' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etwo bridges cross%3C/text%3E%3Ctext x='525' y='280' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eno bridge crosses%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Four islands, all joined, drawn
+in two ways. On the right no bridge crosses another one, and there are
+four waters.</figcaption>
+</figure>
+<h2 id="the-rule-of-forty-years">The rule of forty years</h2>
+<p>“I have never understood it,” said the painter, “but it has been
+right for forty years.”</p>
+<p>He had once written the numbers of his plans under each other, first
+the islands, then the bridges, then the waters. If one takes the bridges
+away from the islands and adds the waters, the same number comes out
+each time.</p>
+<table>
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Plan</th>
+<th>Islands</th>
+<th>Bridges</th>
+<th>Waters</th>
+<th>Islands minus bridges plus waters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One island alone</td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1-0+1=2</span></td>
+</tr>
+<tr>
+<td>Two islands with a bridge</td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2-1+1=2</span></td>
+</tr>
+<tr>
+<td>A ring of three</td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">3-3+2=2</span></td>
+</tr>
+<tr>
+<td>Four islands, all joined</td>
+<td><span class="tex">4</span></td>
+<td><span class="tex">6</span></td>
+<td><span class="tex">4</span></td>
+<td><span class="tex">4-6+4=2</span></td>
+</tr>
+<tr>
+<td>A small square inside a large one, corners joined</td>
+<td><span class="tex">8</span></td>
+<td><span class="tex">12</span></td>
+<td><span class="tex">6</span></td>
+<td><span class="tex">8-12+6=2</span></td>
+</tr>
+</tbody>
+</table>
+<p>So yesterday he had looked for the third number. From twenty islands
+he took away thirty bridges,
+<span class="keep"><span class="tex">20-30=-10</span>,</span>
+and from
+<span class="tex">-10</span>
+up to
+<span class="tex">2</span>
+it takes
+<span class="tex">12</span>
+waters.</p>
+<p>Alice liked the table, and she did not trust it. The sixth plan could
+be the first to come out differently, and forty years are only a long
+list. She wanted to know what holds the number fast.</p>
+<h2 id="a-storm-on-the-kitchen-table">A storm on the kitchen table</h2>
+<p>She drew a small town with five islands, A, C, E, F and K, and six
+bridges. Four bridges make a square, from A to C, to E, to F and back to
+A. One more goes across from A to E, and the last one leads from E out
+to K. The town has three waters, two triangles and the sea.</p>
+<figure>
+<img alt="Figure 3. Alice’s small town with its three waters. Number 3 is the sea." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 260' width='700' height='260' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA square of islands A, C, E and F with a bridge across from A to E and a bridge from E to K. The waters have the numbers 1, 2 and 3, and 3 is the sea%3C/title%3E%3Crect width='700' height='260' fill='%23fff'/%3E%3Crect x='130' y='10' width='440' height='240' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='230' y1='50' x2='360' y2='50' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='360' y1='50' x2='360' y2='180' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='360' y1='180' x2='230' y2='180' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='230' y1='180' x2='230' y2='50' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='230' y1='50' x2='360' y2='180' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='360' y1='180' x2='480' y2='216' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='230.0' cy='50.0' r='14' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='230' y='55' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='360.0' cy='50.0' r='14' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='360' y='55' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='360.0' cy='180.0' r='14' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='360' y='185' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='230.0' cy='180.0' r='14' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='230' y='185' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='480.0' cy='216.0' r='14' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='480' y='221' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EK%3C/text%3E%3Ctext x='318' y='98' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='272' y='144' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ctext x='480' y='96' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Cg transform='translate(520 130) scale(1.0)' stroke='%232b2b2b' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M-14 0Q-12 10 0 10Q14 10 16 -4L6 -2Q-2 -6 -14 0Z' fill='%23fff'/%3E%3Ccircle cx='-12' cy='-7' r='6.5' fill='%23fff'/%3E%3Cpath d='M-18 -8L-26 -5L-18 -3Z' fill='%23e9a23b'/%3E%3Ccircle cx='-14' cy='-8.5' r='1.1' fill='%232b2b2b'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Alice’s small town with its
+three waters. Number 3 is the sea.</figcaption>
+</figure>
+<p>Then she put three cards beside it, one for the islands, one for the
+bridges and one for the waters, and played storm. In each step the storm
+takes one bridge, or an island together with its only bridge, and what
+is left has to stay in one piece.</p>
+<table>
+<thead>
+<tr>
+<th>The storm takes</th>
+<th>Islands</th>
+<th>Bridges</th>
+<th>Waters</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nothing yet</td>
+<td><span class="tex">5</span></td>
+<td><span class="tex">6</span></td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>the bridge from A to E</td>
+<td><span class="tex">5</span></td>
+<td><span class="tex">5</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>the bridge from A to C</td>
+<td><span class="tex">5</span></td>
+<td><span class="tex">4</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>K with its bridge</td>
+<td><span class="tex">4</span></td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>C with its bridge</td>
+<td><span class="tex">3</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>A with its bridge</td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td>E with its bridge</td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+</tbody>
+</table>
+<p>All numbers became smaller, and the count in the last column stood
+still. The storm had done only two kinds of damage, and Alice looked at
+each of them.</p>
+<figure>
+<img alt="Figure 4. The two kinds of damage. Above, a bridge of a ring falls, and two waters become one. Below, an end island goes with its bridge, and the waters stay as they were." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour small drawings. Above, a bridge of a square falls and two waters become one. Below, an end island goes with its bridge and the only water stays%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Crect x='10' y='10' width='290' height='150' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Crect x='400' y='10' width='290' height='150' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='314' y1='85' x2='376' y2='85' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='386,85 375,89.95 375,80.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='10' y='206' width='290' height='150' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Crect x='400' y='206' width='290' height='150' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='314' y1='281' x2='376' y2='281' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='386,281 375,285.95 375,276.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='90' y1='40' x2='180' y2='40' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='180' y1='40' x2='180' y2='130' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='180' y1='130' x2='90' y2='130' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='90' y1='130' x2='90' y2='40' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='90.0' cy='40.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='180.0' cy='40.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='180.0' cy='130.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='90.0' cy='130.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='135' y='91' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='250' y='91' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Cline x1='60' y1='280' x2='125' y2='250' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='125' y1='250' x2='190' y2='290' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='125' y1='250' x2='125' y2='322' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='60.0' cy='280.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='125.0' cy='250.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='190.0' cy='290.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='125.0' cy='322.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='255' y='246' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Cline x1='480' y1='40' x2='570' y2='40' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='570' y1='130' x2='480' y2='130' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='480' y1='130' x2='480' y2='40' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='480.0' cy='40.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='570.0' cy='40.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='570.0' cy='130.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='480.0' cy='130.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='640' y='91' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Cline x1='450' y1='280' x2='515' y2='250' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='515' y1='250' x2='515' y2='322' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='450.0' cy='280.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='515.0' cy='250.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='515.0' cy='322.0' r='11' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='645' y='246' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Cline x1='180' y1='40' x2='180' y2='130' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='125' y1='250' x2='190' y2='290' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='180' cy='40' r='11' fill='%23e9dfc4'/%3E%3Cellipse cx='180' cy='40' rx='11' ry='11' fill='none' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='180' cy='130' r='11' fill='%23e9dfc4'/%3E%3Cellipse cx='180' cy='130' rx='11' ry='11' fill='none' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='125' cy='250' r='11' fill='%23e9dfc4'/%3E%3Cellipse cx='125' cy='250' rx='11' ry='11' fill='none' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='190' cy='290' r='11' fill='%23d9730d'/%3E%3Ctext x='350' y='184' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebridges %E2%88%92 1, waters %E2%88%92 1%3C/text%3E%3Ctext x='350' y='380' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eislands %E2%88%92 1, bridges %E2%88%92 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The two kinds of damage. Above,
+a bridge of a ring falls, and two waters become one. Below, an end
+island goes with its bridge, and the waters stay as they
+were.</figcaption>
+</figure>
+<p><strong>A bridge of a ring.</strong> A ring is a fence for the duck.
+A duck inside cannot get out, and one outside cannot get in. So the
+water on one side of the bridge is another one than the water on the
+other side. When the bridge falls, the two become one. That is one
+bridge less and one water less. The town stays in one piece, because one
+can walk around the rest of the ring.</p>
+<p><strong>An end island.</strong> If there is no ring any more, the
+town is a tree, as in Chapter 11. A tree with at least one bridge has an
+island with one bridge only. To find it, walk over the bridges without
+turning back. You never meet an island again, because there is no ring.
+So each step brings you to a new island, and the islands run out. At
+some time you must stop, and there you stand at an end. Around the end
+of this bridge the duck can swim from one side to the other. The same
+water is on both sides, and no water disappears. That is one island less
+and one bridge less.</p>
+<p>In the count the islands and the waters are added, and the bridges
+are taken away. So one bridge less makes the count larger by one, and
+the lost water or the lost island makes it smaller by one. Together
+nothing happens.</p>
+<p>As long as there is a bridge, one of the two kinds is possible. The
+storm can go on until one island is left, without a bridge, in one sea.
+There the count is
+<span class="keep"><span class="tex">1-0+1=2</span>.</span>
+It never changed on the way, so it was
+<span class="tex">2</span>
+at the beginning. This holds for each plan in one piece without a
+crossing, however large it is:</p>
+<div class="tex-d">\text{islands}-\text{bridges}+\text{waters}=2</div>
+<p>One thing in this proof we took on trust, namely that a closed line
+on the paper has an inside and an outside, and that no way leads from
+one to the other without crossing the line. It looks as if it needed no
+proof. For lines that are bent in a wild way the proof is long.</p>
+<div class="verse">
+<p><strong>The Storm and the Count</strong></p>
+<div class="line-block">The storm took a bridge, and two waters were
+one.<br>
+The storm took an end, and an island was gone.<br>
+It blew until no bridge was left any more,<br>
+And the count on the card was the same as before.<br>
+<br>
+Then nothing was left but one rock in the blue:<br>
+One island, no bridge, and one water, make two.<br>
+So two was the count on the day it began,<br>
+With twenty and thirty and twelve on the plan.</div>
+</div>
+<h2 id="what-the-letter-had-to-say">What the letter had to say</h2>
+<p>Now one sees why the letter had said so carefully that one can walk
+from everywhere to everywhere. Without that, twelve would have been a
+guess. Two rings of three, far away from each other, have six islands,
+six bridges and three waters, and
+<span class="keep"><span class="tex">6-6+3=3</span>.</span></p>
+<figure>
+<img alt="Figure 5. Two rings that are not joined. The sea has the number 3 and belongs to both. With six islands and six bridges the count is 6-6+3, which is not two." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 220' width='700' height='220' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo triangles of islands far from each other. The waters have the numbers 1, 2 and 3, and 3 is the sea around both%3C/title%3E%3Crect width='700' height='220' fill='%23fff'/%3E%3Crect x='10' y='10' width='680' height='200' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='160' y1='45' x2='80' y2='170' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='80' y1='170' x2='240' y2='170' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='240' y1='170' x2='160' y2='45' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='160.0' cy='45.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='80.0' cy='170.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='240.0' cy='170.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cline x1='540' y1='45' x2='460' y2='170' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='460' y1='170' x2='620' y2='170' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='620' y1='170' x2='540' y2='45' stroke='%238a6a42' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='540.0' cy='45.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='460.0' cy='170.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='620.0' cy='170.0' r='12' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='160' y='138' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='540' y='138' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ctext x='350' y='86' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Cg transform='translate(352 150) scale(1.2)' stroke='%232b2b2b' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M-14 0Q-12 10 0 10Q14 10 16 -4L6 -2Q-2 -6 -14 0Z' fill='%23fff'/%3E%3Ccircle cx='-12' cy='-7' r='6.5' fill='%23fff'/%3E%3Cpath d='M-18 -8L-26 -5L-18 -3Z' fill='%23e9a23b'/%3E%3Ccircle cx='-14' cy='-8.5' r='1.1' fill='%232b2b2b'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Two rings that are not joined.
+The sea has the number 3 and belongs to both. With six islands and six
+bridges the count is
+<span class="keep"><span class="tex">6-6+3</span>,</span>
+which is not two.</figcaption>
+</figure>
+<p>For a town in several pieces there is a rule too. Build one bridge
+from the left ring to the right one. The duck can still swim around, so
+there are three waters as before. But now the town is in one piece, and
+<span class="keep"><span class="tex">6-7+3=2</span>.</span>
+Without the new bridge the count is larger by one, and that is the
+<span class="keep"><span class="tex">3</span>.</span>
+With three pieces one needs two new bridges, and the count is
+<span class="keep"><span class="tex">2+2=4</span>.</span>
+In general
+<span class="tex">k</span>
+pieces need
+<span class="tex">k-1</span>
+new bridges, each over a water that lies at both pieces, and the count
+is
+<span class="keep"><span class="tex">2+(k-1)=k+1</span>.</span></p>
+<p>It said also that no bridge crosses another one. On the left side of
+Figure 2 the duck finds five waters, and
+<span class="keep"><span class="tex">4-6+5=3</span>.</span>
+The rule does not hold there.</p>
+<h2 id="two-sides-of-a-bridge">Two sides of a bridge</h2>
+<p>The painter had a second way to check a plan before he opened a cup.
+He goes around each water and counts the bridges that he meets. Each
+bridge has two sides, and with each side it belongs to one water. So all
+these numbers together must be twice the number of the bridges. On the
+plan each water has five bridges around it, even the sea. That is
+<span class="keep"><span class="tex">12\cdot5=60</span>,</span>
+and
+<span class="keep"><span class="tex">2\cdot30=60</span>.</span></p>
+<p>If the same water is on both sides of a bridge, one meets this bridge
+twice. In Alice’s small town the two triangles have three each. On the
+way around the sea one passes the four outer bridges and goes along the
+bridge to K and back again. That is six, and
+<span class="keep"><span class="tex">3+3+6=12=2\cdot6</span>.</span></p>
+<figure>
+<img alt="Figure 6. On the left the large plan with numbers in its twelve waters, and number 12 is the sea. On the right the walk around the sea of the small town. It goes along the bridge to K twice." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOn the left the plan with numbers in the twelve waters. On the right a town with five islands and a dashed walk around it, which goes along the bridge to K twice%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Crect x='10' y='10' width='336' height='320' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Crect x='360' y='10' width='330' height='320' rx='8' fill='%23d7e9f5' fill-opacity='1'/%3E%3Cline x1='178' y1='36' x2='313.05' y2='134.12' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='313.05' y1='134.12' x2='261.47' y2='292.88' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='261.47' y1='292.88' x2='94.53' y2='292.88' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='94.53' y1='292.88' x2='42.95' y2='134.12' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='42.95' y1='134.12' x2='178' y2='36' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='36' x2='178' y2='78.6' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='313.05' y1='134.12' x2='272.54' y2='147.28' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='261.47' y1='292.88' x2='236.43' y2='258.42' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='94.53' y1='292.88' x2='119.57' y2='258.42' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='42.95' y1='134.12' x2='83.46' y2='147.28' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='78.6' x2='222.24' y2='117.11' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='272.54' y1='147.28' x2='249.58' y2='201.26' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='236.43' y1='258.42' x2='178' y2='253.26' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='119.57' y1='258.42' x2='106.42' y2='201.26' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='83.46' y1='147.28' x2='133.76' y2='117.11' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='222.24' y1='117.11' x2='272.54' y2='147.28' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='249.58' y1='201.26' x2='236.43' y2='258.42' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='253.26' x2='119.57' y2='258.42' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='106.42' y1='201.26' x2='83.46' y2='147.28' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='133.76' y1='117.11' x2='178' y2='78.6' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='222.24' y1='117.11' x2='200.54' y2='146.98' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='249.58' y1='201.26' x2='214.46' y2='189.85' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='253.26' x2='178' y2='216.34' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='106.42' y1='201.26' x2='141.54' y2='189.85' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='133.76' y1='117.11' x2='155.46' y2='146.98' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='200.54' y1='146.98' x2='214.46' y2='189.85' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='214.46' y1='189.85' x2='178' y2='216.34' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='216.34' x2='141.54' y2='189.85' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='141.54' y1='189.85' x2='155.46' y2='146.98' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='155.46' y1='146.98' x2='200.54' y2='146.98' stroke='%238a6a42' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='178.0' cy='36.0' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='313.1' cy='134.1' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='261.5' cy='292.9' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='94.5' cy='292.9' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='42.9' cy='134.1' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='178.0' cy='78.6' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='272.5' cy='147.3' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='236.4' cy='258.4' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='119.6' cy='258.4' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='83.5' cy='147.3' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='222.2' cy='117.1' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='249.6' cy='201.3' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='178.0' cy='253.3' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='106.4' cy='201.3' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='133.8' cy='117.1' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='200.5' cy='147.0' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='214.5' cy='189.8' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='178.0' cy='216.3' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='141.5' cy='189.8' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ccircle cx='155.5' cy='147.0' r='5' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='178' y='184' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='231.87' y='166.5' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ctext x='211.29' y='229.82' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ctext x='144.71' y='229.82' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Ctext x='124.13' y='166.5' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Ctext x='178' y='127.36' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Ctext x='235.5' y='104.85' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Ctext x='271.04' y='214.23' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Ctext x='178' y='281.83' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Ctext x='84.96' y='214.23' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E10%3C/text%3E%3Ctext x='120.5' y='104.85' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E11%3C/text%3E%3Ctext x='318' y='46' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600'%3E12%3C/text%3E%3Cline x1='420' y1='70' x2='540' y2='70' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='540' y1='70' x2='540' y2='190' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='540' y1='190' x2='420' y2='190' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='420' y1='190' x2='420' y2='70' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='420' y1='70' x2='540' y2='190' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='540' y1='190' x2='640' y2='250' stroke='%238a6a42' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='420.0' cy='70.0' r='13' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='420' y='75' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EA%3C/text%3E%3Ccircle cx='540.0' cy='70.0' r='13' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='540' y='75' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EC%3C/text%3E%3Ccircle cx='540.0' cy='190.0' r='13' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='540' y='195' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EE%3C/text%3E%3Ccircle cx='420.0' cy='190.0' r='13' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='420' y='195' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EF%3C/text%3E%3Ccircle cx='640.0' cy='250.0' r='13' fill='%23e9dfc4' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='640' y='255' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EK%3C/text%3E%3Cpath d='M400 58Q400 48 412 48H550Q564 48 564 60V178L652 228Q668 240 660 262Q650 276 630 270L536 214H412Q398 214 398 200Z' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-dasharray='8 6'/%3E%3Cline x1='470' y1='48' x2='480' y2='48' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='490,48 479,52.95 479,43.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='525' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6 steps around the sea%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. On the left the large plan with
+numbers in its twelve waters, and number 12 is the sea. On the right the
+walk around the sea of the small town. It goes along the bridge to K
+twice.</figcaption>
+</figure>
+<p>The rule is good for more than towns. Take a football that is sewn
+from 12 patches with five sides and 20 patches with six. Cut out one
+patch, pull the hole wide open and lay the rest flat on the floor. The
+seams are now bridges, the corners are islands, and the patch that you
+cut out is the open sea. The patches have
+<span class="tex">12\cdot5+20\cdot6=180</span>
+sides, two at each seam, so there are
+<span class="tex">90</span>
+seams. Three patches meet at each corner, so there are
+<span class="tex">180:3=60</span>
+corners. And
+<span class="keep"><span class="tex">60-90+32=2</span>.</span></p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The way from the twelve cups to the rule." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix boxes: a dot for an island, do not forget the sea, five plans, the storm, one island in one sea, k pieces%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA dot for an island%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea duck finds the waters%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDo not forget%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe open sea%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFive plans%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eeach time two%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe storm%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe count stands still%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne island, one sea%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1 %E2%88%92 0 + 1 = 2%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ek pieces%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe count is k + 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The way from the twelve cups to
+the rule.</figcaption>
+</figure>
+<p>At noon the plan was dry, all but one blue paw next to the harbour.
+Then a smaller job came. On the meadow behind the school there are three
+houses and three wells. Each house wants its own path to each well, and
+no path may cross another one, because the three neighbours do not greet
+each other. That makes nine paths. The painter took a stick to draw them
+in the grass and said they would be home for supper. Who would like to
+guess how many paths they had when it got dark?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Planar graph:</strong> a graph that can be drawn in the plane
+so that two lines meet only at a common dot. Such a drawing cuts the
+rest of the plane into parts, called <strong>faces</strong>. One of them
+has no end. It is the <strong>outer face</strong>, and it counts.</p>
+<p><strong>Euler’s formula:</strong> for a drawing of a connected graph
+without crossings, with
+<span class="tex">v</span>
+dots,
+<span class="tex">e</span>
+lines and
+<span class="tex">f</span>
+faces,</p>
+<div class="tex-d">v-e+f=2</div>
+<p><strong>Why:</strong> a line on a ring has two different faces at its
+sides, so without it
+<span class="tex">e</span>
+and
+<span class="tex">f</span>
+become smaller by
+<span class="keep"><span class="tex">1</span>.</span>
+Without rings and with
+<span class="tex">e\ge1</span>
+there is a dot with only one line, and without both
+<span class="tex">v</span>
+and
+<span class="tex">e</span>
+become smaller by
+<span class="keep"><span class="tex">1</span>.</span>
+In both cases
+<span class="tex">v-e+f</span>
+stays the same, and at the end it is
+<span class="keep"><span class="tex">1-0+1</span>.</span></p>
+<p><strong>Two sides:</strong> let the length of a face be the number of
+lines on a walk around it, where a line with the face on both sides
+counts twice. The lengths of all faces of a connected graph together
+make
+<span class="keep"><span class="tex">2e</span>.</span></p>
+<p><strong>Several pieces:</strong> for a graph with
+<span class="tex">k</span>
+pieces,
+<span class="keep"><span class="tex">v-e+f=1+k</span>.</span></p>
+</blockquote>
+<p>On trust we took that a closed line divides the plane into an inside
+and an outside. This is the theorem of Jordan. The formula also shows
+that
+<span class="keep"><span class="tex">f=2-v+e</span>.</span>
+So all drawings of the same connected graph without crossings have the
+same number of faces, even if the faces have different shapes.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planar</td>
+<td>One island moves into the middle</td>
+<td>Draw a map without crossings</td>
+</tr>
+<tr>
+<td>A water</td>
+<td>The duck that swims under no bridge</td>
+<td>Count the faces, with the open sea</td>
+</tr>
+<tr>
+<td>Islands minus bridges plus waters</td>
+<td>Twelve cups before breakfast</td>
+<td>Find the third number from the other two</td>
+</tr>
+<tr>
+<td>The storm</td>
+<td>The count on the card stands still</td>
+<td>Prove the rule for all plans at once</td>
+</tr>
+<tr>
+<td>One piece</td>
+<td>Two rings in one sea</td>
+<td>Know when the count is not two</td>
+</tr>
+<tr>
+<td>Two sides</td>
+<td>Once around each water</td>
+<td>All lengths together are
+<span class="tex">2e</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A plan in one piece without crossings has ten islands and fifteen
+bridges. How many cups of blue does the painter need?</li>
+<li>Oliver says he has drawn a plan in one piece with five islands and
+four bridges, and he counted two waters. What do you tell him before you
+have seen the drawing?</li>
+<li>A sewing master wants to make a football from patches with six sides
+only, and three patches are to meet at each corner. Take
+<span class="tex">f</span>
+patches and count the seams and the corners. What does the rule
+say?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">10-15+f=2</span>,</span>
+so
+<span class="keep"><span class="tex">f=7</span>.</span>
+Seven cups, and one of them is for the sea.</li>
+<li>That one of his three numbers is wrong, or that a crossing or a
+second piece has slipped in, because
+<span class="keep"><span class="tex">5-4+2=3</span>.</span>
+With five islands and four bridges in one piece there is exactly one
+water, the sea. The map is a tree.</li>
+<li>The patches have
+<span class="tex">6f</span>
+sides, so there are
+<span class="tex">3f</span>
+seams and
+<span class="tex">2f</span>
+corners. Then
+<span class="keep"><span class="tex">2f-3f+f=0</span>,</span>
+and it has to be
+<span class="keep"><span class="tex">2</span>.</span>
+So no such football exists, with whatever number of patches.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A formula in a letter.</strong> In 1750 Leonhard Euler wrote
+to his friend Christian Goldbach, partly about a quarrel that Goldbach
+had with a bookseller. In the same letter stood the formula for solids:
+corners minus edges plus faces is two. Euler published it in 1752 in two
+papers. In the first he admitted that he had no proof, and in the second
+he cut the solids into pyramids with four faces. This proof has gaps,
+for he thought only of solids without dents. In 1813 Antoine-Jean
+Lhuilier noticed that the number changes when a solid has holes. With
+one hole it is zero, and with each further hole it becomes smaller by
+two.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “A history of Topology”,
+MacTutor.</p>
+</div>
+<p><strong>Alice and the solids of another space.</strong> Alicia Boole
+was born in Cork in 1860, and her friends called her Alice. She never
+went to a university. At eighteen she was given a set of small wooden
+cubes by her brother-in-law, and with them she learned to think in four
+dimensions. There are six regular solids there, and she found all six.
+She built cardboard models of their slices, as one can show an apple by
+its slices. After her marriage she had little money and much work. In
+1895 she sent photographs of the models to Pieter Schoute in the
+Netherlands, who at once wanted to meet her. They worked together for
+almost twenty years, and in 1914 the University of Groningen gave her an
+honorary doctorate.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Alicia Boole Stott”,
+MacTutor.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/13-04/">← 13.4 One Colour Saved</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/13-06/">13.6 Three Houses and Three Wells →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

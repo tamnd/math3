@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Wins in the Long Run: Math 3.0 Tales</title>
+<meta name="description" content="Who Wins in the Long Run, a tale of Math 3.0. The City of Bridges, chapter 16: The Round before Dark.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/16-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/16-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/16-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/16-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/16-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 16. The Round before Dark</p>
+<h1>Who Wins in the Long Run</h1>
+</header>
+<div class="motto">
+<p>To lead at breakfast proves only that one has had breakfast.</p>
+<p>The umpire of the harbour regatta, with his mouth full</p>
+</div>
+<p>At eight o’clock in the morning the pilot fired the gun, missed the
+gull, and the regatta began. Five boats took part, and no sailor was on
+board, for in this regatta the ways of working raced each other. Each
+boat had a rule painted on its sail. The rule says how much work a way
+of working has with
+<span class="tex">n</span>
+things, and the boat had to be exactly that many metres from the
+starting line after
+<span class="tex">n</span>
+minutes.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Boat</th>
+<th>Rule on the sail</th>
+<th>Metres after
+<span class="tex">n</span>
+minutes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Steady</td>
+<td>240 metres in each minute</td>
+<td><span class="tex">240n</span></td>
+</tr>
+<tr>
+<td>Square</td>
+<td>the number of minutes, times itself</td>
+<td><span class="tex">n^2</span></td>
+</tr>
+<tr>
+<td>Doubler</td>
+<td>is one metre past the line at the start, and doubles its distance in
+each quarter of an hour</td>
+<td><span class="tex">2^{n/15}</span></td>
+</tr>
+<tr>
+<td>Snail</td>
+<td>one metre more whenever the number of minutes has doubled</td>
+<td><span class="tex">\log_2n</span></td>
+</tr>
+<tr>
+<td>Tired</td>
+<td>one metre in the first minute, half a metre in the second, a third
+in the third, and so on</td>
+<td><span class="tex">1+\frac12+\frac13+\dots+\frac1n</span></td>
+</tr>
+</tbody>
+</table>
+<p>“We need not wait for the end,” said Oliver at nine o’clock. “Steady
+has won.”</p>
+<h2 id="the-long-morning">The long morning</h2>
+<p>He had good reasons. At nine, Steady was more than 14 kilometres
+away, and Square not even 4. Doubler had gone 16 metres. The Snail and
+Tired could still be touched from the quay with an oar.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Steady</th>
+<th>Square</th>
+<th>Doubler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 o’clock</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>9 o’clock</td>
+<td>14 400</td>
+<td>3600</td>
+<td>16</td>
+</tr>
+<tr>
+<td>10 o’clock</td>
+<td>28 800</td>
+<td>14 400</td>
+<td>256</td>
+</tr>
+<tr>
+<td>11 o’clock</td>
+<td>43 200</td>
+<td>32 400</td>
+<td>4096</td>
+</tr>
+<tr>
+<td>12 o’clock</td>
+<td>57 600</td>
+<td>57 600</td>
+<td>65 536</td>
+</tr>
+<tr>
+<td>1 o’clock</td>
+<td>72 000</td>
+<td>90 000</td>
+<td>1 048 576</td>
+</tr>
+<tr>
+<td>2 o’clock</td>
+<td>86 400</td>
+<td>129 600</td>
+<td>16 777 216</td>
+</tr>
+</tbody>
+</table>
+<p>Steady led for the whole morning. At three minutes before noon
+Doubler went past it, and at noon Square drew level. At one o’clock
+Steady was the last of the three, and it has never come forward
+again.</p>
+<figure>
+<img alt="Figure 1. The three fast boats from the start until a little after noon." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 370%22 width=%22700%22 height=%22370%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3EThree curves from 8 until after 12: Steady in front until shortly before noon, then Doubler rises steeply%3C/title%3E%3Crect width=%22700%22 height=%22370%22 fill=%22%23fff%22/%3E%3Cline x1=%2280%22 y1=%22320%22 x2=%22585%22 y2=%22320%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22592,320 584,323.6 584,316.4%22 fill=%22%238a8a8a%22 fill-opacity=%221%22/%3E%3Cline x1=%2280%22 y1=%22320%22 x2=%2280%22 y2=%2237%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%2280,30 83.6,38 76.4,38%22 fill=%22%238a8a8a%22 fill-opacity=%221%22/%3E%3Ctext x=%22598%22 y=%22325%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3Eo'clock%3C/text%3E%3Ctext x=%2280%22 y=%2222%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Ekm%3C/text%3E%3Cline x1=%2280%22 y1=%22252%22 x2=%22574%22 y2=%22252%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2270%22 y=%22257%22 fill=%22%238a8a8a%22 text-anchor=%22end%22 font-size=%2214%22%3E20%3C/text%3E%3Cline x1=%2280%22 y1=%22184%22 x2=%22574%22 y2=%22184%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2270%22 y=%22189%22 fill=%22%238a8a8a%22 text-anchor=%22end%22 font-size=%2214%22%3E40%3C/text%3E%3Cline x1=%2280%22 y1=%22116%22 x2=%22574%22 y2=%22116%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2270%22 y=%22121%22 fill=%22%238a8a8a%22 text-anchor=%22end%22 font-size=%2214%22%3E60%3C/text%3E%3Cline x1=%2280%22 y1=%2248%22 x2=%22574%22 y2=%2248%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2270%22 y=%2253%22 fill=%22%238a8a8a%22 text-anchor=%22end%22 font-size=%2214%22%3E80%3C/text%3E%3Ctext x=%2280%22 y=%22341%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3E8%3C/text%3E%3Ctext x=%22194%22 y=%22341%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3E9%3C/text%3E%3Ctext x=%22308%22 y=%22341%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3E10%3C/text%3E%3Ctext x=%22422%22 y=%22341%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3E11%3C/text%3E%3Ctext x=%22536%22 y=%22341%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3E12%3C/text%3E%3Cline x1=%22536%22 y1=%22320%22 x2=%22536%22 y2=%2248%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22 stroke-dasharray=%224 4%22/%3E%3Cpolyline points=%2280,320 574,107.84%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%222.5%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2280,320 87.6,319.95 95.2,319.78 102.8,319.51 110.4,319.13 118,318.64 125.6,318.04 133.2,317.33 140.8,316.52 148.4,315.59 156,314.56 163.6,313.42 171.2,312.17 178.8,310.81 186.4,309.34 194,307.76 201.6,306.07 209.2,304.28 216.8,302.37 224.4,300.36 232,298.24 239.6,296.01 247.2,293.67 254.8,291.22 262.4,288.67 270,286 277.6,283.23 285.2,280.34 292.8,277.35 300.4,274.25 308,271.04 315.6,267.72 323.2,264.29 330.8,260.76 338.4,257.11 346,253.36 353.6,249.5 361.2,245.53 368.8,241.45 376.4,237.26 384,232.96 391.6,228.55 399.2,224.04 406.8,219.41 414.4,214.68 422,209.84 429.6,204.89 437.2,199.83 444.8,194.66 452.4,189.39 460,184 467.6,178.51 475.2,172.9 482.8,167.19 490.4,161.37 498,155.44 505.6,149.4 513.2,143.25 520.8,137 528.4,130.63 536,124.16 543.6,117.58 551.2,110.89 558.8,104.09 566.4,97.18 574,90.16%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2280,320 81.9,320 83.8,320 85.7,320 87.6,320 89.5,320 91.4,320 93.3,320 95.2,320 97.1,319.99 99,319.99 100.9,319.99 102.8,319.99 104.7,319.99 106.6,319.99 108.5,319.99 110.4,319.99 112.3,319.99 114.2,319.99 116.1,319.99 118,319.99 119.9,319.99 121.8,319.99 123.7,319.99 125.6,319.99 127.5,319.99 129.4,319.99 131.3,319.99 133.2,319.99 135.1,319.99 137,319.99 138.9,319.99 140.8,319.99 142.7,319.98 144.6,319.98 146.5,319.98 148.4,319.98 150.3,319.98 152.2,319.98 154.1,319.98 156,319.98 157.9,319.98 159.8,319.98 161.7,319.98 163.6,319.97 165.5,319.97 167.4,319.97 169.3,319.97 171.2,319.97 173.1,319.97 175,319.97 176.9,319.96 178.8,319.96 180.7,319.96 182.6,319.96 184.5,319.96 186.4,319.95 188.3,319.95 190.2,319.95 192.1,319.95 194,319.95 195.9,319.94 197.8,319.94 199.7,319.94 201.6,319.93 203.5,319.93 205.4,319.93 207.3,319.92 209.2,319.92 211.1,319.92 213,319.91 214.9,319.91 216.8,319.91 218.7,319.9 220.6,319.9 222.5,319.89 224.4,319.89 226.3,319.88 228.2,319.88 230.1,319.87 232,319.86 233.9,319.86 235.8,319.85 237.7,319.84 239.6,319.84 241.5,319.83 243.4,319.82 245.3,319.81 247.2,319.8 249.1,319.79 251,319.78 252.9,319.77 254.8,319.76 256.7,319.75 258.6,319.74 260.5,319.73 262.4,319.71 264.3,319.7 266.2,319.69 268.1,319.67 270,319.65 271.9,319.64 273.8,319.62 275.7,319.6 277.6,319.58 279.5,319.56 281.4,319.54 283.3,319.52 285.2,319.5 287.1,319.48 289,319.45 290.9,319.43 292.8,319.4 294.7,319.37 296.6,319.34 298.5,319.31 300.4,319.28 302.3,319.24 304.2,319.21 306.1,319.17 308,319.13 309.9,319.09 311.8,319.05 313.7,319 315.6,318.95 317.5,318.9 319.4,318.85 321.3,318.8 323.2,318.74 325.1,318.68 327,318.62 328.9,318.55 330.8,318.48 332.7,318.41 334.6,318.34 336.5,318.26 338.4,318.18 340.3,318.09 342.2,318 344.1,317.91 346,317.81 347.9,317.7 349.8,317.59 351.7,317.48 353.6,317.36 355.5,317.24 357.4,317.11 359.3,316.97 361.2,316.83 363.1,316.68 365,316.52 366.9,316.35 368.8,316.18 370.7,316 372.6,315.81 374.5,315.61 376.4,315.41 378.3,315.19 380.2,314.96 382.1,314.72 384,314.47 385.9,314.21 387.8,313.94 389.7,313.65 391.6,313.35 393.5,313.04 395.4,312.71 397.3,312.36 399.2,312 401.1,311.62 403,311.23 404.9,310.81 406.8,310.38 408.7,309.92 410.6,309.45 412.5,308.95 414.4,308.42 416.3,307.88 418.2,307.3 420.1,306.7 422,306.07 423.9,305.41 425.8,304.73 427.7,304 429.6,303.25 431.5,302.45 433.4,301.62 435.3,300.75 437.2,299.84 439.1,298.89 441,297.89 442.9,296.85 444.8,295.75 446.7,294.61 448.6,293.4 450.5,292.15 452.4,290.83 454.3,289.45 456.2,288.01 458.1,286.49 460,284.91 461.9,283.25 463.8,281.51 465.7,279.69 467.6,277.78 469.5,275.79 471.4,273.7 473.3,271.51 475.2,269.21 477.1,266.81 479,264.29 480.9,261.66 482.8,258.9 484.7,256.01 486.6,252.98 488.5,249.82 490.4,246.5 492.3,243.02 494.2,239.38 496.1,235.57 498,231.57 499.9,227.39 501.8,223.01 503.7,218.42 505.6,213.62 507.5,208.59 509.4,203.32 511.3,197.8 513.2,192.02 515.1,185.97 517,179.63 518.9,172.99 520.8,166.04 522.7,158.76 524.6,151.13 526.5,143.15 528.4,134.78 530.3,126.02 532.2,116.85 534.1,107.24 536,97.18 537.9,86.64 539.8,75.6 541.7,64.04 543.6,51.94%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%22582%22 y=%22117.84%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2216%22 font-weight=%22600%22%3ESteady%3C/text%3E%3Ctext x=%22582%22 y=%2292.16%22 fill=%22%232a6fbb%22 text-anchor=%22start%22 font-size=%2216%22 font-weight=%22600%22%3ESquare%3C/text%3E%3Ctext x=%22551.6%22 y=%2259.94%22 fill=%22%23d9730d%22 text-anchor=%22start%22 font-size=%2216%22 font-weight=%22600%22%3EDoubler%3C/text%3E%3Ctext x=%22528%22 y=%2261.6%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3Enoon%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The three fast boats from the
+start until a little after noon.</figcaption>
+</figure>
+<figure>
+<img alt="Figure 2. The same three boats at one o’clock, drawn to scale." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 190%22 width=%22700%22 height=%22190%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3EThree bars at one o'clock: 72, 90 and 1049 kilometres%3C/title%3E%3Crect width=%22700%22 height=%22190%22 fill=%22%23fff%22/%3E%3Ctext x=%22130%22 y=%2250%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2216%22 font-weight=%22600%22%3ESteady%3C/text%3E%3Cpath d=%22M144 30h26.53q3 0 3 3v22q0 3 -3 3h-26.53z%22 fill=%22%232b2b2b%22 fill-opacity=%220.8%22 /%3E%3Ctext x=%22183.53%22 y=%2250%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2216%22%3E72 km%3C/text%3E%3Ctext x=%22130%22 y=%22100%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2216%22 font-weight=%22600%22%3ESquare%3C/text%3E%3Cpath d=%22M144 80h33.91q3 0 3 3v22q0 3 -3 3h-33.91z%22 fill=%22%232a6fbb%22 fill-opacity=%220.8%22 /%3E%3Ctext x=%22190.91%22 y=%22100%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2216%22%3E90 km%3C/text%3E%3Ctext x=%22130%22 y=%22150%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2216%22 font-weight=%22600%22%3EDoubler%3C/text%3E%3Cpath d=%22M144 130h427q3 0 3 3v22q0 3 -3 3h-427z%22 fill=%22%23d9730d%22 fill-opacity=%220.8%22 /%3E%3Ctext x=%22584%22 y=%22150%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2216%22%3E1049 km%3C/text%3E%3Cline x1=%22144%22 y1=%2218%22 x2=%22144%22 y2=%22172%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The same three boats at one
+o’clock, drawn to scale.</figcaption>
+</figure>
+<p>At a quarter past three Doubler was more than 536 000 kilometres
+away, which is further than the Moon. The pilot wrote “out of sight” in
+the harbour book and refused to tow it home.</p>
+<div class="verse">
+<p><strong>Steady</strong></p>
+<div class="line-block">At nine o’clock he led the race,<br>
+At ten he led the race again.<br>
+At noon he fell to second place,<br>
+And Steady has not led since then.</div>
+<div class="line-block">But he who adds the same each time<br>
+Is caught by him who multiplies.<br>
+So when you hear the noon bell chime,<br>
+Look back before you give the prize.</div>
+</div>
+<h2 id="one-more-minute">One more minute</h2>
+<p>Was that luck, or did it have to be so? Between Square and Steady the
+reason is short. Square makes
+<span class="tex">n</span>
+times
+<span class="tex">n</span>
+metres and Steady 240 times
+<span class="keep"><span class="tex">n</span>.</span>
+As soon as
+<span class="tex">n</span>
+is larger than 240, Square is in front.</p>
+<p>Between a doubling and a power it is not so simple. Take
+<span class="tex">2^n</span>
+against
+<span class="keep"><span class="tex">n^3</span>,</span>
+so a boat that doubles each minute against a cube. After nine minutes
+the cube is still well in front, with 729 metres to 512. After ten it is
+1000 to 1024. To see that the cube never comes back, Alice asked what
+one more minute does to each of them. The doubling multiplies its
+distance by 2, always. The cube goes from
+<span class="tex">n^3</span>
+to
+<span class="keep"><span class="tex">(n+1)^3</span>,</span>
+so its distance is multiplied by</p>
+<div class="tex-d">\left(\frac{n+1}n\right)^3=\left(1+\frac1n\right)^3</div>
+<p>From minute 3 to minute 4 this factor is about 2.37. From minute 10
+to minute 11 it is
+<span class="keep"><span class="tex">1.1^3=1.331</span>,</span>
+and it sinks further, because
+<span class="tex">\frac1n</span>
+becomes smaller. So from the tenth minute on, the doubling gains on the
+cube with each minute, and by a factor of at least
+<span class="keep"><span class="tex">2:1.331</span>,</span>
+which is more than 1.5. Whoever multiplies his lead by 1.5 again and
+again gets a lead as large as you like.</p>
+<figure>
+<img alt="Figure 3. The factor of one more minute. For the doubling it is always 2, and for the cube it sinks towards 1. At n=1 the cube has the factor 8, which lies above the picture." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EPoints for the factor of the cube, which fall below the level line at 2 from n = 4 on%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cline x1='80' y1='310' x2='619' y2='310' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='626,310 618,313.6 618,306.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='80' y1='310' x2='80' y2='59' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='80,52 83.6,60 76.4,60' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='632' y='315' fill='%232b2b2b' text-anchor='start' font-size='15'%3En%3C/text%3E%3Cline x1='80' y1='262' x2='608' y2='262' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='267' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='80' y1='214' x2='608' y2='214' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='219' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='80' y1='166' x2='608' y2='166' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='171' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='80' y1='118' x2='608' y2='118' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='123' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='80' y1='70' x2='608' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='75' fill='%238a8a8a' text-anchor='end' font-size='14'%3E5%3C/text%3E%3Ctext x='113' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='146' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='179' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='212' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='212' y1='214' x2='212' y2='216.25' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='245' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='245' y1='214' x2='245' y2='227.06' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='278' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cline x1='278' y1='214' x2='278' y2='233.78' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='311' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Cline x1='311' y1='214' x2='311' y2='238.35' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='344' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Cline x1='344' y1='214' x2='344' y2='241.66' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='377' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E9%3C/text%3E%3Cline x1='377' y1='214' x2='377' y2='244.16' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='410' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='410' y1='214' x2='410' y2='246.11' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='443' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E11%3C/text%3E%3Cline x1='443' y1='214' x2='443' y2='247.68' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='476' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E12%3C/text%3E%3Cline x1='476' y1='214' x2='476' y2='248.97' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='509' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E13%3C/text%3E%3Cline x1='509' y1='214' x2='509' y2='250.05' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='542' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E14%3C/text%3E%3Cline x1='542' y1='214' x2='542' y2='250.96' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='575' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E15%3C/text%3E%3Cline x1='575' y1='214' x2='575' y2='251.75' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='608' y='330' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E16%3C/text%3E%3Cline x1='608' y1='214' x2='608' y2='252.43' stroke='%232a6fbb' stroke-width='6' stroke-linecap='round'/%3E%3Cline x1='80' y1='214' x2='608' y2='214' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='80' y1='262' x2='608' y2='262' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='146' cy='148' r='6' fill='%23d9730d'/%3E%3Ccircle cx='179' cy='196.22' r='6' fill='%23d9730d'/%3E%3Ccircle cx='212' cy='216.25' r='6' fill='%23d9730d'/%3E%3Ccircle cx='245' cy='227.06' r='6' fill='%23d9730d'/%3E%3Ccircle cx='278' cy='233.78' r='6' fill='%23d9730d'/%3E%3Ccircle cx='311' cy='238.35' r='6' fill='%23d9730d'/%3E%3Ccircle cx='344' cy='241.66' r='6' fill='%23d9730d'/%3E%3Ccircle cx='377' cy='244.16' r='6' fill='%23d9730d'/%3E%3Ccircle cx='410' cy='246.11' r='6' fill='%23d9730d'/%3E%3Ccircle cx='443' cy='247.68' r='6' fill='%23d9730d'/%3E%3Ccircle cx='476' cy='248.97' r='6' fill='%23d9730d'/%3E%3Ccircle cx='509' cy='250.05' r='6' fill='%23d9730d'/%3E%3Ccircle cx='542' cy='250.96' r='6' fill='%23d9730d'/%3E%3Ccircle cx='575' cy='251.75' r='6' fill='%23d9730d'/%3E%3Ccircle cx='608' cy='252.43' r='6' fill='%23d9730d'/%3E%3Ctext x='278' y='206.32' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Edoubling: always 2%3C/text%3E%3Ctext x='160' y='152' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe cube%3C/text%3E%3Cline x1='410' y1='254.11' x2='410' y2='272.56' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='410' y='288.4' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2 : 1.331 %26gt; 1.5%3C/text%3E%3Ctext x='160' y='84.4' fill='%232b2b2b' text-anchor='start' font-size='15'%3Efrom minute n to the next%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The factor of one more minute.
+For the doubling it is always 2, and for the cube it sinks towards 1. At
+<span class="tex">n=1</span>
+the cube has the factor 8, which lies above the picture.</figcaption>
+</figure>
+<p>The reason did not need the number 3. The tenth power
+<span class="tex">n^{10}</span>
+leads against
+<span class="tex">2^n</span>
+for a long time, but its factor
+<span class="tex">\left(1+\frac1n\right)^{10}</span>
+sinks towards 1 as well. As soon as it is below 2, the lead begins to
+melt, and at
+<span class="tex">n=59</span>
+it is gone. The number 2 is not needed either. A boat that grows by one
+hundredth in each minute has the factor 1.01, and in the long run it
+beats each power.</p>
+<p>How can one say this for any two accounts? Take
+<span class="tex">f(n)=1000n</span>
+and
+<span class="keep"><span class="tex">g(n)=n^2</span>.</span>
+Their quotient is
+<span class="keep"><span class="tex">\frac{1000}n</span>.</span>
+Name a positive number, for example
+<span class="keep"><span class="tex">0.01</span>:</span>
+as soon as
+<span class="tex">n</span>
+is more than 100 000, the quotient is below it and stays there. If this
+happens for each positive number, however small, then we say that
+<span class="tex">g</span>
+<strong>grows faster</strong> than
+<span class="keep"><span class="tex">f</span>.</span>
+A bigger factor in front of
+<span class="tex">f</span>
+only makes it happen later.</p>
+<h2 id="who-is-faster-still">Who is faster still?</h2>
+<p>A fixed base can be beaten as well. The product
+<span class="tex">n!=1\cdot2\cdot3\cdots n</span>
+is multiplied by
+<span class="tex">n</span>
+in minute
+<span class="keep"><span class="tex">n</span>.</span>
+In minute 3 that is already more than 2, in minute 101 it is more than
+100, and so it leaves
+<span class="tex">2^n</span>
+and
+<span class="tex">100^n</span>
+behind in the end. And
+<span class="tex">n^n</span>
+is faster still, since in
+<span class="tex">n!</span>
+the factors are
+<span class="tex">1,2,\dots,n</span>
+and in
+<span class="tex">n^n</span>
+each of them is
+<span class="keep"><span class="tex">n</span>.</span>
+Even the first factor alone makes the quotient
+<span class="tex">\frac{n!}{n^n}</span>
+at most
+<span class="keep"><span class="tex">\frac1n</span>.</span></p>
+<figure>
+<img alt="Figure 4. How many digits each kind has for n=100." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ENine bars with the number of digits for n = 100, from 1 to 201%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Ctext x='118' y='37' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Elog%E2%82%82 n%3C/text%3E%3Cpath d='M132 18h0q3 0 3 3v18q0 3 -3 3h0z' fill='%232a6fbb' fill-opacity='0.8' /%3E%3Ctext x='145' y='36' fill='%232b2b2b' text-anchor='start' font-size='15'%3E1 digit%3C/text%3E%3Ctext x='118' y='72' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3En%3C/text%3E%3Cpath d='M132 53h3.6q3 0 3 3v18q0 3 -3 3h-3.6z' fill='%232a6fbb' fill-opacity='0.8' /%3E%3Ctext x='148.6' y='71' fill='%232b2b2b' text-anchor='start' font-size='15'%3E3 digits%3C/text%3E%3Ctext x='118' y='107' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3En log%E2%82%82 n%3C/text%3E%3Cpath d='M132 88h3.6q3 0 3 3v18q0 3 -3 3h-3.6z' fill='%232a6fbb' fill-opacity='0.8' /%3E%3Ctext x='148.6' y='106' fill='%232b2b2b' text-anchor='start' font-size='15'%3E3 digits%3C/text%3E%3Ctext x='118' y='142' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3En%C2%B2%3C/text%3E%3Cpath d='M132 123h8q3 0 3 3v18q0 3 -3 3h-8z' fill='%232a6fbb' fill-opacity='0.8' /%3E%3Ctext x='153' y='141' fill='%232b2b2b' text-anchor='start' font-size='15'%3E5 digits%3C/text%3E%3Ctext x='118' y='177' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3En%C2%B3%3C/text%3E%3Cpath d='M132 158h12.4q3 0 3 3v18q0 3 -3 3h-12.4z' fill='%232a6fbb' fill-opacity='0.8' /%3E%3Ctext x='157.4' y='176' fill='%232b2b2b' text-anchor='start' font-size='15'%3E7 digits%3C/text%3E%3Ctext x='118' y='212' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E2%E2%81%BF%3C/text%3E%3Cpath d='M132 193h65.2q3 0 3 3v18q0 3 -3 3h-65.2z' fill='%23d9730d' fill-opacity='0.8' /%3E%3Ctext x='210.2' y='211' fill='%232b2b2b' text-anchor='start' font-size='15'%3E31 digits%3C/text%3E%3Ctext x='118' y='247' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E3%E2%81%BF%3C/text%3E%3Cpath d='M132 228h102.6q3 0 3 3v18q0 3 -3 3h-102.6z' fill='%23d9730d' fill-opacity='0.8' /%3E%3Ctext x='247.6' y='246' fill='%232b2b2b' text-anchor='start' font-size='15'%3E48 digits%3C/text%3E%3Ctext x='118' y='282' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3En!%3C/text%3E%3Cpath d='M132 263h344.6q3 0 3 3v18q0 3 -3 3h-344.6z' fill='%23d9730d' fill-opacity='0.8' /%3E%3Ctext x='489.6' y='281' fill='%232b2b2b' text-anchor='start' font-size='15'%3E158 digits%3C/text%3E%3Ctext x='118' y='317' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3En%E2%81%BF%3C/text%3E%3Cpath d='M132 298h439.2q3 0 3 3v18q0 3 -3 3h-439.2z' fill='%23d9730d' fill-opacity='0.8' /%3E%3Ctext x='584.2' y='316' fill='%232b2b2b' text-anchor='start' font-size='15'%3E201 digits%3C/text%3E%3Cline x1='132' y1='10' x2='132' y2='330' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. How many digits each kind has
+for
+<span class="keep"><span class="tex">n=100</span>.</span></figcaption>
+</figure>
+<p>What does this mean for work? Take a computer that does a billion
+steps in a second. In the table “ns” is a billionth of a second.</p>
+<table>
+<thead>
+<tr>
+<th>Steps</th>
+<th><span class="tex">n=10</span></th>
+<th><span class="tex">n=100</span></th>
+<th><span class="tex">n=1000</span></th>
+<th><span class="tex">n=1\,000\,000</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">\log_2n</span></td>
+<td>3 ns</td>
+<td>7 ns</td>
+<td>10 ns</td>
+<td>20 ns</td>
+</tr>
+<tr>
+<td><span class="tex">n\log_2n</span></td>
+<td>33 ns</td>
+<td>664 ns</td>
+<td>10 000 ns</td>
+<td>0.02 seconds</td>
+</tr>
+<tr>
+<td><span class="tex">n^2</span></td>
+<td>100 ns</td>
+<td>10 000 ns</td>
+<td>0.001 seconds</td>
+<td>17 minutes</td>
+</tr>
+<tr>
+<td><span class="tex">n^3</span></td>
+<td>1000 ns</td>
+<td>0.001 seconds</td>
+<td>1 second</td>
+<td>32 years</td>
+</tr>
+<tr>
+<td><span class="tex">2^n</span></td>
+<td>1000 ns</td>
+<td><span class="tex">4\cdot10^{13}</span>
+years</td>
+<td>far longer</td>
+<td>far longer</td>
+</tr>
+</tbody>
+</table>
+<p>With ten things all of them are done before you have blinked. With a
+hundred things, a computer that is a thousand times as fast would still
+need
+<span class="tex">4\cdot10^{10}</span>
+years for
+<span class="tex">2^n</span>
+steps.</p>
+<h2 id="the-two-that-hardly-move">The two that hardly move</h2>
+<p>At noon the Snail was still in the harbour. After 240 minutes it had
+gone 7.9 metres. It needs 8 minutes for 3 metres, 16 minutes for 4 and
+256 minutes for 8, because each further metre doubles the minutes. So
+<span class="tex">m</span>
+metres take
+<span class="tex">2^m</span>
+minutes, and for 20 metres it needs more than a million. This is the
+race of the morning again, the doubling
+<span class="tex">2^m</span>
+against
+<span class="keep"><span class="tex">m</span>,</span>
+and we know who wins:
+<span class="tex">\log_2n</span>
+grows more slowly than
+<span class="keep"><span class="tex">n</span>.</span>
+Even the cube of 20 is only 8000, far below that million. In the same
+way
+<span class="tex">m^k</span>
+is beaten by
+<span class="keep"><span class="tex">2^m</span>,</span>
+and so each power
+<span class="tex">(\log_2n)^k</span>
+grows more slowly than
+<span class="keep"><span class="tex">n</span>.</span></p>
+<figure>
+<img alt="Figure 5. The Snail goes one metre further each time the minutes double." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA ruler from 0 to 8 metres. At each metre stands a minute: 1, 2, 4, 8 up to 256%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Cline x1='60' y1='110' x2='660' y2='110' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='60' y1='100' x2='60' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='60' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 m%3C/text%3E%3Ctext x='60' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cline x1='60' y1='150' x2='60' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='135' y1='100' x2='135' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='135' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 m%3C/text%3E%3Ctext x='135' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cline x1='135' y1='150' x2='135' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='210' y1='100' x2='210' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='210' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2 m%3C/text%3E%3Ctext x='210' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cline x1='210' y1='150' x2='210' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='285' y1='100' x2='285' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='285' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 m%3C/text%3E%3Ctext x='285' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E8%3C/text%3E%3Cline x1='285' y1='150' x2='285' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='360' y1='100' x2='360' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='360' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4 m%3C/text%3E%3Ctext x='360' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E16%3C/text%3E%3Cline x1='360' y1='150' x2='360' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='435' y1='100' x2='435' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='435' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5 m%3C/text%3E%3Ctext x='435' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E32%3C/text%3E%3Cline x1='435' y1='150' x2='435' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='510' y1='100' x2='510' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='510' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6 m%3C/text%3E%3Ctext x='510' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E64%3C/text%3E%3Cline x1='510' y1='150' x2='510' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='585' y1='100' x2='585' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='585' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7 m%3C/text%3E%3Ctext x='585' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E128%3C/text%3E%3Cline x1='585' y1='150' x2='585' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='660' y1='100' x2='660' y2='120' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Ctext x='660' y='142' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8 m%3C/text%3E%3Ctext x='660' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E256%3C/text%3E%3Cline x1='660' y1='150' x2='660' y2='168' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cg transform='translate(639.0167946706389 96) scale(0.8 0.8)'%3E%3Cpath d='M-30 0 L30 0 L20 16 L-20 16 Z' fill='%23d9730d'/%3E%3Cline x1='0' y1='0' x2='0' y2='-44' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M3 -42 L3 -7 L25 -7 Z' fill='%23fff' stroke='%233b3a36' stroke-width='1.5'/%3E%3Cpath d='M-3 -34 L-3 -7 L-19 -7 Z' fill='%23d9730d' opacity='.35'/%3E%3C/g%3E%3Ctext x='12' y='206' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eafter minute%3C/text%3E%3Ctext x='60' y='88' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Equay%3C/text%3E%3Ctext x='300' y='88' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eafter minute 240%3C/text%3E%3Cline x1='420' y1='83' x2='595.02' y2='83' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='605.02,83 594.02,87.95 594.02,78.05' fill='%238a8a8a' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The Snail goes one metre
+further each time the minutes double.</figcaption>
+</figure>
+<p>If the Snail went one metre each time the minutes become ten times as
+many, it would be a logarithm to the base 10. To make something ten
+times as large takes about 3.32 doublings, always. So the two snails
+differ by the factor 3.32 and by nothing else, and in
+<span class="tex">O(\log n)</span>
+one leaves out the base.</p>
+<p>And Tired? Its steps become as small as you like, and Oliver was sure
+that it would stop somewhere. Alice put them into bundles of 1, 2, 4, 8
+parts and so on.</p>
+<div class="tex-d">1+\underbrace{\frac12}_{1\text{ part}}+\underbrace{\frac13+\frac14}_{2\text{ parts}}+\underbrace{\frac15+\frac16+\frac17+\frac18}_{4\text{ parts}}+\dots</div>
+<p>Look at the bundle with 4 parts. Each part is at least
+<span class="keep"><span class="tex">\frac18</span>,</span>
+so together they bring at least
+<span class="keep"><span class="tex">\frac48</span>,</span>
+half a metre. And each part is less than
+<span class="keep"><span class="tex">\frac14</span>,</span>
+so together they bring less than one metre. In fact it is about 0.635.
+The next bundle has 8 parts, from
+<span class="tex">\frac19</span>
+to
+<span class="keep"><span class="tex">\frac1{16}</span>:</span>
+at least
+<span class="tex">\frac8{16}</span>
+and less than
+<span class="keep"><span class="tex">\frac88</span>,</span>
+and so it goes on. Each time the minutes double, one more bundle is
+full, and so Tired never stops.</p>
+<p>After 16 minutes there are 4 bundles. So Tired has gone at least
+<span class="tex">1+4\cdot\frac12=3</span>
+metres and at most
+<span class="keep"><span class="tex">1+4=5</span>,</span>
+while the Snail is at 4. In general Tired has gone at least half as far
+as the Snail, and never more than one metre further. It is
+<span class="keep"><span class="tex">\Theta(\log n)</span>.</span></p>
+<figure>
+<img alt="Figure 6. The bundles with 1, 2 and 4 parts. Each one brings at least half a metre and at most one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBundles of 1, 2 and 4 parts, laid in rows between half a metre and one metre%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Crect x='90' y='60' width='197' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='189' y='87' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/2%3C/text%3E%3Ctext x='560' y='87' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E0.500 m%3C/text%3E%3Crect x='90' y='126' width='130.33' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='155.67' y='153' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/3%3C/text%3E%3Crect x='223.33' y='126' width='97' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='272.33' y='153' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/4%3C/text%3E%3Ctext x='560' y='153' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E0.583 m%3C/text%3E%3Crect x='90' y='192' width='77' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='129' y='219' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/5%3C/text%3E%3Crect x='170' y='192' width='63.67' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='202.33' y='219' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/6%3C/text%3E%3Crect x='236.67' y='192' width='54.14' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='264.24' y='219' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/7%3C/text%3E%3Crect x='293.81' y='192' width='47' height='42' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1'/%3E%3Ctext x='317.81' y='219' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/8%3C/text%3E%3Ctext x='560' y='219' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E0.635 m%3C/text%3E%3Cline x1='290' y1='44' x2='290' y2='256' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='290' y='32' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehalf a metre%3C/text%3E%3Cline x1='490' y1='44' x2='490' y2='256' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='490' y='32' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1 metre%3C/text%3E%3Cline x1='90' y1='44' x2='90' y2='256' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='90' y='32' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The bundles with 1, 2 and 4
+parts. Each one brings at least half a metre and at most
+one.</figcaption>
+</figure>
+<h2 id="the-prize">The prize</h2>
+<p>Oliver had already polished the cup for Doubler. The pilot took it
+out of his hand. Had nobody read the first page of the rules? A metre
+was a step of work, so the boat that is furthest away is the most
+expensive one, and the cup is for the fewest metres. At noon the Snail
+had gone 7.9 metres and Tired 6.1. She rowed three strokes and put the
+cup on Tired.</p>
+<p>So the winner of the regatta had hardly left the quay. The Snail got
+the silver medal, and up to a factor it is just as good.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From the long morning to the prize." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: morning, one more minute, doubling, factorial, logarithm, prize%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA long morning%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ESteady leads%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne more minute%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2 against 1.331%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDoubling%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeats each power%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFactorial%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeats each doubling%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELogarithm%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ehardly moves%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe prize%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efor the least work%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From the long morning to the
+prize.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>In Order of Arrival</strong></p>
+<div class="line-block">The logarithm is the last.<br>
+It sees plain
+<span class="keep"><span class="tex">n</span>,</span>
+and then<br>
+The square, the cube go sailing past,<br>
+And each new power of
+<span class="keep"><span class="tex">n</span>.</span></div>
+<div class="line-block">But anything that doubles will<br>
+Leave all of them behind.<br>
+The boat that hardly moved is still<br>
+The one we hoped to find.</div>
+</div>
+<p>On the way home Alice thought of the second book in the bottom
+drawer. With it, one search costs ten looks instead of a thousand. But
+somebody had to put a thousand boats in order first. What does that
+cost?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><span class="tex">g</span>
+<strong>grows faster</strong> than
+<span class="tex">f</span>
+if the quotient
+<span class="tex">\dfrac{f(n)}{g(n)}</span>
+tends to 0: for each positive number, however small, the quotient is
+below it from some place on. Then
+<span class="keep"><span class="tex">f(n)=O(g(n))</span>,</span>
+but
+<span class="tex">g(n)</span>
+is not
+<span class="keep"><span class="tex">O(f(n))</span>.</span></p>
+<p><strong>The order:</strong> each one grows faster than the one before
+it:
+</p>
+<div class="tex-d">\log_2n,\quad n,\quad n\log_2n,\quad n^2,\quad n^3,\quad2^n,\quad3^n,\quad n!,\quad n^n</div>
+<p><strong>Doubling beats powers:</strong> each
+<span class="tex">c^n</span>
+with
+<span class="tex">c&gt;1</span>
+grows faster than each power
+<span class="keep"><span class="tex">n^k</span>.</span>
+And
+<span class="tex">n</span>
+grows faster than each power of
+<span class="keep"><span class="tex">\log_2n</span>.</span></p>
+<p><strong>Logarithms</strong> to two bases differ only by a factor.</p>
+<p><strong>Harmonic numbers:</strong>
+<span class="keep"><span class="tex">H_n=1+\frac12+\dots+\frac1n=\Theta(\log n)</span>.</span></p>
+<p><strong>Factorials:</strong>
+<span class="keep"><span class="tex">\log_2n!=\Theta(n\log n)</span>.</span></p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">n!</span>
+is “n factorial”, the product of all whole numbers from 1 to
+<span class="keep"><span class="tex">n</span>.</span>
+In the order,
+<span class="tex">n\log_2n</span>
+stands between
+<span class="tex">n</span>
+and
+<span class="keep"><span class="tex">n^2</span>,</span>
+because
+<span class="tex">\log_2n</span>
+passes each number but grows more slowly than
+<span class="keep"><span class="tex">n</span>.</span>
+And
+<span class="tex">3^n</span>
+is
+<span class="tex">1.5^n</span>
+times as large as
+<span class="keep"><span class="tex">2^n</span>.</span>
+The last line has a short reason too. A logarithm turns the product
+<span class="tex">n!</span>
+into a sum of
+<span class="tex">n</span>
+parts, and none is larger than
+<span class="keep"><span class="tex">\log_2n</span>,</span>
+so
+<span class="tex">n\log_2n</span>
+is a lid. At least
+<span class="tex">\frac n2</span>
+of the factors are at least
+<span class="keep"><span class="tex">\frac n2</span>,</span>
+so
+<span class="tex">\frac n2\log_2\frac n2</span>
+is a floor. For
+<span class="tex">H_n</span>
+calculus gives sharper bounds, which we take on trust here:
+<span class="tex">H_n</span>
+lies between
+<span class="tex">\ln(n+1)</span>
+and
+<span class="keep"><span class="tex">1+\ln n</span>,</span>
+where
+<span class="tex">\ln</span>
+is the logarithm to the base
+<span class="keep"><span class="tex">e\approx2.718</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Growing faster</td>
+<td>Steady at one o’clock</td>
+<td>To judge ways of working for large
+<span class="tex">n</span></td>
+</tr>
+<tr>
+<td>The factor of one more minute</td>
+<td>2 against 1.331</td>
+<td>To prove who wins</td>
+</tr>
+<tr>
+<td>Logarithm</td>
+<td>The Snail and the doubled minutes</td>
+<td>The cheapest growth in the order above</td>
+</tr>
+<tr>
+<td>Harmonic number</td>
+<td>Tired, who never stops</td>
+<td>For work that is divided by 1, 2, 3 and so on</td>
+</tr>
+<tr>
+<td>Factorial</td>
+<td>One factor more each minute</td>
+<td>To know when to stop trying all orders</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Put in the order of growth:
+<span class="keep"><span class="tex">n^2</span>,</span>
+<span class="keep"><span class="tex">1.01^n</span>,</span>
+<span class="keep"><span class="tex">n^{100}</span>,</span>
+<span class="keep"><span class="tex">\log_2n</span>,</span>
+<span class="keep"><span class="tex">n!</span>.</span></li>
+<li>A computer does a billion steps in a second. How large may
+<span class="tex">n</span>
+be if
+<span class="tex">n^2</span>
+steps have to be done in one second? And
+<span class="tex">2^n</span>
+steps?</li>
+<li><span class="tex">2^{\log_2n}</span>
+is
+<span class="keep"><span class="tex">n</span>.</span>
+What is
+<span class="keep"><span class="tex">2^{\log_4n}</span>?</span>
+May one leave out the base of a logarithm here too?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">\log_2n</span>,</span>
+<span class="keep"><span class="tex">n^2</span>,</span>
+<span class="keep"><span class="tex">n^{100}</span>,</span>
+<span class="keep"><span class="tex">1.01^n</span>,</span>
+<span class="keep"><span class="tex">n!</span>.</span></li>
+<li>Up to 31 622, since
+<span class="tex">31\,622^2</span>
+is just below a billion. For
+<span class="tex">2^n</span>
+only up to 29, since
+<span class="tex">2^{30}</span>
+is already more than a billion.</li>
+<li>Since
+<span class="keep"><span class="tex">4=2^2</span>,</span>
+<span class="tex">\log_4n</span>
+is half of
+<span class="keep"><span class="tex">\log_2n</span>,</span>
+and so
+<span class="keep"><span class="tex">2^{\log_4n}=\sqrt n</span>.</span>
+In an exponent the base does matter: a factor in the exponent turns
+<span class="tex">n</span>
+into another power.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A race between people and bread.</strong> In 1798 Thomas
+Malthus published a race of this kind. People, he wrote, double their
+number every 25 years if nothing stops them, while the food only grows
+by the same amount each time. He took 7 million people for Britain, with
+enough food for them. After 25 years there would be 14 million of both.
+After a hundred years there would be 112 million people, but food for 35
+million, and 77 million would have nothing. This was a calculation with
+“if” in it, and Malthus went on to ask what does stop the people.</p>
+<div class="source">
+<p>Source: T. R. Malthus, An Essay on the Principle of Population,
+London 1798, Project Gutenberg, book 4239.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/16-02/">← 16.2 Up to a Factor</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/16-04/">16.4 Two Piles in Order →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
