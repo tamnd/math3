@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn the Heap on Its Side: Math 3.0 Tales</title>
+<meta name="description" content="Turn the Heap on Its Side, a tale of Math 3.0. The City of Bridges, chapter 8: Who Shares a Boat.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/08-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/08-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/08-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/08-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/08-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 8. Who Shares a Boat</p>
+<h1>Turn the Heap on Its Side</h1>
+</header>
+<div class="motto">
+<p>She calls me the longest row. He calls me the feet of five stacks. I
+have not moved.</p>
+<p>The bottom row of a heap of crates</p>
+</div>
+<p>Goods that come to the pier have to be written down twice, once by
+somebody who stands and once by somebody who sits. That is an old rule
+against sleepiness. When the barge with the crates was empty, the
+ferrywoman stood on the pier and wrote:
+<span class="keep"><span class="tex">5+3+3+1</span>.</span>
+Oliver sat in the boat beside it and wrote:
+<span class="keep"><span class="tex">4+3+3+1+1</span>.</span>
+Both sums are
+<span class="keep"><span class="tex">12</span>,</span>
+and there had been twelve crates on the barge. But the two notes did not
+agree. So there must be two heaps, said the ferrywoman, and one of them
+had been hidden.</p>
+<p>They looked for the second heap behind the shed, under the nets and
+at last under the cat, who had lain down on the first. Alice lent a hand
+until she noticed that Oliver, while he searched, kept his head on one
+side.</p>
+<p>Can one heap have two right notes?</p>
+<h2 id="rows-and-stacks">Rows and stacks</h2>
+<p>All crates are alike. They are put in rows against the wall of the
+shed, the longest row at the bottom, and no row is longer than the one
+below it. Otherwise the crates would hang in the air. The ferrywoman had
+counted the lying rows from the bottom to the top:
+<span class="keep"><span class="tex">5</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Oliver had counted the standing stacks from the wall outwards:
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Both had counted every crate once.</p>
+<figure>
+<img alt="Figure 1. One heap and two notes: four rows for the ferrywoman, five stacks for Oliver. The dashed line goes up slantwise from the corner at the wall." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOne heap with four rows and five stacks, and a slanting line%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Cline x1='270' y1='220' x2='270' y2='40' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='270' y1='220' x2='500' y2='220' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='272' y='180' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='310' y='180' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='348' y='180' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='180' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='424' y='180' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='272' y='142' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='310' y='142' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='348' y='142' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='272' y='104' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='310' y='104' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='348' y='104' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='272' y='66' width='38' height='38' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='254' y='205' fill='%232a6fbb' text-anchor='end' font-size='20' font-weight='600'%3E5%3C/text%3E%3Ctext x='254' y='167' fill='%232a6fbb' text-anchor='end' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='254' y='129' fill='%232a6fbb' text-anchor='end' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='254' y='91' fill='%232a6fbb' text-anchor='end' font-size='20' font-weight='600'%3E1%3C/text%3E%3Ctext x='291' y='246' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E4%3C/text%3E%3Ctext x='329' y='246' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='367' y='246' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='405' y='246' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Ctext x='443' y='246' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Cline x1='272' y1='218' x2='448' y2='42' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='20' y1='220' x2='270' y2='220' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cg transform='translate(80 220) scale(1.1 1.1)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%23446' stroke='%23446' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='48.4' y2='-89.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='48.4' y2='-89.3' stroke='%23446' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-89.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23222'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23222'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(606 252) scale(-1.05 1.05)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='41.0' y2='-76.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='41.0' y2='-76.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='41.0' cy='-76.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M530 208 L682 208 Q672 252 640 252 L570 252 Q540 252 530 208 Z' fill='%23c9a878' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M516 250 q11 -9 22 0 q11 9 22 0 q11 -9 22 0 q11 9 22 0 q11 -9 22 0 q11 9 22 0 q11 -9 22 0 q11 9 22 0' fill='None' fill-opacity='1' stroke='%237fb0cc' stroke-width='3' /%3E%3Ctext x='14' y='30' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3EThe ferrywoman: rows%3C/text%3E%3Ctext x='14' y='54' fill='%232a6fbb' text-anchor='start' font-size='19'%3E5 + 3 + 3 + 1%3C/text%3E%3Ctext x='686' y='30' fill='%23d9730d' text-anchor='end' font-size='16' font-weight='600'%3EOliver: stacks%3C/text%3E%3Ctext x='686' y='54' fill='%23d9730d' text-anchor='end' font-size='19'%3E4 + 3 + 3 + 1 + 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. One heap and two notes: four
+rows for the ferrywoman, five stacks for Oliver. The dashed line goes up
+slantwise from the corner at the wall.</figcaption>
+</figure>
+<p>Whoever writes a number as a sum of positive whole numbers, without
+regard to their order, makes a <strong>partition of the number</strong>.
+The single numbers are its <strong>parts</strong>. In 8.1 we divided
+people into groups, and it mattered who was with whom. Here nobody has a
+name, and only the sizes remain. The crossings
+<span class="keep"><span class="tex">12\mid34</span>,</span>
+<span class="tex">13\mid24</span>
+and
+<span class="tex">14\mid23</span>
+all become
+<span class="keep"><span class="tex">2+2</span>.</span>
+We always write the largest part first, as the crates demand.</p>
+<p>Now turn the heap on its side, so that each stack becomes a row. This
+is the turn we mean: flip the heap over the dashed line in Figure 1, as
+one flips a card. The stack at the wall becomes the bottom row, the
+second stack becomes the second row, and so on. A quarter turn of the
+paper would not do, for then the crates would hang from the wall or lean
+to the wrong side.</p>
+<p>The flipped heap obeys the rule of the crates, because the stacks,
+too, get lower and lower from the wall outwards. The new partition is
+called the <strong>conjugate</strong> of the old one. If one flips once
+more, the old one is back. The two notes on the pier were conjugates,
+and nobody had made a mistake.</p>
+<div class="verse">
+<p><strong>The Missing Heap</strong></p>
+<div class="line-block">The woman wrote down rows, and four<br>
+Were all the rows she found.<br>
+The boy wrote stacks, and he had more:<br>
+Five, standing on the ground.<br>
+<br>
+They searched the nets, they searched the shed,<br>
+They looked beneath the cat.<br>
+One heap was all. He bent his head,<br>
+And stacks were lying flat.</div>
+</div>
+<h2 id="why-the-rule-of-the-boats-fails">Why the rule of the boats
+fails</h2>
+<p>After the dance Oliver had asked in how many ways eight crates can be
+stacked. We begin with the number of rows. With the boats, the last
+passenger joined one of the
+<span class="tex">k</span>
+groups or made a new one. Oliver wanted to do the same with the last
+crate: put it on one of the
+<span class="tex">k</span>
+rows, or begin a new row.</p>
+<p>He tried four crates in two rows. Three crates in two rows can lie in
+one way,
+<span class="keep"><span class="tex">2+1</span>,</span>
+and three crates in one row also in one way. So he expected
+<span class="tex">2\cdot1+1=3</span>
+heaps. But there are only two,
+<span class="tex">3+1</span>
+and
+<span class="keep"><span class="tex">2+2</span>.</span></p>
+<p>What went wrong? If the last crate goes to the longer row of
+<span class="keep"><span class="tex">2+1</span>,</span>
+we get
+<span class="keep"><span class="tex">3+1</span>.</span>
+If it makes a new row on top of
+<span class="keep"><span class="tex">3</span>,</span>
+we get
+<span class="tex">3+1</span>
+as well. The clockmaker in his boat could be lifted out again, and one
+saw where he had been. A crate without a name cannot be found again.</p>
+<p>So we do not ask the last crate. We ask the top row. Either it has
+one crate, or it has more.</p>
+<p><strong>One crate.</strong> Take it away. The heap now has one crate
+less and one row less, and it can be any such heap.</p>
+<p><strong>More than one crate.</strong> Then all rows have at least
+two, because the top row is the shortest. Take one crate from each row,
+the whole stack at the wall. There are
+<span class="tex">k</span>
+crates less, and the number of rows is the same.</p>
+<figure>
+<img alt="Figure 2. The top row has one crate: take it away. It has more: take the whole stack at the wall away." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo ways to make a heap smaller%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Cline x1='350' y1='14' x2='350' y2='216' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='172' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe top row has one crate%3C/text%3E%3Cline x1='26' y1='160' x2='26' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='26' y1='160' x2='150' y2='160' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='28' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='56' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='84' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='112' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='28' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='56' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='84' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='28' y='74' width='28' height='28' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='160' y1='118' x2='188' y2='118' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='198,118 187,122.95 187,113.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='212' y1='160' x2='212' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='212' y1='160' x2='330' y2='160' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='214' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='242' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='270' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='298' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='214' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='242' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='270' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='86' y='188' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E8 crates, 3 rows%3C/text%3E%3Ctext x='270' y='188' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E7 crates, 2 rows%3C/text%3E%3Ctext x='522' y='32' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe top row has more%3C/text%3E%3Cline x1='376' y1='160' x2='376' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='376' y1='160' x2='500' y2='160' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='378' y='130' width='28' height='28' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='406' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='434' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='462' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='378' y='102' width='28' height='28' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='406' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='378' y='74' width='28' height='28' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='406' y='74' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='510' y1='118' x2='538' y2='118' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='548,118 537,122.95 537,113.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='562' y1='160' x2='562' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='562' y1='160' x2='680' y2='160' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='564' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='592' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='620' y='130' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='564' y='102' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='564' y='74' width='28' height='28' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='436' y='188' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E8 crates, 3 rows%3C/text%3E%3Ctext x='620' y='188' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5 crates, 3 rows%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The top row has one crate: take
+it away. It has more: take the whole stack at the wall
+away.</figcaption>
+</figure>
+<p>Both ways can be gone back without a choice, by putting on one crate
+as a new row, or one crate for each row. If we write
+<span class="keep"><span class="tex">p_k(n)</span>,</span>
+read “p k of n”, for the number of heaps of
+<span class="tex">n</span>
+crates with exactly
+<span class="tex">k</span>
+rows, we have</p>
+<div class="tex-d">p_k(n)=p_{k-1}(n-1)+p_k(n-k).</div>
+<p>For eight crates in three rows that is
+<span class="keep"><span class="tex">p_2(7)+p_3(5)=3+2=5</span>.</span>
+Here are all five.</p>
+<table>
+<thead>
+<tr>
+<th>Heap</th>
+<th>Top row</th>
+<th>Turned on its side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">6+1+1</span></td>
+<td>1</td>
+<td><span class="tex">3+1+1+1+1+1</span></td>
+</tr>
+<tr>
+<td><span class="tex">5+2+1</span></td>
+<td>1</td>
+<td><span class="tex">3+2+1+1+1</span></td>
+</tr>
+<tr>
+<td><span class="tex">4+3+1</span></td>
+<td>1</td>
+<td><span class="tex">3+2+2+1</span></td>
+</tr>
+<tr>
+<td><span class="tex">4+2+2</span></td>
+<td>2</td>
+<td><span class="tex">3+3+1+1</span></td>
+</tr>
+<tr>
+<td><span class="tex">3+3+2</span></td>
+<td>2</td>
+<td><span class="tex">3+3+2</span></td>
+</tr>
+</tbody>
+</table>
+<p>To begin the table we need one agreement, as with the boats: no crate
+in no row counts as one heap. Then each number comes from two numbers
+further up. An empty place in the table means
+<span class="keep"><span class="tex">0</span>,</span>
+for three crates cannot lie in five rows. So
+<span class="keep"><span class="tex">p_5(8)=p_4(7)+p_5(3)=3+0=3</span>.</span>
+The last column gives the answer to Oliver’s question: eight crates can
+be stacked in
+<span class="tex">22</span>
+ways.</p>
+<table>
+<thead>
+<tr>
+<th>Crates</th>
+<th>1 row</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>All</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td>7</td>
+</tr>
+<tr>
+<td>6</td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td>11</td>
+</tr>
+<tr>
+<td>7</td>
+<td>1</td>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>15</td>
+</tr>
+<tr>
+<td>8</td>
+<td>1</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>22</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 3. All 22 heaps of eight crates, sorted by the number of rows." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 312' width='700' height='312' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EAll 22 heaps of eight crates%3C/title%3E%3Crect width='700' height='312' fill='%23fff'/%3E%3Ctext x='14' y='33' fill='%232a6fbb' text-anchor='start' font-size='15'%3E1 row: 1%3C/text%3E%3Crect x='14' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='27' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='40' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='53' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='66' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='79' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='92' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='105' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='146' y='20' fill='%232a6fbb' text-anchor='start' font-size='15'%3E2 rows: 4%3C/text%3E%3Crect x='146' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='159' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='172' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='185' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='198' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='211' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='224' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='146' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='251' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='264' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='277' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='290' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='303' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='316' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='251' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='264' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='343' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='356' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='369' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='382' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='395' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='343' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='356' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='369' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='422' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='435' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='448' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='461' y='43' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='422' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='435' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='448' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='461' y='30' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='14' y='97' fill='%232a6fbb' text-anchor='start' font-size='15'%3E3 rows: 5%3C/text%3E%3Crect x='14' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='27' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='40' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='53' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='66' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='79' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='14' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='14' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='106' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='119' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='132' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='145' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='158' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='106' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='119' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='106' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='185' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='198' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='211' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='224' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='185' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='198' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='211' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='185' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='251' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='264' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='277' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='290' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='251' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='264' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='251' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='264' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='317' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='330' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='343' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='317' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='330' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='343' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='317' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='330' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='384' y='84' fill='%232a6fbb' text-anchor='start' font-size='15'%3E4 rows: 5%3C/text%3E%3Crect x='384' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='397' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='410' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='423' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='436' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='384' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='384' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='384' y='94' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='463' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='476' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='489' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='502' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='463' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='476' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='463' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='463' y='94' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='529' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='542' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='555' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='529' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='542' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='555' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='529' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='529' y='94' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='582' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='595' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='608' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='582' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='595' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='582' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='595' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='582' y='94' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='635' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='648' y='133' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='635' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='648' y='120' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='635' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='648' y='107' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='635' y='94' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='648' y='94' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='14' y='219' fill='%232a6fbb' text-anchor='start' font-size='15'%3E5 rows: 3%3C/text%3E%3Crect x='14' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='27' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='40' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='53' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='14' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='14' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='14' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='14' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='80' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='93' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='106' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='80' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='93' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='80' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='80' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='80' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='133' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='146' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='133' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='146' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='133' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='146' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='133' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='133' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='233' y='206' fill='%232a6fbb' text-anchor='start' font-size='15'%3E6 rows: 2%3C/text%3E%3Crect x='233' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='246' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='259' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233' y='216' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='286' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='299' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='286' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='299' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='286' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='286' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='286' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='286' y='216' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='386' y='193' fill='%232a6fbb' text-anchor='start' font-size='15'%3E7 rows: 1%3C/text%3E%3Crect x='386' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='399' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='216' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='203' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='486' y='180' fill='%232a6fbb' text-anchor='start' font-size='15'%3E8 rows: 1%3C/text%3E%3Crect x='486' y='281' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='268' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='255' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='242' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='229' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='216' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='203' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='486' y='190' width='13' height='13' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. All 22 heaps of eight crates,
+sorted by the number of rows.</figcaption>
+</figure>
+<h2 id="two-questions-one-number">Two questions, one number</h2>
+<p>Go back to the table with the five heaps and look at its right
+column. If a heap has three rows, its stack at the wall has three
+crates. After the flip this stack is the bottom row. So the five turned
+heaps are exactly the heaps of eight crates whose longest row is
+<span class="keep"><span class="tex">3</span>.</span>
+None is missing, because such a heap has three rows when it is flipped
+back. In general:</p>
+<p>There are as many partitions of
+<span class="tex">n</span>
+with
+<span class="tex">k</span>
+parts as partitions of
+<span class="tex">n</span>
+with the largest part
+<span class="keep"><span class="tex">k</span>.</span></p>
+<p>Nobody had to count for this, because the flip pairs the heaps off,
+one with one.</p>
+<figure>
+<img alt="Figure 4. The five heaps with three rows above, and below each its partner with the longest row 3. Each heap is flipped over the dashed line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive heaps and their partners on the side%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Ctext x='14' y='26' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Ethree rows%3C/text%3E%3Ctext x='14' y='130' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3Elongest row 3%3C/text%3E%3Cline x1='150' y1='14' x2='150' y2='84' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='151' y='68' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='167' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='183' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='199' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='215' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='231' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='52' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='36' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='151' y1='84' x2='217' y2='18' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='151' y1='240' x2='235' y2='156' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='174' y1='94' x2='174' y2='114' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='174,124 169.05,113 178.95,113' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='150' y1='140' x2='150' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='151' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='167' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='183' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='176' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='160' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='151' y='144' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='264' y1='14' x2='264' y2='84' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='265' y='68' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='281' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='297' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='313' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='329' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='265' y='52' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='281' y='52' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='265' y='36' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='265' y1='84' x2='331' y2='18' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='265' y1='240' x2='349' y2='156' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='288' y1='94' x2='288' y2='114' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='288,124 283.05,113 292.95,113' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='264' y1='140' x2='264' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='265' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='281' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='297' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='265' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='281' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='265' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='265' y='176' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='265' y='160' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='378' y1='14' x2='378' y2='84' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='379' y='68' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='395' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='411' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='427' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='379' y='52' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='395' y='52' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='411' y='52' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='379' y='36' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='379' y1='84' x2='445' y2='18' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='379' y1='240' x2='463' y2='156' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='402' y1='94' x2='402' y2='114' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='402,124 397.05,113 406.95,113' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='378' y1='140' x2='378' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='379' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='395' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='411' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='379' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='395' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='379' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='395' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='379' y='176' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='492' y1='14' x2='492' y2='84' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='493' y='68' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='509' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='525' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='541' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='493' y='52' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='509' y='52' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='493' y='36' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='509' y='36' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='493' y1='84' x2='559' y2='18' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='493' y1='240' x2='577' y2='156' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='516' y1='94' x2='516' y2='114' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='516,124 511.05,113 520.95,113' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='492' y1='140' x2='492' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='493' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='509' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='525' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='493' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='509' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='525' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='493' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='493' y='176' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='606' y1='14' x2='606' y2='84' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='607' y='68' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='639' y='68' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='607' y='52' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623' y='52' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='639' y='52' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='607' y='36' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623' y='36' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='607' y1='84' x2='673' y2='18' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='607' y1='240' x2='691' y2='156' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Cline x1='630' y1='94' x2='630' y2='114' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='630,124 625.05,113 634.95,113' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='606' y1='140' x2='606' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='607' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='639' y='224' width='16' height='16' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='607' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='639' y='208' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='607' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='623' y='192' width='16' height='16' rx='0' fill='%23e6cfa6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The five heaps with three rows
+above, and below each its partner with the longest row 3. Each heap is
+flipped over the dashed line.</figcaption>
+</figure>
+<p>This is of use at the ticket window. The freight for the eight crates
+is
+<span class="keep"><span class="tex">8</span>,</span>
+and there are coins of
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">3</span>.</span>
+In how many ways can one pay, if the order of the coins does not matter?
+One wants the partitions of
+<span class="tex">8</span>
+with no part larger than
+<span class="keep"><span class="tex">3</span>.</span>
+Turned on their side, these are the heaps with at most three rows, and
+the table has them:
+<span class="keep"><span class="tex">1+4+5=10</span>.</span></p>
+<p>One can check it with the coins of
+<span class="keep"><span class="tex">3</span>.</span>
+With none of them,
+<span class="tex">8</span>
+is paid in ones and twos, with
+<span class="tex">0</span>
+to
+<span class="tex">4</span>
+twos:
+<span class="tex">5</span>
+ways. With one of them,
+<span class="tex">5</span>
+is left, with
+<span class="tex">0</span>
+to
+<span class="tex">2</span>
+twos:
+<span class="tex">3</span>
+ways. With two of them,
+<span class="tex">2</span>
+is left:
+<span class="tex">2</span>
+ways. That makes
+<span class="keep"><span class="tex">5+3+2=10</span>.</span></p>
+<h2 id="heaps-with-a-mirror">Heaps with a mirror</h2>
+<p>One of the five heaps,
+<span class="keep"><span class="tex">3+3+2</span>,</span>
+stays the same when it is turned. The dashed line is a mirror for it:
+both sides look alike. Which others of the
+<span class="tex">22</span>
+do that? One could turn all of them, but for twenty crates there would
+already be
+<span class="keep"><span class="tex">627</span>.</span>
+It is easier to take such a heap apart.</p>
+<p>The bottom row and the stack at the wall together form a hook. They
+are equally long, and the crate in the corner belongs to both, so the
+hook has an odd number of crates. Take it away. What is left is again a
+heap that stays the same when it is turned, and it has a smaller hook.
+So the hooks are odd and all different.</p>
+<p>Conversely, every odd number can be bent in the middle into a hook. A
+smaller hook has shorter arms, at least one crate shorter, so it fits
+into the corner of the larger one. For eight one needs different odd
+numbers with the sum
+<span class="keep"><span class="tex">8</span>.</span>
+These are
+<span class="tex">7+1</span>
+and
+<span class="tex">5+3</span>
+and no others. So exactly two heaps have a mirror,
+<span class="tex">4+2+1+1</span>
+and
+<span class="keep"><span class="tex">3+3+2</span>.</span></p>
+<figure>
+<img alt="Figure 5. The two heaps of eight crates that stay the same when they are turned, and their hooks." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo heaps with a mirror and their hooks%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Cline x1='90' y1='160' x2='90' y2='15' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='90' y1='160' x2='250' y2='160' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='92' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='126' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='160' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='194' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='92' y='90' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='126' y='90' width='34' height='34' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='92' y='56' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='92' y='22' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='109' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='143' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='177' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='211' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='109' y='113' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='143' y='113' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='109' y='79' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='109' y='45' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='160' y1='90' x2='230' y2='20' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Ctext x='170' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4 + 2 + 1 + 1%3C/text%3E%3Ctext x='260' y='70' fill='%232a6fbb' text-anchor='start' font-size='20' font-weight='600'%3E7 + 1%3C/text%3E%3Cline x1='420' y1='160' x2='420' y2='15' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='420' y1='160' x2='580' y2='160' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='422' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='456' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='490' y='124' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='422' y='90' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='456' y='90' width='34' height='34' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='490' y='90' width='34' height='34' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='422' y='56' width='34' height='34' rx='0' fill='%23a9c5e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='456' y='56' width='34' height='34' rx='0' fill='%23f0a35e' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='439' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='473' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='507' y='147' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='439' y='113' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='473' y='113' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='507' y='113' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='439' y='79' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='473' y='79' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='490' y1='90' x2='560' y2='20' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Ctext x='500' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3 + 3 + 2%3C/text%3E%3Ctext x='590' y='70' fill='%232a6fbb' text-anchor='start' font-size='20' font-weight='600'%3E5 + 3%3C/text%3E%3Ctext x='350' y='26' fill='%238a8a8a' text-anchor='middle' font-size='16'%3Ehooks%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The two heaps of eight crates
+that stay the same when they are turned, and their hooks.</figcaption>
+</figure>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From two notes to the hooks." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road of the tale%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo notes%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone heap, 12 crates%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESizes only%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E12%7C34 becomes 2 + 2%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe top row%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3 + 2 = 5%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe table%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E8 crates, 22 heaps%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETurned over%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10 ways to pay 8%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHooks%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7 + 1 and 5 + 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From two notes to the
+hooks.</figcaption>
+</figure>
+<p>A question about the number of rows is also a question about the
+longest row, and one may answer the easier of the two.</p>
+<div class="verse">
+<p><strong>Ask the Top Row</strong></p>
+<div class="line-block">The top row has one crate, no more?<br>
+Then lift it off and put it by.<br>
+You have one row less than before,<br>
+A smaller heap is left to try.<br>
+<br>
+Two crates or more? Then from each row<br>
+Take one. The rows are all still there.<br>
+Both kinds are numbers that we know<br>
+From lines above. We add the pair.</div>
+</div>
+<p>When the crates had been carried away, something was left on the
+barge that no note had mentioned: an old chest with twelve drawers. On
+its side stood “Office of Flags”. Eight drawers were full of papers. On
+the other four stood the word <em>Empty</em>, and when Alice pulled at
+them, she found only slips with questions. What rules belong in them,
+and why did nobody ever find them?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Partition of a number.</strong> A partition of
+<span class="tex">n</span>
+writes
+<span class="tex">n</span>
+as a sum of positive whole numbers. The order does not count. The
+summands are called parts.
+<span class="tex">p_k(n)</span>
+is the number of partitions of
+<span class="tex">n</span>
+with exactly
+<span class="tex">k</span>
+parts.</p>
+<p><strong>Rule.</strong>
+<span class="keep"><span class="tex">p_0(0)=1</span>,</span>
+<span class="tex">p_0(n)=0</span>
+for
+<span class="keep"><span class="tex">n\ge1</span>,</span>
+<span class="tex">p_k(n)=0</span>
+for
+<span class="keep"><span class="tex">n&lt;k</span>,</span>
+and for
+<span class="tex">n\ge k\ge1</span>
+</p>
+<div class="tex-d">p_k(n)=p_{k-1}(n-1)+p_k(n-k).</div>
+<p><strong>Turning.</strong> To turn a heap means to flip it over the
+slanting line through its corner. The conjugate of a partition has as
+its
+<span class="tex">j</span>th
+part the number of parts that are at least
+<span class="keep"><span class="tex">j</span>.</span>
+Two turns give back the partition. So there are as many partitions of
+<span class="tex">n</span>
+with exactly
+<span class="tex">k</span>
+parts as with the largest part
+<span class="keep"><span class="tex">k</span>,</span>
+and as many with at most
+<span class="tex">k</span>
+parts as with no part above
+<span class="keep"><span class="tex">k</span>.</span></p>
+<p><strong>Mirror.</strong> There are as many partitions of
+<span class="tex">n</span>
+that are their own conjugates as partitions of
+<span class="tex">n</span>
+into different odd parts.</p>
+</blockquote>
+<p>In the heap
+<span class="keep"><span class="tex">5+3+3+1</span>,</span>
+four rows have at least
+<span class="tex">1</span>
+crate, three have at least
+<span class="keep"><span class="tex">2</span>,</span>
+three at least
+<span class="keep"><span class="tex">3</span>,</span>
+one at least
+<span class="tex">4</span>
+and one at least
+<span class="keep"><span class="tex">5</span>.</span>
+That is
+<span class="keep"><span class="tex">4+3+3+1+1</span>,</span>
+the note of Oliver.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Partition of a number</td>
+<td>Crates in rows, the longest at the bottom</td>
+<td>Count when only sizes matter</td>
+</tr>
+<tr>
+<td>The rule for
+<span class="tex">p_k(n)</span></td>
+<td>Take the single crate, or the stack at the wall</td>
+<td>Make the table</td>
+</tr>
+<tr>
+<td>Why not the rule of the boats</td>
+<td>A crate without a name cannot be found again</td>
+<td>Notice what is counted twice</td>
+</tr>
+<tr>
+<td>Conjugate</td>
+<td>Oliver’s head on one side</td>
+<td>Trade “how many” for “how large”</td>
+</tr>
+<tr>
+<td>Coins</td>
+<td>At most three rows for coins up to
+<span class="tex">3</span></td>
+<td>Read ways to pay from the table</td>
+</tr>
+<tr>
+<td>Hooks</td>
+<td>A bent odd number</td>
+<td>Find the heaps with a mirror</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Turn the heap
+<span class="tex">4+2+1</span>
+on its side. What is its new note?</li>
+<li>In how many ways can nine crates lie in three rows? Use the rule and
+the table.</li>
+<li>Which heaps of nine crates stay the same when they are turned? Begin
+with the different odd numbers.</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Three rows have at least one crate, two at least two, one at least
+three and one at least four:
+<span class="keep"><span class="tex">3+2+1+1</span>.</span></li>
+<li><span class="keep"><span class="tex">p_3(9)=p_2(8)+p_3(6)=4+3=7</span>.</span></li>
+<li>The sums of different odd numbers are
+<span class="tex">9</span>
+and
+<span class="keep"><span class="tex">5+3+1</span>.</span>
+The first is one hook,
+<span class="keep"><span class="tex">5+1+1+1+1</span>.</span>
+The second is three hooks inside each other,
+<span class="keep"><span class="tex">3+3+3</span>,</span>
+a square.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A lucky hit.</strong> In January 1847 John Couch Adams set a
+problem about such sums in a question paper in Cambridge. Norman Macleod
+Ferrers solved it with rows of dots that he read once along the rows and
+once down the columns. He did not publish the idea. James Joseph
+Sylvester did it for him in 1853, with the name of the inventor, and so
+the dot pictures are called Ferrers diagrams. In 1883 Ferrers called it
+“the lucky hit which I made more than thirty years ago”.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Norman Macleod Ferrers”,
+MacTutor History of Mathematics Archive.</p>
+</div>
+<p><strong>Two hundred rows by hand.</strong> Percy MacMahon, who had
+been a major in the artillery, worked out by hand in how many ways each
+number up to
+<span class="tex">200</span>
+can be partitioned. His table was printed in 1918, and with it G. H.
+Hardy and Srinivasa Ramanujan could test their new formula. In 1919
+Ramanujan asked him whether the number for
+<span class="tex">1000</span>
+is even or odd. MacMahon replied that he had found in about five minutes
+that it is odd. Hardy compared him with Ramanujan and wrote that in
+calculating MacMahon was “in general, slightly the quicker and more
+accurate of the two”.</p>
+<div class="source">
+<p>Source: Paul Garcia, “The life and work of Major Percy Alexander
+MacMahon”, PhD thesis, The Open University, 2006, arXiv:1607.01321.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/08-03/">← 8.3 Round Dances on the Pier</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/08-05/">8.5 The Last Drawers →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.8.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

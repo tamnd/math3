@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round Dances on the Pier: Math 3.0 Tales</title>
+<meta name="description" content="Round Dances on the Pier, a tale of Math 3.0. The City of Bridges, chapter 8: Who Shares a Boat.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D1/08-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D1/08-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D1/08-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D1/08-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D1/08-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D1/">D1 · The City of Bridges</a> · Chapter 8. Who Shares a Boat</p>
+<h1>Round Dances on the Pier</h1>
+</header>
+<div class="motto">
+<p>I never dance. I lie in the middle, and then all of them dance round
+me.</p>
+<p>Euclid, a cat with experience of piers</p>
+</div>
+<p>The dance of the ferry people has one rule. When the music starts,
+everybody takes one left hand with the right hand, any left hand that is
+still free, and holds it until the music stops. Nobody plans anything,
+and half a minute later there were rings on the pier. The baker held the
+postwoman, she held the gardener, and the gardener held the baker. The
+tailor and Alice held each other, and so did the clockmaker and Oliver.
+The piano teacher had found no free left hand but her own. She had taken
+that one, and she looked content with her partner.</p>
+<p>Oliver would have liked to lead the dance. So in the next pause he
+asked the ring of the baker to keep hold of the hands a little longer,
+and walked along them to find out who was at the front. He began at the
+baker, passed the postwoman and the gardener, and came to a baker. He
+went on, and there was a postwoman again. After the seventh baker he had
+to sit down.</p>
+<p>Do such hands always close into rings? And in how many ways can the
+dance fall out?</p>
+<h2 id="why-nobody-is-left-over">Why nobody is left over</h2>
+<p>The dancers have numbers on their life jackets. The baker has
+<span class="keep"><span class="tex">1</span>,</span>
+the tailor
+<span class="keep"><span class="tex">2</span>,</span>
+the gardener
+<span class="keep"><span class="tex">3</span>,</span>
+the postwoman
+<span class="keep"><span class="tex">4</span>,</span>
+the clockmaker
+<span class="tex">5</span>
+and the piano teacher
+<span class="keep"><span class="tex">6</span>.</span>
+Alice took
+<span class="tex">7</span>
+and Oliver
+<span class="keep"><span class="tex">8</span>.</span>
+The dance is then a table.</p>
+<table>
+<thead>
+<tr>
+<th>Dancer</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>holds the left hand of</td>
+<td>4</td>
+<td>7</td>
+<td>1</td>
+<td>3</td>
+<td>8</td>
+<td>6</td>
+<td>2</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<p>In the second row each number stands once, because each left hand is
+held once. It is a <strong>permutation</strong>, an order of the eight
+numbers.</p>
+<figure>
+<img alt="Figure 1. The dance as arrows. Each arrow goes from a dancer to the one whose left hand is held." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EEight dancers in four rings%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Cpath d='M132.2 85.9 Q156.0 109.2 161.6 130.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='161.55' y1='130.87' x2='162.69' y2='135.33' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='163.79,139.59 160.09,134.96 164.8,133.76' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M152.1 162.6 Q120.0 171.6 98.5 165.5' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='98.47' y1='165.55' x2='94.04' y2='164.31' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='89.8,163.12 95.65,162.24 94.34,166.92' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M75.7 141.5 Q84.0 109.2 100.0 93.6' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='99.98' y1='93.58' x2='103.27' y2='90.36' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='106.42,87.28 104.25,92.8 100.86,89.32' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='120' cy='74' r='16' fill='%232a6fbb'/%3E%3Ctext x='120' y='79.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='168.5' cy='158' r='16' fill='%232a6fbb'/%3E%3Ctext x='168.5' y='163.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='71.5' cy='158' r='16' fill='%232a6fbb'/%3E%3Ctext x='71.5' y='163.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='120' y='50' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebaker%3C/text%3E%3Ctext x='168.5' y='192' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Epostwoman%3C/text%3E%3Ctext x='71.5' y='192' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Egardener%3C/text%3E%3Cpath d='M338.3 93.8 Q355.8 125.0 343.7 146.6' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='343.68' y1='146.57' x2='341.43' y2='150.58' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='339.28,154.42 339.8,148.52 344.04,150.9' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M321.7 156.2 Q304.2 125.0 316.3 103.4' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='316.32' y1='103.43' x2='318.57' y2='99.42' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='320.72,95.58 320.2,101.48 315.96,99.1' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='330' cy='79' r='16' fill='%232a6fbb'/%3E%3Ctext x='330' y='84.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='330' cy='171' r='16' fill='%232a6fbb'/%3E%3Ctext x='330' y='176.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Ctext x='330' y='55' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Etailor%3C/text%3E%3Ctext x='330' y='205' fill='%232b2b2b' text-anchor='middle' font-size='15'%3EAlice%3C/text%3E%3Cpath d='M498.3 93.8 Q515.8 125.0 503.7 146.6' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='503.68' y1='146.57' x2='501.43' y2='150.58' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='499.28,154.42 499.8,148.52 504.04,150.9' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M481.7 156.2 Q464.2 125.0 476.3 103.4' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='476.32' y1='103.43' x2='478.57' y2='99.42' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='480.72,95.58 480.2,101.48 475.96,99.1' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='490' cy='79' r='16' fill='%232a6fbb'/%3E%3Ctext x='490' y='84.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='490' cy='171' r='16' fill='%232a6fbb'/%3E%3Ctext x='490' y='176.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Ctext x='490' y='55' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eclockmaker%3C/text%3E%3Ctext x='490' y='205' fill='%232b2b2b' text-anchor='middle' font-size='15'%3EOliver%3C/text%3E%3Cpath d='M613 108 C594 77 646 77 629 102' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='631' y1='98' x2='628.99' y2='102.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='627,107 626.97,100.52 631.83,102.68' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='620' cy='125' r='16' fill='%232a6fbb'/%3E%3Ctext x='620' y='130.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Ctext x='620' y='159' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Epiano teacher%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The dance as arrows. Each arrow
+goes from a dancer to the one whose left hand is held.</figcaption>
+</figure>
+<p>Now walk from any dancer along the arrows. There are only eight
+people, so at some time you meet somebody for the second time. Who is
+the first to be met twice? Suppose it were somebody in the middle of
+your way. Then two arrows would end at this person: the one on which you
+came the first time, and the one on which you come now. But nobody has
+two left hands. So the first one whom you meet again is the one with
+whom you began, and the way is a ring. All people outside this ring hold
+each other in the same manner, and so the whole pier falls into
+rings.</p>
+<p>All this rests on one thing: a left hand can be held by only one
+person. Suppose that everybody put a hand on somebody’s shoulder
+instead. Two people can hold the same shoulder, and then a tail hangs on
+the ring.</p>
+<figure>
+<img alt="Figure 2. With left hands there are rings only. With shoulders, a walk can begin outside and never return to its start." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 220' width='700' height='220' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ERings with left hands, and a tail with shoulders%3C/title%3E%3Crect width='700' height='220' fill='%23fff'/%3E%3Cline x1='300' y1='14' x2='300' y2='206' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='150' y='28' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3Eleft hands%3C/text%3E%3Cpath d='M163.1 83.4 Q184.6 95.4 191.3 107.3' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='191.25' y1='107.34' x2='193.51' y2='111.35' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='195.67,115.18 190.9,111.67 195.14,109.29' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M196.6 143.1 Q184.6 164.6 172.7 171.3' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='172.66' y1='171.25' x2='168.65' y2='173.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='164.82,175.67 168.33,170.9 170.71,175.14' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M136.9 176.6 Q115.4 164.6 108.7 152.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='108.75' y1='152.66' x2='106.49' y2='148.65' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='104.33,144.82 109.1,148.33 104.86,150.71' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M103.4 116.9 Q115.4 95.4 127.3 88.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='127.34' y1='88.75' x2='131.35' y2='86.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='135.18,84.33 131.67,89.1 129.29,84.86' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='150' cy='76' r='14' fill='%232a6fbb'/%3E%3Ctext x='150' y='81.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='204' cy='130' r='14' fill='%232a6fbb'/%3E%3Ctext x='204' y='135.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='150' cy='184' r='14' fill='%232a6fbb'/%3E%3Ctext x='150' y='189.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='96' cy='130' r='14' fill='%232a6fbb'/%3E%3Ctext x='96' y='135.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='500' y='28' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Eshoulders%3C/text%3E%3Cpath d='M536.5 119.3 Q560.0 95.3 581.8 89.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='581.81' y1='89.68' x2='586.27' y2='88.54' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='590.53,87.45 585.9,91.14 584.7,86.44' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M611.0 97.7 Q620.1 130.0 614.0 151.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='614.01' y1='151.73' x2='612.77' y2='156.16' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='611.58,160.39 610.7,154.54 615.38,155.85' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M592.5 173.0 Q560.0 164.7 544.2 148.6' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='544.18' y1='148.59' x2='540.96' y2='145.3' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='537.89,142.15 543.4,144.32 539.92,147.71' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='526' cy='130' r='14' fill='%232a6fbb'/%3E%3Ctext x='526' y='135.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='607' cy='83.23' r='14' fill='%232a6fbb'/%3E%3Ctext x='607' y='88.73' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='607' cy='176.77' r='14' fill='%232a6fbb'/%3E%3Ctext x='607' y='182.27' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cpath d='M455.0 130.0 Q483.0 130.0 500.0 130.0' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Cline x1='500' y1='130' x2='504.6' y2='130' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='509,130 503.6,132.43 503.6,127.57' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M371.0 130.0 Q398.0 130.0 414.0 130.0' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Cline x1='414' y1='130' x2='418.6' y2='130' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='423,130 417.6,132.43 417.6,127.57' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='356' cy='130' r='14' fill='%232b2b2b'/%3E%3Ctext x='356' y='135.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='440' cy='130' r='14' fill='%232b2b2b'/%3E%3Ctext x='440' y='135.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='398' y='176' fill='%23d9730d' text-anchor='middle' font-size='16'%3Ea tail%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. With left hands there are rings
+only. With shoulders, a walk can begin outside and never return to its
+start.</figcaption>
+</figure>
+<p>In mathematics such a ring is called a <strong>cycle</strong> of the
+permutation. One writes down the dancers of a ring as one meets them, in
+brackets: our dance is
+<span class="keep"><span class="tex">(1\;4\;3)(2\;7)(5\;8)(6)</span>.</span>
+The last bracket closes the way back to its first number. So
+<span class="keep"><span class="tex">(1\;4\;3)</span>,</span>
+<span class="tex">(4\;3\;1)</span>
+and
+<span class="tex">(3\;1\;4)</span>
+are the same ring, and only the starting point is different. That is why
+Oliver found no front. But
+<span class="tex">(1\;3\;4)</span>
+is another ring, because there the baker holds the gardener. The piano
+teacher is a ring of one. She is a <strong>fixed point</strong> of the
+permutation.</p>
+<div class="verse">
+<p><strong>Who Leads?</strong></p>
+<div class="line-block">He followed hands to find the one<br>
+Who walks in front and leads the rest.<br>
+He soon was back where he’d begun,<br>
+And not one dancer had confessed.<br>
+<br>
+He passed the baker once again,<br>
+The postwoman, the gardener too.<br>
+He asked for first, for last, and then<br>
+The ring went round, as rings will do.</div>
+</div>
+<h2 id="fifteen-or-more">Fifteen, or more?</h2>
+<p>Alice still had
+<span class="tex">B_4=15</span>
+from the last tale in her pocket. Four dancers, she thought, can be put
+into rings in as many ways as into boats. Then she counted hands. The
+first dancer can choose among
+<span class="tex">4</span>
+left hands, the second among the
+<span class="tex">3</span>
+that are left, the third among
+<span class="keep"><span class="tex">2</span>,</span>
+and the last takes the last one. That makes
+<span class="tex">4\cdot3\cdot2\cdot1=24</span>
+dances. Where are the nine others?</p>
+<table>
+<thead>
+<tr>
+<th>Sizes of the rings</th>
+<th>Ways to group</th>
+<th>Dances for each group</th>
+<th>Dances</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>3 and 1</td>
+<td>4</td>
+<td>2</td>
+<td>8</td>
+</tr>
+<tr>
+<td>2 and 2</td>
+<td>3</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>2, 1 and 1</td>
+<td>6</td>
+<td>1</td>
+<td>6</td>
+</tr>
+<tr>
+<td>1, 1, 1 and 1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>The boats ask only who is there. A ring also asks who holds whom. Two
+dancers can do it in one way, for three there are two rings, and for
+four there are six: dancer
+<span class="tex">1</span>
+holds one of three, this one holds one of the two that remain, and then
+there is no choice left. The same four people make six dances and one
+crossing.</p>
+<figure>
+<img alt="Figure 3. All six rings of four dancers." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 190' width='700' height='190' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe six rings of four dancers%3C/title%3E%3Crect width='700' height='190' fill='%23fff'/%3E%3Cpath d='M73.3 44.4 Q87.6 52.4 90.2 57.1' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='90.23' y1='57.08' x2='92.49' y2='61.09' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='94.65,64.93 89.88,61.41 94.12,59.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M95.6 89.3 Q87.6 103.6 82.9 106.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='82.92' y1='106.23' x2='78.91' y2='108.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='75.07,110.65 78.59,105.88 80.97,110.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M50.7 111.6 Q36.4 103.6 33.8 98.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='33.77' y1='98.92' x2='31.51' y2='94.91' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='29.35,91.07 34.12,94.59 29.88,96.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M28.4 66.7 Q36.4 52.4 41.1 49.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='41.08' y1='49.77' x2='45.09' y2='47.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='48.93,45.35 45.41,50.12 43.03,45.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='62' cy='38' r='12' fill='%232a6fbb'/%3E%3Ctext x='62' y='43.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='102' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='102' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='62' cy='118' r='12' fill='%232a6fbb'/%3E%3Ctext x='62' y='123.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='22' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='22' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='62' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 2 3 4)%3C/text%3E%3Cpath d='M188.3 44.4 Q202.6 52.4 205.2 57.1' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='205.23' y1='57.08' x2='207.49' y2='61.09' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='209.65,64.93 204.88,61.41 209.12,59.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M210.6 89.3 Q202.6 103.6 197.9 106.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='197.92' y1='106.23' x2='193.91' y2='108.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='190.07,110.65 193.59,105.88 195.97,110.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M165.7 111.6 Q151.4 103.6 148.8 98.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='148.77' y1='98.92' x2='146.51' y2='94.91' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='144.35,91.07 149.12,94.59 144.88,96.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M143.4 66.7 Q151.4 52.4 156.1 49.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='156.08' y1='49.77' x2='160.09' y2='47.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='163.93,45.35 160.41,50.12 158.03,45.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='177' cy='38' r='12' fill='%232a6fbb'/%3E%3Ctext x='177' y='43.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='217' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='217' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='177' cy='118' r='12' fill='%232a6fbb'/%3E%3Ctext x='177' y='123.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='137' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='137' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='177' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 2 4 3)%3C/text%3E%3Cpath d='M303.3 44.4 Q317.6 52.4 320.2 57.1' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='320.23' y1='57.08' x2='322.49' y2='61.09' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='324.65,64.93 319.88,61.41 324.12,59.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M325.6 89.3 Q317.6 103.6 312.9 106.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='312.92' y1='106.23' x2='308.91' y2='108.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='305.07,110.65 308.59,105.88 310.97,110.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M280.7 111.6 Q266.4 103.6 263.8 98.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='263.77' y1='98.92' x2='261.51' y2='94.91' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='259.35,91.07 264.12,94.59 259.88,96.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M258.4 66.7 Q266.4 52.4 271.1 49.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='271.08' y1='49.77' x2='275.09' y2='47.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='278.93,45.35 275.41,50.12 273.03,45.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='292' cy='38' r='12' fill='%232a6fbb'/%3E%3Ctext x='292' y='43.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='332' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='332' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='292' cy='118' r='12' fill='%232a6fbb'/%3E%3Ctext x='292' y='123.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='252' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='252' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='292' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 3 4 2)%3C/text%3E%3Cpath d='M418.3 44.4 Q432.6 52.4 435.2 57.1' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='435.23' y1='57.08' x2='437.49' y2='61.09' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='439.65,64.93 434.88,61.41 439.12,59.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M440.6 89.3 Q432.6 103.6 427.9 106.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='427.92' y1='106.23' x2='423.91' y2='108.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='420.07,110.65 423.59,105.88 425.97,110.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M395.7 111.6 Q381.4 103.6 378.8 98.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='378.77' y1='98.92' x2='376.51' y2='94.91' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='374.35,91.07 379.12,94.59 374.88,96.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M373.4 66.7 Q381.4 52.4 386.1 49.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='386.08' y1='49.77' x2='390.09' y2='47.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='393.93,45.35 390.41,50.12 388.03,45.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='407' cy='38' r='12' fill='%232a6fbb'/%3E%3Ctext x='407' y='43.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='447' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='447' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='407' cy='118' r='12' fill='%232a6fbb'/%3E%3Ctext x='407' y='123.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='367' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='367' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='407' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 3 2 4)%3C/text%3E%3Cpath d='M533.3 44.4 Q547.6 52.4 550.2 57.1' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='550.23' y1='57.08' x2='552.49' y2='61.09' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='554.65,64.93 549.88,61.41 554.12,59.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M555.6 89.3 Q547.6 103.6 542.9 106.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='542.92' y1='106.23' x2='538.91' y2='108.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='535.07,110.65 538.59,105.88 540.97,110.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M510.7 111.6 Q496.4 103.6 493.8 98.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='493.77' y1='98.92' x2='491.51' y2='94.91' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='489.35,91.07 494.12,94.59 489.88,96.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M488.4 66.7 Q496.4 52.4 501.1 49.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='501.08' y1='49.77' x2='505.09' y2='47.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='508.93,45.35 505.41,50.12 503.03,45.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='522' cy='38' r='12' fill='%232a6fbb'/%3E%3Ctext x='522' y='43.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='562' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='562' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='522' cy='118' r='12' fill='%232a6fbb'/%3E%3Ctext x='522' y='123.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='482' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='482' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='522' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 4 3 2)%3C/text%3E%3Cpath d='M648.3 44.4 Q662.6 52.4 665.2 57.1' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='665.23' y1='57.08' x2='667.49' y2='61.09' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='669.65,64.93 664.88,61.41 669.12,59.03' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M670.6 89.3 Q662.6 103.6 657.9 106.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='657.92' y1='106.23' x2='653.91' y2='108.49' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='650.07,110.65 653.59,105.88 655.97,110.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M625.7 111.6 Q611.4 103.6 608.8 98.9' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='608.77' y1='98.92' x2='606.51' y2='94.91' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='604.35,91.07 609.12,94.59 604.88,96.97' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M603.4 66.7 Q611.4 52.4 616.1 49.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='616.08' y1='49.77' x2='620.09' y2='47.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='623.93,45.35 620.41,50.12 618.03,45.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='637' cy='38' r='12' fill='%232a6fbb'/%3E%3Ctext x='637' y='43.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='677' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='677' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='637' cy='118' r='12' fill='%232a6fbb'/%3E%3Ctext x='637' y='123.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='597' cy='78' r='12' fill='%232a6fbb'/%3E%3Ctext x='597' y='83.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='637' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 4 2 3)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. All six rings of four
+dancers.</figcaption>
+</figure>
+<h2 id="a-dancer-comes-late">A dancer comes late</h2>
+<p>How many dances of four people have exactly two rings? In the table
+these are
+<span class="keep"><span class="tex">8+3=11</span>.</span>
+Alice looked for the rule behind it and let the last dancer come late,
+as she had done with the boats.</p>
+<p>The new dancer can step into a ring that is already dancing. She goes
+between a dancer and the one whom this dancer holds. If dancer
+<span class="tex">1</span>
+held dancer
+<span class="keep"><span class="tex">2</span>,</span>
+now
+<span class="tex">1</span>
+holds her, and she holds
+<span class="keep"><span class="tex">2</span>.</span>
+Walking along the arrows, one meets her directly after dancer
+<span class="keep"><span class="tex">1</span>,</span>
+so we say that she comes in <strong>after</strong> dancer
+<span class="keep"><span class="tex">1</span>.</span>
+There is one such place after each dancer, so with three dancers there
+are three places. Or she dances by herself and is a new ring.</p>
+<figure>
+<img alt="Figure 4. Three dancers in the rings (1 2)(3). The new one, number 4, can come in after dancer 1, 2 or 3. An arrow then goes from this dancer to her." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe new dancer comes in after somebody%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Ctext x='16' y='26' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EThe new dancer comes in after:%3C/text%3E%3Crect x='20' y='46' width='208' height='190' rx='8' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='38' y='76' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Cpath d='M104.7 114.5 Q121.0 130.4 123.9 141.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='123.93' y1='141.81' x2='125.07' y2='146.27' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='126.16,150.53 122.46,145.9 127.17,144.7' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M115.9 171.0 Q94.0 177.2 82.7 174.0' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Cline x1='82.66' y1='174.01' x2='78.23' y2='172.77' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='74,171.58 79.85,170.7 78.54,175.38' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M61.3 152.5 Q67.0 130.4 75.4 122.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='75.41' y1='122.18' x2='78.7' y2='118.96' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='81.85,115.89 79.68,121.4 76.29,117.92' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='94' cy='104' r='14' fill='%232a6fbb'/%3E%3Ctext x='94' y='109.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='130.37' cy='167' r='14' fill='%23d9730d'/%3E%3Ctext x='130.37' y='172.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='57.63' cy='167' r='14' fill='%232a6fbb'/%3E%3Ctext x='57.63' y='172.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cpath d='M179 135 C160 104 212 104 195 129' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='197' y1='125' x2='194.99' y2='129.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='193,134 192.97,127.52 197.83,129.68' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='186' cy='150' r='14' fill='%232a6fbb'/%3E%3Ctext x='186' y='155.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='124' y='224' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 4 2) (3)%3C/text%3E%3Crect x='252' y='46' width='208' height='190' rx='8' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='270' y='76' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E2%3C/text%3E%3Cpath d='M336.7 114.5 Q353.0 130.4 355.9 141.8' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='355.93' y1='141.81' x2='357.07' y2='146.27' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='358.16,150.53 354.46,145.9 359.17,144.7' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M347.9 171.0 Q326.0 177.2 314.7 174.0' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='314.66' y1='174.01' x2='310.23' y2='172.77' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='306,171.58 311.85,170.7 310.54,175.38' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M293.3 152.5 Q299.0 130.4 307.4 122.2' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Cline x1='307.41' y1='122.18' x2='310.7' y2='118.96' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='313.85,115.89 311.68,121.4 308.29,117.92' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='326' cy='104' r='14' fill='%232a6fbb'/%3E%3Ctext x='326' y='109.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='362.37' cy='167' r='14' fill='%232a6fbb'/%3E%3Ctext x='362.37' y='172.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='289.63' cy='167' r='14' fill='%23d9730d'/%3E%3Ctext x='289.63' y='172.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cpath d='M411 135 C392 104 444 104 427 129' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='429' y1='125' x2='426.99' y2='129.51' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='425,134 424.97,127.52 429.83,129.68' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='418' cy='150' r='14' fill='%232a6fbb'/%3E%3Ctext x='418' y='155.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='356' y='224' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 2 4) (3)%3C/text%3E%3Crect x='484' y='46' width='208' height='190' rx='8' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='502' y='76' fill='%23d9730d' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Cpath d='M565.3 117.1 Q581.5 146.0 570.7 165.3' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='570.7' y1='165.31' x2='568.46' y2='169.33' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='566.31,173.17 566.82,167.27 571.06,169.64' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M550.7 174.9 Q534.5 146.0 545.3 126.7' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='545.3' y1='126.69' x2='547.54' y2='122.67' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='549.69,118.83 549.18,124.73 544.94,122.36' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='558' cy='104' r='14' fill='%232a6fbb'/%3E%3Ctext x='558' y='109.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='558' cy='188' r='14' fill='%232a6fbb'/%3E%3Ctext x='558' y='193.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cpath d='M657.3 125.1 Q671.3 150.0 662.7 165.3' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5' /%3E%3Cline x1='662.7' y1='165.31' x2='660.46' y2='169.33' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='658.31,173.17 658.82,167.27 663.06,169.64' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M642.7 174.9 Q628.7 150.0 637.3 134.7' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5' /%3E%3Cline x1='637.3' y1='134.69' x2='639.54' y2='130.67' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='641.69,126.83 641.18,132.73 636.94,130.36' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='650' cy='112' r='14' fill='%232a6fbb'/%3E%3Ctext x='650' y='117.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='650' cy='188' r='14' fill='%23d9730d'/%3E%3Ctext x='650' y='193.5' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='588' y='224' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(1 2) (3 4)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Three dancers in the rings (1
+2)(3). The new one, number 4, can come in after dancer 1, 2 or 3. An
+arrow then goes from this dancer to her.</figcaption>
+</figure>
+<p>Three dancers have
+<span class="tex">3</span>
+dances with two rings and
+<span class="tex">2</span>
+dances with one ring. So for four dancers and two rings there are
+<span class="keep"><span class="tex">3\cdot3+2=11</span>.</span>
+The number of permutations of
+<span class="tex">n</span>
+things with exactly
+<span class="tex">k</span>
+cycles is written
+<span class="tex">c(n,k)</span>
+and called a <strong>Stirling number of the first kind</strong>. If the
+last dancer leaves and the gap is closed, one sees which dance she came
+into and where she stood, so none is missing and none counted twice.
+That gives</p>
+<div class="tex-d">c(n,k)=(n-1)\cdot c(n-1,k)+c(n-1,k-1).</div>
+<p>Compare it with the ferry. There, the new one chose among
+<span class="tex">k</span>
+boats. Here she chooses among
+<span class="tex">n-1</span>
+places, because it matters who holds her hand.</p>
+<table>
+
+
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Dancers</th>
+<th>1 ring</th>
+<th>2 rings</th>
+<th>3 rings</th>
+<th>4 rings</th>
+<th>5 rings</th>
+<th>All dances</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>6</td>
+<td>11</td>
+<td>6</td>
+<td>1</td>
+<td>0</td>
+<td>24</td>
+</tr>
+<tr>
+<td>5</td>
+<td>24</td>
+<td>50</td>
+<td>35</td>
+<td>10</td>
+<td>1</td>
+<td>120</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 5. Where the 50 comes from: four times the 11, plus the 6 to the left of it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe triangle of Stirling numbers of the first kind%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='170' y='28' fill='%232b2b2b' text-anchor='end' font-size='15'%3Edancers%3C/text%3E%3Ctext x='594' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Erings%3C/text%3E%3Ctext x='229' y='28' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='307' y='28' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Ctext x='385' y='28' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Ctext x='463' y='28' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Ctext x='541' y='28' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Ctext x='156' y='71' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='190' y='44' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='226.5' y='68.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='156' y='113' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='190' y='86' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='226.5' y='110.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='268' y='86' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='304.5' y='110.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='156' y='155' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='190' y='128' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='226.5' y='152.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='268' y='128' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='304.5' y='152.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='346' y='128' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='382.5' y='152.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='156' y='197' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='190' y='170' width='73' height='37' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='226.5' y='194.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Crect x='268' y='170' width='73' height='37' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='304.5' y='194.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Crect x='346' y='170' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='382.5' y='194.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='424' y='170' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='460.5' y='194.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='156' y='239' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='190' y='212' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='226.5' y='236.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E24%3C/text%3E%3Crect x='268' y='212' width='73' height='37' rx='4' fill='%23d9730d' fill-opacity='0.22'/%3E%3Ctext x='304.5' y='236.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E50%3C/text%3E%3Crect x='346' y='212' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='382.5' y='236.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E35%3C/text%3E%3Crect x='424' y='212' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='460.5' y='236.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='502' y='212' width='73' height='37' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='538.5' y='236.5' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='307' y='278' fill='%23d9730d' text-anchor='middle' font-size='19' font-weight='600'%3E4 %C2%B7 11 + 6 = 50%3C/text%3E%3Cline x1='300.76' y1='203' x2='300.76' y2='210.4' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='300.76,219 296.44,209.4 305.08,209.4' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='246.16' y1='203' x2='267.13' y2='215.02' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='275.8,220 263.8,218.82 268.72,210.23' fill='%232a6fbb' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Where the 50 comes from: four
+times the 11, plus the 6 to the left of it.</figcaption>
+</figure>
+<p>Each row adds up to
+<span class="keep"><span class="tex">n!=1\cdot2\cdots n</span>,</span>
+for that is the number of all permutations.</p>
+<h2 id="ribbons-for-the-rings">Ribbons for the rings</h2>
+<p>A whole row of the table can be packed into one short product. The
+dancers do it with ribbons. On feast days each ring gets one, there are
+<span class="tex">x</span>
+colours to choose from, and two rings may have the same colour. In how
+many ways can four people dance? Let them come one after the other. The
+first starts a ring and has
+<span class="tex">x</span>
+choices. The second has
+<span class="tex">x</span>
+colours for a new ring, or the
+<span class="tex">1</span>
+place after the first, together
+<span class="keep"><span class="tex">x+1</span>.</span>
+The third has
+<span class="keep"><span class="tex">x+2</span>,</span>
+the fourth
+<span class="keep"><span class="tex">x+3</span>.</span>
+On the other hand, a dance with
+<span class="tex">k</span>
+rings has
+<span class="tex">x^k</span>
+choices of ribbons. So</p>
+<div class="tex-d">x(x+1)(x+2)(x+3)=6x+11x^2+6x^3+x^4.</div>
+<p>The row of four dancers stands on the right. With two colours it is
+<span class="tex">2\cdot3\cdot4\cdot5=120</span>
+on the left and
+<span class="tex">12+44+48+16=120</span>
+on the right. By the fact about polynomials that we took on trust in
+8.1, the equation holds for all numbers
+<span class="keep"><span class="tex">x</span>,</span>
+also for negative ones. For three dancers it is
+<span class="keep"><span class="tex">x(x+1)(x+2)=2x+3x^2+x^3</span>.</span>
+Put
+<span class="tex">-x</span>
+in the place of
+<span class="keep"><span class="tex">x</span>.</span>
+The left side becomes
+<span class="keep"><span class="tex">-x(x-1)(x-2)</span>,</span>
+and the right side
+<span class="keep"><span class="tex">-2x+3x^2-x^3</span>.</span>
+Now change all signs:</p>
+<div class="tex-d">x(x-1)(x-2)=2x-3x^2+x^3.</div>
+<p>So the numbers of the first kind, with plus and minus in turn, write
+a falling factorial as a sum of powers. In 8.1 the numbers of the second
+kind did the opposite.</p>
+<h2 id="when-is-everybody-at-home">When is everybody at home?</h2>
+<p>At each beat of the drum all dancers move on to the place of the one
+whose hand they hold. After how many beats does everybody stand at the
+old place for the first time?</p>
+<table>
+<thead>
+<tr>
+<th>Beats</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baker stands at place</td>
+<td>4</td>
+<td>3</td>
+<td><strong>1</strong></td>
+<td>4</td>
+<td>3</td>
+<td><strong>1</strong></td>
+</tr>
+<tr>
+<td>Tailor stands at place</td>
+<td>7</td>
+<td><strong>2</strong></td>
+<td>7</td>
+<td><strong>2</strong></td>
+<td>7</td>
+<td><strong>2</strong></td>
+</tr>
+</tbody>
+</table>
+<p>A ring of three is home after
+<span class="tex">3,6,9,\dots</span>
+beats, a ring of two after
+<span class="tex">2,4,6,\dots</span>
+The first number that suits all rings is
+<span class="keep"><span class="tex">6</span>.</span>
+It is the least common multiple of
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">1</span>,</span>
+the smallest number that can be divided by all of them.</p>
+<p>Card players use this. Eight cards lie in a row. Divide the row into
+a left and a right half, and make a new row: one card from the left
+half, one from the right, and so on. The left half begins. This is a
+dance of eight cards.</p>
+<table>
+<thead>
+<tr>
+<th>Place before</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Place after</td>
+<td>1</td>
+<td>3</td>
+<td>5</td>
+<td>7</td>
+<td>2</td>
+<td>4</td>
+<td>6</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+<p>Its rings are
+<span class="keep"><span class="tex">(1)(2\;3\;5)(4\;7\;6)(8)</span>,</span>
+so after three such shuffles all cards lie as before. For
+<span class="tex">52</span>
+cards a computer can write the table. It has two rings of one, a ring of
+two and six rings of eight. So eight perfect shuffles leave the pack as
+if nobody had touched it.</p>
+<figure>
+<img alt="Figure 6. Eight cards, shuffled three times in the perfect way. The orange card 2 goes round its ring and comes home." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EEight cards and three perfect shuffles%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Ctext x='20' y='46' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eat the start%3C/text%3E%3Crect x='200' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='220' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E1%3C/text%3E%3Crect x='260' y='14' width='40' height='50' rx='5' fill='%23f4c9a0' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='280' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3E2%3C/text%3E%3Crect x='320' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='340' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E3%3C/text%3E%3Crect x='380' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='400' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E4%3C/text%3E%3Crect x='440' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='460' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E5%3C/text%3E%3Crect x='500' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='520' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E6%3C/text%3E%3Crect x='560' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='580' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E7%3C/text%3E%3Crect x='620' y='14' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='640' y='46' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E8%3C/text%3E%3Cline x1='280' y1='66' x2='330.42' y2='81.13' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='340,84 328.04,85.58 330.89,76.1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='20' y='118' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eafter 1 shuffle%3C/text%3E%3Crect x='200' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='220' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E1%3C/text%3E%3Crect x='260' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='280' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E5%3C/text%3E%3Crect x='320' y='86' width='40' height='50' rx='5' fill='%23f4c9a0' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='340' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3E2%3C/text%3E%3Crect x='380' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='400' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E6%3C/text%3E%3Crect x='440' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='460' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E3%3C/text%3E%3Crect x='500' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='520' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E7%3C/text%3E%3Crect x='560' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='580' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E4%3C/text%3E%3Crect x='620' y='86' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='640' y='118' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E8%3C/text%3E%3Cline x1='340' y1='138' x2='450.11' y2='154.52' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='460,156 448.39,159.26 449.86,149.47' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='20' y='190' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eafter 2 shuffles%3C/text%3E%3Crect x='200' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='220' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E1%3C/text%3E%3Crect x='260' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='280' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E3%3C/text%3E%3Crect x='320' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='340' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E5%3C/text%3E%3Crect x='380' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='400' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E7%3C/text%3E%3Crect x='440' y='158' width='40' height='50' rx='5' fill='%23f4c9a0' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='460' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3E2%3C/text%3E%3Crect x='500' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='520' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E4%3C/text%3E%3Crect x='560' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='580' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E6%3C/text%3E%3Crect x='620' y='158' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='640' y='190' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E8%3C/text%3E%3Cline x1='460' y1='210' x2='289.95' y2='227' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='280,228 290.45,221.98 291.44,231.83' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='20' y='262' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eafter 3 shuffles%3C/text%3E%3Crect x='200' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='220' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E1%3C/text%3E%3Crect x='260' y='230' width='40' height='50' rx='5' fill='%23f4c9a0' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='280' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3E2%3C/text%3E%3Crect x='320' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='340' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E3%3C/text%3E%3Crect x='380' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='400' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E4%3C/text%3E%3Crect x='440' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='460' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E5%3C/text%3E%3Crect x='500' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='520' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E6%3C/text%3E%3Crect x='560' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='580' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E7%3C/text%3E%3Crect x='620' y='230' width='40' height='50' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='640' y='262' fill='%232b2b2b' text-anchor='middle' font-size='19'%3E8%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Eight cards, shuffled three
+times in the perfect way. The orange card 2 goes round its ring and
+comes home.</figcaption>
+</figure>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From a free left hand to the pack of cards." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road of the tale%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe dance%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone left hand each%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERings%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(1 4 3)(2 7)(5 8)(6)%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E24, not 15%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewho holds whom%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe late dancer%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3 %C2%B7 3 + 2 = 11%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERibbons%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eproducts, powers%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe drum%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ehome after 6 beats%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From a free left hand to the
+pack of cards.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Late Dancer</strong></p>
+<div class="line-block">A dancer comes, the last tonight.<br>
+Between each left hand and the right<br>
+That holds it she may take her stand,<br>
+One place for every captured hand.<br>
+<br>
+Or she can be a ring alone,<br>
+One hand, the other, both her own.<br>
+We add the two, and in the row<br>
+Below it stands what we must know.</div>
+</div>
+<p>Then the drum was silent, because a barge with crates came in, and
+the ferrywoman needed the pier. In her book she noted the dance as
+<span class="keep"><span class="tex">3+2+2+1</span>.</span>
+She did not write who had danced with whom. That made Oliver think of
+the crates, for they all look the same, and they too have to be put into
+rows. In how many ways can one stack eight crates, if only the lengths
+of the rows count?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Cycles.</strong> Each permutation of a finite set falls into
+cycles, and each element is in exactly one of them. The cycles are
+determined by the permutation. The order in which one writes them does
+not matter, and neither does the element at which one begins.</p>
+<p><strong>Stirling numbers of the first kind.</strong>
+<span class="tex">c(n,k)</span>
+is the number of permutations of
+<span class="tex">n</span>
+elements with exactly
+<span class="tex">k</span>
+cycles.
+<span class="keep"><span class="tex">c(0,0)=1</span>,</span>
+<span class="tex">c(n,0)=0</span>
+for
+<span class="keep"><span class="tex">n\ge1</span>,</span>
+and for
+<span class="tex">n,k\ge1</span>
+</p>
+<div class="tex-d">c(n,k)=(n-1)\,c(n-1,k)+c(n-1,k-1).</div>
+<p><strong>Sums.</strong>
+<span class="keep"><span class="tex">c(n,1)+c(n,2)+\dots+c(n,n)=n!</span>,</span>
+and
+</p>
+<div class="tex-d">x(x+1)\cdots(x+n-1)=c(n,1)\,x+c(n,2)\,x^2+\dots+c(n,n)\,x^n.</div>
+<p><strong>Return.</strong> If one repeats a permutation, all elements
+are at home for the first time after as many steps as the least common
+multiple of the lengths of the cycles.</p>
+</blockquote>
+<p>Read the rule aloud: the last element comes in after one of the
+<span class="tex">n-1</span>
+others, or it is a cycle by itself.
+<span class="tex">c(0,0)=1</span>
+stands for the pier without dancers. It is needed so that the first row
+comes out.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cycle</td>
+<td>Walk along the hands until you are back</td>
+<td>See what a permutation does</td>
+</tr>
+<tr>
+<td>Fixed point</td>
+<td>The piano teacher holds her own hand</td>
+<td>A ring of one is a ring too</td>
+</tr>
+<tr>
+<td><span class="tex">(1\;4\;3)=(4\;3\;1)</span></td>
+<td>A ring has no front</td>
+<td>Count each ring once</td>
+</tr>
+<tr>
+<td>The rule for
+<span class="tex">c(n,k)</span></td>
+<td>One place after each dancer, or a new ring</td>
+<td>Make each row from the row above</td>
+</tr>
+<tr>
+<td>Ribbons</td>
+<td><span class="tex">x</span>
+colours for each ring</td>
+<td>Go from products to powers</td>
+</tr>
+<tr>
+<td>Least common multiple</td>
+<td>The drum beats until all are home</td>
+<td>Know when a shuffle is undone</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Six dancers hold hands like this:
+<span class="tex">1</span>
+holds
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="tex">2</span>
+holds
+<span class="keep"><span class="tex">5</span>,</span>
+<span class="tex">3</span>
+holds
+<span class="keep"><span class="tex">6</span>,</span>
+<span class="tex">4</span>
+holds
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="tex">5</span>
+holds
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">6</span>
+holds
+<span class="keep"><span class="tex">1</span>.</span>
+Write down the rings. After how many beats is everybody at home?</li>
+<li>In how many ways can five people dance in one single ring? Find it
+without the table.</li>
+<li>All arrows are turned round: whoever was held now holds the one who
+did it. What happens to the rings, and to the number of beats?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">(1\;3\;6)(2\;5)(4)</span>,</span>
+and everybody is at home after
+<span class="tex">6</span>
+beats.</li>
+<li>Dancer
+<span class="tex">1</span>
+holds one of four, this one holds one of three, and so on:
+<span class="keep"><span class="tex">4\cdot3\cdot2\cdot1=24</span>.</span>
+That is
+<span class="keep"><span class="tex">c(5,1)</span>.</span></li>
+<li>The rings keep their people and run backwards,
+<span class="tex">(1\;4\;3)</span>
+becomes
+<span class="keep"><span class="tex">(1\;3\;4)</span>.</span>
+The lengths stay the same, and so does the number of beats. A ring of
+two and a ring of one look as before.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Letters round a circle.</strong> In January 1815 the
+<em>Journal de l’École polytechnique</em> printed a long paper of
+Augustin-Louis Cauchy about permutations. In it he writes the old order
+above the new one, in two rows, as in the table of this tale. For the
+case in which each letter takes the place of the next, and the last the
+place of the first, he speaks of a circular substitution, and he draws
+the letters round a circle. “Substitution” was his word for what we call
+a permutation today.</p>
+<div class="source">
+<p>Source: “Cauchy on Permutations and the Origin of Group Theory”, Ex
+Libris, nonagon.org.</p>
+</div>
+<p><strong>Older than its name.</strong> The numbers of the first kind
+bear the name of James Stirling, whose book appeared in 1730. They are
+older. In the British Museum, Donald Knuth found papers of the
+Englishman Thomas Harriot from about 1600 that were never printed. The
+numbers for up to seven things are in them. One does not need dances to
+meet them: they appear by themselves when products such as
+<span class="tex">x(x+1)(x+2)</span>
+are multiplied out.</p>
+<div class="source">
+<p>Source: Donald E. Knuth, “Two notes on notation”, American
+Mathematical Monthly 99, 1992, arXiv:math/9205211.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D1/08-02/">← 8.2 The Song with Four Lines</a><a href="/tales/read/D1/">The tales of D1</a><a rel="next" href="/tales/read/D1/08-04/">8.4 Turn the Heap on Its Side →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.8.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
