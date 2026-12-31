@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Step, and Look Again: Math 3.0 Tales</title>
+<meta name="description" content="One Step, and Look Again, a tale of Math 3.0. The River That Never Stops, chapter 17: The River of Tomorrow.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/N1/17-07/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/N1/17-07/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/N1/17-07/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/N1/17-07/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/N1/17-07/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/N1/">N1 · The River That Never Stops</a> · Chapter 17. The River of Tomorrow</p>
+<h1>One Step, and Look Again</h1>
+</header>
+<div class="motto">
+<p>The first answer cost me two centimetres of pencil, and it was
+forty-six minutes late.</p>
+<p>Alice, with a very short pencil</p>
+</div>
+<p>One gets the number with a pencil. That was the whole secret, and of
+Alice’s pencil half was left. It was evening, and the professor’s rule
+for the lake lay on the table. A warm wind was announced for midnight.
+From then on more snow would melt from hour to hour and run into the
+lake, and the higher the lake stood, the more would leave it at the
+outlet.</p>
+<p>Let
+<span class="tex">y</span>
+be the height of the lake in metres above its height at midnight, and
+<span class="tex">t</span>
+the hours since midnight. The rule said</p>
+<div class="tex-d">y'=\frac{t-y^2}{20},\qquad y(0)=0.</div>
+<p>If the lake rises by 1.5 metres, it comes over the doorstep of the
+wash house, and from there it runs down the path into the village. There
+is a gate across the path. The village wanted to know at what time it
+had to be shut. It did not ask for a formula. It asked for the time on
+the clock, and Lummane would carry the answer down that very night.</p>
+<p>No formula made of the functions of this book solves this rule. We
+take that on trust. But the rule itself is there. At each moment and
+each height it tells the slope, like the corks in the stone basin of
+17.1.</p>
+<h2 id="straight-on-for-two-hours">Straight on for two hours</h2>
+<p>So Alice did what one does with a map of arrows. She began at the
+start, read off the slope there, and went straight on in this direction
+for two hours. Then she stopped and read off the slope at the new
+place.</p>
+<table>
+<thead>
+<tr>
+<th>Hour
+<span class="tex">t</span></th>
+<th>Height
+<span class="tex">y</span></th>
+<th>Slope
+<span class="tex">\frac{t-y^2}{20}</span></th>
+<th>Gain in two hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0</td>
+<td>0.1</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0.2</td>
+<td>0.198</td>
+<td>0.4</td>
+</tr>
+<tr>
+<td>6</td>
+<td>0.6</td>
+<td>0.282</td>
+<td>0.56</td>
+</tr>
+<tr>
+<td>8</td>
+<td>1.16</td>
+<td>0.333</td>
+<td>0.67</td>
+</tr>
+<tr>
+<td>10</td>
+<td>1.83</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>This is <strong>Euler’s method</strong>: new value = old value + step
+times slope. One needs no idea for it, only patience. Between hour 8 and
+hour 10 the lake passes 1.5 metres, and if one joins the two points by a
+line, this happens at 9:01. Lummane already had one boot on.</p>
+<p>Oliver looked at the first row. By it the lake does not move at all
+between midnight and two. But the snow had been melting for two hours!
+At midnight the slope was 0, and Alice had believed this 0 for two whole
+hours. Until eight o’clock it is the same in each row: the slope grows
+during the step, and she takes the one from the beginning. So her line
+stays below the lake, and an alarm that comes too late is worse than one
+that comes too early.</p>
+<figure>
+<img alt="Figure 1. Alice’s broken line with steps of two hours, and the lake. Each piece keeps the slope of its beginning, so the line stays behind." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 390%22 width=%22700%22 height=%22390%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3EA broken line with steps of two hours that lies flat at first and stays below the curve of the lake. A level line shows the doorstep at 1.5 metres%3C/title%3E%3Crect width=%22700%22 height=%22390%22 fill=%22%23fff%22/%3E%3Cline x1=%2280%22 y1=%22326%22 x2=%22640%22 y2=%22326%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2272%22 y=%22331%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E0%3C/text%3E%3Cline x1=%2280%22 y1=%22256%22 x2=%22640%22 y2=%22256%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2272%22 y=%22261%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E0.5%3C/text%3E%3Cline x1=%2280%22 y1=%22186%22 x2=%22640%22 y2=%22186%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2272%22 y=%22191%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E1%3C/text%3E%3Cline x1=%2280%22 y1=%22116%22 x2=%22640%22 y2=%22116%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2272%22 y=%22121%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E1.5%3C/text%3E%3Cline x1=%2280%22 y1=%2246%22 x2=%22640%22 y2=%2246%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2272%22 y=%2251%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E2%3C/text%3E%3Cline x1=%2280%22 y1=%22326%22 x2=%2280%22 y2=%22331%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2280%22 y=%22347%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E0%3C/text%3E%3Cline x1=%22192%22 y1=%22326%22 x2=%22192%22 y2=%22331%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22192%22 y=%22347%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E2%3C/text%3E%3Cline x1=%22304%22 y1=%22326%22 x2=%22304%22 y2=%22331%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22304%22 y=%22347%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E4%3C/text%3E%3Cline x1=%22416%22 y1=%22326%22 x2=%22416%22 y2=%22331%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22416%22 y=%22347%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E6%3C/text%3E%3Cline x1=%22528%22 y1=%22326%22 x2=%22528%22 y2=%22331%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22528%22 y=%22347%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E8%3C/text%3E%3Cline x1=%22640%22 y1=%22326%22 x2=%22640%22 y2=%22331%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22640%22 y=%22347%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E10%3C/text%3E%3Cline x1=%2280%22 y1=%22326%22 x2=%22640%22 y2=%22326%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2280%22 y1=%22326%22 x2=%2280%22 y2=%2238%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22360%22 y=%22370%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Ehours after midnight%3C/text%3E%3Ctext x=%2272%22 y=%2228%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3Eheight of the lake (m)%3C/text%3E%3Cline x1=%2280%22 y1=%22116%22 x2=%22640%22 y2=%22116%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%227 5%22/%3E%3Ctext x=%2288.4%22 y=%22107.6%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3Edoorstep: 1.5 m%3C/text%3E%3Cpolyline points=%2280,326 81.75,326 83.5,325.99 85.25,325.97 87,325.95 88.75,325.91 90.5,325.88 92.25,325.83 94,325.78 95.75,325.72 97.5,325.66 99.25,325.59 101,325.51 102.75,325.42 104.5,325.33 106.25,325.23 108,325.13 109.75,325.01 111.5,324.89 113.25,324.77 115,324.63 116.75,324.49 118.5,324.35 120.25,324.19 122,324.03 123.75,323.86 125.5,323.69 127.25,323.51 129,323.32 130.75,323.13 132.5,322.92 134.25,322.72 136,322.5 137.75,322.28 139.5,322.05 141.25,321.81 143,321.57 144.75,321.32 146.5,321.07 148.25,320.8 150,320.53 151.75,320.26 153.5,319.97 155.25,319.68 157,319.39 158.75,319.08 160.5,318.77 162.25,318.46 164,318.13 165.75,317.8 167.5,317.46 169.25,317.12 171,316.77 172.75,316.41 174.5,316.05 176.25,315.67 178,315.3 179.75,314.91 181.5,314.52 183.25,314.12 185,313.72 186.75,313.3 188.5,312.89 190.25,312.46 192,312.03 193.75,311.59 195.5,311.14 197.25,310.69 199,310.23 200.75,309.77 202.5,309.3 204.25,308.82 206,308.33 207.75,307.84 209.5,307.34 211.25,306.84 213,306.32 214.75,305.81 216.5,305.28 218.25,304.75 220,304.21 221.75,303.67 223.5,303.11 225.25,302.56 227,301.99 228.75,301.42 230.5,300.84 232.25,300.26 234,299.67 235.75,299.07 237.5,298.47 239.25,297.86 241,297.24 242.75,296.62 244.5,295.99 246.25,295.35 248,294.71 249.75,294.06 251.5,293.41 253.25,292.75 255,292.08 256.75,291.4 258.5,290.72 260.25,290.04 262,289.35 263.75,288.65 265.5,287.94 267.25,287.23 269,286.51 270.75,285.79 272.5,285.06 274.25,284.32 276,283.58 277.75,282.83 279.5,282.08 281.25,281.31 283,280.55 284.75,279.77 286.5,279 288.25,278.21 290,277.42 291.75,276.62 293.5,275.82 295.25,275.01 297,274.2 298.75,273.38 300.5,272.55 302.25,271.72 304,270.88 305.75,270.03 307.5,269.18 309.25,268.33 311,267.47 312.75,266.6 314.5,265.73 316.25,264.85 318,263.97 319.75,263.08 321.5,262.18 323.25,261.28 325,260.37 326.75,259.46 328.5,258.55 330.25,257.62 332,256.69 333.75,255.76 335.5,254.82 337.25,253.88 339,252.93 340.75,251.97 342.5,251.01 344.25,250.05 346,249.08 347.75,248.1 349.5,247.12 351.25,246.14 353,245.15 354.75,244.15 356.5,243.15 358.25,242.14 360,241.13 361.75,240.12 363.5,239.1 365.25,238.07 367,237.04 368.75,236 370.5,234.96 372.25,233.92 374,232.87 375.75,231.82 377.5,230.76 379.25,229.69 381,228.63 382.75,227.55 384.5,226.48 386.25,225.4 388,224.31 389.75,223.22 391.5,222.13 393.25,221.03 395,219.93 396.75,218.82 398.5,217.71 400.25,216.59 402,215.47 403.75,214.35 405.5,213.22 407.25,212.09 409,210.95 410.75,209.82 412.5,208.67 414.25,207.53 416,206.37 417.75,205.22 419.5,204.06 421.25,202.9 423,201.73 424.75,200.56 426.5,199.39 428.25,198.22 430,197.04 431.75,195.85 433.5,194.67 435.25,193.48 437,192.28 438.75,191.09 440.5,189.89 442.25,188.68 444,187.48 445.75,186.27 447.5,185.05 449.25,183.84 451,182.62 452.75,181.4 454.5,180.18 456.25,178.95 458,177.72 459.75,176.49 461.5,175.25 463.25,174.01 465,172.77 466.75,171.53 468.5,170.28 470.25,169.04 472,167.78 473.75,166.53 475.5,165.28 477.25,164.02 479,162.76 480.75,161.5 482.5,160.23 484.25,158.97 486,157.7 487.75,156.43 489.5,155.15 491.25,153.88 493,152.6 494.75,151.32 496.5,150.04 498.25,148.76 500,147.48 501.75,146.19 503.5,144.9 505.25,143.61 507,142.32 508.75,141.03 510.5,139.74 512.25,138.44 514,137.15 515.75,135.85 517.5,134.55 519.25,133.25 521,131.95 522.75,130.64 524.5,129.34 526.25,128.03 528,126.73 529.75,125.42 531.5,124.11 533.25,122.8 535,121.49 536.75,120.18 538.5,118.87 540.25,117.56 542,116.24 543.75,114.93 545.5,113.61 547.25,112.3 549,110.98 550.75,109.67 552.5,108.35 554.25,107.03 556,105.72 557.75,104.4 559.5,103.08 561.25,101.76 563,100.44 564.75,99.12 566.5,97.8 568.25,96.48 570,95.17 571.75,93.85 573.5,92.53 575.25,91.21 577,89.89 578.75,88.57 580.5,87.25 582.25,85.93 584,84.61 585.75,83.29 587.5,81.98 589.25,80.66 591,79.34 592.75,78.02 594.5,76.71 596.25,75.39 598,74.08 599.75,72.76 601.5,71.45 603.25,70.13 605,68.82 606.75,67.51 608.5,66.2 610.25,64.89 612,63.58 613.75,62.27 615.5,60.96 617.25,59.65 619,58.35 620.75,57.04 622.5,55.74 624.25,54.43 626,53.13 627.75,51.83 629.5,50.53 631.25,49.23 633,47.93 634.75,46.64 636.5,45.34 638.25,44.05%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%224%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2280,326 192,326 304,298 416,242.56 528,163.53 640,70.39%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%2280%22 cy=%22326%22 r=%225%22 fill=%22%23d9730d%22/%3E%3Ccircle cx=%22192%22 cy=%22326%22 r=%225%22 fill=%22%23d9730d%22/%3E%3Ccircle cx=%22304%22 cy=%22298%22 r=%225%22 fill=%22%23d9730d%22/%3E%3Ccircle cx=%22416%22 cy=%22242.56%22 r=%225%22 fill=%22%23d9730d%22/%3E%3Ccircle cx=%22528%22 cy=%22163.53%22 r=%225%22 fill=%22%23d9730d%22/%3E%3Ccircle cx=%22640%22 cy=%2270.39%22 r=%225%22 fill=%22%23d9730d%22/%3E%3Cline x1=%22542.32%22 y1=%22113%22 x2=%22585.15%22 y2=%22113%22 stroke=%22%232b2b2b%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22581.2%22 y=%22139.8%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22 font-weight=%22600%22%3E46 minutes late%3C/text%3E%3Ctext x=%22427.2%22 y=%22179%22 fill=%22%232a6fbb%22 text-anchor=%22end%22 font-size=%2216%22 font-weight=%22600%22%3Ethe lake%3C/text%3E%3Ctext x=%22472%22 y=%22225.2%22 fill=%22%23d9730d%22 text-anchor=%22start%22 font-size=%2216%22 font-weight=%22600%22%3EAlice's line%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Alice’s broken line with steps
+of two hours, and the lake. Each piece keeps the slope of its beginning,
+so the line stays behind.</figcaption>
+</figure>
+<h2 id="half-the-step">Half the step</h2>
+<p>The cure is plain. One looks more often. With steps of one hour the
+doorstep is under water at 8:37, with half an hour at 8:26, with a
+quarter of an hour at 8:21. That made 34 rows, and the pencil could be
+held only between two fingernails. How long does this go on?</p>
+<p>Later the professor let a machine do it with steps of a few seconds,
+and so we know what the lake does. At eight o’clock it stands at 1.423
+metres, and it reaches the doorstep at a quarter past eight. In the
+table we compare the heights at eight o’clock.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Rows until eight</th>
+<th>Height at eight (m)</th>
+<th>Too low by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 hours</td>
+<td>4</td>
+<td>1.160</td>
+<td>26.3 cm</td>
+</tr>
+<tr>
+<td>1 hour</td>
+<td>8</td>
+<td>1.305</td>
+<td>11.9 cm</td>
+</tr>
+<tr>
+<td>30 minutes</td>
+<td>16</td>
+<td>1.367</td>
+<td>5.6 cm</td>
+</tr>
+<tr>
+<td>15 minutes</td>
+<td>32</td>
+<td>1.396</td>
+<td>2.7 cm</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 2. Steps of 2 hours, 1 hour and half an hour, all begun at midnight and shown from four o’clock on. Each halving brings the line about halfway to the lake." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe curve of the lake from hour 4 to hour 9 and three broken lines below it. The shorter the steps, the nearer they are%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='80' y1='336' x2='580' y2='336' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='341' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='287.67' x2='580' y2='287.67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='292.67' fill='%23666' text-anchor='end' font-size='14'%3E0.25%3C/text%3E%3Cline x1='80' y1='239.33' x2='580' y2='239.33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='244.33' fill='%23666' text-anchor='end' font-size='14'%3E0.5%3C/text%3E%3Cline x1='80' y1='191' x2='580' y2='191' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='196' fill='%23666' text-anchor='end' font-size='14'%3E0.75%3C/text%3E%3Cline x1='80' y1='142.67' x2='580' y2='142.67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='147.67' fill='%23666' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='80' y1='94.33' x2='580' y2='94.33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='99.33' fill='%23666' text-anchor='end' font-size='14'%3E1.25%3C/text%3E%3Cline x1='80' y1='46' x2='580' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='51' fill='%23666' text-anchor='end' font-size='14'%3E1.5%3C/text%3E%3Cline x1='80' y1='336' x2='80' y2='341' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='357' fill='%23666' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='205' y1='336' x2='205' y2='341' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='205' y='357' fill='%23666' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='330' y1='336' x2='330' y2='341' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='330' y='357' fill='%23666' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cline x1='455' y1='336' x2='455' y2='341' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='455' y='357' fill='%23666' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Cline x1='580' y1='336' x2='580' y2='341' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='580' y='357' fill='%23666' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Cline x1='80' y1='336' x2='580' y2='336' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='336' x2='80' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='330' y='380' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehours after midnight%3C/text%3E%3Ctext x='72' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight of the lake (m)%3C/text%3E%3Cpolyline points='80,259.88 83.91,258.71 87.81,257.54 91.72,256.36 95.62,255.17 99.53,253.97 103.44,252.77 107.34,251.55 111.25,250.33 115.16,249.11 119.06,247.87 122.97,246.63 126.88,245.37 130.78,244.12 134.69,242.85 138.59,241.57 142.5,240.29 146.41,239 150.31,237.71 154.22,236.4 158.12,235.09 162.03,233.77 165.94,232.45 169.84,231.12 173.75,229.78 177.66,228.43 181.56,227.07 185.47,225.71 189.38,224.34 193.28,222.97 197.19,221.59 201.09,220.2 205,218.8 208.91,217.4 212.81,215.99 216.72,214.57 220.62,213.15 224.53,211.72 228.44,210.28 232.34,208.84 236.25,207.39 240.16,205.94 244.06,204.47 247.97,203.01 251.88,201.53 255.78,200.05 259.69,198.56 263.59,197.07 267.5,195.57 271.41,194.07 275.31,192.56 279.22,191.04 283.12,189.52 287.03,187.99 290.94,186.45 294.84,184.91 298.75,183.37 302.66,181.82 306.56,180.26 310.47,178.7 314.38,177.13 318.28,175.55 322.19,173.98 326.09,172.39 330,170.8 333.91,169.21 337.81,167.61 341.72,166 345.62,164.39 349.53,162.78 353.44,161.16 357.34,159.54 361.25,157.91 365.16,156.27 369.06,154.63 372.97,152.99 376.88,151.34 380.78,149.69 384.69,148.03 388.59,146.37 392.5,144.71 396.41,143.04 400.31,141.36 404.22,139.68 408.12,138 412.03,136.31 415.94,134.62 419.84,132.93 423.75,131.23 427.66,129.53 431.56,127.82 435.47,126.11 439.38,124.4 443.28,122.68 447.19,120.96 451.09,119.24 455,117.51 458.91,115.78 462.81,114.05 466.72,112.31 470.62,110.57 474.53,108.83 478.44,107.08 482.34,105.33 486.25,103.58 490.16,101.83 494.06,100.07 497.97,98.31 501.88,96.54 505.78,94.78 509.69,93.01 513.59,91.24 517.5,89.47 521.41,87.69 525.31,85.91 529.22,84.13 533.12,82.35 537.03,80.57 540.94,78.78 544.84,76.99 548.75,75.2 552.66,73.41 556.56,71.61 560.47,69.82 564.38,68.02 568.28,66.22 572.19,64.42 576.09,62.62 580,60.81' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='80,297.33 330,220.77 580,111.64' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='297.33' r='5' fill='%23d9730d'/%3E%3Ccircle cx='330' cy='220.77' r='5' fill='%23d9730d'/%3E%3Ccircle cx='580' cy='111.64' r='5' fill='%23d9730d'/%3E%3Ctext x='592' y='117.64' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3E2 h%3C/text%3E%3Cpolyline points='80,278.24 205,240.44 330,194.47 455,141.65 580,83.75' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='278.24' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='205' cy='240.44' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='330' cy='194.47' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='455' cy='141.65' r='5' fill='%238a8a8a'/%3E%3Ccircle cx='580' cy='83.75' r='5' fill='%238a8a8a'/%3E%3Ctext x='592' y='97.75' fill='%238a8a8a' text-anchor='start' font-size='15' font-weight='600'%3E1 h%3C/text%3E%3Cpolyline points='80,268.94 142.5,250.19 205,229.39 267.5,206.69 330,182.27 392.5,156.33 455,129.09 517.5,100.79 580,71.69' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='268.94' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='142.5' cy='250.19' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='205' cy='229.39' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='267.5' cy='206.69' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='330' cy='182.27' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='392.5' cy='156.33' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='455' cy='129.09' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='517.5' cy='100.79' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='580' cy='71.69' r='5' fill='%232b2b2b'/%3E%3Ctext x='592' y='76.69' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E30 min%3C/text%3E%3Ctext x='592' y='52.89' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Ethe lake%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Steps of 2 hours, 1 hour and
+half an hour, all begun at midnight and shown from four o’clock on. Each
+halving brings the line about halfway to the lake.</figcaption>
+</figure>
+<p>The table seems to say: half the step, half the error. The reason can
+be seen at midnight. The slope is 0 there, but it grows by 0.05 in each
+hour, and this is
+<span class="keep"><span class="tex">y''</span>.</span>
+By the formula of Chapter 9 the curve leaves a straight piece of the
+length
+<span class="tex">h</span>
+by about
+<span class="keep"><span class="tex">\frac{h^2}2y''</span>.</span>
+For two hours this is
+<span class="tex">\frac{2^2}2\cdot0.05=0.1</span>
+metres, which is just what the first row had missed. For one hour it is
+<span class="keep"><span class="tex">\frac{1^2}2\cdot0.05=0.025</span>,</span>
+only a quarter. So half the step costs a quarter in each step. But there
+are twice as many steps, and twice a quarter is a half. One says that
+Euler’s method has the <strong>order</strong> 1, because the whole error
+goes with the first power of
+<span class="keep"><span class="tex">h</span>.</span></p>
+<p>The later steps carry an old error along and can make it larger. How
+much larger, the rope of 17.6 tells. For the lake until eight o’clock it
+is at most 3.3 times.</p>
+<p>The table has one more use. From the third row to the last the height
+moved by 2.9 centimetres, and 2.7 were still missing. So the last
+halving shows roughly how much is missing. One can see this without
+knowing the lake. It is a rule of thumb and no proof, but it works for
+the clock too. From 8:26 to 8:21 the last halving gained five minutes,
+so Alice knew in the night that 8:21 was still about five minutes
+late.</p>
+<div class="verse">
+<p><strong>The Messenger</strong></p>
+<div class="line-block">I walk one half, and then one half<br>
+    Of what is still ahead.<br>
+The villagers would have to laugh,<br>
+    But they are all in bed.<br>
+<br>
+I never reach the village gate,<br>
+    However far I go.<br>
+But near enough is not too late:<br>
+    I lift the horn and blow.</div>
+</div>
+<h2 id="look-at-both-ends">Look at both ends</h2>
+<p>Five more halvings, and the pencil would be gone. Then Oliver had an
+idea, because he was still angry about the first row. At midnight the
+slope is 0, and at two o’clock it is 0.1. Neither is right for the whole
+step. So why not take the mean?</p>
+<p>There is one difficulty. For the slope at the end one needs the
+height at the end, and this is just what one is looking for. So one
+first takes an Euler step as a trial, reads the slope there, comes back,
+and makes the real step with the mean of the two. For the first two
+hours this gives
+<span class="tex">2\cdot0.05=0.1</span>
+metres. The lake has risen by 0.1 metres too.</p>
+<figure>
+<img alt="Figure 3. One step with two looks. The trial step gives the slope at the far end, and the real step takes the mean." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFrom midnight to two o%E2%80%99clock: a flat trial step, a slanting arrow at its end, and the real step between the two, which meets the lake%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cline x1='90' y1='306' x2='590' y2='306' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='82' y='311' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='90' y1='241' x2='590' y2='241' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='82' y='246' fill='%23666' text-anchor='end' font-size='14'%3E0.05%3C/text%3E%3Cline x1='90' y1='176' x2='590' y2='176' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='82' y='181' fill='%23666' text-anchor='end' font-size='14'%3E0.1%3C/text%3E%3Cline x1='90' y1='111' x2='590' y2='111' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='82' y='116' fill='%23666' text-anchor='end' font-size='14'%3E0.15%3C/text%3E%3Cline x1='90' y1='46' x2='590' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='82' y='51' fill='%23666' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='90' y1='306' x2='90' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='90' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='190' y1='306' x2='190' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='190' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='290' y1='306' x2='290' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='290' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='390' y1='306' x2='390' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='390' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E1.5%3C/text%3E%3Cline x1='490' y1='306' x2='490' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='490' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='590' y1='306' x2='590' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='590' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E2.5%3C/text%3E%3Cline x1='90' y1='306' x2='590' y2='306' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='90' y1='306' x2='90' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='340' y='350' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehours after midnight%3C/text%3E%3Ctext x='82' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight of the lake (m)%3C/text%3E%3Cpolyline points='90,306 96.25,305.97 102.5,305.87 108.75,305.71 115,305.49 121.25,305.21 127.5,304.86 133.75,304.44 140,303.97 146.25,303.43 152.5,302.83 158.75,302.16 165,301.43 171.25,300.64 177.5,299.78 183.75,298.86 190,297.88 196.25,296.83 202.5,295.72 208.75,294.54 215,293.31 221.25,292 227.5,290.64 233.75,289.21 240,287.72 246.25,286.17 252.5,284.55 258.75,282.87 265,281.12 271.25,279.31 277.5,277.44 283.75,275.51 290,273.51 296.25,271.45 302.5,269.32 308.75,267.13 315,264.88 321.25,262.57 327.5,260.19 333.75,257.75 340,255.24 346.25,252.68 352.5,250.05 358.75,247.35 365,244.59 371.25,241.77 377.5,238.89 383.75,235.95 390,232.94 396.25,229.86 402.5,226.73 408.75,223.53 415,220.27 421.25,216.95 427.5,213.56 433.75,210.11 440,206.6 446.25,203.03 452.5,199.39 458.75,195.69 465,191.93 471.25,188.11 477.5,184.22 483.75,180.27 490,176.26 496.25,172.19 502.5,168.05 508.75,163.85 515,159.59 521.25,155.27 527.5,150.89 533.75,146.44 540,141.94 546.25,137.37 552.5,132.74 558.75,128.04 565,123.29 571.25,118.48 577.5,113.6 583.75,108.66 590,103.66' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cline x1='90' y1='306' x2='490' y2='306' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='490' y1='306' x2='581.62' y2='246.45' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='590,241 583.47,251.15 578.08,242.84' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='90' y1='306' x2='490' y2='176' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round' stroke-dasharray='9 5'/%3E%3Ccircle cx='90' cy='306' r='7' fill='%232b2b2b'/%3E%3Ccircle cx='490' cy='306' r='7' fill='%23d9730d'/%3E%3Ccircle cx='490' cy='176' r='7' fill='%232b2b2b'/%3E%3Ctext x='480' y='295.6' fill='%23d9730d' text-anchor='end' font-size='15' font-weight='600'%3Efirst look: slope 0%3C/text%3E%3Ctext x='578' y='269.6' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Esecond look:%3C/text%3E%3Ctext x='578' y='290.4' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Eslope 0.1%3C/text%3E%3Ctext x='280' y='215' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Emean: slope 0.05%3C/text%3E%3Ctext x='560' y='108.4' fill='%232a6fbb' text-anchor='end' font-size='15' font-weight='600'%3Ethe lake%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. One step with two looks. The
+trial step gives the slope at the far end, and the real step takes the
+mean.</figcaption>
+</figure>
+<p>This is <strong>Heun’s method</strong>. It is the trapezoid rule of
+Chapter 13, width times the mean of the two ends, used on a curve that
+one does not know yet. With only four steps of two hours it gives 1.424
+metres at eight, and that is wrong by one millimetre. With the fifth
+step the line passes the doorstep at 8:15. The two ways agreed, about
+8:16 and 8:15, and Alice wrote “a quarter past eight” on a slip of
+paper.</p>
+<p>One millimetre is partly luck, for in the lake the last step undoes a
+part of the error of the earlier ones. To see how the errors shrink, we
+take a rule whose solution we know,
+<span class="tex">y'=y</span>
+with the start 1, and look at the time 1.</p>
+<table>
+<thead>
+<tr>
+<th>Steps</th>
+<th>Error of Euler</th>
+<th>Error of Heun</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>0.1245</td>
+<td>0.0042</td>
+</tr>
+<tr>
+<td>20</td>
+<td>0.0650</td>
+<td>0.00109</td>
+</tr>
+<tr>
+<td>40</td>
+<td>0.0332</td>
+<td>0.00028</td>
+</tr>
+</tbody>
+</table>
+<p>For Euler half the step gives half the error, for Heun about a
+quarter, so Heun has the order 2. For this we have only the table here,
+and it proves nothing for other rules. That it holds in general, if the
+rule is smooth enough, we take on trust.</p>
+<figure>
+<img alt="Figure 4. Euler’s method for y’ = y with the start 1, here up to the time 2. Steps of 0.5, 0.25 and 0.1 come to 5.06, 5.96 and 6.73. The solution reaches 7.39." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 390' width='700' height='390' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree broken lines for the rule y prime equals y that start at 1 and end at 5.06, 5.96 and 6.73, below the curve that ends at 7.39%3C/title%3E%3Crect width='700' height='390' fill='%23fff'/%3E%3Cline x1='70' y1='326' x2='590' y2='326' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='331' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='256' x2='590' y2='256' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='261' fill='%23666' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='70' y1='186' x2='590' y2='186' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='191' fill='%23666' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='70' y1='116' x2='590' y2='116' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='121' fill='%23666' text-anchor='end' font-size='14'%3E6%3C/text%3E%3Cline x1='70' y1='46' x2='590' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='51' fill='%23666' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='70' y1='326' x2='70' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='200' y1='326' x2='200' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='200' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='330' y1='326' x2='330' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='330' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='460' y1='326' x2='460' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='460' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E1.5%3C/text%3E%3Cline x1='590' y1='326' x2='590' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='590' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='70' y1='326' x2='590' y2='326' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='326' x2='70' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='330' y='370' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Etime t%3C/text%3E%3Ctext x='62' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ey%3C/text%3E%3Cpolyline points='70,291 75.78,290.21 81.56,289.41 87.33,288.59 93.11,287.75 98.89,286.89 104.67,286.01 110.44,285.11 116.22,284.19 122,283.25 127.78,282.29 133.56,281.31 139.33,280.3 145.11,279.28 150.89,278.23 156.67,277.15 162.44,276.06 168.22,274.93 174,273.79 179.78,272.61 185.56,271.41 191.33,270.19 197.11,268.93 202.89,267.65 208.67,266.34 214.44,265 220.22,263.63 226,262.23 231.78,260.79 237.56,259.33 243.33,257.83 249.11,256.3 254.89,254.73 260.67,253.13 266.44,251.49 272.22,249.82 278,248.11 283.78,246.36 289.56,244.57 295.33,242.74 301.11,240.87 306.89,238.95 312.67,237 318.44,235 324.22,232.95 330,230.86 335.78,228.72 341.56,226.54 347.33,224.3 353.11,222.02 358.89,219.68 364.67,217.29 370.44,214.85 376.22,212.35 382,209.8 387.78,207.18 393.56,204.51 399.33,201.78 405.11,198.99 410.89,196.14 416.67,193.22 422.44,190.24 428.22,187.19 434,184.07 439.78,180.88 445.56,177.62 451.33,174.28 457.11,170.87 462.89,167.39 468.67,163.82 474.44,160.18 480.22,156.45 486,152.64 491.78,148.75 497.56,144.77 503.33,140.69 509.11,136.53 514.89,132.27 520.67,127.92 526.44,123.47 532.22,118.92 538,114.26 543.78,109.5 549.56,104.64 555.33,99.67 561.11,94.58 566.89,89.38 572.67,84.06 578.44,78.63 584.22,73.07 590,67.38' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='70,291 200,273.5 330,247.25 460,207.88 590,148.81' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='70' cy='291' r='5' fill='%23d9730d'/%3E%3Ccircle cx='200' cy='273.5' r='5' fill='%23d9730d'/%3E%3Ccircle cx='330' cy='247.25' r='5' fill='%23d9730d'/%3E%3Ccircle cx='460' cy='207.88' r='5' fill='%23d9730d'/%3E%3Ccircle cx='590' cy='148.81' r='5' fill='%23d9730d'/%3E%3Ctext x='602' y='154.81' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Estep 0.5%3C/text%3E%3Cpolyline points='70,291 135,282.25 200,271.31 265,257.64 330,240.55 395,219.19 460,192.49 525,159.11 590,117.38' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='70' cy='291' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='135' cy='282.25' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='200' cy='271.31' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='265' cy='257.64' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='330' cy='240.55' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='395' cy='219.19' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='460' cy='192.49' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='525' cy='159.11' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='590' cy='117.38' r='5' fill='%232b2b2b'/%3E%3Ctext x='602' y='123.38' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Estep 0.25%3C/text%3E%3Cpolyline points='70,291 96,287.5 122,283.65 148,279.41 174,274.76 200,269.63 226,264 252,257.79 278,250.97 304,243.47 330,235.22 356,226.14 382,216.16 408,205.17 434,193.09 460,179.8 486,165.18 512,149.09 538,131.4 564,111.94 590,90.54' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ctext x='602' y='96.54' fill='%238a8a8a' text-anchor='start' font-size='15' font-weight='600'%3Estep 0.1%3C/text%3E%3Ctext x='602' y='69.38' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Esolution%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Euler’s method for y’ = y with
+the start 1, here up to the time 2. Steps of 0.5, 0.25 and 0.1 come to
+5.06, 5.96 and 6.73. The solution reaches 7.39.</figcaption>
+</figure>
+<h2 id="when-the-step-is-too-long">When the step is too long</h2>
+<p>A step that is too long can do worse than come too late. A drop of
+tea had fallen on the paper, 10 degrees warmer than the room, and such a
+drop cools fast. Let its rule be
+<span class="tex">y'=-20y</span>
+with the time in hours. Oliver took steps of an eighth of an hour, and
+seven and a half minutes did not seem long to him. Each step multiplies
+by
+<span class="keep"><span class="tex">1-20\cdot\frac18=-1.5</span>.</span>
+So by his numbers the drop was first 10 degrees warmer than the room,
+then 15 colder, then 22.5 warmer, 33.8 colder and 50.6 warmer, and at
+the end of the hour it was 256 degrees hotter than the room. In truth it
+was as cool as the paper by then.</p>
+<figure>
+<img alt="Figure 5. The drop of tea. With steps that are too long the numbers jump from one side to the other and grow. The true curve goes to 0." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 380' width='700' height='380' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA zigzag that jumps between plus and minus and grows from 10 to 50 degrees, and a curve that falls quickly to 0%3C/title%3E%3Crect width='700' height='380' fill='%23fff'/%3E%3Cline x1='80' y1='316' x2='620' y2='316' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='321' fill='%23666' text-anchor='end' font-size='14'%3E%E2%88%9240%3C/text%3E%3Cline x1='80' y1='262' x2='620' y2='262' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='267' fill='%23666' text-anchor='end' font-size='14'%3E%E2%88%9220%3C/text%3E%3Cline x1='80' y1='208' x2='620' y2='208' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='213' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='154' x2='620' y2='154' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='159' fill='%23666' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='80' y1='100' x2='620' y2='100' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='105' fill='%23666' text-anchor='end' font-size='14'%3E40%3C/text%3E%3Cline x1='80' y1='46' x2='620' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='51' fill='%23666' text-anchor='end' font-size='14'%3E60%3C/text%3E%3Cline x1='80' y1='316' x2='80' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='215' y1='316' x2='215' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='215' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E7.5%3C/text%3E%3Cline x1='350' y1='316' x2='350' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='350' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E15%3C/text%3E%3Cline x1='485' y1='316' x2='485' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='485' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E22.5%3C/text%3E%3Cline x1='620' y1='316' x2='620' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='620' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Cline x1='80' y1='316' x2='620' y2='316' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='316' x2='80' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Etime (minutes)%3C/text%3E%3Ctext x='72' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Edegrees above the room%3C/text%3E%3Cline x1='80' y1='208' x2='620' y2='208' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolyline points='80,181 215,248.5 350,147.25 485,299.12 620,71.31' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='80' cy='181' r='5' fill='%23d9730d'/%3E%3Ccircle cx='215' cy='248.5' r='5' fill='%23d9730d'/%3E%3Ccircle cx='350' cy='147.25' r='5' fill='%23d9730d'/%3E%3Ccircle cx='485' cy='299.12' r='5' fill='%23d9730d'/%3E%3Ccircle cx='620' cy='71.31' r='5' fill='%23d9730d'/%3E%3Cpolyline points='80,181 86,183.84 92,186.38 98,188.65 104,190.69 110,192.51 116,194.14 122,195.6 128,196.9 134,198.07 140,199.11 146,200.05 152,200.88 158,201.63 164,202.3 170,202.9 176,203.44 182,203.92 188,204.35 194,204.73 200,205.07 206,205.38 212,205.66 218,205.9 224,206.12 230,206.32 236,206.5 242,206.66 248,206.8 254,206.92 260,207.04 266,207.14 272,207.23 278,207.31 284,207.38 290,207.45 296,207.51 302,207.56 308,207.6 314,207.65 320,207.68 326,207.72 332,207.75 338,207.77 344,207.8 350,207.82 356,207.84 362,207.85 368,207.87 374,207.88 380,207.9 386,207.91 392,207.92 398,207.93 404,207.93 410,207.94 416,207.95 422,207.95 428,207.96 434,207.96 440,207.97 446,207.97 452,207.97 458,207.98 464,207.98 470,207.98 476,207.98 482,207.98 488,207.99 494,207.99 500,207.99 506,207.99 512,207.99 518,207.99 524,207.99 530,207.99 536,207.99 542,207.99 548,208 554,208 560,208 566,208 572,208 578,208 584,208 590,208 596,208 602,208 608,208 614,208 620,208' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Ctext x='357.2' y='129.7' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Esteps of 7.5 minutes%3C/text%3E%3Ctext x='137.6' y='183.7' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Ethe drop%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The drop of tea. With steps
+that are too long the numbers jump from one side to the other and grow.
+The true curve goes to 0.</figcaption>
+</figure>
+<p>The pull to 0 is strong, and the long step shoots past it farther
+each time. The factor
+<span class="tex">1-20h</span>
+must lie between −1 and 1, so the step
+<span class="tex">h</span>
+must be shorter than a tenth of an hour, or six minutes. Rules that
+force such short steps are called stiff, and there are other methods for
+them.</p>
+<p>Weather for tomorrow is computed in this way as well: a rule, a
+start, one step, and look again. The methods are finer and there are
+millions of numbers, but nobody has a formula for it there either.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From one step two ways lead on: shorter steps, or a better slope. The warning at the bottom holds for both." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBoxes: from one step one way leads to shorter steps and many rows, another to a better slope and few rows. A warning about a strong pull stands below%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Crect x='6' y='66' width='170' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='91' y='93' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EOne step%3C/text%3E%3Ctext x='91' y='115' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Estep times slope%3C/text%3E%3Crect x='222' y='14' width='226' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='335' y='41' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EShorter steps%3C/text%3E%3Ctext x='335' y='63' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ehalf the step: half the error%3C/text%3E%3Crect x='222' y='118' width='226' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='335' y='145' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EA better slope%3C/text%3E%3Ctext x='335' y='167' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe mean of both ends%3C/text%3E%3Crect x='492' y='14' width='200' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='592' y='41' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EMany rows%3C/text%3E%3Ctext x='592' y='63' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E32 rows: 2.7 cm wrong%3C/text%3E%3Crect x='492' y='118' width='200' height='64' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='592' y='145' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EFew rows%3C/text%3E%3Ctext x='592' y='167' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4 rows, two looks: 1 mm%3C/text%3E%3Crect x='222' y='222' width='470' height='64' rx='9' fill='%23fbeee2' fill-opacity='1' stroke='%23d9730d' stroke-width='1.5'/%3E%3Ctext x='457' y='249' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EStrong pull%3C/text%3E%3Ctext x='457' y='271' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eon both ways: too long a step goes wild%3C/text%3E%3Cline x1='178' y1='86' x2='211.68' y2='63.55' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='220,58 213.59,68.22 208.1,59.98' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='178' y1='110' x2='211.86' y2='134.19' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='220,140 208.17,137.63 213.93,129.58' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='450' y1='46' x2='480' y2='46' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='490,46 479,50.95 479,41.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='450' y1='150' x2='480' y2='150' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='490,150 479,154.95 479,145.05' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From one step two ways lead on:
+shorter steps, or a better slope. The warning at the bottom holds for
+both.</figcaption>
+</figure>
+<p>At eleven Lummane set out with the slip of paper. It was 12.8
+kilometres to the village, and they went half of the rest each hour. At
+five in the morning 200 metres were still missing, and they would always
+be missing. So Lummane took a horn out of the grey coat. Up in the wash
+house nobody could hear it, but one saw the lamps go on at the gate, one
+after the other. At a quarter past eight the lake came over the
+doorstep, quite slowly, and it found the basin with the corks still
+full. That now had to be emptied. Where does one pull the plug?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Euler’s method.</strong> For
+<span class="keep"><span class="tex">y'=f(x,y)</span>,</span>
+<span class="tex">y(x_0)=y_0</span>
+and a step
+<span class="tex">h&gt;0</span>
+let
+<span class="tex">x_k=x_0+kh</span>
+and
+</p>
+<div class="tex-d">y_{k+1}=y_k+h\,f(x_k,y_k).</div>
+<p><strong>Theorem.</strong> Let
+<span class="tex">y</span>
+be a solution on
+<span class="tex">[x_0,x_0+T]</span>
+with
+<span class="keep"><span class="tex">|y''|\le K</span>.</span>
+Let
+<span class="tex">f</span>
+satisfy a Lipschitz condition in
+<span class="tex">y</span>
+with the constant
+<span class="keep"><span class="tex">L&gt;0</span>.</span>
+Then for all
+<span class="tex">k</span>
+with
+<span class="tex">kh\le T</span>
+</p>
+<div class="tex-d">|y(x_k)-y_k|\le\frac{Kh}{2L}\left(e^{L(x_k-x_0)}-1\right).</div>
+<p><strong>Heun’s method.</strong> With
+<span class="tex">s_1=f(x_k,y_k)</span>
+and
+<span class="tex">s_2=f(x_k+h,\,y_k+hs_1)</span>
+let
+<span class="keep"><span class="tex">y_{k+1}=y_k+\frac h2(s_1+s_2)</span>.</span></p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">y(x_k)</span>
+is the true value at the place
+<span class="keep"><span class="tex">x_k</span>,</span>
+and
+<span class="tex">y_k</span>
+is the computed one.
+<span class="tex">K</span>
+says how strongly the solution bends, and
+<span class="tex">L</span>
+is the number of the rope. The bound has the factor
+<span class="keep"><span class="tex">h</span>:</span>
+half the step, half the bound. The Lipschitz condition must hold for all
+heights that occur, the true ones and the computed ones.</p>
+<p><em>Proof.</em> Let
+<span class="keep"><span class="tex">e_k=|y(x_k)-y_k|</span>.</span>
+By Taylor’s formula (Chapter 9),
+<span class="tex">y(x_{k+1})=y(x_k)+h\,f(x_k,y(x_k))+r_k</span>
+with
+<span class="keep"><span class="tex">|r_k|\le\frac12Kh^2</span>.</span>
+We subtract the line of Euler’s method. By the Lipschitz condition</p>
+<div class="tex-d">e_{k+1}\le(1+hL)\,e_k+\tfrac12Kh^2.</div>
+<p>With
+<span class="tex">q=1+hL</span>
+and
+<span class="tex">e_0=0</span>
+this gives
+<span class="keep"><span class="tex">e_k\le\frac12Kh^2(1+q+\dots+q^{k-1})</span>.</span>
+The sum in brackets is
+<span class="keep"><span class="tex">\frac{q^k-1}{hL}</span>,</span>
+and
+<span class="keep"><span class="tex">q^k\le e^{hLk}=e^{L(x_k-x_0)}</span>.</span></p>
+<p>For the lake until eight o’clock one may take
+<span class="tex">K=0.05</span>
+and
+<span class="keep"><span class="tex">L=0.15</span>.</span>
+With
+<span class="tex">h=\frac14</span>
+the bound is about 10 centimetres, and the error was 2.7. A bound is a
+promise, and here it is a cautious one. For the drop of tea
+<span class="keep"><span class="tex">L=20</span>,</span>
+and the factor
+<span class="tex">e^{20}</span>
+makes the promise worthless.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Euler’s method</td>
+<td>Straight on, stop, look again</td>
+<td>Numbers from a rule without a formula</td>
+</tr>
+<tr>
+<td>Order 1</td>
+<td>A quarter of the error in each step, but twice as many steps</td>
+<td>Know what half the step is worth</td>
+</tr>
+<tr>
+<td>The last halving</td>
+<td>2.9 centimetres moved, 2.7 still missing</td>
+<td>Guess the error without the solution</td>
+</tr>
+<tr>
+<td>Heun’s method</td>
+<td>A trial step, and then the mean</td>
+<td>Better slopes in place of shorter steps</td>
+</tr>
+<tr>
+<td>A stiff rule</td>
+<td>Tea that gets hotter and colder by turns</td>
+<td>Check the step before trusting the numbers</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Take
+<span class="tex">y'=x+y</span>
+with
+<span class="tex">y(0)=1</span>
+and make two Euler steps with
+<span class="keep"><span class="tex">h=\frac12</span>.</span>
+The solution is
+<span class="keep"><span class="tex">2e^x-x-1</span>.</span>
+How large is the error at
+<span class="keep"><span class="tex">x=1</span>?</span></li>
+<li>Do one Heun step for
+<span class="tex">y'=y</span>
+from the value 1. Compare it with the series of
+<span class="keep"><span class="tex">e^h</span>.</span></li>
+<li>The error is to become ten times smaller. How many times shorter
+must the step be with Euler, and how many times with Heun?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>After the first step
+<span class="keep"><span class="tex">y=1+\frac12\cdot1=1.5</span>,</span>
+after the second
+<span class="keep"><span class="tex">1.5+\frac12(0.5+1.5)=2.5</span>.</span>
+The solution has
+<span class="keep"><span class="tex">2e-2\approx3.44</span>,</span>
+so about 0.94 is missing.</li>
+<li><span class="tex">s_1=1</span>
+and
+<span class="keep"><span class="tex">s_2=1+h</span>,</span>
+so the step gives
+<span class="keep"><span class="tex">1+h+\frac{h^2}2</span>.</span>
+These are the first three terms of the series, and the error of one step
+begins with
+<span class="keep"><span class="tex">\frac{h^3}6</span>.</span></li>
+<li>About ten times with Euler. With Heun about
+<span class="tex">\sqrt{10}\approx3.2</span>
+times, since there the error goes with
+<span class="keep"><span class="tex">h^2</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>60,000 people for the weather of tomorrow.</strong> Lewis Fry
+Richardson published the book <em>Weather Prediction by Numerical
+Process</em> in 1922. In it he took the equations of the air and solved
+them step by step with numbers. All of this had to be done by hand. He
+worked out that 60,000 people would be needed in order to have the
+weather of tomorrow before it arrived.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Lewis Fry Richardson”,
+MacTutor History of Mathematics, University of St Andrews.</p>
+</div>
+<p><strong>The check by hand.</strong> In 1962 John Glenn was to fly
+round the Earth. The path of his capsule had been computed by electronic
+machines. He asked the engineers to have Katherine Johnson run the same
+numbers through the same equations by hand. That meant key by key, on a
+mechanical calculating machine on her desk. “If she says they’re good,”
+she remembered him saying, “then I’m ready to go.” He flew, and the
+flight was a success.</p>
+<div class="source">
+<p>Source: NASA, “Katherine Johnson Biography”, nasa.gov.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/N1/17-06/">← 17.6 When Was the Bucket Empty?</a><a href="/tales/read/N1/">The tales of N1</a><a rel="next" href="/tales/read/N1/17-08/">17.8 The Workshop in the Wash House →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.6.4, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

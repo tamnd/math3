@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mưa trên tuyết: Truyện Xứ Toán</title>
+<meta name="description" content="Mưa trên tuyết, một truyện trong bộ Truyện Xứ Toán. Dòng sông không bao giờ dừng, chương 17: Dòng sông của ngày mai.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/vi/tales/read/N1/17-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/N1/17-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/N1/17-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/N1/17-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/">Sách</a></li><li><a href="/vi/tales/" aria-current="true">Truyện</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
+    <nav class="langs" aria-label="Ngôn ngữ"><a href="/tales/read/N1/17-04/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/vi/tales/read/N1/">N1 · Dòng sông không bao giờ dừng</a> · Chương 17. Dòng sông của ngày mai</p>
+<h1>Mưa trên tuyết</h1>
+</header>
+<div class="motto">
+<p>Ô này không phải để che tôi. Để che phép tính đấy.</p>
+<p>Oliver, ướt từ đầu đến chân</p>
+</div>
+<p>Oliver đứng giữa cánh đồng tuyết trên cao, giương chiếc ô to nhất
+nhà, mà dưới ô chỉ có tuyết. Cậu đang che cho công thức. Từ truyện 17.2
+cậu đã biết 1000 tấn tuyết sẽ ra sao khi mỗi ngày hao một phần mười, và
+phải vất vả lắm mới biết được. Bây giờ trời mưa, mà trong công thức của
+cậu thì không có mưa.</p>
+<p>Giáo sư Abel lúc nào cũng cắm cọc khoanh đúng 1000 tấn, vì ông thích
+bắt đầu bằng một con số tròn. Cánh đồng này khuất nắng như chỗ trũng ở
+truyện 17.2. Nước mưa rơi xuống thì đông lại trong tuyết và nằm luôn ở
+đó như một phần của đống. Đầu ngày 0 chưa có giọt nào, nhưng rồi mỗi
+ngày mưa một to hơn: vào ngày
+<span class="keep"><span class="tex">t</span>,</span>
+mưa mang đến
+<span class="tex">t</span>
+tấn mỗi ngày.</p>
+<p>Được bốn phút thì gió lật ngược chiếc ô. Vậy là đành phải cho mưa vào
+phép tính.</p>
+<h2 id="cứ-cộng-thêm-là-xong">Cứ cộng thêm là xong?</h2>
+<p>Alice có một kế hoạch. Nếu không mưa thì chỗ tuyết cũ còn
+<span class="tex">1000e^{-t/10}</span>
+tấn. Lượng mưa là một diện tích như ở Chương 11, và tính đến ngày
+<span class="tex">t</span>
+là
+<span class="tex">\frac{t^2}{2}</span>
+tấn. Vậy chỉ việc cộng hai số ấy.</p>
+<table>
+<thead>
+<tr>
+<th>Ngày</th>
+<th>Tuyết cũ còn lại</th>
+<th>Mưa đã rơi</th>
+<th>Alice cộng</th>
+<th>Cánh đồng (tấn)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1000</td>
+<td>0</td>
+<td>1000</td>
+<td>1000</td>
+</tr>
+<tr>
+<td>10</td>
+<td>368</td>
+<td>50</td>
+<td>418</td>
+<td>405</td>
+</tr>
+<tr>
+<td>20</td>
+<td>135</td>
+<td>200</td>
+<td>335</td>
+<td>249</td>
+</tr>
+<tr>
+<td>30</td>
+<td>50</td>
+<td>450</td>
+<td>500</td>
+<td>255</td>
+</tr>
+</tbody>
+</table>
+<p>Lúc đầu cũng gần khớp. Nhưng đến ngày 30, tổng của cô đã gần gấp đôi
+cánh đồng. Chỗ mưa còn lại đi đâu mất? Tan rồi. Một tấn mưa rơi vào ngày
+5 thì từ ngày 5 đã là tuyết như mọi chỗ tuyết khác, và cũng hao mỗi ngày
+một phần mười của chính mình.</p>
+<figure>
+<img alt="Hình 1. Cánh đồng dưới cơn mưa mỗi ngày một to, và nét đứt là tổng của Alice. Cô quên rằng mưa đã nằm xuống thì cũng tan." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 380' width='700' height='380' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3E%C4%90%E1%BB%93 th%E1%BB%8B trong 30 ng%C3%A0y. C%C3%A1nh %C4%91%E1%BB%93ng gi%E1%BA%A3m t%E1%BB%AB 1000 xu%E1%BB%91ng 240 t%E1%BA%A5n v%C3%A0o ng%C3%A0y 24 r%E1%BB%93i t%C4%83ng l%E1%BA%A1i m%E1%BB%99t ch%C3%BAt. T%E1%BB%95ng n%C3%A9t %C4%91%E1%BB%A9t n%E1%BA%B1m ph%C3%ADa tr%C3%AAn v%C3%A0 t%C4%83ng %C4%91%E1%BA%BFn 500%3C/title%3E%3Crect width='700' height='380' fill='%23fff'/%3E%3Cline x1='80' y1='316' x2='640' y2='316' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='321' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='248.5' x2='640' y2='248.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='253.5' fill='%23666' text-anchor='end' font-size='14'%3E250%3C/text%3E%3Cline x1='80' y1='181' x2='640' y2='181' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='186' fill='%23666' text-anchor='end' font-size='14'%3E500%3C/text%3E%3Cline x1='80' y1='113.5' x2='640' y2='113.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='118.5' fill='%23666' text-anchor='end' font-size='14'%3E750%3C/text%3E%3Cline x1='80' y1='46' x2='640' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='51' fill='%23666' text-anchor='end' font-size='14'%3E1000%3C/text%3E%3Cline x1='80' y1='316' x2='80' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='173.33' y1='316' x2='173.33' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='173.33' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='266.67' y1='316' x2='266.67' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='266.67' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='360' y1='316' x2='360' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='360' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E15%3C/text%3E%3Cline x1='453.33' y1='316' x2='453.33' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='453.33' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='546.67' y1='316' x2='546.67' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='546.67' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E25%3C/text%3E%3Cline x1='640' y1='316' x2='640' y2='321' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='640' y='337' fill='%23666' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Cline x1='80' y1='316' x2='640' y2='316' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='316' x2='80' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='360' y='360' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eth%E1%BB%9Di gian (ng%C3%A0y)%3C/text%3E%3Ctext x='72' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Etuy%E1%BA%BFt (t%E1%BA%A5n)%3C/text%3E%3Cline x1='80' y1='46' x2='89.33' y2='59.13' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='98.67' y1='71.56' x2='108' y2='83.31' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='117.33' y1='94.4' x2='126.67' y2='104.88' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='136' y1='114.76' x2='145.33' y2='124.08' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='154.67' y1='132.85' x2='164' y2='141.11' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='173.33' y1='148.86' x2='182.67' y2='156.14' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='192' y1='162.96' x2='201.33' y2='169.34' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='210.67' y1='175.31' x2='220' y2='180.87' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='229.33' y1='186.04' x2='238.67' y2='190.84' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='248' y1='195.29' x2='257.33' y2='199.4' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='266.67' y1='203.17' x2='276' y2='206.63' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='285.33' y1='209.79' x2='294.67' y2='212.65' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='304' y1='215.24' x2='313.33' y2='217.55' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='322.67' y1='219.6' x2='332' y2='221.4' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='341.33' y1='222.96' x2='350.67' y2='224.28' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='360' y1='225.38' x2='369.33' y2='226.26' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='378.67' y1='226.93' x2='388' y2='227.39' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='397.33' y1='227.66' x2='406.67' y2='227.74' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='416' y1='227.63' x2='425.33' y2='227.34' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='434.67' y1='226.88' x2='444' y2='226.25' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='453.33' y1='225.46' x2='462.67' y2='224.51' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='472' y1='223.4' x2='481.33' y2='222.15' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='490.67' y1='220.74' x2='500' y2='219.2' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='509.33' y1='217.52' x2='518.67' y2='215.7' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='528' y1='213.75' x2='537.33' y2='211.67' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='546.67' y1='209.46' x2='556' y2='207.13' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='565.33' y1='204.69' x2='574.67' y2='202.12' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='584' y1='199.44' x2='593.33' y2='196.65' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='602.67' y1='193.74' x2='612' y2='190.73' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='621.33' y1='187.61' x2='630.67' y2='184.38' stroke='%23d9730d' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolyline points='80,46 86.22,54.84 92.44,63.35 98.67,71.56 104.89,79.47 111.11,87.09 117.33,94.44 123.56,101.51 129.78,108.32 136,114.88 142.22,121.19 148.44,127.27 154.67,133.11 160.89,138.74 167.11,144.15 173.33,149.36 179.56,154.37 185.78,159.18 192,163.8 198.22,168.25 204.44,172.52 210.67,176.61 216.89,180.55 223.11,184.33 229.33,187.95 235.56,191.42 241.78,194.76 248,197.95 254.22,201.01 260.44,203.94 266.67,206.74 272.89,209.42 279.11,211.99 285.33,214.44 291.56,216.78 297.78,219.01 304,221.15 310.22,223.18 316.44,225.11 322.67,226.96 328.89,228.71 335.11,230.38 341.33,231.96 347.56,233.46 353.78,234.88 360,236.23 366.22,237.5 372.44,238.7 378.67,239.84 384.89,240.9 391.11,241.9 397.33,242.84 403.56,243.72 409.78,244.54 416,245.31 422.22,246.02 428.44,246.67 434.67,247.28 440.89,247.83 447.11,248.34 453.33,248.81 459.56,249.22 465.78,249.6 472,249.93 478.22,250.22 484.44,250.48 490.67,250.69 496.89,250.87 503.11,251.01 509.33,251.12 515.56,251.2 521.78,251.24 528,251.26 534.22,251.24 540.44,251.19 546.67,251.12 552.89,251.02 559.11,250.89 565.33,250.74 571.56,250.56 577.78,250.36 584,250.14 590.22,249.89 596.44,249.63 602.67,249.34 608.89,249.03 615.11,248.7 621.33,248.36 627.56,247.99 633.78,247.61 640,247.21' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='528' cy='251.26' r='7' fill='%232a6fbb'/%3E%3Ctext x='528' y='272.8' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C3%ADt nh%E1%BA%A5t v%C3%A0o ng%C3%A0y 24: 240 t%E1%BA%A5n%3C/text%3E%3Ctext x='509.33' y='199.9' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Et%E1%BB%95ng c%E1%BB%A7a Alice%3C/text%3E%3Ctext x='177.07' y='132.4' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Ec%C3%A1nh %C4%91%E1%BB%93ng%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Cánh đồng dưới cơn mưa mỗi ngày
+một to, và nét đứt là tổng của Alice. Cô quên rằng mưa đã nằm xuống thì
+cũng tan.</figcaption>
+</figure>
+<p>Tan nhiều hay ít còn tùy tất cả chỗ tuyết đang có, cũ lẫn mới, còn
+mưa nhiều hay ít chỉ tùy vào ngày. Vậy chỉ dẫn có hai phần:</p>
+<div class="tex-d">y'=-\frac{y}{10}+t.</div>
+<p>Có xếp lên hai tờ giấy ở truyện 17.3 được không? Chia cho
+<span class="tex">y</span>
+thì phần mưa ở vế kia thành
+<span class="keep"><span class="tex">\frac ty</span>,</span>
+và tuyết lại lẫn vào đó. Một tổng không xếp riêng được như một tích.
+Nhưng chỉ dẫn này có một điểm hay khác. Ở đây
+<span class="tex">y</span>
+và
+<span class="tex">y'</span>
+chỉ đứng một mình, hoặc nhân với một hệ số chỉ tùy vào ngày, như
+<span class="tex">\frac1{10}y</span>
+hay
+<span class="keep"><span class="tex">t\,y</span>.</span>
+Chỉ dẫn như thế gọi là <strong>tuyến tính</strong>. Chỉ dẫn
+<span class="tex">y'=y^2</span>
+của quả cầu tuyết ở truyện 17.3 không tuyến tính, vì có bình phương.</p>
+<h2 id="lại-nhờ-đến-cốc-nước">Lại nhờ đến cốc nước</h2>
+<p>Ở truyện 17.2 ta đã nhờ một cốc nước, lượng nước
+<span class="tex">w=e^{t/10}</span>
+tăng theo đúng kiểu tuyết tan. Tuyết nhân cốc nước thì không đổi. Còn
+khi có mưa? Ta chuyển phần tan sang vế kia,
+<span class="keep"><span class="tex">y'+\frac{y}{10}=t</span>,</span>
+rồi lại dùng quy tắc đạo hàm của tích:</p>
+<div class="tex-d">(yw)'=y'w+\frac{yw}{10}=w\left(y'+\frac{y}{10}\right)=w\,t.</div>
+<p>Phần tan đã biến mất. Chỉ còn mưa nhân cốc nước, và trong đó không có
+<span class="tex">y</span>
+nữa. Lần này tích có thay đổi, nhưng ta biết độ dốc của tích ở từng
+ngày, và Chương 11 cho phép từ độ dốc tìm lại chính tích ấy. Thừa số
+<span class="tex">w</span>
+gọi là <strong>thừa số tích phân</strong>, vì nhân với nó xong thì lấy
+tích phân được.</p>
+<p>Nhân như thế không phải vô cớ. Đến ngày 10, một tấn tuyết ban đầu chỉ
+còn
+<span class="tex">\frac1{\text{2,72}}</span>
+tấn. Còn một tấn mưa rơi vào ngày 10 thì vẫn nguyên, nên đáng giá bằng
+2,72 tấn tuyết ban đầu. Cốc nước tính đúng như vậy: ngày 0 cốc ở mức 1,
+ngày 10 ở mức 2,72. Nhờ thế, tuyết rơi vào những ngày khác nhau đều được
+đổi ra tuyết ban đầu, và khi ấy thì cộng được.</p>
+<figure>
+<img alt="Hình 2. Một tấn mưa được tính là bao nhiêu trên thang đo của cốc nước, tùy theo ngày rơi." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3E%C4%90%E1%BB%93 th%E1%BB%8B trong 20 ng%C3%A0y. %C4%90%C6%B0%E1%BB%9Dng cong t%C4%83ng t%E1%BB%AB 1, qua 2,72 %E1%BB%9F ng%C3%A0y 10, %C4%91%E1%BA%BFn 7,39 %E1%BB%9F ng%C3%A0y 20%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cline x1='80' y1='296' x2='640' y2='296' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='301' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='233.5' x2='640' y2='233.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='238.5' fill='%23666' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='80' y1='171' x2='640' y2='171' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='176' fill='%23666' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='80' y1='108.5' x2='640' y2='108.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='113.5' fill='%23666' text-anchor='end' font-size='14'%3E6%3C/text%3E%3Cline x1='80' y1='46' x2='640' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='51' fill='%23666' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='80' y1='296' x2='80' y2='301' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='317' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='296' x2='220' y2='301' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='317' fill='%23666' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='360' y1='296' x2='360' y2='301' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='360' y='317' fill='%23666' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='500' y1='296' x2='500' y2='301' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='500' y='317' fill='%23666' text-anchor='middle' font-size='14'%3E15%3C/text%3E%3Cline x1='640' y1='296' x2='640' y2='301' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='640' y='317' fill='%23666' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='80' y1='296' x2='640' y2='296' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='296' x2='80' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='360' y='340' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eng%C3%A0y m%C6%B0a r%C6%A1i%3C/text%3E%3Ctext x='72' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3E1 t%E1%BA%A5n m%C6%B0a %C4%91%C6%B0%E1%BB%A3c t%C3%ADnh l%C3%A0%3C/text%3E%3Cpolyline points='80,264.75 86.22,264.05 92.44,263.33 98.67,262.6 104.89,261.85 111.11,261.08 117.33,260.29 123.56,259.49 129.78,258.67 136,257.83 142.22,256.97 148.44,256.1 154.67,255.2 160.89,254.28 167.11,253.35 173.33,252.39 179.56,251.41 185.78,250.41 192,249.38 198.22,248.33 204.44,247.26 210.67,246.17 216.89,245.05 223.11,243.9 229.33,242.73 235.56,241.53 241.78,240.31 248,239.06 254.22,237.78 260.44,236.47 266.67,235.13 272.89,233.77 279.11,232.37 285.33,230.94 291.56,229.48 297.78,227.98 304,226.45 310.22,224.89 316.44,223.29 322.67,221.66 328.89,219.99 335.11,218.28 341.33,216.53 347.56,214.75 353.78,212.92 360,211.05 366.22,209.14 372.44,207.19 378.67,205.2 384.89,203.16 391.11,201.07 397.33,198.94 403.56,196.76 409.78,194.53 416,192.25 422.22,189.91 428.44,187.53 434.67,185.09 440.89,182.6 447.11,180.05 453.33,177.45 459.56,174.78 465.78,172.06 472,169.28 478.22,166.43 484.44,163.52 490.67,160.54 496.89,157.49 503.11,154.38 509.33,151.2 515.56,147.95 521.78,144.62 528,141.22 534.22,137.74 540.44,134.18 546.67,130.55 552.89,126.83 559.11,123.03 565.33,119.14 571.56,115.17 577.78,111.1 584,106.95 590.22,102.7 596.44,98.36 602.67,93.92 608.89,89.37 615.11,84.73 621.33,79.98 627.56,75.13 633.78,70.17 640,65.09' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cline x1='80' y1='296' x2='80' y2='264.75' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='80' cy='264.75' r='7' fill='%232a6fbb'/%3E%3Cline x1='360' y1='296' x2='360' y2='211.05' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='360' cy='211.05' r='7' fill='%232a6fbb'/%3E%3Cline x1='640' y1='296' x2='640' y2='65.09' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='640' cy='65.09' r='7' fill='%232a6fbb'/%3E%3Ctext x='91.2' y='249.12' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='351.6' y='196' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eng%C3%A0y 10: 2,72%3C/text%3E%3Ctext x='628.8' y='64.75' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E7,39%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Một tấn mưa được tính là bao
+nhiêu trên thang đo của cốc nước, tùy theo ngày rơi.</figcaption>
+</figure>
+<p>Giờ ta cộng dồn độ dốc
+<span class="keep"><span class="tex">t\,e^{t/10}</span>.</span>
+Dùng tích phân từng phần (Chương 11), ta được
+<span class="keep"><span class="tex">10t\,e^{t/10}-\int10\,e^{t/10}\,dt</span>,</span>
+tức là
+<span class="keep"><span class="tex">(10t-100)e^{t/10}</span>.</span>
+Thử lại rất nhanh: độ dốc của hàm này là
+<span class="keep"><span class="tex">10e^{t/10}+(t-10)e^{t/10}=t\,e^{t/10}</span>.</span>
+Vậy tích bằng hàm này cộng một số cố định. Lúc đầu tích là
+<span class="keep"><span class="tex">1000\cdot1</span>,</span>
+còn hàm là
+<span class="keep"><span class="tex">-100</span>,</span>
+nên số ấy là 1100. Chia cho lượng nước trong cốc:</p>
+<div class="tex-d">y=10t-100+1100\,e^{-t/10}.</div>
+<p>Đến ngày 30, số này là
+<span class="keep"><span class="tex">200+\text{54,8}</span>,</span>
+khoảng 255 tấn, đúng như ngoài đồng. Và cũng như ở truyện 17.2, ta không
+hề hỏi
+<span class="tex">y</span>
+là nghiệm nào. Vậy với chỗ xuất phát này không còn nghiệm nào khác.</p>
+<p>Lúc nào tuyết ít nhất? Lúc tan nhanh đúng bằng mưa, tức là khi
+<span class="keep"><span class="tex">y=10t</span>.</span>
+Thay
+<span class="tex">y</span>
+vừa tìm được vào,
+<span class="tex">10t</span>
+ở hai vế mất đi:
+<span class="keep"><span class="tex">1100\,e^{-t/10}=100</span>,</span>
+nên
+<span class="keep"><span class="tex">t=10\ln11\approx24</span>.</span>
+Đó là ngày 24, với 240 tấn. Sau đó cánh đồng lại dày lên, ngay giữa mùa
+tuyết tan.</p>
+<h2 id="cánh-đồng-trọc-bên-cạnh">Cánh đồng trọc bên cạnh</h2>
+<p>Cạnh những chiếc cọc là một cánh đồng cũng rộng như thế nhưng đã bị
+gió quét sạch tuyết. Mưa rơi xuống đó y như bên này. Cánh đồng ấy xuất
+phát từ 0 tấn. Vậy lúc đầu tích là
+<span class="keep"><span class="tex">0\cdot1</span>,</span>
+hàm số vẫn là
+<span class="keep"><span class="tex">-100</span>,</span>
+và thay cho 1100 ta được số 100.</p>
+<table>
+<thead>
+<tr>
+<th>Ngày</th>
+<th>Xuất phát từ 1000</th>
+<th>Xuất phát từ 0</th>
+<th>Hiệu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1000</td>
+<td>0</td>
+<td>1000</td>
+</tr>
+<tr>
+<td>10</td>
+<td>405</td>
+<td>37</td>
+<td>368</td>
+</tr>
+<tr>
+<td>20</td>
+<td>249</td>
+<td>114</td>
+<td>135</td>
+</tr>
+<tr>
+<td>30</td>
+<td>255</td>
+<td>205</td>
+<td>50</td>
+</tr>
+<tr>
+<td>40</td>
+<td>320</td>
+<td>302</td>
+<td>18</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Hình 3. Hai cánh đồng dưới cùng một cơn mưa. Hiệu của chúng tan như tuyết không mưa, và cả hai cùng tiến về một đường thẳng." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 390' width='700' height='390' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EHai %C4%91%C6%B0%E1%BB%9Dng cong trong 40 ng%C3%A0y, m%E1%BB%99t %C4%91%C6%B0%E1%BB%9Dng t%E1%BB%AB 1000, m%E1%BB%99t %C4%91%C6%B0%E1%BB%9Dng t%E1%BB%AB 0. C%E1%BA%A3 hai ti%E1%BA%BFn v%E1%BB%81 m%E1%BB%99t %C4%91%C6%B0%E1%BB%9Dng th%E1%BA%B3ng %C4%91i l%C3%AAn v%C3%A0 kho%E1%BA%A3ng c%C3%A1ch gi%E1%BB%AFa ch%C3%BAng nh%E1%BB%8F d%E1%BA%A7n%3C/title%3E%3Crect width='700' height='390' fill='%23fff'/%3E%3Cline x1='80' y1='326' x2='640' y2='326' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='331' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='256' x2='640' y2='256' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='261' fill='%23666' text-anchor='end' font-size='14'%3E250%3C/text%3E%3Cline x1='80' y1='186' x2='640' y2='186' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='191' fill='%23666' text-anchor='end' font-size='14'%3E500%3C/text%3E%3Cline x1='80' y1='116' x2='640' y2='116' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='121' fill='%23666' text-anchor='end' font-size='14'%3E750%3C/text%3E%3Cline x1='80' y1='46' x2='640' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='51' fill='%23666' text-anchor='end' font-size='14'%3E1000%3C/text%3E%3Cline x1='80' y1='326' x2='80' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='326' x2='220' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='360' y1='326' x2='360' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='360' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='500' y1='326' x2='500' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='500' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Cline x1='640' y1='326' x2='640' y2='331' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='640' y='347' fill='%23666' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Cline x1='80' y1='326' x2='640' y2='326' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='326' x2='80' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='360' y='370' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eth%E1%BB%9Di gian (ng%C3%A0y)%3C/text%3E%3Ctext x='72' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Etuy%E1%BA%BFt (t%E1%BA%A5n)%3C/text%3E%3Cline x1='220' y1='326' x2='230.5' y2='323.9' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='241' y1='321.8' x2='251.5' y2='319.7' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='262' y1='317.6' x2='272.5' y2='315.5' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='283' y1='313.4' x2='293.5' y2='311.3' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='304' y1='309.2' x2='314.5' y2='307.1' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='325' y1='305' x2='335.5' y2='302.9' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='346' y1='300.8' x2='356.5' y2='298.7' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='367' y1='296.6' x2='377.5' y2='294.5' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='388' y1='292.4' x2='398.5' y2='290.3' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='409' y1='288.2' x2='419.5' y2='286.1' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='430' y1='284' x2='440.5' y2='281.9' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='451' y1='279.8' x2='461.5' y2='277.7' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='472' y1='275.6' x2='482.5' y2='273.5' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='493' y1='271.4' x2='503.5' y2='269.3' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='514' y1='267.2' x2='524.5' y2='265.1' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='535' y1='263' x2='545.5' y2='260.9' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='556' y1='258.8' x2='566.5' y2='256.7' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='577' y1='254.6' x2='587.5' y2='252.5' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='598' y1='250.4' x2='608.5' y2='248.3' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='619' y1='246.2' x2='629.5' y2='244.1' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='360' y1='256.32' x2='360' y2='294.21' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolyline points='80,46 86.22,58.14 92.44,69.71 98.67,80.71 104.89,91.19 111.11,101.15 117.33,110.63 123.56,119.64 129.78,128.2 136,136.34 142.22,144.07 148.44,151.41 154.67,158.38 160.89,164.99 167.11,171.26 173.33,177.2 179.56,182.83 185.78,188.16 192,193.21 198.22,197.98 204.44,202.49 210.67,206.75 216.89,210.77 223.11,214.56 229.33,218.13 235.56,221.5 241.78,224.66 248,227.63 254.22,230.42 260.44,233.03 266.67,235.48 272.89,237.76 279.11,239.9 285.33,241.88 291.56,243.72 297.78,245.43 304,247.02 310.22,248.47 316.44,249.82 322.67,251.04 328.89,252.17 335.11,253.18 341.33,254.1 347.56,254.93 353.78,255.67 360,256.32 366.22,256.88 372.44,257.37 378.67,257.79 384.89,258.13 391.11,258.4 397.33,258.61 403.56,258.75 409.78,258.83 416,258.86 422.22,258.83 428.44,258.75 434.67,258.61 440.89,258.43 447.11,258.2 453.33,257.93 459.56,257.62 465.78,257.26 472,256.87 478.22,256.44 484.44,255.97 490.67,255.48 496.89,254.94 503.11,254.38 509.33,253.79 515.56,253.17 521.78,252.52 528,251.85 534.22,251.15 540.44,250.42 546.67,249.68 552.89,248.91 559.11,248.12 565.33,247.32 571.56,246.49 577.78,245.65 584,244.78 590.22,243.91 596.44,243.01 602.67,242.1 608.89,241.18 615.11,240.24 621.33,239.29 627.56,238.32 633.78,237.35 640,236.36' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='80,326 86.22,325.97 92.44,325.89 98.67,325.76 104.89,325.58 111.11,325.36 117.33,325.09 123.56,324.78 129.78,324.42 136,324.03 142.22,323.6 148.44,323.14 154.67,322.64 160.89,322.11 167.11,321.55 173.33,320.96 179.56,320.34 185.78,319.69 192,319.02 198.22,318.32 204.44,317.6 210.67,316.86 216.89,316.09 223.11,315.3 229.33,314.5 235.56,313.67 241.78,312.83 248,311.97 254.22,311.09 260.44,310.19 266.67,309.29 272.89,308.36 279.11,307.42 285.33,306.47 291.56,305.51 297.78,304.53 304,303.55 310.22,302.55 316.44,301.54 322.67,300.52 328.89,299.49 335.11,298.45 341.33,297.4 347.56,296.35 353.78,295.28 360,294.21 366.22,293.13 372.44,292.04 378.67,290.95 384.89,289.85 391.11,288.74 397.33,287.63 403.56,286.51 409.78,285.39 416,284.26 422.22,283.13 428.44,281.99 434.67,280.84 440.89,279.7 447.11,278.54 453.33,277.39 459.56,276.23 465.78,275.06 472,273.9 478.22,272.73 484.44,271.55 490.67,270.38 496.89,269.2 503.11,268.01 509.33,266.83 515.56,265.64 521.78,264.45 528,263.26 534.22,262.06 540.44,260.87 546.67,259.67 552.89,258.47 559.11,257.26 565.33,256.06 571.56,254.85 577.78,253.64 584,252.43 590.22,251.22 596.44,250.01 602.67,248.8 608.89,247.58 615.11,246.37 621.33,245.15 627.56,243.93 633.78,242.71 640,241.49' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='4' stroke-linejoin='round'/%3E%3Ctext x='144.4' y='130' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Exu%E1%BA%A5t ph%C3%A1t t%E1%BB%AB 1000%3C/text%3E%3Ctext x='91.2' y='299.4' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Exu%E1%BA%A5t ph%C3%A1t t%E1%BB%AB 0%3C/text%3E%3Ctext x='368.4' y='278.96' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ehi%E1%BB%87u 135%3C/text%3E%3Ctext x='423' y='309.2' fill='%23555' text-anchor='start' font-size='15'%3E%C4%91%C6%B0%E1%BB%9Dng th%E1%BA%B3ng 10t %E2%88%92 100%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Hai cánh đồng dưới cùng một cơn
+mưa. Hiệu của chúng tan như tuyết không mưa, và cả hai cùng tiến về một
+đường thẳng.</figcaption>
+</figure>
+<p>Cột cuối là người quen cũ. Đó là
+<span class="keep"><span class="tex">1000e^{-t/10}</span>,</span>
+chỗ tuyết khi không có mưa. Chẳng phải tình cờ. Hai cánh đồng nhận cùng
+một lượng mưa, nên mưa biến mất khỏi hiệu, và hiệu chỉ còn tan đi. Từ đó
+có một cách làm cho mọi chỗ xuất phát cùng một lúc: lấy một nghiệm có
+mưa, nghiệm nào cũng được, rồi cộng thêm mọi nghiệm không mưa.</p>
+<div class="tex-d">\text{mọi nghiệm}=\underbrace{10t-100}_{\text{một nghiệm có mưa}}+\underbrace{C\,e^{-t/10}}_{\text{mọi nghiệm không mưa}}.</div>
+<p>Chính đường thẳng
+<span class="tex">10t-100</span>
+cũng là một nghiệm. Coi là một đống tuyết thì trước ngày 10 đường này vô
+nghĩa, vì nằm dưới 0, nhưng là thành viên trong họ thì vẫn làm được
+việc. Mọi ảnh hưởng của lượng tuyết ban đầu nằm cả ở phần
+<span class="keep"><span class="tex">Ce^{-t/10}</span>,</span>
+và phần ấy tắt dần. Bác Lummane đứng dưới chiếc ô hỏng từ nãy, nhìn hết
+cánh đồng này sang cánh đồng kia. Bác bảo đến ngày 40 thì vẫn còn phải
+cân mới biết, 320 tấn so với 302. Nhưng nếu trời cứ mưa như thế đến ngày
+80 thì chỉ còn chênh một phần ba tấn, và không ai đoán được cánh đồng
+nào từng trọc.</p>
+<div class="verse">
+<p><strong>Hai cánh đồng</strong></p>
+<div class="line-block">Bên này tuyết trắng đầy đồng,<br>
+Bên kia gió quét nên không còn gì.<br>
+Mưa rơi chẳng hỏi điều chi,<br>
+Chia đều hai phía, rầm rì mênh mang.<br>
+Bên đầy vơi xuống nhẹ nhàng,<br>
+Bên không mỗi sáng lại càng tuyết dày.<br>
+Tám mươi ngày nữa về đây,<br>
+Hỏi đồng nào trọc những ngày đầu tiên?</div>
+</div>
+<h2 id="những-nút-bấc-thì-nhớ-dai">Những nút bấc thì nhớ dai</h2>
+<p>Có phải chỉ dẫn tuyến tính nào cũng quên chỗ xuất phát không? Ở
+truyện 17.1 thì ngược lại. Bồn nước theo
+<span class="keep"><span class="tex">y'=y-x</span>,</span>
+và hai nút bấc cách nhau 20 xentimét cuối cùng cách nhau 4 mét. Chỉ dẫn
+ấy cũng tuyến tính. Ta viết cả hai theo cùng một dạng, dòng trên dòng
+dưới:</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Chỉ dẫn</th>
+<th>Hệ số của
+<span class="tex">y</span></th>
+<th>Hiệu của hai nghiệm sẽ ra sao</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tuyết:
+<span class="tex">y'+\frac1{10}y=t</span></td>
+<td><span class="tex">+\frac1{10}</span></td>
+<td>giảm dần theo
+<span class="tex">e^{-t/10}</span></td>
+</tr>
+<tr>
+<td>Bồn nước:
+<span class="tex">y'-y=-x</span></td>
+<td><span class="tex">-1</span></td>
+<td>lớn dần theo
+<span class="tex">e^{x}</span></td>
+</tr>
+</tbody>
+</table>
+<p>Mưa hay đá ở vế phải không ảnh hưởng gì đến câu hỏi này, vì chúng
+biến mất khỏi hiệu. Nếu hệ số của
+<span class="tex">y</span>
+là một số dương thì hai nghiệm cạnh nhau tiến lại gần nhau, và chỗ xuất
+phát bị quên. Nếu là một số âm thì chúng tách xa nhau, và một sai lệch
+nhỏ lúc đầu thành ra lớn.</p>
+<figure>
+<img alt="Hình 4. Bên trái, mọi nghiệm của cánh đồng tuyết chụm lại. Bên phải, các nghiệm của bồn nước tỏa ra." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 350%22 width=%22700%22 height=%22350%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3EHai %C4%91%E1%BB%93 th%E1%BB%8B. B%C3%AAn tr%C3%A1i n%C4%83m %C4%91%C6%B0%E1%BB%9Dng cong ch%E1%BB%A5m l%E1%BA%A1i. B%C3%AAn ph%E1%BA%A3i n%C4%83m %C4%91%C6%B0%E1%BB%9Dng cong xu%E1%BA%A5t ph%C3%A1t g%E1%BA%A7n nhau r%E1%BB%93i t%E1%BB%8Fa ra%3C/title%3E%3Crect width=%22700%22 height=%22350%22 fill=%22%23fff%22/%3E%3Cline x1=%2262%22 y1=%22282%22 x2=%22312%22 y2=%22282%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2254%22 y=%22287%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E0%3C/text%3E%3Cline x1=%2262%22 y1=%22229.5%22 x2=%22312%22 y2=%22229.5%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2254%22 y=%22234.5%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E250%3C/text%3E%3Cline x1=%2262%22 y1=%22177%22 x2=%22312%22 y2=%22177%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2254%22 y=%22182%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E500%3C/text%3E%3Cline x1=%2262%22 y1=%22124.5%22 x2=%22312%22 y2=%22124.5%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2254%22 y=%22129.5%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E750%3C/text%3E%3Cline x1=%2262%22 y1=%2272%22 x2=%22312%22 y2=%2272%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2254%22 y=%2277%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E1000%3C/text%3E%3Cline x1=%2262%22 y1=%22282%22 x2=%2262%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%2262%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E0%3C/text%3E%3Cline x1=%22124.5%22 y1=%22282%22 x2=%22124.5%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22124.5%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E10%3C/text%3E%3Cline x1=%22187%22 y1=%22282%22 x2=%22187%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22187%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E20%3C/text%3E%3Cline x1=%22249.5%22 y1=%22282%22 x2=%22249.5%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22249.5%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E30%3C/text%3E%3Cline x1=%22312%22 y1=%22282%22 x2=%22312%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22312%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E40%3C/text%3E%3Cline x1=%2262%22 y1=%22282%22 x2=%22312%22 y2=%22282%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2262%22 y1=%22282%22 x2=%2262%22 y2=%2264%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22187%22 y=%22326%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Eth%E1%BB%9Di gian (ng%C3%A0y)%3C/text%3E%3Ctext x=%2254%22 y=%2254%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3Etuy%E1%BA%BFt (t%E1%BA%A5n)%3C/text%3E%3Cpolyline points=%2262,282 64.78,281.98 67.56,281.92 70.33,281.82 73.11,281.69 75.89,281.52 78.67,281.32 81.44,281.08 84.22,280.82 87,280.52 89.78,280.2 92.56,279.85 95.33,279.48 98.11,279.08 100.89,278.66 103.67,278.22 106.44,277.75 109.22,277.27 112,276.76 114.78,276.24 117.56,275.7 120.33,275.14 123.11,274.57 125.89,273.98 128.67,273.37 131.44,272.75 134.22,272.12 137,271.47 139.78,270.82 142.56,270.15 145.33,269.46 148.11,268.77 150.89,268.07 153.67,267.36 156.44,266.63 159.22,265.9 162,265.16 164.78,264.41 167.56,263.65 170.33,262.89 173.11,262.12 175.89,261.34 178.67,260.55 181.44,259.76 184.22,258.96 187,258.16 189.78,257.35 192.56,256.53 195.33,255.71 198.11,254.89 200.89,254.06 203.67,253.22 206.44,252.38 209.22,251.54 212,250.69 214.78,249.84 217.56,248.99 220.33,248.13 223.11,247.27 225.89,246.41 228.67,245.54 231.44,244.67 234.22,243.8 237,242.92 239.78,242.05 242.56,241.16 245.33,240.28 248.11,239.4 250.89,238.51 253.67,237.62 256.44,236.73 259.22,235.84 262,234.94 264.78,234.05 267.56,233.15 270.33,232.25 273.11,231.35 275.89,230.45 278.67,229.54 281.44,228.64 284.22,227.73 287,226.83 289.78,225.92 292.56,225.01 295.33,224.1 298.11,223.19 300.89,222.27 303.67,221.36 306.44,220.45 309.22,219.53 312,218.62%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2262,229.5 64.78,231.76 67.56,233.88 70.33,235.87 73.11,237.74 75.89,239.48 78.67,241.1 81.44,242.62 84.22,244.03 87,245.33 89.78,246.54 92.56,247.66 95.33,248.68 98.11,249.62 100.89,250.48 103.67,251.26 106.44,251.97 109.22,252.61 112,253.17 114.78,253.68 117.56,254.12 120.33,254.5 123.11,254.82 125.89,255.09 128.67,255.3 131.44,255.47 134.22,255.59 137,255.66 139.78,255.69 142.56,255.68 145.33,255.63 148.11,255.53 150.89,255.41 153.67,255.24 156.44,255.05 159.22,254.82 162,254.56 164.78,254.27 167.56,253.96 170.33,253.61 173.11,253.24 175.89,252.85 178.67,252.43 181.44,251.99 184.22,251.53 187,251.05 189.78,250.55 192.56,250.03 195.33,249.49 198.11,248.94 200.89,248.37 203.67,247.78 206.44,247.18 209.22,246.56 212,245.93 214.78,245.29 217.56,244.63 220.33,243.96 223.11,243.28 225.89,242.59 228.67,241.89 231.44,241.18 234.22,240.46 237,239.73 239.78,238.99 242.56,238.24 245.33,237.49 248.11,236.73 250.89,235.95 253.67,235.18 256.44,234.39 259.22,233.6 262,232.8 264.78,232 267.56,231.19 270.33,230.38 273.11,229.56 275.89,228.73 278.67,227.91 281.44,227.07 284.22,226.23 287,225.39 289.78,224.55 292.56,223.7 295.33,222.84 298.11,221.99 300.89,221.13 303.67,220.26 306.44,219.4 309.22,218.53 312,217.65%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2262,177 64.78,181.54 67.56,185.85 70.33,189.93 73.11,193.79 75.89,197.44 78.67,200.89 81.44,204.15 84.22,207.23 87,210.14 89.78,212.88 92.56,215.46 95.33,217.88 98.11,220.16 100.89,222.3 103.67,224.31 106.44,226.19 109.22,227.94 112,229.58 114.78,231.11 117.56,232.53 120.33,233.85 123.11,235.07 125.89,236.2 128.67,237.24 131.44,238.19 134.22,239.06 137,239.85 139.78,240.57 142.56,241.21 145.33,241.79 148.11,242.3 150.89,242.74 153.67,243.13 156.44,243.46 159.22,243.74 162,243.96 164.78,244.13 167.56,244.26 170.33,244.34 173.11,244.37 175.89,244.36 178.67,244.32 181.44,244.23 184.22,244.11 187,243.95 189.78,243.76 192.56,243.53 195.33,243.28 198.11,242.99 200.89,242.68 203.67,242.34 206.44,241.97 209.22,241.58 212,241.17 214.78,240.73 217.56,240.28 220.33,239.8 223.11,239.3 225.89,238.78 228.67,238.25 231.44,237.69 234.22,237.12 237,236.54 239.78,235.94 242.56,235.32 245.33,234.69 248.11,234.05 250.89,233.4 253.67,232.73 256.44,232.05 259.22,231.36 262,230.66 264.78,229.95 267.56,229.23 270.33,228.51 273.11,227.77 275.89,227.02 278.67,226.27 281.44,225.5 284.22,224.73 287,223.96 289.78,223.17 292.56,222.38 295.33,221.59 298.11,220.78 300.89,219.98 303.67,219.16 306.44,218.34 309.22,217.52 312,216.69%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2262,124.5 64.78,131.33 67.56,137.82 70.33,143.98 73.11,149.84 75.89,155.4 78.67,160.68 81.44,165.69 84.22,170.44 87,174.95 89.78,179.22 92.56,183.26 95.33,187.08 98.11,190.7 100.89,194.12 103.67,197.36 106.44,200.41 109.22,203.28 112,205.99 114.78,208.55 117.56,210.95 120.33,213.21 123.11,215.32 125.89,217.31 128.67,219.17 131.44,220.91 134.22,222.53 137,224.04 139.78,225.44 142.56,226.74 145.33,227.95 148.11,229.06 150.89,230.08 153.67,231.02 156.44,231.88 159.22,232.66 162,233.36 164.78,233.99 167.56,234.56 170.33,235.06 173.11,235.5 175.89,235.88 178.67,236.2 181.44,236.46 184.22,236.68 187,236.84 189.78,236.96 192.56,237.03 195.33,237.06 198.11,237.04 200.89,236.99 203.67,236.9 206.44,236.77 209.22,236.6 212,236.41 214.78,236.18 217.56,235.92 220.33,235.63 223.11,235.31 225.89,234.97 228.67,234.6 231.44,234.2 234.22,233.79 237,233.35 239.78,232.88 242.56,232.4 245.33,231.9 248.11,231.38 250.89,230.84 253.67,230.29 256.44,229.71 259.22,229.13 262,228.52 264.78,227.91 267.56,227.28 270.33,226.63 273.11,225.98 275.89,225.31 278.67,224.63 281.44,223.94 284.22,223.23 287,222.52 289.78,221.8 292.56,221.07 295.33,220.33 298.11,219.58 300.89,218.83 303.67,218.06 306.44,217.29 309.22,216.52 312,215.73%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%2262,72 64.78,81.11 67.56,89.78 70.33,98.03 73.11,105.89 75.89,113.36 78.67,120.47 81.44,127.23 84.22,133.65 87,139.76 89.78,145.55 92.56,151.06 95.33,156.28 98.11,161.24 100.89,165.94 103.67,170.4 106.44,174.62 109.22,178.62 112,182.41 114.78,185.98 117.56,189.37 120.33,192.56 123.11,195.58 125.89,198.42 128.67,201.1 131.44,203.62 134.22,206 137,208.22 139.78,210.32 142.56,212.28 145.33,214.11 148.11,215.82 150.89,217.42 153.67,218.91 156.44,220.29 159.22,221.58 162,222.76 164.78,223.86 167.56,224.86 170.33,225.78 173.11,226.62 175.89,227.39 178.67,228.08 181.44,228.7 184.22,229.25 187,229.74 189.78,230.16 192.56,230.53 195.33,230.84 198.11,231.1 200.89,231.3 203.67,231.46 206.44,231.56 209.22,231.63 212,231.64 214.78,231.62 217.56,231.56 220.33,231.46 223.11,231.32 225.89,231.15 228.67,230.95 231.44,230.71 234.22,230.45 237,230.15 239.78,229.83 242.56,229.48 245.33,229.11 248.11,228.71 250.89,228.29 253.67,227.84 256.44,227.38 259.22,226.89 262,226.38 264.78,225.86 267.56,225.32 270.33,224.76 273.11,224.18 275.89,223.59 278.67,222.99 281.44,222.37 284.22,221.73 287,221.09 289.78,220.43 292.56,219.76 295.33,219.08 298.11,218.38 300.89,217.68 303.67,216.97 306.44,216.24 309.22,215.51 312,214.77%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%232a6fbb%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%22187%22 y=%2224%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3ETuy%E1%BA%BFt: y' + y/10 = t%3C/text%3E%3Cline x1=%22420%22 y1=%22282%22 x2=%22670%22 y2=%22282%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22412%22 y=%22287%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E0%3C/text%3E%3Cline x1=%22420%22 y1=%22240%22 x2=%22670%22 y2=%22240%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22412%22 y=%22245%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E1%3C/text%3E%3Cline x1=%22420%22 y1=%22198%22 x2=%22670%22 y2=%22198%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22412%22 y=%22203%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E2%3C/text%3E%3Cline x1=%22420%22 y1=%22156%22 x2=%22670%22 y2=%22156%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22412%22 y=%22161%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E3%3C/text%3E%3Cline x1=%22420%22 y1=%22114%22 x2=%22670%22 y2=%22114%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22412%22 y=%22119%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E4%3C/text%3E%3Cline x1=%22420%22 y1=%2272%22 x2=%22670%22 y2=%2272%22 stroke=%22%23e6e6e6%22 stroke-width=%221%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22412%22 y=%2277%22 fill=%22%23666%22 text-anchor=%22end%22 font-size=%2214%22%3E5%3C/text%3E%3Cline x1=%22420%22 y1=%22282%22 x2=%22420%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22420%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E0%3C/text%3E%3Cline x1=%22503.33%22 y1=%22282%22 x2=%22503.33%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22503.33%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E1%3C/text%3E%3Cline x1=%22586.67%22 y1=%22282%22 x2=%22586.67%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22586.67%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E2%3C/text%3E%3Cline x1=%22670%22 y1=%22282%22 x2=%22670%22 y2=%22287%22 stroke=%22%238a8a8a%22 stroke-width=%221.2%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22670%22 y=%22303%22 fill=%22%23666%22 text-anchor=%22middle%22 font-size=%2214%22%3E3%3C/text%3E%3Cline x1=%22420%22 y1=%22282%22 x2=%22670%22 y2=%22282%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22420%22 y1=%22282%22 x2=%22420%22 y2=%2264%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22545%22 y=%22326%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Ex (m)%3C/text%3E%3Ctext x=%22412%22 y=%2254%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3Ey (m)%3C/text%3E%3Cpolyline points=%22420,244.2 422.78,242.94 425.56,241.69 428.33,240.44 431.11,239.2 433.89,237.96 436.67,236.73 439.44,235.5 442.22,234.28 445,233.07 447.78,231.86 450.56,230.66 453.33,229.47 456.11,228.28 458.89,227.1 461.67,225.92 464.44,224.76 467.22,223.6 470,222.45 472.78,221.31 475.56,220.18 478.33,219.06 481.11,217.94 483.89,216.84 486.67,215.75 489.44,214.66 492.22,213.59 495,212.53 497.78,211.48 500.56,210.44 503.33,209.42 506.11,208.4 508.89,207.4 511.67,206.42 514.44,205.45 517.22,204.49 520,203.54 522.78,202.62 525.56,201.71 528.33,200.81 531.11,199.93 533.89,199.07 536.67,198.23 539.44,197.41 542.22,196.61 545,195.82 547.78,195.06 550.56,194.32 553.33,193.6 556.11,192.91 558.89,192.24 561.67,191.59 564.44,190.97 567.22,190.38 570,189.81 572.78,189.27 575.56,188.76 578.33,188.28 581.11,187.83 583.89,187.42 586.67,187.03 589.44,186.69 592.22,186.37 595,186.1 597.78,185.86 600.56,185.66 603.33,185.51 606.11,185.39 608.89,185.32 611.67,185.29 614.44,185.31 617.22,185.38 620,185.5 622.78,185.67 625.56,185.89 628.33,186.17 631.11,186.5 633.89,186.89 636.67,187.35 639.44,187.86 642.22,188.45 645,189.09 647.78,189.81 650.56,190.6 653.33,191.47 656.11,192.41 658.89,193.43 661.67,194.53 664.44,195.72 667.22,196.99 670,198.36%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%22420,242.1 422.78,240.77 425.56,239.44 428.33,238.12 431.11,236.8 433.89,235.48 436.67,234.16 439.44,232.85 442.22,231.54 445,230.23 447.78,228.93 450.56,227.63 453.33,226.33 456.11,225.04 458.89,223.75 461.67,222.46 464.44,221.18 467.22,219.9 470,218.63 472.78,217.36 475.56,216.09 478.33,214.83 481.11,213.57 483.89,212.32 486.67,211.07 489.44,209.83 492.22,208.6 495,207.37 497.78,206.14 500.56,204.92 503.33,203.71 506.11,202.5 508.89,201.3 511.67,200.11 514.44,198.92 517.22,197.74 520,196.57 522.78,195.41 525.56,194.25 528.33,193.11 531.11,191.97 533.89,190.84 536.67,189.72 539.44,188.6 542.22,187.5 545,186.41 547.78,185.33 550.56,184.26 553.33,183.2 556.11,182.15 558.89,181.12 561.67,180.1 564.44,179.08 567.22,178.09 570,177.1 572.78,176.13 575.56,175.18 578.33,174.24 581.11,173.32 583.89,172.41 586.67,171.52 589.44,170.64 592.22,169.79 595,168.95 597.78,168.13 600.56,167.33 603.33,166.55 606.11,165.79 608.89,165.06 611.67,164.35 614.44,163.66 617.22,162.99 620,162.35 622.78,161.73 625.56,161.14 628.33,160.58 631.11,160.05 633.89,159.55 636.67,159.07 639.44,158.63 642.22,158.22 645,157.85 647.78,157.51 650.56,157.2 653.33,156.93 656.11,156.7 658.89,156.51 661.67,156.37 664.44,156.26 667.22,156.2 670,156.18%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%22420,240 422.78,238.6 425.56,237.2 428.33,235.8 431.11,234.4 433.89,233 436.67,231.6 439.44,230.2 442.22,228.8 445,227.4 447.78,226 450.56,224.6 453.33,223.2 456.11,221.8 458.89,220.4 461.67,219 464.44,217.6 467.22,216.2 470,214.8 472.78,213.4 475.56,212 478.33,210.6 481.11,209.2 483.89,207.8 486.67,206.4 489.44,205 492.22,203.6 495,202.2 497.78,200.8 500.56,199.4 503.33,198 506.11,196.6 508.89,195.2 511.67,193.8 514.44,192.4 517.22,191 520,189.6 522.78,188.2 525.56,186.8 528.33,185.4 531.11,184 533.89,182.6 536.67,181.2 539.44,179.8 542.22,178.4 545,177 547.78,175.6 550.56,174.2 553.33,172.8 556.11,171.4 558.89,170 561.67,168.6 564.44,167.2 567.22,165.8 570,164.4 572.78,163 575.56,161.6 578.33,160.2 581.11,158.8 583.89,157.4 586.67,156 589.44,154.6 592.22,153.2 595,151.8 597.78,150.4 600.56,149 603.33,147.6 606.11,146.2 608.89,144.8 611.67,143.4 614.44,142 617.22,140.6 620,139.2 622.78,137.8 625.56,136.4 628.33,135 631.11,133.6 633.89,132.2 636.67,130.8 639.44,129.4 642.22,128 645,126.6 647.78,125.2 650.56,123.8 653.33,122.4 656.11,121 658.89,119.6 661.67,118.2 664.44,116.8 667.22,115.4 670,114%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%22420,237.9 422.78,236.43 425.56,234.96 428.33,233.48 431.11,232 433.89,230.52 436.67,229.04 439.44,227.55 442.22,226.06 445,224.57 447.78,223.07 450.56,221.57 453.33,220.07 456.11,218.56 458.89,217.05 461.67,215.54 464.44,214.02 467.22,212.5 470,210.97 472.78,209.44 475.56,207.91 478.33,206.37 481.11,204.83 483.89,203.28 486.67,201.73 489.44,200.17 492.22,198.6 495,197.03 497.78,195.46 500.56,193.88 503.33,192.29 506.11,190.7 508.89,189.1 511.67,187.49 514.44,185.88 517.22,184.26 520,182.63 522.78,180.99 525.56,179.35 528.33,177.69 531.11,176.03 533.89,174.36 536.67,172.68 539.44,171 542.22,169.3 545,167.59 547.78,165.87 550.56,164.14 553.33,162.4 556.11,160.65 558.89,158.88 561.67,157.1 564.44,155.32 567.22,153.51 570,151.7 572.78,149.87 575.56,148.02 578.33,146.16 581.11,144.28 583.89,142.39 586.67,140.48 589.44,138.56 592.22,136.61 595,134.65 597.78,132.67 600.56,130.67 603.33,128.65 606.11,126.61 608.89,124.54 611.67,122.45 614.44,120.34 617.22,118.21 620,116.05 622.78,113.87 625.56,111.66 628.33,109.42 631.11,107.15 633.89,104.85 636.67,102.53 639.44,100.17 642.22,97.78 645,95.35 647.78,92.89 650.56,90.4 653.33,87.87 656.11,85.3 658.89,82.69 661.67,80.03 664.44,77.34 667.22,74.6 670,71.82%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Cpolyline points=%22420,235.8 422.78,234.26 425.56,232.71 428.33,231.16 431.11,229.6 433.89,228.04 436.67,226.47 439.44,224.9 442.22,223.32 445,221.73 447.78,220.14 450.56,218.54 453.33,216.93 456.11,215.32 458.89,213.7 461.67,212.08 464.44,210.44 467.22,208.8 470,207.15 472.78,205.49 475.56,203.82 478.33,202.14 481.11,200.46 483.89,198.76 486.67,197.05 489.44,195.34 492.22,193.61 495,191.87 497.78,190.12 500.56,188.36 503.33,186.58 506.11,184.8 508.89,183 511.67,181.18 514.44,179.35 517.22,177.51 520,175.66 522.78,173.78 525.56,171.89 528.33,169.99 531.11,168.07 533.89,166.13 536.67,164.17 539.44,162.19 542.22,160.19 545,158.18 547.78,156.14 550.56,154.08 553.33,152 556.11,149.89 558.89,147.76 561.67,145.61 564.44,143.43 567.22,141.22 570,138.99 572.78,136.73 575.56,134.44 578.33,132.12 581.11,129.77 583.89,127.38 586.67,124.97 589.44,122.51 592.22,120.03 595,117.5 597.78,114.94 600.56,112.34 603.33,109.69 606.11,107.01 608.89,104.28 611.67,101.51 614.44,98.69 617.22,95.82 620,92.9 622.78,89.93 625.56,86.91 628.33,83.83 631.11,80.7 633.89,77.51 636.67,74.25 639.44,70.94%22 fill=%22none%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%222.8%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%22545%22 y=%2224%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3EB%E1%BB%93n n%C6%B0%E1%BB%9Bc: y' %E2%88%92 y = %E2%88%92x%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Bên trái, mọi nghiệm của cánh
+đồng tuyết chụm lại. Bên phải, các nghiệm của bồn nước tỏa
+ra.</figcaption>
+</figure>
+<p>Trong bệnh viện người ta cần trường hợp thứ nhất. Một chai truyền nhỏ
+giọt đưa vào người bệnh 20 miligam thuốc mỗi giờ, và giả sử cơ thể thải
+đi mỗi giờ một phần mười lượng thuốc đang có. Chỉ dẫn là
+<span class="keep"><span class="tex">y'+\frac{y}{10}=20</span>.</span>
+Có một nghiệm đứng yên, 200 miligam: ở mức ấy vào bao nhiêu thì ra bấy
+nhiêu. Mọi nghiệm khác đều tiến về đó, và độ chênh được nhân với
+<span class="keep"><span class="tex">e^{-t/10}</span>.</span>
+Nhưng ai xuất phát từ 0 thì phải sau khoảng 23 giờ mới đạt 90 phần trăm
+mức này. Nếu không đợi lâu thế được, người ta cho một liều lớn ngay từ
+đầu, 200 miligam một lần, rồi để chai truyền giữ nguyên mức ấy. Cơ thể
+thải đi một tỉ lệ cố định chỉ là một giả thiết. Với nhiều loại thuốc thì
+khá khớp, với một số loại khác thì không.</p>
+<figure>
+<img alt="Hình 5. Chai truyền nhỏ giọt. Không có liều đầu thì lâu mới lên đến mức, có liều đầu thì đạt mức ngay." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3E%C4%90%E1%BB%93 th%E1%BB%8B trong 40 gi%E1%BB%9D. M%E1%BB%99t %C4%91%C6%B0%E1%BB%9Dng t%C4%83ng t%E1%BB%AB 0 v%E1%BB%81 m%E1%BB%A9c 200 v%C3%A0 %C4%91%E1%BA%A1t 180 sau 23 gi%E1%BB%9D. %C4%90%C6%B0%E1%BB%9Dng th%E1%BB%A9 hai n%E1%BA%B1m %E1%BB%9F m%E1%BB%A9c 200 ngay t%E1%BB%AB %C4%91%E1%BA%A7u%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cline x1='80' y1='306' x2='640' y2='306' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='311' fill='%23666' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='254' x2='640' y2='254' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='259' fill='%23666' text-anchor='end' font-size='14'%3E50%3C/text%3E%3Cline x1='80' y1='202' x2='640' y2='202' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='207' fill='%23666' text-anchor='end' font-size='14'%3E100%3C/text%3E%3Cline x1='80' y1='150' x2='640' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='155' fill='%23666' text-anchor='end' font-size='14'%3E150%3C/text%3E%3Cline x1='80' y1='98' x2='640' y2='98' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='103' fill='%23666' text-anchor='end' font-size='14'%3E200%3C/text%3E%3Cline x1='80' y1='46' x2='640' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='72' y='51' fill='%23666' text-anchor='end' font-size='14'%3E250%3C/text%3E%3Cline x1='80' y1='306' x2='80' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='306' x2='220' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='360' y1='306' x2='360' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='360' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='500' y1='306' x2='500' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='500' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Cline x1='640' y1='306' x2='640' y2='311' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='640' y='327' fill='%23666' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Cline x1='80' y1='306' x2='640' y2='306' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='306' x2='80' y2='38' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='360' y='350' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eth%E1%BB%9Di gian (gi%E1%BB%9D)%3C/text%3E%3Ctext x='72' y='28' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethu%E1%BB%91c (mg)%3C/text%3E%3Cline x1='80' y1='98' x2='640' y2='98' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolyline points='80,306 86.22,296.96 92.44,288.31 98.67,280.04 104.89,272.12 111.11,264.55 117.33,257.31 123.56,250.39 129.78,243.76 136,237.43 142.22,231.37 148.44,225.57 154.67,220.02 160.89,214.72 167.11,209.64 173.33,204.79 179.56,200.15 185.78,195.71 192,191.46 198.22,187.4 204.44,183.51 210.67,179.79 216.89,176.24 223.11,172.84 229.33,169.58 235.56,166.47 241.78,163.5 248,160.65 254.22,157.92 260.44,155.32 266.67,152.83 272.89,150.44 279.11,148.16 285.33,145.98 291.56,143.9 297.78,141.9 304,139.99 310.22,138.17 316.44,136.42 322.67,134.75 328.89,133.15 335.11,131.63 341.33,130.16 347.56,128.77 353.78,127.43 360,126.15 366.22,124.93 372.44,123.76 378.67,122.64 384.89,121.56 391.11,120.54 397.33,119.56 403.56,118.62 409.78,117.73 416,116.87 422.22,116.05 428.44,115.26 434.67,114.51 440.89,113.8 447.11,113.11 453.33,112.45 459.56,111.82 465.78,111.22 472,110.65 478.22,110.1 484.44,109.57 490.67,109.07 496.89,108.59 503.11,108.13 509.33,107.69 515.56,107.27 521.78,106.86 528,106.48 534.22,106.11 540.44,105.76 546.67,105.42 552.89,105.1 559.11,104.79 565.33,104.49 571.56,104.21 577.78,103.94 584,103.68 590.22,103.44 596.44,103.2 602.67,102.97 608.89,102.76 615.11,102.55 621.33,102.35 627.56,102.16 633.78,101.98 640,101.81' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Cline x1='402' y1='306' x2='402' y2='118.8' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='402' cy='118.8' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='80' cy='98' r='7' fill='%23d9730d'/%3E%3Ctext x='91.2' y='84.48' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Ec%C3%B3 li%E1%BB%81u %C4%91%E1%BA%A7u 200 mg%3C/text%3E%3Ctext x='634.4' y='84.48' fill='%232b2b2b' text-anchor='end' font-size='15'%3Em%E1%BB%A9c 200 mg%3C/text%3E%3Ctext x='200.4' y='207.2' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Ekh%C3%B4ng c%C3%B3 li%E1%BB%81u %C4%91%E1%BA%A7u%3C/text%3E%3Ctext x='410.4' y='150' fill='%232b2b2b' text-anchor='start' font-size='15'%3E90 ph%E1%BA%A7n tr%C4%83m sau 23 gi%E1%BB%9D%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 5. Chai truyền nhỏ giọt. Không có
+liều đầu thì lâu mới lên đến mức, có liều đầu thì đạt mức
+ngay.</figcaption>
+</figure>
+<section id="con-đường-đã-đi" class="part road">
+<h2>Con đường đã đi</h2>
+<figure>
+<img alt="Hình 6. Hai con đường từ một chỉ dẫn. Nhờ thừa số tích phân, mỗi chỗ xuất phát có một nghiệm duy nhất, còn hiệu của hai nghiệm cho biết chỗ xuất phát rồi sẽ ra sao." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 290%22 width=%22700%22 height=%22290%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3EC%C3%A1c %C3%B4: ch%E1%BB%89 d%E1%BA%ABn, nh%C3%A2n c%E1%BB%91c n%C6%B0%E1%BB%9Bc, m%E1%BB%99t %C4%91%E1%BB%99 d%E1%BB%91c. %C4%90%C6%B0%E1%BB%9Dng th%E1%BB%A9 hai c%C5%A9ng %C4%91i t%E1%BB%AB ch%E1%BB%89 d%E1%BA%ABn: m%C6%B0a nh%C6%B0 nhau th%C3%AC bi%E1%BA%BFn m%E1%BA%A5t kh%E1%BB%8Fi hi%E1%BB%87u, n%C3%AAn p d%C6%B0%C6%A1ng th%C3%AC sai l%E1%BB%87ch nh%E1%BB%8F d%E1%BA%A7n, p %C3%A2m th%C3%AC sai l%E1%BB%87ch l%E1%BB%9Bn d%E1%BA%A7n%3C/title%3E%3Crect width=%22700%22 height=%22290%22 fill=%22%23fff%22/%3E%3Crect x=%2210%22 y=%22112%22 width=%22162%22 height=%2264%22 rx=%229%22 fill=%22%23f5f1e8%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%2291%22 y=%22139%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22 font-weight=%22600%22%3Ey' + p %C2%B7 y = q%3C/text%3E%3Ctext x=%2291%22 y=%22161%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2214%22%3Eq t%E1%BB%AB b%C3%AAn ngo%C3%A0i %C4%91%E1%BA%BFn%3C/text%3E%3Crect x=%22214%22 y=%2220%22 width=%22196%22 height=%2264%22 rx=%229%22 fill=%22%23f5f1e8%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%22312%22 y=%2247%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22 font-weight=%22600%22%3ENh%C3%A2n c%E1%BB%91c n%C6%B0%E1%BB%9Bc%3C/text%3E%3Ctext x=%22312%22 y=%2269%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2214%22%3Eth%E1%BB%ABa s%E1%BB%91 t%C3%ADch ph%C3%A2n w%3C/text%3E%3Crect x=%22452%22 y=%2220%22 width=%22236%22 height=%2264%22 rx=%229%22 fill=%22%23f5f1e8%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%22570%22 y=%2247%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22 font-weight=%22600%22%3EM%E1%BB%99t %C4%91%E1%BB%99 d%E1%BB%91c%3C/text%3E%3Ctext x=%22570%22 y=%2269%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2214%22%3Em%E1%BB%97i ch%E1%BB%97 xu%E1%BA%A5t ph%C3%A1t m%E1%BB%99t nghi%E1%BB%87m%3C/text%3E%3Crect x=%22214%22 y=%22204%22 width=%22196%22 height=%2264%22 rx=%229%22 fill=%22%23fbeee2%22 fill-opacity=%221%22 stroke=%22%23d9730d%22 stroke-width=%221.5%22/%3E%3Ctext x=%22312%22 y=%22231%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22 font-weight=%22600%22%3EM%C6%B0a nh%C6%B0 nhau%3C/text%3E%3Ctext x=%22312%22 y=%22253%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2214%22%3Ebi%E1%BA%BFn m%E1%BA%A5t kh%E1%BB%8Fi hi%E1%BB%87u%3C/text%3E%3Crect x=%22494%22 y=%22112%22 width=%22194%22 height=%2264%22 rx=%229%22 fill=%22%23f5f1e8%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%22591%22 y=%22139%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22 font-weight=%22600%22%3Ep d%C6%B0%C6%A1ng%3C/text%3E%3Ctext x=%22591%22 y=%22161%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2214%22%3Esai l%E1%BB%87ch nh%E1%BB%8F d%E1%BA%A7n%3C/text%3E%3Crect x=%22494%22 y=%22216%22 width=%22194%22 height=%2264%22 rx=%229%22 fill=%22%23f5f1e8%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%22591%22 y=%22243%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22 font-weight=%22600%22%3Ep %C3%A2m%3C/text%3E%3Ctext x=%22591%22 y=%22265%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2214%22%3Esai l%E1%BB%87ch l%E1%BB%9Bn d%E1%BA%A7n%3C/text%3E%3Cline x1=%22174%22 y1=%22132%22 x2=%22207.01%22 y2=%2274.67%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22212,66 210.8,78 202.22,73.06%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Cline x1=%22412%22 y1=%2252%22 x2=%22440%22 y2=%2252%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22450,52 439,56.95 439,47.05%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Cline x1=%22174%22 y1=%22156%22 x2=%22207.23%22 y2=%22217.21%22 stroke=%22%23d9730d%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22212,226 202.4,218.69 211.1,213.97%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Cline x1=%22412%22 y1=%22226%22 x2=%22484.66%22 y2=%22158.79%22 stroke=%22%23d9730d%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22492,152 487.29,163.1 480.56,155.84%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Cline x1=%22412%22 y1=%22240%22 x2=%22482.05%22 y2=%22247%22 stroke=%22%23d9730d%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22492,248 480.56,251.83 481.55,241.98%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 6. Hai con đường từ một chỉ dẫn. Nhờ
+thừa số tích phân, mỗi chỗ xuất phát có một nghiệm duy nhất, còn hiệu
+của hai nghiệm cho biết chỗ xuất phát rồi sẽ ra sao.</figcaption>
+</figure>
+<p>Đến ngày 40, giáo sư nhổ cọc khỏi tuyết. Thiếu mất chiếc dài nhất.
+Chiếc cọc ấy đã trượt xuống hồ và nổi thẳng đứng ở đó, một khúc dài nhô
+lên khỏi mặt nước. Nhưng cọc không đứng yên. Cọc cứ chìm xuống, trồi
+lên, vượt qua chỗ giữa rồi lại chìm xuống. Từ trước đến nay, một con số
+lúc đầu là đủ để định ra một nghiệm, và chưa nghiệm nào đi rồi lại về,
+về rồi lại đi. Chỉ dẫn kiểu gì mới khiến một vật quay trở lại?</p>
+</section>
+<section id="bí-mật-toán-học" class="part secret">
+<h2>Bí mật toán học</h2>
+<blockquote>
+<p><strong>Phương trình vi phân tuyến tính cấp một.</strong> Đó là
+phương trình
+<span class="keep"><span class="tex">y'+p(x)\,y=q(x)</span>,</span>
+với
+<span class="tex">p</span>
+và
+<span class="tex">q</span>
+là các hàm số liên tục trên một khoảng
+<span class="keep"><span class="tex">I</span>.</span>
+Nếu
+<span class="tex">q=0</span>
+thì phương trình gọi là thuần nhất.</p>
+<p><strong>Định lý.</strong> Cho
+<span class="tex">x_0</span>
+thuộc
+<span class="tex">I</span>
+và
+<span class="keep"><span class="tex">P(x)=\int_{x_0}^xp(s)\,ds</span>.</span>
+Với mỗi
+<span class="tex">y_0</span>
+có đúng một nghiệm thỏa mãn
+<span class="keep"><span class="tex">y(x_0)=y_0</span>.</span>
+Nghiệm này tồn tại trên cả khoảng
+<span class="keep"><span class="tex">I</span>,</span>
+và
+</p>
+<div class="tex-d">y(x)=e^{-P(x)}\left(y_0+\int_{x_0}^xe^{P(s)}q(s)\,ds\right).</div>
+<p><strong>Cấu trúc.</strong> Mọi nghiệm có dạng một nghiệm nào đó cộng
+với
+<span class="keep"><span class="tex">Ce^{-P(x)}</span>,</span>
+trong đó
+<span class="tex">C</span>
+là hằng số tùy ý. Nghiệm nào đó ấy gọi là nghiệm riêng, còn cả họ gọi là
+nghiệm tổng quát.</p>
+</blockquote>
+<p>Cách đọc các ký hiệu:
+<span class="tex">p</span>
+là hệ số của
+<span class="keep"><span class="tex">y</span>,</span>
+với tuyết là
+<span class="keep"><span class="tex">\frac1{10}</span>,</span>
+còn
+<span class="tex">q</span>
+là phần từ bên ngoài đến, tức là mưa.
+<span class="tex">P</span>
+cộng dồn
+<span class="tex">p</span>
+kể từ chỗ xuất phát, nên với tuyết thì
+<span class="keep"><span class="tex">P(t)=\frac t{10}</span>.</span>
+Thừa số tích phân
+<span class="tex">e^{P}</span>
+chính là cốc nước.</p>
+<p><em>Chứng minh.</em> Vì
+<span class="keep"><span class="tex">P'=p</span>,</span>
+quy tắc đạo hàm của tích cho
+<span class="keep"><span class="tex">(e^Py)'=e^P(y'+py)</span>.</span>
+Vậy
+<span class="tex">y</span>
+là nghiệm khi và chỉ khi
+<span class="tex">e^Py</span>
+có đạo hàm
+<span class="keep"><span class="tex">e^Pq</span>.</span>
+Hàm số này liên tục, nên theo định lý cơ bản của giải tích (Chương 11),
+các hàm số có đạo hàm ấy là
+<span class="tex">\int_{x_0}^xe^{P(s)}q(s)\,ds</span>
+cộng một hằng số. Tại
+<span class="tex">x_0</span>
+ta có
+<span class="keep"><span class="tex">e^{P(x_0)}y_0=y_0</span>,</span>
+và điều này xác định hằng số. Phép chia cho
+<span class="tex">e^P</span>
+luôn được phép, vì
+<span class="tex">e^P</span>
+không bao giờ bằng 0.</p>
+<p>Vậy ở đây nghiệm không chấm dứt giữa chừng, khác với quả cầu tuyết
+<span class="tex">y'=y^2</span>
+ở truyện 17.3. Phương trình kia không tuyến tính. Nếu
+<span class="tex">p</span>
+không phải là hằng số thì ta nhìn vào
+<span class="keep"><span class="tex">P</span>:</span>
+chỗ xuất phát bị quên khi
+<span class="tex">P(x)</span>
+trở nên lớn hơn mọi số cho trước.</p>
+</section>
+<section id="sổ-tay-của-alice" class="part notebook">
+<h2>Sổ tay của Alice</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Ý tưởng</th>
+<th>Hình ảnh để nhớ</th>
+<th>Dùng để làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phương trình tuyến tính</td>
+<td>Tuyết đang tan, có mưa rơi thêm</td>
+<td>Hao theo độ lớn, cộng với phần từ bên ngoài</td>
+</tr>
+<tr>
+<td>Thừa số tích phân</td>
+<td>Cốc nước giúp so tuyết của các ngày</td>
+<td>Biến vế trái thành một độ dốc</td>
+</tr>
+<tr>
+<td>Một nghiệm cộng mọi nghiệm thuần nhất</td>
+<td>Hai cánh đồng, mưa biến mất khỏi hiệu</td>
+<td>Có một nghiệm là có tất cả</td>
+</tr>
+<tr>
+<td>Chỗ xuất phát bị quên</td>
+<td>Hai cánh đồng mỗi ngày một ít chênh nhau</td>
+<td>Liều thuốc ổn định, căn phòng ổn định</td>
+</tr>
+<tr>
+<td>Chỗ xuất phát được phóng to</td>
+<td>Những nút bấc ở truyện 17.1</td>
+<td>Biết khi nào một sai lệch nhỏ sẽ thành lớn</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="thử-nghĩ-xem" class="part think">
+<h2>Thử nghĩ xem</h2>
+<ol>
+<li>Giải
+<span class="tex">y'+2y=4</span>
+với
+<span class="keep"><span class="tex">y(0)=0</span>.</span>
+Mọi nghiệm cùng tiến về mức nào?</li>
+<li>Giải
+<span class="tex">y'-\frac yx=x</span>
+với
+<span class="keep"><span class="tex">x&gt;0</span>.</span>
+Dùng thừa số
+<span class="keep"><span class="tex">\frac1x</span>.</span></li>
+<li>Một căn phòng theo thời tiết nhưng chậm hơn:
+<span class="keep"><span class="tex">y'+y=\sin x</span>.</span>
+Hãy thử tìm một nghiệm có dạng
+<span class="keep"><span class="tex">a\sin x+b\cos x</span>.</span>
+Tại
+<span class="keep"><span class="tex">x=5</span>,</span>
+hai nghiệm có chỗ xuất phát khác nhau còn cách nhau được bao nhiêu?</li>
+</ol>
+<div class="answers">
+<p><strong>Lời giải</strong></p>
+<ol>
+<li>Với thừa số
+<span class="tex">e^{2x}</span>
+ta được
+<span class="keep"><span class="tex">(ye^{2x})'=4e^{2x}</span>,</span>
+nên
+<span class="tex">ye^{2x}=2e^{2x}-2</span>
+và
+<span class="keep"><span class="tex">y=2-2e^{-2x}</span>.</span>
+Mọi nghiệm tiến về 2.</li>
+<li><span class="keep"><span class="tex">\left(\frac yx\right)'=\frac{y'}x-\frac y{x^2}=1</span>,</span>
+nên
+<span class="tex">\frac yx=x+C</span>
+và
+<span class="keep"><span class="tex">y=x^2+Cx</span>.</span></li>
+<li>Thay vào ta được
+<span class="keep"><span class="tex">(a-b)\sin x+(a+b)\cos x</span>,</span>
+và biểu thức này là
+<span class="tex">\sin x</span>
+khi
+<span class="keep"><span class="tex">a=\frac12</span>,</span>
+<span class="keep"><span class="tex">b=-\frac12</span>.</span>
+Vậy
+<span class="keep"><span class="tex">y=\frac12(\sin x-\cos x)+Ce^{-x}</span>.</span>
+Hiệu của hai nghiệm được nhân với
+<span class="keep"><span class="tex">e^{-x}</span>,</span>
+nên tại
+<span class="tex">x=5</span>
+chỉ còn chưa đến 0,7 phần trăm của hiệu lúc đầu.</li>
+</ol>
+</div>
+</section>
+<section id="ghi-chú-lịch-sử" class="part history">
+<h2>Ghi chú lịch sử</h2>
+<p><strong>Người duy nhất trong hai mươi.</strong> Mẹ của Alexis
+Clairaut sinh hai mươi người con, và chỉ mình ông lớn lên thành người.
+Cha ông dạy toán ở Paris và tự dạy con ở nhà. Alexis tập đọc bằng cuốn
+<em>Cơ sở</em> của Euclid, và năm 13 tuổi đã đọc một bài về những đường
+cong mới trước Viện Hàn lâm Paris. Năm 1739 và 1740 ông công bố các công
+trình về phép tính tích phân. Trong đó ông chứng minh rằng có những thừa
+số tích phân để giải phương trình vi phân cấp một. Trước đó, ông đã ở
+Lapland hơn một năm cùng một đoàn thám hiểm đi đo Trái Đất.</p>
+<div class="source">
+<p>Nguồn: J. J. O’Connor và E. F. Robertson, “Alexis Clairaut”, MacTutor
+History of Mathematics, Đại học St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/N1/17-03/">← 17.3 Xếp riêng hai bên</a><a href="/vi/tales/read/N1/">Các truyện của N1</a><a rel="next" href="/vi/tales/read/N1/17-05/">17.5 Chiếc phao nhấp nhô →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.6.4, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+  </div>
+</footer>
+</body>
+</html>
