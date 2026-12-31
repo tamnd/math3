@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hundred Endless Corridors: Math 3.0 Tales</title>
+<meta name="description" content="The Hundred Endless Corridors, a tale of Math 3.0. The Kingdom of Why, chapter 10: The List of All Drums.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/F1/10-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/F1/10-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/F1/10-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/F1/10-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/F1/10-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/F1/">F1 · The Kingdom of Why</a> · Chapter 10. The List of All Drums</p>
+<h1>The Hundred Endless Corridors</h1>
+</header>
+<div class="motto">
+<p>Please return this suitcase to room 907, wherever room 907 may be
+tonight.</p>
+<p>Label on a suitcase in the hall</p>
+</div>
+<p>When the coffee was ready next morning, the wheels were still rolling
+into the yard. The porter had counted ninety-nine houses. Each had a
+corridor with the rooms 0, 1, 2, 3 and so on, each had been full, and
+now all their guests sat on their suitcases and looked at him. With his
+own house that made a hundred.</p>
+<p>He knew what to do with one endless crowd. Everybody in the house
+doubles the room number, and the crowd takes the odd rooms. So he picked
+up the speaking tube and began. After the fourth house the lady from
+room 1 had been in the rooms 2, 4, 8 and 16, and she asked him how long
+this would go on. He worked it out on the back of the coffee bill. After
+ninety-nine houses she would live in room
+<span class="keep"><span class="tex">2^{99}</span>,</span>
+and that is a number with thirty digits. She would have carried her
+suitcase ninety-nine times.</p>
+<p>“Then let everybody move just once,” said Oliver.</p>
+<p>It is not often that the porter puts down the speaking tube to listen
+to somebody.</p>
+<h2 id="the-last-two-digits">The last two digits</h2>
+<p>Oliver gave each house a number, from 0 for the porter’s own up to
+99. Then he told everybody the same rule: write down your old room
+number, and put the two digits of your house behind it. The guest from
+room 9 of house 7 writes 9 and then 07, and moves into room 907. The
+lady from room 1 lives in house 0, so she writes 1 and then 00 and goes
+to room 100, and there she stays.</p>
+<table>
+<thead>
+<tr>
+<th>Old place</th>
+<th>New room</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>house 7, room 9</td>
+<td>907</td>
+</tr>
+<tr>
+<td>house 7, room 42</td>
+<td>4207</td>
+</tr>
+<tr>
+<td>house 30, room 2</td>
+<td>230</td>
+</tr>
+<tr>
+<td>house 0, room 1</td>
+<td>100</td>
+</tr>
+<tr>
+<td>house 99, room 0</td>
+<td>99</td>
+</tr>
+</tbody>
+</table>
+<p>In the last line he writes 0 and then 99. That is 099, and a door
+leaves out zeros in front.</p>
+<p>Can two guests meet at one door? Read a door backwards. On door 4207
+the last two digits are 07, so the guest comes from house 7, and what
+stands before them is 42, the old room. Door 7 is read as 007, so there
+sleeps the guest from room 0 of house 7. Each door names exactly one old
+place, so nobody has to share. And each old place names a door, so
+nobody is forgotten. The new room is
+<span class="tex">100n+k</span>
+for the guest from room
+<span class="tex">n</span>
+of house
+<span class="keep"><span class="tex">k</span>.</span></p>
+<figure>
+<img alt="Figure 1. A door number is cut into two parts. The front is the old room, and the last two digits are the house." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA door with the number 4207. The part 42 is marked as old room, the part 07 as house%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='270' y='20' width='160' height='230' rx='5' fill='%23d8b98a' fill-opacity='1' stroke='%238a6a3f' stroke-width='2.5'/%3E%3Ccircle cx='412' cy='150' r='6' fill='%238a6a3f'/%3E%3Crect x='290' y='50' width='58' height='54' rx='4' fill='%23fff' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Crect x='352' y='50' width='58' height='54' rx='4' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='319' y='88' fill='%232b2b2b' text-anchor='middle' font-size='32' font-weight='600'%3E42%3C/text%3E%3Ctext x='381' y='88' fill='%232b2b2b' text-anchor='middle' font-size='32' font-weight='600'%3E07%3C/text%3E%3Cline x1='284' y1='77' x2='210' y2='77' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='200,77 211,72.05 211,81.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='416' y1='77' x2='490' y2='77' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='500,77 489,81.95 489,72.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='190' y='83' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eold room 42%3C/text%3E%3Ctext x='510' y='83' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ehouse 7%3C/text%3E%3Cg transform='translate(230 248) scale(0.8 0.8)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Cline x1='120' y1='250' x2='580' y2='250' stroke='%238a6a3f' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. A door number is cut into two
+parts. The front is the old room, and the last two digits are the
+house.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Last Two Digits</strong></p>
+<div class="line-block">“My house, it was seven. My room, it was
+nine.<br>
+So nine hundred seven tonight will be mine.”<br>
+“My house, it was thirty. My room, it was two.<br>
+Two hundred and thirty, and how do you do?”<br>
+<br>
+So each carries home in the tail of his door<br>
+The house where he slept on the evening before.<br>
+And in front of the tail stands the room that he had,<br>
+So nobody’s lost, and the porter is glad.</div>
+</div>
+<figure>
+<img alt="Figure 2. The first rooms after the move, a hundred in each row. The guests from house 7 live one below the other, and each house has its own column." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table of the rooms 0 to 499, a hundred in a row. The rooms 7, 107, 207, 307 and 407 stand one below the other%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Ctext x='400' y='22' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ehouse%3C/text%3E%3Ctext x='110' y='48' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Eold room%3C/text%3E%3Ctext x='175' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='265' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='355' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E. . .%3C/text%3E%3Ctext x='445' y='48' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Ctext x='535' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E. . .%3C/text%3E%3Ctext x='625' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E99%3C/text%3E%3Ctext x='110' y='86' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='130' y='60' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='175' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='220' y='60' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='265' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='310' y='60' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='355' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='400' y='60' width='90' height='40' rx='0' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='445' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='490' y='60' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='535' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='580' y='60' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='625' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E99%3C/text%3E%3Ctext x='110' y='126' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='130' y='100' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='175' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E100%3C/text%3E%3Crect x='220' y='100' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='265' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E101%3C/text%3E%3Crect x='310' y='100' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='355' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='400' y='100' width='90' height='40' rx='0' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='445' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E107%3C/text%3E%3Crect x='490' y='100' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='535' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='580' y='100' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='625' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E199%3C/text%3E%3Ctext x='110' y='166' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='130' y='140' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='175' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E200%3C/text%3E%3Crect x='220' y='140' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='265' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E201%3C/text%3E%3Crect x='310' y='140' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='355' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='400' y='140' width='90' height='40' rx='0' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='445' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E207%3C/text%3E%3Crect x='490' y='140' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='535' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='580' y='140' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='625' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E299%3C/text%3E%3Ctext x='110' y='206' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='130' y='180' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='175' y='206' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E300%3C/text%3E%3Crect x='220' y='180' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='265' y='206' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E301%3C/text%3E%3Crect x='310' y='180' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='355' y='206' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='400' y='180' width='90' height='40' rx='0' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='445' y='206' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E307%3C/text%3E%3Crect x='490' y='180' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='535' y='206' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='580' y='180' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='625' y='206' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E399%3C/text%3E%3Ctext x='110' y='246' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='130' y='220' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='175' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E400%3C/text%3E%3Crect x='220' y='220' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='265' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E401%3C/text%3E%3Crect x='310' y='220' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='355' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='400' y='220' width='90' height='40' rx='0' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='445' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E407%3C/text%3E%3Crect x='490' y='220' width='90' height='40' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='535' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E. . .%3C/text%3E%3Crect x='580' y='220' width='90' height='40' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6a3f' stroke-width='1'/%3E%3Ctext x='625' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E499%3C/text%3E%3Ctext x='445' y='282' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E. . .%3C/text%3E%3Ctext x='175' y='282' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E. . .%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The first rooms after the move,
+a hundred in each row. The guests from house 7 live one below the other,
+and each house has its own column.</figcaption>
+</figure>
+<p>By ten o’clock all the hundred corridors had become one. The porter
+shook Oliver’s hand, and it was the hand with the whistle in it.</p>
+<h2 id="a-house-for-each-number">A house for each number</h2>
+<p>At eleven o’clock a boy on a bicycle brought the news from the next
+valley. Its houses had shut too. They had no use for a last one either.
+There was a house 1, a house 2, a house 3 and so on, one for each
+number, and each was full. The porter’s own house was number 0.</p>
+<p>Oliver took a clean sheet of paper. This time two digits were not
+enough, and no other number of digits is, for behind house 999 there is
+a house 1000. Well, then one house after the other. All the guests of
+house 0 get their keys first, then all the guests of house 1.</p>
+<p>But the first ones have no last guest, so house 1 never gets a key.
+Yesterday Oliver had walked along the first row of the yard and never
+come to the second. The same trap was waiting here, and Alice saw it,
+because she had been standing beside poor
+<span class="tex">\frac12</span>
+at the time.</p>
+<p>And the same way leads out of it. A guest is again a pair of numbers,
+the house and the old room. So one goes by slanting rows. Row 0 is the
+guest from house 0, room 0. Then come all those whose two numbers add up
+to 1, then those with the sum 2, and each of these rows has an end.</p>
+<table>
+<thead>
+<tr>
+<th>New rooms</th>
+<th>old room 0</th>
+<th>old room 1</th>
+<th>old room 2</th>
+<th>old room 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>house 0</td>
+<td>0</td>
+<td>2</td>
+<td>5</td>
+<td>9</td>
+</tr>
+<tr>
+<td>house 1</td>
+<td>1</td>
+<td>4</td>
+<td>8</td>
+<td>13</td>
+</tr>
+<tr>
+<td>house 2</td>
+<td>3</td>
+<td>7</td>
+<td>12</td>
+<td>18</td>
+</tr>
+<tr>
+<td>house 3</td>
+<td>6</td>
+<td>11</td>
+<td>17</td>
+<td>24</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 3. One walk through all the houses. It goes up at a slant, from room 0 of one house to house 0, and then it begins again one house further down. The cat walked down each slant. Going up serves as well, because each slant has an end." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA grid with a row for each house and a column for each old room, and a slanting walk over it%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Ctext x='377' y='22' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eold room%3C/text%3E%3Ctext x='100' y='232.6' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ehouse%3C/text%3E%3Ctext x='211.4' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='140' y='100.12' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='294.2' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='140' y='166.36' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='377' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='140' y='232.6' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='459.8' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='140' y='298.84' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='542.6' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='140' y='365.08' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='211.4' y1='95.12' x2='211.4' y2='161.36' stroke='%23d9730d' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cline x1='211.4' y1='161.36' x2='272.35' y2='113.31' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='280.2,107.12 274.63,117.82 268.5,110.04' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='294.2' y1='95.12' x2='211.4' y2='227.6' stroke='%23d9730d' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cline x1='211.4' y1='227.6' x2='355.17' y2='113.34' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='363,107.12 357.47,117.84 351.31,110.09' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='377' y1='95.12' x2='211.4' y2='293.84' stroke='%23d9730d' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cline x1='211.4' y1='293.84' x2='437.98' y2='113.35' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='445.8,107.12 440.28,117.85 434.11,110.1' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='459.8' y1='95.12' x2='211.4' y2='360.08' stroke='%23d9730d' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cline x1='211.4' y1='360.08' x2='520.78' y2='113.35' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='528.6,107.12 523.09,117.85 516.91,110.11' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='211.4' cy='95.12' r='19' fill='%23fff'/%3E%3Cellipse cx='211.4' cy='95.12' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='211.4' y='100.12' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='294.2' cy='95.12' r='19' fill='%23fff'/%3E%3Cellipse cx='294.2' cy='95.12' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='294.2' y='100.12' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='377' cy='95.12' r='19' fill='%23fff'/%3E%3Cellipse cx='377' cy='95.12' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='377' y='100.12' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='459.8' cy='95.12' r='19' fill='%23fff'/%3E%3Cellipse cx='459.8' cy='95.12' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='459.8' y='100.12' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E9%3C/text%3E%3Ccircle cx='542.6' cy='95.12' r='19' fill='%23fff'/%3E%3Cellipse cx='542.6' cy='95.12' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='542.6' y='100.12' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E14%3C/text%3E%3Ccircle cx='211.4' cy='161.36' r='19' fill='%23fff'/%3E%3Cellipse cx='211.4' cy='161.36' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='211.4' y='166.36' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='294.2' cy='161.36' r='19' fill='%23fff'/%3E%3Cellipse cx='294.2' cy='161.36' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='294.2' y='166.36' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='377' cy='161.36' r='19' fill='%23fff'/%3E%3Cellipse cx='377' cy='161.36' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='377' y='166.36' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E8%3C/text%3E%3Ccircle cx='459.8' cy='161.36' r='19' fill='%23fff'/%3E%3Cellipse cx='459.8' cy='161.36' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='459.8' y='166.36' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E13%3C/text%3E%3Ccircle cx='542.6' cy='161.36' r='19' fill='%23fff'/%3E%3Cellipse cx='542.6' cy='161.36' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='542.6' y='166.36' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E19%3C/text%3E%3Ccircle cx='211.4' cy='227.6' r='19' fill='%23fff'/%3E%3Cellipse cx='211.4' cy='227.6' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='211.4' y='232.6' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='294.2' cy='227.6' r='19' fill='%23fff'/%3E%3Cellipse cx='294.2' cy='227.6' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='294.2' y='232.6' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E7%3C/text%3E%3Ccircle cx='377' cy='227.6' r='19' fill='%23fff'/%3E%3Cellipse cx='377' cy='227.6' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='377' y='232.6' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E12%3C/text%3E%3Ccircle cx='459.8' cy='227.6' r='19' fill='%23fff'/%3E%3Cellipse cx='459.8' cy='227.6' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='459.8' y='232.6' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E18%3C/text%3E%3Ccircle cx='542.6' cy='227.6' r='19' fill='%23fff'/%3E%3Cellipse cx='542.6' cy='227.6' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='542.6' y='232.6' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E25%3C/text%3E%3Ccircle cx='211.4' cy='293.84' r='19' fill='%23fff'/%3E%3Cellipse cx='211.4' cy='293.84' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='211.4' y='298.84' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E6%3C/text%3E%3Ccircle cx='294.2' cy='293.84' r='19' fill='%23fff'/%3E%3Cellipse cx='294.2' cy='293.84' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='294.2' y='298.84' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E11%3C/text%3E%3Ccircle cx='377' cy='293.84' r='19' fill='%23fff'/%3E%3Cellipse cx='377' cy='293.84' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='377' y='298.84' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E17%3C/text%3E%3Ccircle cx='459.8' cy='293.84' r='19' fill='%23fff'/%3E%3Cellipse cx='459.8' cy='293.84' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='459.8' y='298.84' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E24%3C/text%3E%3Ccircle cx='542.6' cy='293.84' r='19' fill='%23fff'/%3E%3Cellipse cx='542.6' cy='293.84' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='542.6' y='298.84' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E32%3C/text%3E%3Ccircle cx='211.4' cy='360.08' r='19' fill='%23fff'/%3E%3Cellipse cx='211.4' cy='360.08' rx='19' ry='19' fill='none' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='211.4' y='365.08' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E10%3C/text%3E%3Ccircle cx='294.2' cy='360.08' r='19' fill='%23fff'/%3E%3Cellipse cx='294.2' cy='360.08' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='294.2' y='365.08' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E16%3C/text%3E%3Ccircle cx='377' cy='360.08' r='19' fill='%23fff'/%3E%3Cellipse cx='377' cy='360.08' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='377' y='365.08' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E23%3C/text%3E%3Ccircle cx='459.8' cy='360.08' r='19' fill='%23fff'/%3E%3Cellipse cx='459.8' cy='360.08' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='459.8' y='365.08' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E31%3C/text%3E%3Ccircle cx='542.6' cy='360.08' r='19' fill='%23fff'/%3E%3Cellipse cx='542.6' cy='360.08' rx='19' ry='19' fill='none' stroke='%23e6e6e6' stroke-width='2'/%3E%3Ctext x='542.6' y='365.08' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E40%3C/text%3E%3Cg transform='translate(640 380) scale(0.8 0.8)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. One walk through all the
+houses. It goes up at a slant, from room 0 of one house to house 0, and
+then it begins again one house further down. The cat walked down each
+slant. Going up serves as well, because each slant has an
+end.</figcaption>
+</figure>
+<p>Where does the guest from house 3, room 2 go? The sum is 5. The rows
+with the sums 0 to 4 have
+<span class="tex">1+2+3+4+5=15</span>
+guests, who fill the rooms 0 to 14. Then come the rooms 15, 16 and 17
+for the old rooms 0, 1 and 2. So the guest gets room 17, as the table
+says.</p>
+<p>The way back works as well. Who sleeps in room 50? Nine slanting rows
+have
+<span class="tex">9\cdot10/2=45</span>
+guests, and ten have 55. So this one has the sum 9 and is five steps
+after the first in its row. That is old room 5, and the house is
+<span class="keep"><span class="tex">9-5=4</span>.</span></p>
+<p>So the guests from all the houses of all the numbers fit into one
+house. Say it in the language of the queue: if you have a list of
+collections, and for each of them a list of its members, then there is
+one list of all the members together. A guest who has slept in two of
+the houses is on it twice, and one of the two is struck out, as we did
+with the fractions.</p>
+<p>“A list for each of them,” said Professor Abel to his cup. “Remember
+to ask for it.”</p>
+<p>He was right to say so. The guests of house 12 had lost their keys
+and forgotten their room numbers, and the porter could do nothing before
+somebody had put them in some order. For one such house, somebody simply
+does it. For endlessly many such houses, an order has to be chosen for
+each of them at once. The usual rules of mathematics have a rule that
+allows this. We take it on trust here and look at it in Tale 10.8. When
+a formula tells the order in each house, nobody has to choose.</p>
+<h2 id="labels-with-several-numbers">Labels with several numbers</h2>
+<p>At noon came the luggage. On the first trunk stood three numbers:
+house 1, floor 2, shelf 3. The porter knew only what to do with two. So
+Alice did it twice. The first two numbers, 1 and 2, have the sum 3. The
+slanting rows before have
+<span class="tex">1+2+3=6</span>
+places, so their place is
+<span class="keep"><span class="tex">6+2=8</span>.</span>
+Now there are only two numbers left, 8 and 3. They have the sum 11, and
+<span class="tex">11\cdot12/2=66</span>
+places come before, so their place is
+<span class="keep"><span class="tex">66+3=69</span>.</span>
+From 69 one can go back to 8 and 3, and from 8 to 1 and 2.</p>
+<figure>
+<img alt="Figure 4. Three numbers become two, and two become one. The same steps lead back." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 185' width='700' height='185' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe numbers 1, 2, 3 become 8 and 3, and then 69, with arrows in both directions%3C/title%3E%3Crect width='700' height='185' fill='%23fff'/%3E%3Crect x='38' y='66' width='64' height='48' rx='6' fill='%23fff' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.4'/%3E%3Ctext x='70' y='98' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E1%3C/text%3E%3Crect x='118' y='66' width='64' height='48' rx='6' fill='%23fff' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.4'/%3E%3Ctext x='150' y='98' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E2%3C/text%3E%3Crect x='198' y='66' width='64' height='48' rx='6' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2.4'/%3E%3Ctext x='230' y='98' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E3%3C/text%3E%3Cpath d='M70 122v14h80v-14' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2' /%3E%3Crect x='338' y='66' width='64' height='48' rx='6' fill='%23fff' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.4'/%3E%3Ctext x='370' y='98' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E8%3C/text%3E%3Crect x='418' y='66' width='64' height='48' rx='6' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2.4'/%3E%3Ctext x='450' y='98' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E3%3C/text%3E%3Cpath d='M370 122v14h80v-14' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2' /%3E%3Crect x='588' y='66' width='64' height='48' rx='6' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='620' y='98' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E69%3C/text%3E%3Cline x1='272' y1='80' x2='316' y2='80' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='326,80 315,84.95 315,75.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='326' y1='104' x2='282' y2='104' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Cpolygon points='272,104 283,99.05 283,108.95' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='492' y1='80' x2='572' y2='80' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='582,80 571,84.95 571,75.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='582' y1='104' x2='502' y2='104' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Cpolygon points='492,104 503,99.05 503,108.95' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='110' y='160' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3 %C2%B7 4 / 2 + 2 = 8%3C/text%3E%3Ctext x='410' y='160' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E11 %C2%B7 12 / 2 + 3 = 69%3C/text%3E%3Ctext x='150' y='46' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethree numbers%3C/text%3E%3Ctext x='410' y='46' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etwo numbers%3C/text%3E%3Ctext x='620' y='46' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eone number%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Three numbers become two, and
+two become one. The same steps lead back.</figcaption>
+</figure>
+<p>With four numbers it takes one step more, and with ten numbers nine
+steps. But the labels were not all of the same length. One trunk had two
+numbers, one had seventeen, and one label was empty. And a place for a
+pair must not be mixed up with a place for a row of three. Is there one
+number for each finite row, however long, so that no two rows get the
+same?</p>
+<p>This is work for the prime numbers. Chapter 9 has shown that each
+whole number from 2 on is a product of primes in one way only, apart
+from the order. So let the first number of the row say how many times 2
+is taken, the second how many times 3 is taken, the third 5, and so on.
+The row 2, 0, 1 would give
+<span class="keep"><span class="tex">2^2\cdot3^0\cdot5^1=20</span>,</span>
+where
+<span class="tex">3^0</span>
+is 1, because 3 is not taken at all.</p>
+<p>But the row 2, 0, 1, 0 gives
+<span class="tex">2^2\cdot3^0\cdot5^1\cdot7^0=20</span>
+as well. The zero at the end leaves no trace. The repair is small: take
+each prime once more than the row says. Then a zero leaves one factor
+behind. The number that comes out is the <strong>key number</strong> of
+the row.</p>
+<table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Product</th>
+<th>Key number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2, 0, 1</td>
+<td><span class="tex">2^3\cdot3^1\cdot5^2</span></td>
+<td>600</td>
+</tr>
+<tr>
+<td>1</td>
+<td><span class="tex">2^2</span></td>
+<td>4</td>
+</tr>
+<tr>
+<td>1, 0</td>
+<td><span class="tex">2^2\cdot3^1</span></td>
+<td>12</td>
+</tr>
+<tr>
+<td>empty</td>
+<td>nothing is taken</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 5. The key number 600 taken apart. How often each prime is there, less one, is the row." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree columns of prime factors for 600: three times 2, once 3, twice 5, and below them the row 2, 0, 1%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='60' y='60' fill='%232b2b2b' text-anchor='start' font-size='30' font-weight='600'%3E600%3C/text%3E%3Ctext x='148' y='58' fill='%232b2b2b' text-anchor='middle' font-size='24'%3E=%3C/text%3E%3Crect x='216' y='150' width='68' height='42' rx='4' fill='%23dfeaf6' fill-opacity='1' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='250' y='178' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E2%3C/text%3E%3Crect x='216' y='104' width='68' height='42' rx='4' fill='%23dfeaf6' fill-opacity='1' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='250' y='132' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E2%3C/text%3E%3Crect x='216' y='58' width='68' height='42' rx='4' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2'/%3E%3Ctext x='250' y='86' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E2%3C/text%3E%3Ctext x='250' y='228' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ctext x='250' y='304' fill='%232a6fbb' text-anchor='middle' font-size='22' font-weight='600'%3E2%3C/text%3E%3Cline x1='250' y1='238' x2='250' y2='270' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='250,280 245.05,269 254.95,269' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='356' y='150' width='68' height='42' rx='4' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2'/%3E%3Ctext x='390' y='178' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='390' y='228' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='390' y='304' fill='%232a6fbb' text-anchor='middle' font-size='22' font-weight='600'%3E0%3C/text%3E%3Cline x1='390' y1='238' x2='390' y2='270' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='390,280 385.05,269 394.95,269' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='496' y='150' width='68' height='42' rx='4' fill='%23dfeaf6' fill-opacity='1' stroke='%232a6fbb' stroke-width='2'/%3E%3Ctext x='530' y='178' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E5%3C/text%3E%3Crect x='496' y='104' width='68' height='42' rx='4' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='2'/%3E%3Ctext x='530' y='132' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E5%3C/text%3E%3Ctext x='530' y='228' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ctext x='530' y='304' fill='%232a6fbb' text-anchor='middle' font-size='22' font-weight='600'%3E1%3C/text%3E%3Cline x1='530' y1='238' x2='530' y2='270' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='530,280 525.05,269 534.95,269' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='190' y='228' fill='%232b2b2b' text-anchor='end' font-size='15'%3Etimes%3C/text%3E%3Ctext x='190' y='264' fill='%23d9730d' text-anchor='end' font-size='15'%3Eless one%3C/text%3E%3Ctext x='190' y='304' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Erow%3C/text%3E%3Ctext x='620' y='304' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EC A B%3C/text%3E%3Ctext x='320' y='180' fill='%232b2b2b' text-anchor='middle' font-size='24'%3E%C2%B7%3C/text%3E%3Ctext x='460' y='180' fill='%232b2b2b' text-anchor='middle' font-size='24'%3E%C2%B7%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The key number 600 taken apart.
+How often each prime is there, less one, is the row.</figcaption>
+</figure>
+<p>Take 90 as a test. It is
+<span class="keep"><span class="tex">2\cdot3^2\cdot5</span>,</span>
+so the primes 2, 3, 5 are there once, twice and once. One less each time
+gives the row 0, 1, 0. And 10? It is
+<span class="keep"><span class="tex">2\cdot5</span>,</span>
+with a hole where the 3 should be. No row has this key number. That does
+no harm, for a list may have gaps.</p>
+<h2 id="everything-that-can-be-written">Everything that can be
+written</h2>
+<p>On the wagon in front of the door stood three letters: CAB. If one
+writes 0 for A, 1 for B and 2 for C, then CAB is the row 2, 0, 1, and
+the wagon has the key number 600. In the same way the whole alphabet,
+the blank and the comma get numbers. So each text has a key number,
+however long it is, for each text comes to an end.</p>
+<p>The porter thought about this for the length of one cup of coffee.
+Each letter from an aunt has a key number, and so has each recipe, each
+guest book, each proof, and each poem that somebody has written or will
+write. Everything that can ever be written down in letters stands on one
+endless shelf, one text behind the other, and the shelf is countable.
+Most of what stands there is nonsense, of course, and the shelf does not
+say where the good books are.</p>
+<p>Such a list is in daily use. A computer that looks for a password or
+for a proof tries all texts with one letter, then all with two letters,
+then all with three. If there is a right one, it has a place in the
+list, and so the search comes to it. The time may be terribly long.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. What rests on what. The slanting walk opens two ways, the primes open a third one, and all of them end in one list." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBoxes: the walk carries the lists and the rows of three, the primes carry all finite rows, and all lead to one list%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Cline x1='170' y1='260' x2='136.56' y2='221.55' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='130,214 140.95,219.05 133.48,225.55' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='250' y1='260' x2='321.33' y2='218.98' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='330,214 322.93,223.77 318,215.19' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='574' y1='260' x2='574' y2='224' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='574,214 578.95,225 569.05,225' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='130' y1='142' x2='260.58' y2='95.36' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='270,92 261.31,100.36 257.98,91.04' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='350' y1='142' x2='350' y2='102' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='350,92 354.95,103 345.05,103' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='574' y1='142' x2='439.45' y2='95.28' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='430,92 442.02,90.93 438.77,100.28' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='196' y1='52' x2='226' y2='52' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='236,52 225,56.95 225,47.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='100' y='262' width='230' height='68' rx='9' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='1.8'/%3E%3Ctext x='215' y='292' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESlanting walk%3C/text%3E%3Ctext x='215' y='312' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Epairs of numbers%3C/text%3E%3Crect x='460' y='262' width='230' height='68' rx='9' fill='%23fdeedd' fill-opacity='1' stroke='%23d9730d' stroke-width='1.8'/%3E%3Ctext x='575' y='292' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPrimes%3C/text%3E%3Ctext x='575' y='312' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone product for each number%3C/text%3E%3Crect x='10' y='144' width='214' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='117' y='174' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA list for each number%3C/text%3E%3Ctext x='117' y='194' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eif each list is given%3C/text%3E%3Crect x='244' y='144' width='200' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='344' y='174' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThree, four, ...%3C/text%3E%3Ctext x='344' y='194' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea pair again and again%3C/text%3E%3Crect x='464' y='144' width='226' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='577' y='174' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAll finite rows%3C/text%3E%3Ctext x='577' y='194' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eand all texts%3C/text%3E%3Crect x='240' y='20' width='220' height='68' rx='9' fill='%23dfeaf6' fill-opacity='1' stroke='%232a6fbb' stroke-width='1.8'/%3E%3Ctext x='350' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne list of all%3C/text%3E%3Ctext x='350' y='70' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecountable%3C/text%3E%3Crect x='10' y='20' width='184' height='68' rx='9' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Ctext x='102' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELast two digits%3C/text%3E%3Ctext x='102' y='70' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea hundred lists%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. What rests on what. The
+slanting walk opens two ways, the primes open a third one, and all of
+them end in one list.</figcaption>
+</figure>
+<p>Two collections, a hundred, or one for each number: if each has its
+list, all of them together have one. Rows of two numbers or of three
+have one, and even all the finite rows together. In the evening the
+porter read out what he had learned, and the cat went to sleep on the
+suitcase for room 907.</p>
+<div class="verse">
+<p><strong>The Long Shelf</strong></p>
+<div class="line-block">A recipe, written for cherry and plum,<br>
+A letter that says that your uncle will come,<br>
+A song with six verses, a ticket, a sign,<br>
+Each one has a number, and so has this line.<br>
+<br>
+For all of them stop at some letter, you see,<br>
+And what has a stop can be given a key.<br>
+But a drum that goes on, with no beat that is last,<br>
+Goes by every key as a train rushes past.</div>
+</div>
+<p>There was in fact a drum. A thin man with a drum on his back had
+stood in the door for some time and had listened to the last words. His
+patterns never stop, he said. Each has a beat for each number, and still
+he had a list of them on which not one was missing. Can there be such a
+list?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Two and a hundred.</strong> If each of finitely many
+collections is countable, then all their members together are
+countable.</p>
+<p><strong>Pairs.</strong> If
+<span class="tex">A</span>
+and
+<span class="tex">B</span>
+are countable, then the collection
+<span class="tex">A\times B</span>
+of all pairs
+<span class="tex">(a,b)</span>
+is countable. The same is true for rows of three, of four or of any
+fixed length.</p>
+<p><strong>One for each number.</strong> If
+<span class="tex">A_0,A_1,A_2,\dots</span>
+are countable, and a list is given for each of them, then all their
+members together,
+<span class="keep"><span class="tex">A_0\cup A_1\cup A_2\cup\dots</span>,</span>
+are countable. Member
+<span class="tex">n</span>
+of
+<span class="tex">A_k</span>
+gets the place
+<span class="keep"><span class="tex">\frac{(k+n)(k+n+1)}2+n</span>.</span></p>
+<p><strong>Finite rows.</strong> All finite rows of natural numbers
+together are countable. The row
+<span class="tex">a_1,a_2,\dots,a_r</span>
+has the key number
+</p>
+<div class="tex-d">2^{a_1+1}\cdot3^{a_2+1}\cdot5^{a_3+1}\cdots p_r^{\,a_r+1}.</div>
+</blockquote>
+<p>The sign
+<span class="tex">\cup</span>
+is read “together with”, and a member that is in two of the collections
+counts once. The sign
+<span class="tex">\times</span>
+between collections makes all pairs, the first from the left one and the
+second from the right one. The number
+<span class="tex">p_r</span>
+is the prime with the number
+<span class="keep"><span class="tex">r</span>,</span>
+so
+<span class="keep"><span class="tex">p_1=2</span>,</span>
+<span class="tex">p_2=3</span>
+and
+<span class="keep"><span class="tex">p_3=5</span>.</span>
+The word “finite” in the last part cannot be left out. An endless row
+has no last prime, and its product never comes to an end.</p>
+<p>For all pairs
+<span class="tex">(a,b)</span>
+one takes the two lists. The member
+<span class="tex">a</span>
+has some place
+<span class="tex">m</span>
+in the first,
+<span class="tex">b</span>
+has some place
+<span class="tex">n</span>
+in the second, and the pair
+<span class="tex">(m,n)</span>
+has its place on the slanting walk.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A hundred lists into one</td>
+<td>The house in the last two digits</td>
+<td>To mix a fixed number of lists</td>
+</tr>
+<tr>
+<td>A list for each number</td>
+<td>The walk that goes up at a slant</td>
+<td>To mix endlessly many lists</td>
+</tr>
+<tr>
+<td>A list for each one</td>
+<td>House 12, whose guests forgot their numbers</td>
+<td>To see what is needed before one begins</td>
+</tr>
+<tr>
+<td>Key number</td>
+<td>600 for CAB</td>
+<td>One number for a row of any finite length</td>
+</tr>
+<tr>
+<td>One more than the row says</td>
+<td>A zero that leaves a trace</td>
+<td>To tell 2, 0, 1 from 2, 0, 1, 0</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A hundred houses move in Oliver’s way. Where does the guest from
+house 58, room 3 go? Who sleeps in room 1250?</li>
+<li>There is a house for each number. Where does the guest from house 2,
+room 6 go? Who sleeps in room 30?</li>
+<li>Find the key number of the row 0, 0, 0 and the row with the key
+number 1620.</li>
+<li>Why is 42 not a key number?</li>
+<li>Someone says: “Each text is finite, so there are only finitely many
+texts.” In which step is the mistake?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Room 358. In room 1250 sleeps the guest from house 50, room 12.</li>
+<li>The sum is 8, so
+<span class="tex">8\cdot9/2=36</span>
+rooms come before, and
+<span class="keep"><span class="tex">36+6=42</span>.</span>
+Before room 30 there are 28 rooms with the sums 0 to 6, so the sum is 7
+and the old room is 2: house 5, room 2.</li>
+<li><span class="keep"><span class="tex">2\cdot3\cdot5=30</span>.</span>
+<span class="keep"><span class="tex">1620=2^2\cdot3^4\cdot5</span>,</span>
+so the row is 1, 3, 0.</li>
+<li><span class="tex">42=2\cdot3\cdot7</span>
+has a hole where the 5 should be.</li>
+<li>In the word “so”. Each text has an end, but there is no longest
+text: one can always add a letter. The texts are countable and
+infinite.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A proof from a friend.</strong> At the end of 1873 Georg
+Cantor asked Richard Dedekind in a letter if the numbers of the line can
+be paired with 0, 1, 2, 3 and so on. In his reply Dedekind proved that
+this is possible for all numbers that solve an equation with whole
+numbers, such as
+<span class="keep"><span class="tex">x^2=2</span>.</span>
+Such an equation is a finite row of numbers, and it has only finitely
+many solutions, so the row and the place of the solution among them name
+each such number. The result stood in Cantor’s paper of 1874, and it led
+to trouble between the two, because Cantor had used ideas of his
+partner.</p>
+<div class="source">
+<p>Source: Stanford Encyclopedia of Philosophy, “The Early Development
+of Set Theory”.</p>
+</div>
+<p><strong>Proofs with a number.</strong> In 1931 Kurt Gödel gave
+numbers to the formulas and proofs of a theory of numbers. A common way
+to do this uses powers of primes. In this way a sentence about numbers
+can speak about proofs. Today such numbers are called Gödel numbers.</p>
+<div class="source">
+<p>Source: Stanford Encyclopedia of Philosophy, “Kurt Gödel”.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/F1/10-03/">← 10.3 The Fractions Stand in a Queue</a><a href="/tales/read/F1/">The tales of F1</a><a rel="next" href="/tales/read/F1/10-05/">10.5 The List of All Drums →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.8.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

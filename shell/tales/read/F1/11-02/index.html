@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Plus Two, with Reasons: Math 3.0 Tales</title>
+<meta name="description" content="Three Plus Two, with Reasons, a tale of Math 3.0. The Kingdom of Why, chapter 11: The City Built from Nothing.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/F1/11-02/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/F1/11-02/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/F1/11-02/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/F1/11-02/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/F1/11-02/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/F1/">F1 · The Kingdom of Why</a> · Chapter 11. The City Built from Nothing</p>
+<h1>Three Plus Two, with Reasons</h1>
+</header>
+<div class="motto">
+<p>I went two doors from three and three doors from two, and both times
+I met the same dog.</p>
+<p>The postman of the new street</p>
+</div>
+<p>Oliver had three nails in his left pocket and two in his right
+pocket, and on Tuesday morning he paid them into the store of the clerk
+of the works. He wrote
+<span class="tex">3+2</span>
+on the slip. She took the nails and gave the slip back. The 3 was in
+order, and so was the 2, because both had been built on Monday from an
+empty box. But between them stood a little cross which nobody had
+delivered.</p>
+<p>So on this plain there were numbers and no sums. All that they had
+was the street of Monday: a first house, house
+<span class="keep"><span class="tex">0</span>,</span>
+and an arrow from each house to the next one. Three rules came with it.
+No two houses share a next house, house
+<span class="tex">0</span>
+is not the next house of any house, and there are no houses but those
+that one reaches from
+<span class="tex">0</span>
+step by step.</p>
+<p>Oliver put his hands into his empty pockets. What must one say to a
+street, so that it can add?</p>
+<h2 id="plus-in-two-lines">Plus in two lines</h2>
+<p>Alice wrote
+<span class="tex">s(3)</span>
+for the next house after house
+<span class="keep"><span class="tex">3</span>.</span>
+The letter
+<span class="tex">s</span>
+is short for “successor”, and
+<span class="keep"><span class="tex">s(3)=4</span>.</span>
+Then she remembered the bread of Monday. An endless street had been fed
+with two lines, one for house
+<span class="tex">0</span>
+and one for “the next house”. Perhaps plus could be had in the same way.
+To add
+<span class="tex">2</span>
+to
+<span class="tex">3</span>
+is to start at house
+<span class="tex">3</span>
+and to go two steps. So she needed one line for no step at all, and one
+line for one step more:</p>
+<div class="tex-d">\begin{aligned}m+0&amp;=m\\ m+s(n)&amp;=s(m+n)\end{aligned}</div>
+<p>The first line says: who goes no step stays where he is. The second
+line says: to go one step more than
+<span class="tex">n</span>
+steps, go the
+<span class="tex">n</span>
+steps, and then one more. Here is what the two lines make of Oliver’s
+slip, and of the same slip read backwards.</p>
+<table>
+<thead>
+<tr>
+<th>Three plus two</th>
+<th>Two plus three</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">3+0=3</span></td>
+<td><span class="tex">2+0=2</span></td>
+</tr>
+<tr>
+<td><span class="tex">3+1=s(3+0)=s(3)=4</span></td>
+<td><span class="tex">2+1=s(2+0)=s(2)=3</span></td>
+</tr>
+<tr>
+<td><span class="tex">3+2=s(3+1)=s(4)=5</span></td>
+<td><span class="tex">2+2=s(2+1)=s(3)=4</span></td>
+</tr>
+<tr>
+<td></td>
+<td><span class="tex">2+3=s(2+2)=s(4)=5</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 1. The two walks. They start at different houses, they have different lengths, and they end at the same door." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 225' width='700' height='225' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA street with two walks: from house 3 two steps, and from house 2 three steps. Both end at house 5%3C/title%3E%3Crect width='700' height='225' fill='%23fff'/%3E%3Crect x='35' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='29.96,109.76 56,89.6 82.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='56' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='133' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='127.96,109.76 154,89.6 180.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='154' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='231' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='225.96,109.76 252,89.6 278.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='252' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='329' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='323.96,109.76 350,89.6 376.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='350' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='427' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='421.96,109.76 448,89.6 474.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='448' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='525' y='109.76' width='42' height='30.24' rx='0' fill='%23cfe0ee' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='519.96,109.76 546,89.6 572.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='546' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='623' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='617.96,109.76 644,89.6 670.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='644' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Cpath d='M355 84C363 38 435 38 443 75' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' /%3E%3Cpolygon points='443,84 437,72 449,72' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M453 84C461 38 533 38 541 75' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' /%3E%3Cpolygon points='541,84 535,72 547,72' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='350' y='36' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3E3 + 2: start at 3%3C/text%3E%3Cpath d='M257 148C265 194 337 194 345 157' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='345,148 339,160 351,160' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M355 148C363 194 435 194 443 157' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='443,148 437,160 449,160' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M453 148C461 194 533 194 541 157' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='541,148 535,160 547,160' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='252' y='206' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E2 + 3: start at 2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The two walks. They start at
+different houses, they have different lengths, and they end at the same
+door.</figcaption>
+</figure>
+<p>There was the
+<span class="keep"><span class="tex">5</span>,</span>
+and each step of it had a reason. In the same way the two lines fill a
+whole table of sums. The first column is given by the first line, and
+each other cell is the next number after the cell on its left.</p>
+<figure>
+<img alt="Figure 2. The table of sums. The column under 0 comes from the first line. Each arrow is one use of the second line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe table of the sums for the numbers 0 to 4, with an arrow from each cell to the next one on the right%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Ctext x='153' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ 0%3C/text%3E%3Ctext x='98' y='89' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='120' y='64' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='153' y='89' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cline x1='190' y1='83' x2='201' y2='83' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='208,83 200,86.6 200,79.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='120' y='114' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='153' y='139' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cline x1='190' y1='133' x2='201' y2='133' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='208,133 200,136.6 200,129.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='120' y='164' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='153' y='189' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cline x1='190' y1='183' x2='201' y2='183' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='208,183 200,186.6 200,179.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='120' y='214' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='153' y='239' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='190' y1='233' x2='201' y2='233' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='208,233 200,236.6 200,229.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='120' y='264' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='153' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cline x1='190' y1='283' x2='201' y2='283' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='208,283 200,286.6 200,279.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='245' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ 1%3C/text%3E%3Ctext x='98' y='139' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='212' y='64' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='245' y='89' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cline x1='282' y1='83' x2='293' y2='83' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='300,83 292,86.6 292,79.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='212' y='114' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='245' y='139' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cline x1='282' y1='133' x2='293' y2='133' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='300,133 292,136.6 292,129.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='212' y='164' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='245' y='189' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='282' y1='183' x2='293' y2='183' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='300,183 292,186.6 292,179.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='212' y='214' width='66' height='38' rx='4' fill='%23d9730d' fill-opacity='0.4'/%3E%3Ctext x='245' y='239' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='282' y1='233' x2='293' y2='233' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='300,233 292,236.6 292,229.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='212' y='264' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='245' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Cline x1='282' y1='283' x2='293' y2='283' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='300,283 292,286.6 292,279.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='337' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ 2%3C/text%3E%3Ctext x='98' y='189' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='304' y='64' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='337' y='89' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cline x1='374' y1='83' x2='385' y2='83' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,83 384,86.6 384,79.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='304' y='114' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='337' y='139' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='374' y1='133' x2='385' y2='133' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,133 384,136.6 384,129.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='304' y='164' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='337' y='189' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cline x1='374' y1='183' x2='385' y2='183' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,183 384,186.6 384,179.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='304' y='214' width='66' height='38' rx='4' fill='%23d9730d' fill-opacity='0.4'/%3E%3Ctext x='337' y='239' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Cline x1='374' y1='233' x2='385' y2='233' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,233 384,236.6 384,229.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='304' y='264' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='337' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Cline x1='374' y1='283' x2='385' y2='283' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,283 384,286.6 384,279.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='429' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ 3%3C/text%3E%3Ctext x='98' y='239' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='396' y='64' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='429' y='89' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='466' y1='83' x2='477' y2='83' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='484,83 476,86.6 476,79.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='396' y='114' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='429' y='139' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cline x1='466' y1='133' x2='477' y2='133' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='484,133 476,136.6 476,129.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='396' y='164' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='429' y='189' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Cline x1='466' y1='183' x2='477' y2='183' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='484,183 476,186.6 476,179.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='396' y='214' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='429' y='239' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Cline x1='466' y1='233' x2='477' y2='233' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='484,233 476,236.6 476,229.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='396' y='264' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='429' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E7%3C/text%3E%3Cline x1='466' y1='283' x2='477' y2='283' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='484,283 476,286.6 476,279.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='521' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ 4%3C/text%3E%3Ctext x='98' y='289' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='488' y='64' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='521' y='89' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='488' y='114' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='521' y='139' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='488' y='164' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='521' y='189' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='488' y='214' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='521' y='239' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E7%3C/text%3E%3Crect x='488' y='264' width='66' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='521' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E8%3C/text%3E%3Crect x='120' y='332' width='18' height='18' rx='3' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='148' y='347' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe first line%3C/text%3E%3Cline x1='330' y1='341' x2='345' y2='341' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='352,341 344,344.6 344,337.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='362' y='347' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eone use of the second line%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The table of sums. The column
+under 0 comes from the first line. Each arrow is one use of the second
+line.</figcaption>
+</figure>
+<h2 id="oliver-has-checked-it">Oliver has checked it</h2>
+<p>Oliver was pleased that
+<span class="tex">3+2</span>
+and
+<span class="tex">2+3</span>
+gave the same. He had known it since he was four years old, and now he
+had checked it. He looked at the table and checked nine more pairs. For
+him the matter was settled: in a sum the order does not count.</p>
+<p>The clerk of the works asked him where he had read that. The two
+walks in Figure 1 are different walks. One starts at
+<span class="tex">3</span>
+and has two steps, the other starts at
+<span class="tex">2</span>
+and has three. The table shows that they meet for a few pairs. It is
+silent about
+<span class="keep"><span class="tex">58+71</span>,</span>
+and there are pairs that nobody will ever try.</p>
+<p>Professor Abel had listened from an upturned bucket. He said nothing
+against it. He only asked Alice to change one word in the second line:
+<em>for one step more, go <strong>two</strong> doors on.</em> She wrote
+a small circle for this new sum:</p>
+<div class="tex-d">\begin{aligned}m\circ0&amp;=m\\ m\circ s(n)&amp;=s(s(m\circ n))\end{aligned}</div>
+<p>These two lines are as good as the old ones. Like the two lines for
+the bread, they give each pair of numbers one result, and that was the
+thing which we took on trust in 11.1. And now look at the slip of
+Oliver.</p>
+<figure>
+<img alt="Figure 3. The rule with double steps. From house 3 two double steps lead to 7, and from house 2 three double steps lead to 8." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 235' width='700' height='235' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo walks with double steps: from house 3 to 5 and 7, and from house 2 to 4, 6 and 8%3C/title%3E%3Crect width='700' height='235' fill='%23fff'/%3E%3Crect x='29' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='23.96,109.76 50,89.6 76.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='50' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='104' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='98.96,109.76 125,89.6 151.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='125' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='179' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='173.96,109.76 200,89.6 226.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='200' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='254' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='248.96,109.76 275,89.6 301.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='275' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='329' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='323.96,109.76 350,89.6 376.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='350' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='404' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='398.96,109.76 425,89.6 451.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='425' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='479' y='109.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='473.96,109.76 500,89.6 526.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='500' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Crect x='554' y='109.76' width='42' height='30.24' rx='0' fill='%23cfe0ee' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='548.96,109.76 575,89.6 601.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='575' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='629' y='109.76' width='42' height='30.24' rx='0' fill='%23cfe0ee' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='623.96,109.76 650,89.6 676.04,109.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='650' y='131.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Cpath d='M280 86C288 30 412 30 420 77' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' /%3E%3Cpolygon points='420,86 414,74 426,74' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M430 86C438 30 562 30 570 77' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' /%3E%3Cpolygon points='570,86 564,74 576,74' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='269' y='30' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3E3 %E2%97%8B 2: start at 3%3C/text%3E%3Cpath d='M205 148C213 204 337 204 345 157' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='345,148 339,160 351,160' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M355 148C363 204 487 204 495 157' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='495,148 489,160 501,160' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M505 148C513 204 637 204 645 157' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='645,148 639,160 651,160' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='194' y='220' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E2 %E2%97%8B 3: start at 2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The rule with double steps.
+From house 3 two double steps lead to 7, and from house 2 three double
+steps lead to 8.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>With plus</th>
+<th>With
+<span class="tex">\circ</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3, then 2</td>
+<td><span class="tex">3+2=5</span></td>
+<td><span class="tex">3\circ2=3+2+2=7</span></td>
+</tr>
+<tr>
+<td>2, then 3</td>
+<td><span class="tex">2+3=5</span></td>
+<td><span class="tex">2\circ3=2+2+2+2=8</span></td>
+</tr>
+</tbody>
+</table>
+<p>So a sum that is made of two lines may well care about the order. If
+plus does not care, there must be a reason for it, and the reason must
+be in its own two lines.</p>
+<h2 id="three-chains-of-lamps">Three chains of lamps</h2>
+<p>They looked for the reason with the lamps of Chapter 7. To show
+something for all numbers
+<span class="keep"><span class="tex">n</span>,</span>
+one shows it for
+<span class="keep"><span class="tex">0</span>,</span>
+and one shows that each number hands it on to the next one. So there is
+one lamp for each
+<span class="keep"><span class="tex">n</span>,</span>
+and together they make a chain. Three chains were needed, one after the
+other.</p>
+<p><strong>The first chain:
+<span class="keep"><span class="tex">0+n=n</span>.</span></strong>
+This looks like the first line of plus, but that line has the
+<span class="tex">0</span>
+on the right: no steps, so one stays. Here the
+<span class="tex">0</span>
+is on the left: one starts at the very first house and goes
+<span class="tex">n</span>
+steps. For
+<span class="tex">n=0</span>
+it holds, since
+<span class="tex">0+0=0</span>
+by the first line. And if
+<span class="keep"><span class="tex">0+4=4</span>,</span>
+then
+<span class="keep"><span class="tex">0+5=s(0+4)=s(4)=5</span>.</span>
+The same words work for each
+<span class="keep"><span class="tex">n</span>:</span>
+if
+<span class="keep"><span class="tex">0+n=n</span>,</span>
+then</p>
+<div class="tex-d">0+s(n)=s(0+n)=s(n).</div>
+<figure>
+<img alt="Figure 4. The chain of lamps for 0 + n = n. The first lamp burns because of the first line, and each lamp lights the next one because of the second line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 220' width='700' height='220' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA row of lamps with the numbers 0 to 4. The first burns by the first line, and each one lights the next%3C/title%3E%3Crect width='700' height='220' fill='%23fff'/%3E%3Ccircle cx='90' cy='70' r='34' fill='%23f2c84b' opacity='.35'/%3E%3Cpolygon points='77,86 73,56 107,56 103,86' fill='%23fff3c4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='70,56 90,40 110,56' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M90 82C81 74 87 68 90 60C93 68 99 74 90 82Z' fill='%23d9730d' fill-opacity='1' /%3E%3Crect x='74' y='86' width='32' height='7' rx='0' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='90' y='124' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 + 0 = 0%3C/text%3E%3Cline x1='130' y1='70' x2='168' y2='70' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='178,70 167,74.95 167,65.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='154' y='156' fill='%232a6fbb' text-anchor='middle' font-size='14'%3Esecond line%3C/text%3E%3Cline x1='154' y1='140' x2='154' y2='82' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Ccircle cx='218' cy='70' r='34' fill='%23f2c84b' opacity='.35'/%3E%3Cpolygon points='205,86 201,56 235,56 231,86' fill='%23fff3c4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='198,56 218,40 238,56' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M218 82C209 74 215 68 218 60C221 68 227 74 218 82Z' fill='%23d9730d' fill-opacity='1' /%3E%3Crect x='202' y='86' width='32' height='7' rx='0' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='218' y='124' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 + 1 = 1%3C/text%3E%3Cline x1='258' y1='70' x2='296' y2='70' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='306,70 295,74.95 295,65.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='282' y='156' fill='%232a6fbb' text-anchor='middle' font-size='14'%3Esecond line%3C/text%3E%3Cline x1='282' y1='140' x2='282' y2='82' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Ccircle cx='346' cy='70' r='34' fill='%23f2c84b' opacity='.35'/%3E%3Cpolygon points='333,86 329,56 363,56 359,86' fill='%23fff3c4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='326,56 346,40 366,56' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M346 82C337 74 343 68 346 60C349 68 355 74 346 82Z' fill='%23d9730d' fill-opacity='1' /%3E%3Crect x='330' y='86' width='32' height='7' rx='0' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='346' y='124' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 + 2 = 2%3C/text%3E%3Cline x1='386' y1='70' x2='424' y2='70' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='434,70 423,74.95 423,65.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='410' y='156' fill='%232a6fbb' text-anchor='middle' font-size='14'%3Esecond line%3C/text%3E%3Cline x1='410' y1='140' x2='410' y2='82' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Ccircle cx='474' cy='70' r='34' fill='%23f2c84b' opacity='.35'/%3E%3Cpolygon points='461,86 457,56 491,56 487,86' fill='%23fff3c4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='454,56 474,40 494,56' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M474 82C465 74 471 68 474 60C477 68 483 74 474 82Z' fill='%23d9730d' fill-opacity='1' /%3E%3Crect x='458' y='86' width='32' height='7' rx='0' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='474' y='124' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 + 3 = 3%3C/text%3E%3Cline x1='514' y1='70' x2='552' y2='70' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='562,70 551,74.95 551,65.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='538' y='156' fill='%232a6fbb' text-anchor='middle' font-size='14'%3Esecond line%3C/text%3E%3Cline x1='538' y1='140' x2='538' y2='82' stroke='%232a6fbb' stroke-width='1' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Ccircle cx='602' cy='70' r='34' fill='%23f2c84b' opacity='.35'/%3E%3Cpolygon points='589,86 585,56 619,56 615,86' fill='%23fff3c4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='582,56 602,40 622,56' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M602 82C593 74 599 68 602 60C605 68 611 74 602 82Z' fill='%23d9730d' fill-opacity='1' /%3E%3Crect x='586' y='86' width='32' height='7' rx='0' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='602' y='124' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 + 4 = 4%3C/text%3E%3Cline x1='90' y1='180' x2='90' y2='146' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='90,136 94.95,147 85.05,147' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='90' y='202' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe first line%3C/text%3E%3Ctext x='676' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E...%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The chain of lamps for 0 + n =
+n. The first lamp burns because of the first line, and each lamp lights
+the next one because of the second line.</figcaption>
+</figure>
+<p><strong>The second chain:
+<span class="keep"><span class="tex">s(m)+n=s(m+n)</span>.</span></strong>
+If one starts one house further on, one arrives one house further on.
+Compare two rows of the table of sums:</p>
+<table>
+<thead>
+<tr>
+<th><span class="tex">n</span></th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">3+n</span></td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+</tr>
+<tr>
+<td><span class="tex">4+n</span></td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<p>At
+<span class="tex">n=0</span>
+the lower row is one ahead, because it starts one house further on. With
+each step both rows go one house on, so the lower row stays one ahead.
+In signs: suppose that the lamp of
+<span class="tex">n</span>
+burns, so that
+<span class="keep"><span class="tex">s(m)+n=s(m+n)</span>.</span>
+Then</p>
+<div class="tex-d">s(m)+s(n)=s(s(m)+n)=s(s(m+n))=s(m+s(n)).</div>
+<p>The first and the last step are the second line of plus, and the
+middle step is the lamp of
+<span class="keep"><span class="tex">n</span>.</span>
+For
+<span class="tex">m=3</span>
+and
+<span class="tex">n=2</span>
+this is
+<span class="keep"><span class="tex">4+3=s(4+2)=s(6)=s(3+3)</span>.</span>
+So the lamp of
+<span class="tex">s(n)</span>
+burns too.</p>
+<p><strong>The third chain:
+<span class="keep"><span class="tex">m+n=n+m</span>.</span></strong>
+Take
+<span class="tex">m=3</span>
+first. For
+<span class="tex">n=0</span>
+the claim is
+<span class="keep"><span class="tex">3+0=0+3</span>.</span>
+The left side is
+<span class="tex">3</span>
+by the first line of plus, and the right side is
+<span class="tex">3</span>
+by the first chain. Now suppose that the lamp of
+<span class="tex">n</span>
+burns, so that
+<span class="keep"><span class="tex">3+n=n+3</span>.</span>
+Then</p>
+<div class="tex-d">3+s(n)=s(3+n)=s(n+3)=s(n)+3.</div>
+<p>The first step is the second line of plus. The middle step is the
+lamp of
+<span class="keep"><span class="tex">n</span>.</span>
+The last step is the second chain, read from right to left. So the lamp
+of
+<span class="tex">s(n)</span>
+burns too. Nothing here needs the number
+<span class="keep"><span class="tex">3</span>,</span>
+and the same lines work for each
+<span class="keep"><span class="tex">m</span>.</span></p>
+<p>And the double steps? There the first chain breaks at once:
+<span class="keep"><span class="tex">0\circ0=0</span>,</span>
+but by the new second line
+<span class="keep"><span class="tex">0\circ1=s(s(0\circ0))=s(s(0))=2</span>,</span>
+and not
+<span class="keep"><span class="tex">1</span>.</span>
+So this proof is no proof for
+<span class="keep"><span class="tex">\circ</span>,</span>
+as it should be.</p>
+<h2 id="what-the-swap-is-good-for">What the swap is good for</h2>
+<p>The postman of the new street had to calculate
+<span class="keep"><span class="tex">2+97</span>.</span>
+Oliver offered to walk it. He started at house
+<span class="keep"><span class="tex">2</span>,</span>
+and Alice waited a moment, looked at the slip, turned it round, and
+started at house
+<span class="keep"><span class="tex">97</span>.</span></p>
+<div class="verse">
+<p><strong>Two Ways to Ninety-Nine</strong></p>
+<div class="line-block">He started out from number two<br>
+    To walk the ninety-seven.<br>
+He counted doors, as walkers do,<br>
+    And sat down at eleven.<br>
+<br>
+She turned the slip and read it so:<br>
+    From ninety-seven, two.<br>
+He still had eighty-eight to go<br>
+    When she called out, “I’m through!”<br>
+<br>
+Each sum may start at either door:<br>
+    The proof says that they meet.<br>
+Start at the door whose plate shows more,<br>
+    And you will spare your feet.</div>
+</div>
+<p>Every child who counts on from the larger number uses the third
+chain. It is allowed because it has been proved for all pairs, also for
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">97</span>.</span></p>
+<p>In the afternoon the clerk of the works got two more things for her
+store, and both were made of plus. <strong>Times</strong> has two lines
+again:
+<span class="keep"><span class="tex">m\cdot0=0</span>,</span>
+and
+<span class="keep"><span class="tex">m\cdot s(n)=m\cdot n+m</span>.</span>
+So
+<span class="tex">2\cdot3</span>
+is three walks of two steps, one behind the other, from house
+<span class="keep"><span class="tex">0</span>.</span></p>
+<figure>
+<img alt="Figure 5. Two times three: three walks of two steps each, from house 0. The numbers under the street are 2 times 1, 2 times 2 and 2 times 3." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 200' width='700' height='200' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree walks of two steps on the street, from 0 to 2, from 2 to 4 and from 4 to 6%3C/title%3E%3Crect width='700' height='200' fill='%23fff'/%3E%3Crect x='35' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='29.96,99.76 56,79.6 82.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='56' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='133' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='127.96,99.76 154,79.6 180.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='154' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='231' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='225.96,99.76 252,79.6 278.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='252' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='329' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='323.96,99.76 350,79.6 376.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='350' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='427' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='421.96,99.76 448,79.6 474.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='448' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='525' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='519.96,99.76 546,79.6 572.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='546' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='623' y='99.76' width='42' height='30.24' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8'/%3E%3Cpolygon points='617.96,99.76 644,79.6 670.04,99.76' fill='%23d9730d' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ctext x='644' y='121.88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Cpath d='M62 76C70 32 140 32 148 67' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' /%3E%3Cpolygon points='148,76 142,64 154,64' fill='%232a6fbb' fill-opacity='1'/%3E%3Cpath d='M160 76C168 32 238 32 246 67' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.8' /%3E%3Cpolygon points='246,76 240,64 252,64' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='64' y1='150' x2='244' y2='150' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='252' y='180' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3E2 %C2%B7 1 = 2%3C/text%3E%3Cpath d='M258 76C266 32 336 32 344 67' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='344,76 338,64 350,64' fill='%23d9730d' fill-opacity='1'/%3E%3Cpath d='M356 76C364 32 434 32 442 67' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.8' /%3E%3Cpolygon points='442,76 436,64 448,64' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='260' y1='150' x2='440' y2='150' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='448' y='180' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3E2 %C2%B7 2 = 4%3C/text%3E%3Cpath d='M454 76C462 32 532 32 540 67' fill='none' fill-opacity='1' stroke='%234d7c5a' stroke-width='2.8' /%3E%3Cpolygon points='540,76 534,64 546,64' fill='%234d7c5a' fill-opacity='1'/%3E%3Cpath d='M552 76C560 32 630 32 638 67' fill='none' fill-opacity='1' stroke='%234d7c5a' stroke-width='2.8' /%3E%3Cpolygon points='638,76 632,64 644,64' fill='%234d7c5a' fill-opacity='1'/%3E%3Cline x1='456' y1='150' x2='636' y2='150' stroke='%234d7c5a' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='644' y='180' fill='%234d7c5a' text-anchor='end' font-size='16' font-weight='600'%3E2 %C2%B7 3 = 6%3C/text%3E%3Ctext x='56' y='180' fill='%23666' text-anchor='middle' font-size='16'%3E2 %C2%B7 0 = 0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Two times three: three walks of
+two steps each, from house 0. The numbers under the street are 2 times
+1, 2 times 2 and 2 times 3.</figcaption>
+</figure>
+<p>And <strong>is at most</strong> needs no lines at all. We say
+<span class="tex">m\le n</span>
+if some walk leads from
+<span class="tex">m</span>
+to
+<span class="keep"><span class="tex">n</span>,</span>
+that is, if
+<span class="tex">n=m+k</span>
+for some number
+<span class="keep"><span class="tex">k</span>.</span>
+So
+<span class="keep"><span class="tex">3\le5</span>,</span>
+because
+<span class="keep"><span class="tex">5=3+2</span>.</span>
+And
+<span class="keep"><span class="tex">3\le3</span>,</span>
+because the walk may have no steps. That times does not care about the
+order either can be proved with lamps as well. The handbook does it in
+Section 11.2, and here we take it on trust.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. What lies on what. The swap lies on the first and the second chain, and they lie on the two lines of plus." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EPlanks: the swap lies on two chains, these lie on the two lines of plus and on the lamps of Chapter 7%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Crect x='160' y='8' width='380' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='38' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Em + n = n + m%3C/text%3E%3Ctext x='350' y='61' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe third chain%3C/text%3E%3Crect x='60' y='82' width='280' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='200' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0 + n = n%3C/text%3E%3Ctext x='200' y='135' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe first chain%3C/text%3E%3Crect x='360' y='82' width='280' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='500' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Es(m) + n = s(m + n)%3C/text%3E%3Ctext x='500' y='135' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe second chain%3C/text%3E%3Crect x='60' y='156' width='380' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='250' y='186' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe two lines of plus%3C/text%3E%3Ctext x='250' y='209' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno step, and one step more%3C/text%3E%3Crect x='460' y='156' width='180' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='550' y='186' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe lamps%3C/text%3E%3Ctext x='550' y='209' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EChapter 7%3C/text%3E%3Crect x='60' y='230' width='380' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='250' y='260' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERecursion on the street%3C/text%3E%3Ctext x='250' y='283' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etale 11.1%3C/text%3E%3Crect x='460' y='230' width='180' height='72' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='550' y='260' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERule 3%3C/text%3E%3Ctext x='550' y='283' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno other houses%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. What lies on what. The swap
+lies on the first and the second chain, and they lie on the two lines of
+plus.</figcaption>
+</figure>
+<p>Oliver got his slip back with a stamp on it. He was still thinking of
+the walks. Forward one could go from each house as far as one wanted. He
+stood at house
+<span class="tex">2</span>
+and tried to go five steps back, and after two steps he stood at house
+<span class="tex">0</span>
+with one foot in the air.</p>
+<p>Behind him the cat Euclid was sitting in front of the fish shop. He
+had two fish in his dish. On the door hung a slip which said that he
+owed five. Which house number has a cat like that?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>In a Peano system, plus and times are defined by recursion. For all
+<span class="tex">m</span>
+and
+<span class="tex">n</span>
+in
+<span class="keep"><span class="tex">\mathbb N</span>:</span></p>
+<p><span class="tex">m+0=m</span>
+and
+<span class="keep"><span class="tex">m+s(n)=s(m+n)</span>,</span></p>
+<p><span class="tex">m\cdot0=0</span>
+and
+<span class="keep"><span class="tex">m\cdot s(n)=m\cdot n+m</span>.</span></p>
+<p><strong>Lemma.</strong>
+<span class="tex">0+n=n</span>
+and
+<span class="keep"><span class="tex">s(m)+n=s(m+n)</span>.</span></p>
+<p><strong>Theorem.</strong>
+<span class="keep"><span class="tex">m+n=n+m</span>.</span></p>
+<p><strong>Order.</strong>
+<span class="tex">m\le n</span>
+means that
+<span class="tex">n=m+k</span>
+for some
+<span class="tex">k</span>
+in
+<span class="keep"><span class="tex">\mathbb N</span>.</span></p>
+<p><strong>Cancelling.</strong> If
+<span class="keep"><span class="tex">k+m=k+n</span>,</span>
+then
+<span class="keep"><span class="tex">m=n</span>.</span></p>
+</blockquote>
+<p>How to read the signs: in a definition by recursion the first line
+speaks about
+<span class="tex">0</span>
+and the second about “the next one”. With
+<span class="tex">n=0</span>
+the second line gives
+<span class="keep"><span class="tex">m+1=s(m+0)=s(m)</span>,</span>
+so “the next one” and “plus one” are the same from now on.</p>
+<p>Cancelling has a chain of its own, with one lamp for each
+<span class="keep"><span class="tex">k</span>.</span>
+For
+<span class="tex">k=0</span>
+it says that
+<span class="tex">m=n</span>
+if
+<span class="keep"><span class="tex">0+m=0+n</span>,</span>
+and this follows from the first chain. From
+<span class="tex">k</span>
+to
+<span class="keep"><span class="tex">s(k)</span>,</span>
+the second chain turns
+<span class="tex">s(k)+m=s(k)+n</span>
+into
+<span class="keep"><span class="tex">s(k+m)=s(k+n)</span>.</span>
+No two houses share a next house, so
+<span class="keep"><span class="tex">k+m=k+n</span>,</span>
+and the lamp of
+<span class="tex">k</span>
+says
+<span class="keep"><span class="tex">m=n</span>.</span>
+We need this in tale 11.3.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plus in two lines</td>
+<td>A walk from house
+<span class="tex">m</span>
+with
+<span class="tex">n</span>
+steps</td>
+<td>Build sums from “next”</td>
+</tr>
+<tr>
+<td>The table of sums</td>
+<td>Each cell is the next after its left neighbour</td>
+<td>Fill the sums one by one</td>
+</tr>
+<tr>
+<td>The double steps</td>
+<td>7 at one end and 8 at the other</td>
+<td>See that a sum may care about the order</td>
+</tr>
+<tr>
+<td>Zero on the left</td>
+<td>A walk from the first house</td>
+<td>The first chain of the proof</td>
+</tr>
+<tr>
+<td>The swap</td>
+<td>Two walks, one door</td>
+<td>Choose the shorter walk</td>
+</tr>
+<tr>
+<td>Times and “at most”</td>
+<td>Walks one behind the other</td>
+<td>Build more without new material</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Show from the two lines alone that
+<span class="keep"><span class="tex">2+2=4</span>.</span>
+How often do you use each line?</li>
+<li>A new rule has the lines
+<span class="tex">m\star0=0</span>
+and
+<span class="keep"><span class="tex">m\star s(n)=s(m\star n)</span>.</span>
+What are
+<span class="tex">3\star2</span>
+and
+<span class="keep"><span class="tex">2\star3</span>?</span></li>
+<li>You want to show with the lamps that
+<span class="tex">0\cdot n=0</span>
+for all
+<span class="keep"><span class="tex">n</span>.</span>
+What is the case
+<span class="keep"><span class="tex">n=0</span>,</span>
+and what does the step say?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">2+2=s(2+1)</span>,</span>
+<span class="tex">2+1=s(2+0)</span>
+and
+<span class="keep"><span class="tex">2+0=2</span>.</span>
+So
+<span class="keep"><span class="tex">2+2=s(s(2))=s(3)=4</span>.</span>
+The second line is used twice and the first line once.</li>
+<li>The result is always the second number, since the walk starts at
+<span class="tex">0</span>
+and has
+<span class="tex">n</span>
+steps. So
+<span class="tex">3\star2=2</span>
+and
+<span class="keep"><span class="tex">2\star3=3</span>,</span>
+and this rule does care about the order.</li>
+<li>The case
+<span class="tex">n=0</span>
+is
+<span class="keep"><span class="tex">0\cdot0=0</span>,</span>
+the first line of times. The step says: if
+<span class="keep"><span class="tex">0\cdot n=0</span>,</span>
+then
+<span class="keep"><span class="tex">0\cdot s(n)=0\cdot n+0=0+0=0</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A book without two times two.</strong> In 1930 Edmund Landau
+published <em>Grundlagen der Analysis</em>, a book that builds the
+numbers from Peano’s rules in 301 numbered theorems. In his preface he
+says that the multiplication table does not occur in it, not even
+<span class="keep"><span class="tex">2\cdot2=4</span>,</span>
+but he recommends this as an exercise. He also tells of an accident with
+plus. His assistant Grandjot gave the lectures from Landau’s notes and
+brought them back with an objection: the sum
+<span class="tex">x+y</span>
+had not been defined properly. Grandjot was right. That one may define a
+sum by two lines needs a proof of its own. Dr Kalmár in Szeged supplied
+a short one at the last minute.</p>
+<div class="source">
+<p>Source: E. Landau, prefaces to “Foundations of Analysis” (1930,
+English edition 1951), MacTutor History of Mathematics, University of St
+Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/F1/11-01/">← 11.1 Nothing, and the Next</a><a href="/tales/read/F1/">The tales of F1</a><a rel="next" href="/tales/read/F1/11-03/">11.3 The Book of Debts →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.8.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
