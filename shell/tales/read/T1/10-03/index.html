@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Large Number in the Middle: Math 3.0 Tales</title>
+<meta name="description" content="The Large Number in the Middle, a tale of Math 3.0. The Secret Life of Numbers, chapter 10: The Road That Gets Lonelier.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/T1/10-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/T1/10-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/T1/10-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/T1/10-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/T1/10-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/T1/">T1 · The Secret Life of Numbers</a> · Chapter 10. The Road That Gets Lonelier</p>
+<h1>The Large Number in the Middle</h1>
+</header>
+<div class="motto">
+<p>There were two of us upstairs and two of us downstairs, and now I
+have the whole evening free.</p>
+<p>A seven</p>
+</div>
+<p>Tullakarr once had twenty lamps on her cart and oil for ten, and as
+she likes to do a thing properly, she decided to try all the ways. Each
+evening she would light another ten of the twenty. She told this to
+Alice as an old plan which had come to nothing. There are
+<span class="tex">\text{184,756}</span>
+ways, the binomial coefficient
+<span class="keep"><span class="tex">\binom{20}{10}</span>,</span>
+so it would have taken her 506 years, and after the first week her knees
+had objected.</p>
+<p>It was this number that had surprised Alice at the end of the last
+tale. Its primes are</p>
+<div class="tex-d">\text{184,756}=2^2\cdot11\cdot13\cdot17\cdot19,</div>
+<p>and between stone 10 and stone 20 there are exactly the houses 11,
+13, 17 and 19. All of them are in the number, and each of them once. The
+houses 3, 5 and 7, who are so much nearer, are missing. If this was not
+an accident, the number is a list of houses that nobody has had to
+write.</p>
+<h2 id="how-large-is-it">How large is it?</h2>
+<p>Before one lets a number do a job, one should know its size. Alice
+wrote down the whole row to which it belongs: the ways to light 0 lamps
+of 20, 1 lamp, 2 lamps and so on up to 20.</p>
+<figure>
+<img alt="Figure 1. The 21 numbers of row 20. They grow up to the middle and become small again in the same way." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars for the 21 numbers of row 20. The largest is 184,756 in the middle%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='24' y='270' width='26' height='1' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='37' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Crect x='55' y='269.98' width='26' height='1' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='68' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Crect x='86' y='269.76' width='26' height='1' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='99' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Crect x='117' y='268.58' width='26' height='1.42' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='130' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Crect x='148' y='263.97' width='26' height='6.03' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='161' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Crect x='179' y='250.7' width='26' height='19.3' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='192' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Crect x='210' y='221.75' width='26' height='48.25' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='223' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Crect x='241' y='173.5' width='26' height='96.5' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='254' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Crect x='272' y='113.18' width='26' height='156.82' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='285' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Crect x='303' y='60.91' width='26' height='209.09' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='316' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E9%3C/text%3E%3Crect x='334' y='40' width='26' height='230' rx='0' fill='%23d9730d' fill-opacity='0.9'/%3E%3Ctext x='347' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E10%3C/text%3E%3Crect x='365' y='60.91' width='26' height='209.09' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='378' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E11%3C/text%3E%3Crect x='396' y='113.18' width='26' height='156.82' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='409' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E12%3C/text%3E%3Crect x='427' y='173.5' width='26' height='96.5' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='440' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E13%3C/text%3E%3Crect x='458' y='221.75' width='26' height='48.25' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='471' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E14%3C/text%3E%3Crect x='489' y='250.7' width='26' height='19.3' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='502' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E15%3C/text%3E%3Crect x='520' y='263.97' width='26' height='6.03' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='533' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E16%3C/text%3E%3Crect x='551' y='268.58' width='26' height='1.42' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='564' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E17%3C/text%3E%3Crect x='582' y='269.76' width='26' height='1' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='595' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E18%3C/text%3E%3Crect x='613' y='269.98' width='26' height='1' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='626' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E19%3C/text%3E%3Crect x='644' y='270' width='26' height='1' rx='0' fill='%232a6fbb' fill-opacity='0.9'/%3E%3Ctext x='657' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='16' y1='270' x2='684' y2='270' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='347' y='28' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E184,756%3C/text%3E%3Ctext x='347' y='318' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Elamps that burn%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The 21 numbers of row 20. They
+grow up to the middle and become small again in the same
+way.</figcaption>
+</figure>
+<p>The number for ten lamps is the largest. Why? Take
+<span class="tex">k</span>
+lamps that burn and light one more. There are
+<span class="tex">20-k</span>
+dark lamps for this. But each set of
+<span class="tex">k+1</span>
+lamps comes up
+<span class="tex">k+1</span>
+times in this way, because any of its lamps can be the last one lit. So,
+from one number of the row to the next, one multiplies by
+<span class="tex">20-k</span>
+and divides by
+<span class="keep"><span class="tex">k+1</span>.</span>
+As long as fewer than half of the lamps burn, more is multiplied than
+divided. After the middle it is the other way round.</p>
+<p>And the sum of the whole row is known without a sum. Each of the
+twenty lamps is on or off, which makes
+<span class="tex">2^{20}=4^{10}=\text{1,048}{,}576</span>
+pictures of the cart. So the number in the middle is smaller than
+<span class="keep"><span class="tex">4^{10}</span>.</span>
+But it cannot be much smaller. The first and the last number of the row
+are both 1. Put these two together as one part. Then the 21 numbers have
+become 20 parts. The largest part is at least the average, so it is at
+least
+<span class="keep"><span class="tex">4^{10}/20</span>,</span>
+about
+<span class="keep"><span class="tex">\text{52,429}</span>.</span></p>
+<p>There was nothing special about 20. For
+<span class="tex">2n</span>
+lamps the same sentence gives</p>
+<div class="tex-d">\frac{4^n}{2n}\le\binom{2n}n&lt;4^n.</div>
+<table>
+<thead>
+<tr>
+<th>Lamps
+<span class="tex">2n</span></th>
+<th>At least</th>
+<th>The number in the middle</th>
+<th>Less than</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6</td>
+<td>10.7</td>
+<td>20</td>
+<td>64</td>
+</tr>
+<tr>
+<td>20</td>
+<td>52,429</td>
+<td>184,756</td>
+<td>1,048,576</td>
+</tr>
+<tr>
+<td>60</td>
+<td><span class="tex">1.9\cdot10^{16}</span></td>
+<td><span class="tex">1.18\cdot10^{17}</span></td>
+<td><span class="tex">1.2\cdot10^{18}</span></td>
+</tr>
+</tbody>
+</table>
+<p>The factor
+<span class="tex">2n</span>
+between the two sides looks like a lot, but beside
+<span class="tex">4^n</span>
+it is small change. Four to the power of 30 has nineteen digits, and 60
+has two.</p>
+<h2 id="upstairs-and-downstairs">Upstairs and downstairs</h2>
+<p>Now to the inhabitants. The number is a fraction,</p>
+<div class="tex-d">\binom{20}{10}=\frac{1\cdot2\cdot3\cdots20}{(1\cdot2\cdots10)\cdot(1\cdot2\cdots10)},</div>
+<p>and Alice drew it as a house. Upstairs live the numbers 1 to 20.
+Downstairs there are two flats, and in each of them live the numbers 1
+to 10. When somebody from upstairs meets the same prime from downstairs
+on the stairs, they bow to each other and both are gone. This is called
+cancelling. Whoever meets nobody stays, and the product of those who
+stay is our number.</p>
+<figure>
+<img alt="Figure 2. The fraction as a house. The orange primes are only upstairs and stay. The seven is there twice, but it also lives in both flats. The 15 with the dashed ring comes down as a 3 and a 5." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 372' width='700' height='372' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA house with the numbers 1 to 20 upstairs and twice 1 to 10 downstairs. 11, 13, 17 and 19 are orange%3C/title%3E%3Crect width='700' height='372' fill='%23fff'/%3E%3Cpolygon points='20,92 350,14 680,92' fill='%23cfc8b6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='40' y='92' width='620' height='132' rx='0' fill='%23e9e4d8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='40' y='224' width='310' height='118' rx='0' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='350' y='224' width='310' height='118' rx='0' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='350' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eupstairs%3C/text%3E%3Crect x='62' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='85' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='120' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='143' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='178' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='201' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='236' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='259' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='294' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='317' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='352' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='375' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='410' y='112' width='46' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='433' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='468' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='491' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E8%3C/text%3E%3Crect x='526' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='549' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E9%3C/text%3E%3Crect x='584' y='112' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='607' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='62' y='166' width='46' height='40' rx='4' fill='%23d9730d' fill-opacity='0.65'/%3E%3Ctext x='85' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Crect x='120' y='166' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='143' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E12%3C/text%3E%3Crect x='178' y='166' width='46' height='40' rx='4' fill='%23d9730d' fill-opacity='0.65'/%3E%3Ctext x='201' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E13%3C/text%3E%3Crect x='236' y='166' width='46' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='259' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E14%3C/text%3E%3Crect x='294' y='166' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='317' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E15%3C/text%3E%3Crect x='291' y='163' width='52' height='46' rx='8' fill='none' stroke='%232b2b2b' stroke-width='2' stroke-dasharray='5 4'/%3E%3Crect x='352' y='166' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='375' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E16%3C/text%3E%3Crect x='410' y='166' width='46' height='40' rx='4' fill='%23d9730d' fill-opacity='0.65'/%3E%3Ctext x='433' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E17%3C/text%3E%3Crect x='468' y='166' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='491' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E18%3C/text%3E%3Crect x='526' y='166' width='46' height='40' rx='4' fill='%23d9730d' fill-opacity='0.65'/%3E%3Ctext x='549' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E19%3C/text%3E%3Crect x='584' y='166' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='607' y='192' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E20%3C/text%3E%3Crect x='54' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='77' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='112' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='135' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='170' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='193' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='228' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='251' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='286' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='309' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='54' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='77' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='112' y='286' width='46' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='135' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='170' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='193' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E8%3C/text%3E%3Crect x='228' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='251' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E9%3C/text%3E%3Crect x='286' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='309' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Crect x='364' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='387' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='422' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='445' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='480' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='503' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='538' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='561' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='596' y='236' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='619' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='364' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='387' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='422' y='286' width='46' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.4'/%3E%3Ctext x='445' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='480' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='503' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E8%3C/text%3E%3Crect x='538' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='561' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E9%3C/text%3E%3Crect x='596' y='286' width='46' height='40' rx='4' fill='%23e6e6e6' fill-opacity='0.55'/%3E%3Ctext x='619' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Ctext x='350' y='363' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Edownstairs%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The fraction as a house. The
+orange primes are only upstairs and stay. The seven is there twice, but
+it also lives in both flats. The 15 with the dashed ring comes down as a
+3 and a 5.</figcaption>
+</figure>
+<p>Take 13. Upstairs it is there once, in the number 13 itself. The next
+multiple of it would be 26, and this is too large for the house.
+Downstairs there is no 13 at all, because each flat goes only up to 10.
+So 13 meets nobody, and stays. The same is true for 11, 17 and 19, and
+for each prime
+<span class="tex">p</span>
+between
+<span class="tex">n</span>
+and
+<span class="keep"><span class="tex">2n</span>:</span>
+it is upstairs, its double is not, and downstairs there is no multiple
+of it. Such a prime is in
+<span class="tex">\binom{2n}n</span>
+exactly once. The list of houses was no accident.</p>
+<p>Oliver now expected 15 to be in the number too, since it lives
+between 10 and 20 like the others. But
+<span class="tex">\text{184,756}</span>
+cannot be divided by 15. He looked for it on the stairs and found out
+what had happened. It had come down as a 3 and a 5, separately, and each
+of them had met somebody. That can happen only to a composite number. A
+prime cannot be taken apart, so it can only be cancelled by itself.</p>
+<h2 id="the-seven-who-met-themselves">The seven who met themselves</h2>
+<p>There was one house that Alice had looked forward to, and that was 7.
+It is a prime, it is near, and it is upstairs twice, in 7 and in 14. She
+waited for it, and nobody came.</p>
+<div class="verse">
+<p><strong>Four Sevens</strong></p>
+<div class="line-block">Two Sevens on the upper floor<br>
+    Had dressed themselves to dine.<br>
+Two other Sevens, down below,<br>
+    Were looking just as fine.<br>
+<br>
+They met half-way and made a bow,<br>
+    And vanished, four in all.<br>
+The soup went cold. Eleven ate<br>
+    With Thirteen in the hall.<br>
+<br>
+“How rude,” Eleven said, “to go!”<br>
+    “How lucky,” Thirteen said,<br>
+“That neither flat down there has got<br>
+    A Thirteen in its bed.”</div>
+</div>
+<p>Two upstairs, and one in each flat:
+<span class="keep"><span class="tex">2-1-1=0</span>.</span>
+This will happen to each prime for which
+<span class="tex">p</span>
+and
+<span class="tex">2p</span>
+fit into
+<span class="keep"><span class="tex">2n</span>,</span>
+but
+<span class="tex">3p</span>
+does not. If
+<span class="tex">3p</span>
+is larger than
+<span class="keep"><span class="tex">2n</span>,</span>
+then
+<span class="tex">p</span>
+is larger than
+<span class="keep"><span class="tex">\frac23n</span>.</span>
+So these are the primes between
+<span class="tex">\frac23n</span>
+and
+<span class="keep"><span class="tex">n</span>.</span>
+If you think of the road up to stone
+<span class="keep"><span class="tex">2n</span>,</span>
+then this is the piece from one third of the road to one half of it. For
+<span class="tex">n\ge3</span>
+no prime from this piece is in
+<span class="keep"><span class="tex">\binom{2n}n</span>.</span>
+(For
+<span class="tex">n=2</span>
+there is a small quarrel, because then the 4 upstairs brings two twos,
+and
+<span class="tex">\binom42=6</span>
+keeps one of them.)</p>
+<p>So there are houses that are certainly in the number, and there are
+houses that are certainly not in it. This second part looks like a
+curiosity. In the tale after the next one, a whole proof will stand on
+it.</p>
+<h2 id="each-row-leaves-nothing-or-one">Each row leaves nothing or
+one</h2>
+<p>What about the small primes? They come with their powers. In the tale
+of the gate we counted the twos in a factorial by rows: the multiples of
+2, then the multiples of 4, of 8 and so on. Here we do this upstairs and
+downstairs.</p>
+<table>
+<thead>
+<tr>
+<th>Prime</th>
+<th>Upstairs, up to 20</th>
+<th>Downstairs, twice up to 10</th>
+<th>What stays</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>10 + 5 + 2 + 1</td>
+<td>10 + 4 + 2 + 0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>6 + 2</td>
+<td>6 + 2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>4</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>11</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Read the row of the 2, term by term.
+<span class="keep"><span class="tex">10-10=0</span>,</span>
+then
+<span class="keep"><span class="tex">5-4=1</span>,</span>
+then
+<span class="keep"><span class="tex">2-2=0</span>,</span>
+then
+<span class="keep"><span class="tex">1-0=1</span>.</span>
+Each time the difference is 0 or 1, and never more. This has a simple
+reason. Let
+<span class="tex">m</span>
+be 2, 4, 8 or any other number, and count its multiples up to
+<span class="keep"><span class="tex">n</span>.</span>
+Suppose that there are
+<span class="tex">q</span>
+of them, and that a piece is left over at the end which is shorter than
+<span class="keep"><span class="tex">m</span>.</span>
+Now lay this road twice, one after the other, to get the road up to
+<span class="keep"><span class="tex">2n</span>.</span>
+There are
+<span class="tex">2q</span>
+whole pieces, and two ends. Two ends that are each shorter than
+<span class="tex">m</span>
+may together give one more piece of length
+<span class="keep"><span class="tex">m</span>,</span>
+but they cannot give two.</p>
+<figure>
+<img alt="Figure 3. The road up to n twice, with pieces of length m. The two ends together can give one more piece, and never two." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo equal roads with whole pieces and an end each, and below them the two ends together%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='32' y='62' width='75' height='36' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='70' y='86' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Crect x='110' y='62' width='75' height='36' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='148' y='86' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Crect x='188' y='62' width='75' height='36' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='226' y='86' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Crect x='266' y='62' width='57' height='36' rx='3' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='295' y='86' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3Eend%3C/text%3E%3Cline x1='32' y1='126' x2='323' y2='126' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='32' y1='120' x2='32' y2='132' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='323' y1='120' x2='323' y2='132' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='177.5' y='158' fill='%232b2b2b' text-anchor='middle' font-size='15'%3En%3C/text%3E%3Crect x='326' y='62' width='75' height='36' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='364' y='86' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Crect x='404' y='62' width='75' height='36' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='442' y='86' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Crect x='482' y='62' width='75' height='36' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='520' y='86' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Crect x='560' y='62' width='57' height='36' rx='3' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='589' y='86' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3Eend%3C/text%3E%3Cline x1='326' y1='126' x2='617' y2='126' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='326' y1='120' x2='326' y2='132' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='617' y1='120' x2='617' y2='132' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='471.5' y='158' fill='%232b2b2b' text-anchor='middle' font-size='15'%3En%3C/text%3E%3Cline x1='296' y1='104' x2='276.59' y2='176.34' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='274,186 272.07,174.09 281.63,176.66' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='586' y1='104' x2='357.45' y2='182.74' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='348,186 356.79,177.74 360.01,187.1' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='250' y='192' width='59' height='36' rx='3' fill='%23d9730d' fill-opacity='0.8'/%3E%3Crect x='310' y='192' width='59' height='36' rx='3' fill='%23d9730d' fill-opacity='0.8'/%3E%3Crect x='250' y='192' width='78' height='36' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='289' y='250' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Em%3C/text%3E%3Ctext x='350' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eup to 2n%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The road up to n twice, with
+pieces of length m. The two ends together can give one more piece, and
+never two.</figcaption>
+</figure>
+<p>So each row gives at most one factor
+<span class="keep"><span class="tex">p</span>.</span>
+And how many rows are there? Only the powers
+<span class="tex">p,p^2,p^3</span>
+and so on that are not larger than
+<span class="tex">2n</span>
+have a multiple in the house. If the last of them is
+<span class="keep"><span class="tex">p^r</span>,</span>
+there are
+<span class="tex">r</span>
+rows, and
+<span class="tex">p</span>
+is in the number at most
+<span class="tex">r</span>
+times. That means:</p>
+<div class="tex-d">\text{if }p^k\text{ divides }\binom{2n}n,\text{ then }p^k\le2n.</div>
+<p>The number
+<span class="tex">\binom{60}{30}</span>
+has eighteen digits, and
+<span class="tex">2^{50}</span>
+has sixteen, so by its size alone the number would have room for a power
+like that. It has only
+<span class="keep"><span class="tex">2^4=16</span>,</span>
+and we knew before we looked that it cannot have more than
+<span class="keep"><span class="tex">2^5=32</span>.</span>
+No prime can bring a large power into this number.</p>
+<p>One more thing follows. If
+<span class="tex">p</span>
+is larger than
+<span class="keep"><span class="tex">\sqrt{2n}</span>,</span>
+then already
+<span class="tex">p^2</span>
+is too large, and there is only one row. Such a prime is there once or
+not at all.</p>
+<h2 id="a-map-of-the-inhabitants">A map of the inhabitants</h2>
+<p>Now all houses up to stone
+<span class="tex">2n</span>
+have their place on one map. Alice drew it for
+<span class="keep"><span class="tex">n=30</span>.</span></p>
+<figure>
+<img alt="Figure 4. All primes up to 60, and what the number for 30 of 60 lamps does with them. The number in a full lamp says how often the prime is in it. An empty lamp says that it is not. The two shaded parts are the last third before 30 and the second half of the road." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 260' width='700' height='260' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA row of lamps for the primes up to 60 with the exponents in the binomial coefficient of 60 and 30%3C/title%3E%3Crect width='700' height='260' fill='%23fff'/%3E%3Cline x1='34' y1='96' x2='34' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='34' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='34' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='34' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Ctext x='34' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cline x1='73' y1='96' x2='73' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='73' cy='78' r='17' fill='%23fff'/%3E%3Ccircle cx='73' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='73' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='112' y1='96' x2='112' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='112' cy='78' r='17' fill='%23fff'/%3E%3Ccircle cx='112' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='112' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Cline x1='151' y1='96' x2='151' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='151' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='151' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='151' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='151' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E7%3C/text%3E%3Cline x1='190' y1='96' x2='190' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='190' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='190' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='190' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='190' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E11%3C/text%3E%3Cline x1='229' y1='96' x2='229' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='229' cy='78' r='17' fill='%23fff'/%3E%3Ccircle cx='229' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='229' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E13%3C/text%3E%3Cline x1='268' y1='96' x2='268' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='268' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='268' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='268' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='268' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E17%3C/text%3E%3Cline x1='307' y1='96' x2='307' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='307' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='307' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='307' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='307' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E19%3C/text%3E%3Crect x='326.4' y='34' width='39.2' height='142' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='346' y1='96' x2='346' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='346' cy='78' r='17' fill='%23fff'/%3E%3Ccircle cx='346' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='346' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E23%3C/text%3E%3Crect x='365.4' y='34' width='39.2' height='142' rx='0' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Cline x1='385' y1='96' x2='385' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='385' cy='78' r='17' fill='%23fff'/%3E%3Ccircle cx='385' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='385' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E29%3C/text%3E%3Crect x='404.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='424' y1='96' x2='424' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='424' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='424' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='424' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='424' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E31%3C/text%3E%3Crect x='443.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='463' y1='96' x2='463' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='463' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='463' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='463' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='463' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E37%3C/text%3E%3Crect x='482.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='502' y1='96' x2='502' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='502' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='502' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='502' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='502' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E41%3C/text%3E%3Crect x='521.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='541' y1='96' x2='541' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='541' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='541' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='541' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='541' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E43%3C/text%3E%3Crect x='560.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='580' y1='96' x2='580' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='580' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='580' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='580' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='580' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E47%3C/text%3E%3Crect x='599.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='619' y1='96' x2='619' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='619' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='619' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='619' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='619' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E53%3C/text%3E%3Crect x='638.4' y='34' width='39.2' height='142' rx='0' fill='%23d9730d' fill-opacity='0.16'/%3E%3Cline x1='658' y1='96' x2='658' y2='140' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='658' cy='78' r='17' fill='%23f6c945'/%3E%3Ccircle cx='658' cy='78' r='17' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='658' y='84' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Ctext x='658' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E59%3C/text%3E%3Cline x1='14' y1='140' x2='686' y2='140' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='365' y='24' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Enot in it%3C/text%3E%3Ctext x='541' y='24' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ein it, exactly once%3C/text%3E%3Ccircle cx='90' cy='218' r='15' fill='%23f6c945'/%3E%3Ccircle cx='90' cy='218' r='15' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='90' y='224' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='116' y='223' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ein it, as many times as the lamp says%3C/text%3E%3Ccircle cx='470' cy='218' r='15' fill='%23fff'/%3E%3Ccircle cx='470' cy='218' r='15' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='470' y='224' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%3C/text%3E%3Ctext x='496' y='223' fill='%232b2b2b' text-anchor='start' font-size='15'%3Enot in it%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. All primes up to 60, and what
+the number for 30 of 60 lamps does with them. The number in a full lamp
+says how often the prime is in it. An empty lamp says that it is not.
+The two shaded parts are the last third before 30 and the second half of
+the road.</figcaption>
+</figure>
+<p>The number is
+<span class="keep"><span class="tex">\binom{60}{30}=\text{118,264}{,}\text{581,564}{,}\text{861,424}</span>.</span>
+Nobody has to try any divisor to find its primes. In the second half of
+the road, from 31 to 59, each house is there once. Between 20 and 30
+there are the houses 23 and 29, and neither is in it. In the first
+third, each prime above
+<span class="tex">\sqrt{60}\approx7.7</span>
+is there once or not at all, and one sees in its only row which it is.
+For the 2, 3, 5 and 7 the power is at most 60.</p>
+<figure>
+<img alt="Figure 5. The four parts of the road up to 2n. The dashed line is at the square root of 2n." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA road with four parts: up to the root of 2n, up to 2n/3, up to n, up to 2n%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Crect x='30' y='92' width='130' height='46' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Crect x='160' y='92' width='83' height='46' rx='0' fill='%232a6fbb' fill-opacity='0.15'/%3E%3Crect x='243' y='92' width='107' height='46' rx='0' fill='%23f5f1e8' fill-opacity='0.45'/%3E%3Crect x='350' y='92' width='320' height='46' rx='0' fill='%23d9730d' fill-opacity='0.55'/%3E%3Cline x1='30' y1='138' x2='670' y2='138' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='30' y1='84' x2='30' y2='146' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='30' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='160' y1='84' x2='160' y2='146' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Ctext x='160' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%9A2n%3C/text%3E%3Cline x1='243' y1='84' x2='243' y2='146' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='243' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2n/3%3C/text%3E%3Cline x1='350' y1='84' x2='350' y2='146' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='350' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3En%3C/text%3E%3Cline x1='670' y1='84' x2='670' y2='146' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='670' y='168' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2n%3C/text%3E%3Ctext x='95' y='40' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Epower at most 2n%3C/text%3E%3Ctext x='201' y='206' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eonce or not at all%3C/text%3E%3Ctext x='296' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Enot in it%3C/text%3E%3Ctext x='510' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ein it, exactly once%3C/text%3E%3Cline x1='95' y1='48' x2='95' y2='88' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='201' y1='190' x2='201' y2='142' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='296' y1='72' x2='296' y2='88' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='510' y1='72' x2='510' y2='88' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The four parts of the road up
+to 2n. The dashed line is at the square root of 2n.</figcaption>
+</figure>
+<p>What Alice liked most was that the two halves of the work were
+separate. She had found the size without a single prime, and the primes
+without working the number out. So the two results can be compared, and
+something new may come of it.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. One number, seen from two sides." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA number with its size on the left and its primes on the right%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='250' y='84' width='200' height='74' rx='8' fill='%23f5f1e8' fill-opacity='0.5' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='350' y='116' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe number in the middle%3C/text%3E%3Ctext x='350' y='144' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E184,756%3C/text%3E%3Ctext x='110' y='36' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EIts size%3C/text%3E%3Ctext x='578' y='36' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EIts primes%3C/text%3E%3Crect x='20' y='66' width='180' height='44' rx='6' fill='%232a6fbb' fill-opacity='0.18'/%3E%3Ctext x='110' y='93' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eat least 4%E2%81%BF/(2n)%3C/text%3E%3Cline x1='204' y1='88' x2='234.88' y2='101.9' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='244,106 231.94,106 236,96.97' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='20' y='130' width='180' height='44' rx='6' fill='%232a6fbb' fill-opacity='0.18'/%3E%3Ctext x='110' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eless than 4%E2%81%BF%3C/text%3E%3Cline x1='204' y1='152' x2='234.72' y2='139.71' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='244,136 235.63,144.68 231.95,135.49' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='488' y='56' width='200' height='42' rx='6' fill='%23d9730d' fill-opacity='0.22'/%3E%3Ctext x='588' y='82' fill='%232b2b2b' text-anchor='middle' font-size='15'%3En to 2n: each once%3C/text%3E%3Cline x1='484' y1='77' x2='463.73' y2='93.65' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='456,100 461.36,89.19 467.64,96.84' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='488' y='112' width='200' height='42' rx='6' fill='%23d9730d' fill-opacity='0.22'/%3E%3Ctext x='588' y='138' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2n/3 to n: none%3C/text%3E%3Cline x1='484' y1='133' x2='465.19' y2='124.94' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='456,121 468.06,120.78 464.16,129.88' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='488' y='168' width='200' height='42' rx='6' fill='%23d9730d' fill-opacity='0.22'/%3E%3Ctext x='588' y='194' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Epowers: at most 2n%3C/text%3E%3Cline x1='484' y1='189' x2='461.12' y2='150.59' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='456,142 465.88,148.92 457.38,153.98' fill='%238a8a8a' fill-opacity='1'/%3E%3Cg transform='translate(350 232) scale(0.7 0.7)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Cline x1='240' y1='233' x2='460' y2='233' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. One number, seen from two
+sides.</figcaption>
+</figure>
+<p>Tullakarr lit ten of her twenty lamps, the same ten as always, and
+Oliver read aloud what he had written on the side of the cart:</p>
+<div class="verse">
+<p><strong>Who Is at Home</strong></p>
+<div class="line-block">The middle number, large and stout,<br>
+Has many primes, and leaves some out.<br>
+Look at the road: the second half<br>
+Is all at home. You hear them laugh.<br>
+<br>
+From one third to the half, they go<br>
+In pairs with those who live below.<br>
+The small ones bring their powers, and then<br>
+No power goes beyond two n.<br>
+<br>
+Its size? Take fours, n in a row,<br>
+And multiply. It stays below.<br>
+Divide by two n, and compare:<br>
+Our number is at least that share.</div>
+</div>
+<p>The professor looked at the cart for a while. The number in the
+middle must be larger than all the houses in its second half multiplied
+together, he said, because they are all in it. And it is less than
+<span class="keep"><span class="tex">4^n</span>.</span>
+How many houses can one squeeze under such a lid?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>For
+<span class="tex">n\ge1</span>
+let
+<span class="keep"><span class="tex">\displaystyle N=\binom{2n}n=\frac{(2n)!}{n!\,n!}</span>.</span>
+Then
+<span class="keep"><span class="tex">\dfrac{4^n}{2n}\le N&lt;4^n</span>.</span></p>
+<p>For a prime
+<span class="keep"><span class="tex">p</span>:</span>
+<span class="keep"><span class="tex">\ v_p(N)=\displaystyle\sum_{p^k\le2n}\Bigl(\Bigl\lfloor\frac{2n}{p^k}\Bigr\rfloor-2\Bigl\lfloor\frac n{p^k}\Bigr\rfloor\Bigr)</span>,</span>
+and each bracket is 0 or 1.</p>
+<p><strong>1.</strong> If
+<span class="tex">p^k</span>
+divides
+<span class="keep"><span class="tex">N</span>,</span>
+then
+<span class="keep"><span class="tex">p^k\le2n</span>.</span></p>
+<p><strong>2.</strong> If
+<span class="keep"><span class="tex">p&gt;\sqrt{2n}</span>,</span>
+then
+<span class="tex">p</span>
+is in
+<span class="tex">N</span>
+at most once.</p>
+<p><strong>3.</strong> If
+<span class="keep"><span class="tex">n&lt;p\le2n</span>,</span>
+then
+<span class="tex">p</span>
+is in
+<span class="tex">N</span>
+exactly once.</p>
+<p><strong>4.</strong> If
+<span class="tex">n\ge3</span>
+and
+<span class="keep"><span class="tex">\frac23n&lt;p\le n</span>,</span>
+then
+<span class="tex">p</span>
+does not divide
+<span class="keep"><span class="tex">N</span>.</span></p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">v_p(N)</span>
+says how often the prime
+<span class="tex">p</span>
+is in
+<span class="keep"><span class="tex">N</span>,</span>
+and
+<span class="tex">\lfloor x\rfloor</span>
+rounds down. The sum is the formula of Legendre from tale 10.2, once for
+the upper floor and twice for the flats below.</p>
+<p>In the fourth line, why is there only one row? If
+<span class="tex">p&gt;\frac23n</span>
+and
+<span class="keep"><span class="tex">n\ge3</span>,</span>
+then
+<span class="tex">p</span>
+is larger than 2, so
+<span class="keep"><span class="tex">p\ge3</span>.</span>
+Hence
+<span class="keep"><span class="tex">p^2\ge3p&gt;2n</span>,</span>
+and the row of
+<span class="tex">p^2</span>
+is empty. This is the place where
+<span class="tex">n\ge3</span>
+is needed. For
+<span class="tex">n=2</span>
+and
+<span class="tex">p=2</span>
+the square 4 still fits into
+<span class="keep"><span class="tex">2n=4</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">\binom{2n}n</span>
+is the largest of its row</td>
+<td>A cart with half of its lamps burning</td>
+<td>Know its size without working it out</td>
+</tr>
+<tr>
+<td>Primes between
+<span class="tex">n</span>
+and
+<span class="tex">2n</span></td>
+<td>Thirteen has no double downstairs</td>
+<td>Each one is in it, once</td>
+</tr>
+<tr>
+<td>Primes between
+<span class="tex">\frac23n</span>
+and
+<span class="tex">n</span></td>
+<td>Four sevens on the stairs</td>
+<td>None of them is in it</td>
+</tr>
+<tr>
+<td>0 or 1 in each row</td>
+<td>Two ends that make at most one piece</td>
+<td>No prime power is larger than
+<span class="tex">2n</span></td>
+</tr>
+<tr>
+<td>Prime, not composite</td>
+<td>15 comes down as 3 and 5</td>
+<td>Only primes are safe on the stairs</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Which primes are certainly not in
+<span class="keep"><span class="tex">\binom{100}{50}</span>,</span>
+by the fourth line of the box?</li>
+<li>How large can the power of 3 in
+<span class="tex">\binom{100}{50}</span>
+be at most?</li>
+<li>Why does the map of Figure 4 say nothing certain about the prime 13
+before one looks at its row?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The primes between
+<span class="tex">33.3</span>
+and 50, that is 37, 41, 43 and 47.</li>
+<li>The powers up to 100 are 3, 9, 27 and 81, so it is at most
+<span class="keep"><span class="tex">3^4=81</span>.</span>
+The number does have this power.</li>
+<li>It is above
+<span class="keep"><span class="tex">\sqrt{60}</span>,</span>
+so it can be there once at most, but it is below
+<span class="keep"><span class="tex">\frac23\cdot30=20</span>,</span>
+so neither the third nor the fourth line applies. Its row gives
+<span class="keep"><span class="tex">4-2\cdot2=0</span>,</span>
+so it is missing. For 11 the row gives
+<span class="keep"><span class="tex">5-4=1</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A table with six rows.</strong> The rows of these numbers are
+much older than any lamp on this road. The Chinese mathematician Jia
+Xian, who lived in the eleventh century, had a table up to the row 1, 6,
+15, 20, 15, 6, 1, and he said how to make it: add the two numbers above.
+We know this because Yang Hui wrote about it in a book of 1261, and said
+from whom he had learnt it. The largest number of that last row is 20,
+the first middle number of our table.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Jia Xian” and “Yang
+Hui”, MacTutor.</p>
+</div>
+<p><strong>Who has no pair?</strong> Paul Erdős asked whether the middle
+number
+<span class="tex">\binom{2n}n</span>
+can be a product of primes that are all different. For
+<span class="keep"><span class="tex">n=1</span>,</span>
+<span class="tex">2</span>
+and
+<span class="tex">4</span>
+it is, with
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">6</span>
+and
+<span class="keep"><span class="tex">70</span>.</span>
+He guessed that it never happens again for
+<span class="keep"><span class="tex">n\ge5</span>.</span>
+András Sárközy proved this in 1985 for all
+<span class="tex">n</span>
+that are large enough, and Andrew Granville and Olivier Ramaré proved it
+in 1996 for all that were left. So each later middle number has a prime
+that comes at least twice, although our box shows that only primes up to
+<span class="tex">\sqrt{2n}</span>
+can do this.</p>
+<div class="source">
+<p>Source: T. F. Bloom, “Problem 175”, erdosproblems.com, and E. W.
+Weisstein, “Erdős Squarefree Conjecture”, MathWorld.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/T1/10-02/">← 10.2 How Many Zeros at the End</a><a href="/tales/read/T1/">The tales of T1</a><a rel="next" href="/tales/read/T1/10-04/">10.4 Not Too Many, Not Too Few →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.6.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
