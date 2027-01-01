@@ -33,7 +33,8 @@ SHELL = ROOT / "shell"
 SITE = "https://math3.tamnd.com"
 LATEST = "https://github.com/tamnd/math3-tales/releases/latest/download"
 ZIP = "math3-tales-web.zip"
-LIMIT = 200_000_000     # bytes of the archive, packed and unpacked
+LIMIT = 200_000_000     # bytes of the archive as it comes
+UNPACKED = 1_000_000_000     # bytes of all its files: v0.12.1 has 215 million with eleven volumes
 WORDS = {
     "en": dict(
         home="/", home_label="Math 3.0, home", skip="Skip to the content", sections="Sections", languages="Languages", dark="Dark",
@@ -100,8 +101,8 @@ class Edition:
 
     def __init__(self, data):
         self.zip = zipfile.ZipFile(io.BytesIO(data))
-        if sum(i.file_size for i in self.zip.infolist()) > LIMIT:
-            stop(f"{ZIP} unpacks to more than {LIMIT} bytes")
+        if sum(i.file_size for i in self.zip.infolist()) > UNPACKED:
+            stop(f"{ZIP} unpacks to more than {UNPACKED} bytes")
         self.names = set(self.zip.namelist())
 
     def read(self, name):
