@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Largest Piece First: Math 3.0 Tales</title>
+<meta name="description" content="The Largest Piece First, a tale of Math 3.0. The Contest Arcade, chapter 11: The Workshop under the Stairs.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D11/11-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D11/11-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D11/11-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D11/11-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D11/11-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D11/">D11 · The Contest Arcade</a> · Chapter 11. The Workshop under the Stairs</p>
+<h1>The Largest Piece First</h1>
+</header>
+<div class="motto">
+<p>I still owe you one hundred-and-twentieth of a loaf. Here it is.
+Please do not sneeze.</p>
+<p>The baker of the arcade, on payday</p>
+</div>
+<p>On Saturdays the Contest Arcade pays its people in bread. The baker
+comes with a loaf, a long knife and a box of flags, and he is the most
+exact man on the pier.</p>
+<p>This week Nolbren had to get
+<span class="tex">\frac{7}{15}</span>
+of a loaf. “Then make fifteen slices and give him seven,” said Oliver.
+But that is not how the baker cuts. Each piece that leaves his table
+must carry a flag, and a flag says what part of the whole loaf the piece
+is. There are only flags with a
+<span class="tex">1</span>
+on top:
+<span class="keep"><span class="tex">\frac12</span>,</span>
+<span class="keep"><span class="tex">\frac13</span>,</span>
+<span class="keep"><span class="tex">\frac14</span>,</span>
+<span class="tex">\frac15</span>
+and so on, as far as anybody can count. Of each kind there is exactly
+one in the box, because in the evening the flags are counted, and a
+second
+<span class="tex">\frac15</span>
+would confuse him.</p>
+<p>So seven pieces with
+<span class="tex">\frac1{15}</span>
+are not allowed. Nolbren’s share must be made from pieces with different
+flags, and together they must be exactly
+<span class="keep"><span class="tex">\frac{7}{15}</span>,</span>
+not a crumb more and not a crumb less.</p>
+<figure>
+<img alt="Figure 1. The loaf weighs 1,200 grams, and the coloured part is the share of Nolbren. In the box lies one flag of each kind." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe loaf in fifteen parts and the box of flags%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Crect x='30' y='60' width='480' height='70' rx='14' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='4'/%3E%3Crect x='32' y='62' width='222' height='66' rx='12' fill='%23d9730d' fill-opacity='0.55'/%3E%3Cline x1='62' y1='62' x2='62' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='94' y1='62' x2='94' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='126' y1='62' x2='126' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='158' y1='62' x2='158' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='190' y1='62' x2='190' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='222' y1='62' x2='222' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='254' y1='62' x2='254' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='286' y1='62' x2='286' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='318' y1='62' x2='318' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='350' y1='62' x2='350' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='382' y1='62' x2='382' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='414' y1='62' x2='414' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='446' y1='62' x2='446' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='478' y1='62' x2='478' y2='128' stroke='%23c98f4e' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ctext x='270' y='40' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eone loaf: 1,200 g%3C/text%3E%3Ctext x='142' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7/15 = 560 g%3C/text%3E%3Cline x1='30' y1='138' x2='254' y2='138' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='30' y='246' width='480' height='34' rx='4' fill='%23a88a5c' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='46' y1='246' x2='46' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='46' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='70' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/2%3C/text%3E%3Cline x1='112' y1='246' x2='112' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='112' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='136' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/3%3C/text%3E%3Cline x1='178' y1='246' x2='178' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='178' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='202' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/4%3C/text%3E%3Cline x1='244' y1='246' x2='244' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='244' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='268' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/5%3C/text%3E%3Cline x1='310' y1='246' x2='310' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='310' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='334' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/6%3C/text%3E%3Cline x1='376' y1='246' x2='376' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='376' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='400' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/7%3C/text%3E%3Cline x1='442' y1='246' x2='442' y2='204' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='442' y='204' width='48' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='466' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E...%3C/text%3E%3Ctext x='502' y='196' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eflags, one of each kind%3C/text%3E%3Cg transform='translate(610 262) scale(-1.35 1.35)'%3E%3Cpath d='M-6 -22.8 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.8 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -98.0 L11 -98.0 L15 -18.8 L-15 -18.8 Z' fill='%237c8a4a' stroke='%237c8a4a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-92.0' x2='45.1' y2='-109.7' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-92.0' x2='45.1' y2='-109.7' stroke='%237c8a4a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='45.1' cy='-109.7' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-117.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-13 -113.0 C-12 -95.0 -4 -75.0 4 -73.0 C12 -79.0 16 -99.0 14 -112.0 C8 -108.0 -6 -107.0 -13 -113.0 Z' fill='%23a8713c' stroke='%23b5b5b5'/%3E%3Ccircle cx='4' cy='-118.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-118.0' r='1.7' fill='%233b3a36'/%3E%3Cg fill='none' stroke='%233b3a36' stroke-width='1.2'%3E%3Ccircle cx='3.4' cy='-118.0' r='4'/%3E%3Ccircle cx='11.6' cy='-118.0' r='4'/%3E%3C/g%3E%3C/g%3E%3Ctext x='610' y='288' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENolbren%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The loaf weighs 1,200 grams,
+and the coloured part is the share of Nolbren. In the box lies one flag
+of each kind.</figcaption>
+</figure>
+<p>A loaf weighs
+<span class="tex">\text{1,200}</span>
+grams. One fifteenth is
+<span class="tex">80</span>
+grams, so seven fifteenths are
+<span class="tex">560</span>
+grams. Can you put them together? Take a strip of paper fifteen squares
+long, colour seven squares, and try to fill the coloured part with a
+half, a third, a quarter, each at most once.</p>
+<h2 id="half-and-half-again">Half, and half again</h2>
+<p>Oliver likes to cut things in two, because one needs no ruler for it.
+Half a loaf is
+<span class="tex">600</span>
+grams, and that is too much. A quarter is
+<span class="tex">300</span>
+grams and fits. Half of that is an eighth,
+<span class="tex">150</span>
+grams, and it fits too. Then came a sixteenth with
+<span class="tex">75</span>
+grams. Now
+<span class="tex">525</span>
+grams lay on the plate, and
+<span class="tex">35</span>
+grams were still missing.</p>
+<p>He picked up the flag with
+<span class="keep"><span class="tex">\frac1{32}</span>,</span>
+put it back, because that would be
+<span class="tex">37.5</span>
+grams, and became thoughtful. “Thirty-five,” he said. “And at the
+beginning it was five hundred and sixty.” He divided. It was exactly
+sixteen times as much.</p>
+<figure>
+<img alt="Figure 2. Three halvings fill the share up to a rest of 35 grams. The rest, drawn sixteen times larger, is the same task again." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree halvings and the rest%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Crect x='30' y='50' width='300' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='180' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/4%3C/text%3E%3Crect x='330' y='50' width='150' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='405' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/8%3C/text%3E%3Crect x='480' y='50' width='75' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='517.5' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/16%3C/text%3E%3Crect x='555' y='50' width='35' height='56' rx='3' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Crect x='30' y='180' width='300' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='180' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/64%3C/text%3E%3Crect x='330' y='180' width='150' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='405' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/128%3C/text%3E%3Crect x='480' y='180' width='75' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='517.5' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/256%3C/text%3E%3Crect x='555' y='180' width='35' height='56' rx='3' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='30' y='36' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E7/15 = 560 g%3C/text%3E%3Ctext x='590' y='36' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Erest 35 g%3C/text%3E%3Cline x1='555' y1='108' x2='30' y2='176' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='590' y1='108' x2='590' y2='176' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='30' y='264' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Erest 35 g, 16 times larger%3C/text%3E%3Ctext x='590' y='264' fill='%232b2b2b' text-anchor='end' font-size='16'%3E16 %C3%97 35 = 560%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Three halvings fill the share
+up to a rest of 35 grams. The rest, drawn sixteen times larger, is the
+same task again.</figcaption>
+</figure>
+<p>So after three cuts he stood before the same task as in the
+beginning, only sixteen times smaller. The next three cuts will leave it
+once more, again sixteen times smaller, and so on for ever. The rest
+gets less and less, and it is never nothing.</p>
+<p>So “there is less each time” is not enough to show that something
+must come to an end. Here there is less each time, and it goes on for
+ever.</p>
+<h2 id="the-largest-that-fits">The largest that fits</h2>
+<p>Nolbren has his own habit at the bench. When he has to fill a gap
+with boards, he first takes the largest board that fits into it, and
+then he looks at the gap that is left. He does not think further ahead
+than this. A rule of this kind is called <strong>greedy</strong>.</p>
+<p>They tried it with the bread. One half is
+<span class="tex">600</span>
+grams, too much. One third is
+<span class="tex">400</span>
+grams and fits, and
+<span class="tex">160</span>
+grams are missing. For these, a quarter is too large, and so are a
+fifth, a sixth and a seventh, for a seventh of the loaf is more than
+<span class="tex">171</span>
+grams. An eighth is
+<span class="tex">150</span>
+grams and fits. Now
+<span class="tex">10</span>
+grams are missing, and
+<span class="tex">10</span>
+is exactly
+<span class="tex">\text{1,200}</span>
+divided by
+<span class="keep"><span class="tex">120</span>.</span>
+There is a flag for that.</p>
+<figure>
+<img alt="Figure 3. The share with the flags 1/3, 1/8 and 1/120. They fill it exactly." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe share in three pieces%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Crect x='50' y='90' width='400' height='70' rx='4' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='250' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E400 g%3C/text%3E%3Cline x1='250' y1='90' x2='250' y2='38' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='250' y='38' width='62' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='281' y='56' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/3%3C/text%3E%3Crect x='450' y='90' width='150' height='70' rx='4' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Ctext x='525' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E150 g%3C/text%3E%3Cline x1='525' y1='90' x2='525' y2='38' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='525' y='38' width='62' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='556' y='56' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/8%3C/text%3E%3Crect x='600' y='90' width='10' height='70' rx='4' fill='%23d9730d' fill-opacity='1' stroke='%23c98f4e' stroke-width='2.5'/%3E%3Cline x1='605' y1='90' x2='605' y2='38' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='605' y='38' width='62' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='636' y='56' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/120%3C/text%3E%3Ctext x='618' y='132' fill='%232b2b2b' text-anchor='start' font-size='16'%3E10 g%3C/text%3E%3Cline x1='50' y1='174' x2='610' y2='174' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='50' y='198' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E7/15 = 560 g%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The share with the flags 1/3,
+1/8 and 1/120. They fill it exactly.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Flag</th>
+<th>Weight</th>
+<th>Rest in grams</th>
+<th>Rest as part of the loaf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>before the first cut</td>
+<td></td>
+<td><span class="tex">560</span></td>
+<td><span class="tex">\frac{7}{15}</span></td>
+</tr>
+<tr>
+<td><span class="tex">\frac13</span></td>
+<td><span class="tex">400</span></td>
+<td><span class="tex">160</span></td>
+<td><span class="tex">\frac{2}{15}</span></td>
+</tr>
+<tr>
+<td><span class="tex">\frac18</span></td>
+<td><span class="tex">150</span></td>
+<td><span class="tex">10</span></td>
+<td><span class="tex">\frac{1}{120}</span></td>
+</tr>
+<tr>
+<td><span class="tex">\frac1{120}</span></td>
+<td><span class="tex">10</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">0</span></td>
+</tr>
+</tbody>
+</table>
+<p>The last piece was hardly more than a crumb, and its flag was larger
+than the bread.</p>
+<div class="verse">
+<p><strong>Payday</strong></p>
+<div class="line-block">“A third for you,” the baker said,<br>
+“An eighth comes after that,<br>
+And here’s the last of all your bread.<br>
+Please keep it from the cat.”<br>
+<br>
+The crumb was small, the flag was tall,<br>
+The wind came from the sea.<br>
+They bent above it, one and all,<br>
+And breathed most carefully.</div>
+</div>
+<p>“Was that luck?” asked Alice. Next Saturday it will be another share.
+Halving did not end, and this did. What is the difference between the
+two?</p>
+<h2 id="what-falls-and-why">What falls, and why</h2>
+<p>Look at the last column of the table once more, and only at the upper
+numbers, the <strong>numerators</strong>:
+<span class="keep"><span class="tex">7</span>,</span>
+then
+<span class="keep"><span class="tex">2</span>,</span>
+then
+<span class="keep"><span class="tex">1</span>,</span>
+then
+<span class="keep"><span class="tex">0</span>.</span>
+Each is a whole number, and each is smaller than the one before. A
+weight can become smaller for ever. A whole number that is not below
+zero cannot. From
+<span class="tex">7</span>
+it can go down at most seven times.</p>
+<p>With halving,
+<span class="tex">35</span>
+of the
+<span class="tex">\text{1,200}</span>
+grams were missing after three cuts. That is
+<span class="tex">\frac{35}{1200}=\frac{7}{240}</span>
+of the loaf, so the numerator had come back to
+<span class="keep"><span class="tex">7</span>.</span>
+That is the difference. But does the greedy rule lower the numerator
+each time, or only in this case?</p>
+<p>For the first cut, Alice laid three portions of
+<span class="tex">\frac{7}{15}</span>
+end to end. She took three, because the flag was
+<span class="keep"><span class="tex">\frac13</span>.</span>
+Two portions are shorter than a loaf, because
+<span class="tex">\frac12</span>
+was too large. Three portions are at least as long as a loaf, because
+<span class="tex">\frac13</span>
+did fit.</p>
+<figure>
+<img alt="Figure 4. Two portions are shorter than the loaf, and here three are longer. The part that sticks out is less than one portion: 6 fifteenths, and not 7." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree portions laid along one loaf%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='50' y='150' width='420' height='46' rx='14' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='4'/%3E%3Ctext x='260' y='180' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eone loaf = 15/15%3C/text%3E%3Crect x='50' y='70' width='196' height='46' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='78' y1='70' x2='78' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='106' y1='70' x2='106' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='134' y1='70' x2='134' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='162' y1='70' x2='162' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='190' y1='70' x2='190' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='218' y1='70' x2='218' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='148' y='102' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eportion 1%3C/text%3E%3Crect x='246' y='70' width='196' height='46' rx='3' fill='%232a6fbb' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='274' y1='70' x2='274' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='302' y1='70' x2='302' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='330' y1='70' x2='330' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='358' y1='70' x2='358' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='386' y1='70' x2='386' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='414' y1='70' x2='414' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='344' y='102' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eportion 2%3C/text%3E%3Crect x='442' y='70' width='196' height='46' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='470' y1='70' x2='470' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='498' y1='70' x2='498' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='526' y1='70' x2='526' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='554' y1='70' x2='554' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='582' y1='70' x2='582' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='610' y1='70' x2='610' y2='78' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='510' y='102' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eportion 3%3C/text%3E%3Cline x1='470' y1='50' x2='470' y2='216' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Cline x1='470' y1='128' x2='638' y2='128' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='554' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esticks out: 6/15%3C/text%3E%3Ctext x='246' y='58' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E7/15%3C/text%3E%3Ctext x='442' y='58' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E14/15%3C/text%3E%3Ctext x='638' y='58' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E21/15%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Two portions are shorter than
+the loaf, and here three are longer. The part that sticks out is less
+than one portion: 6 fifteenths, and not 7.</figcaption>
+</figure>
+<p>Three portions are
+<span class="tex">21</span>
+fifteenths, and a loaf is
+<span class="tex">15</span>
+of them, so
+<span class="tex">6</span>
+fifteenths stick out. This is less than one portion, because after two
+portions we were still inside the loaf. So
+<span class="tex">6</span>
+is smaller than
+<span class="keep"><span class="tex">7</span>,</span>
+and this is the whole reason.</p>
+<p>What has the part that sticks out to do with the rest? Cut a third of
+a loaf from each of the three portions. The three thirds are exactly one
+loaf, so the three rests together are the part that sticks out. One rest
+is a third of
+<span class="keep"><span class="tex">\frac{6}{15}</span>:</span></p>
+<div class="tex-d">\frac{7}{15}-\frac13=\frac{3\cdot7-15}{3\cdot15}=\frac{6}{45}=\frac{2}{15}.</div>
+<p>The numerator was
+<span class="keep"><span class="tex">7</span>,</span>
+became
+<span class="keep"><span class="tex">6</span>,</span>
+and when the fraction was made simpler, it even fell to
+<span class="keep"><span class="tex">2</span>.</span>
+Making a fraction simpler never makes the numerator larger.</p>
+<p>The numbers
+<span class="keep"><span class="tex">7</span>,</span>
+<span class="tex">15</span>
+and
+<span class="tex">3</span>
+play no special part in this. If
+<span class="tex">\frac1n</span>
+is the largest flag that fits, then
+<span class="tex">n-1</span>
+portions are shorter than a loaf, and
+<span class="tex">n</span>
+portions reach its end or stick out. What sticks out is less than one
+portion. So the numerator falls at each greedy cut, with any share that
+is less than a whole loaf. And there is always a flag that fits. If
+something like
+<span class="tex">\frac{2}{15}</span>
+is left, then at least
+<span class="tex">\frac1{15}</span>
+fits into it. The cutting can stop only when nothing is left.</p>
+<p>Here is another share,
+<span class="keep"><span class="tex">\frac{4}{13}</span>.</span>
+The numerators are
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">0</span>.</span></p>
+<table>
+<thead>
+<tr>
+<th>Largest flag that fits</th>
+<th>Rest</th>
+<th>Numerator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>before the first cut</td>
+<td><span class="tex">\frac{4}{13}</span></td>
+<td><span class="tex">4</span></td>
+</tr>
+<tr>
+<td><span class="tex">\frac14</span></td>
+<td><span class="tex">\frac{3}{52}</span></td>
+<td><span class="tex">3</span></td>
+</tr>
+<tr>
+<td><span class="tex">\frac1{18}</span></td>
+<td><span class="tex">\frac{1}{468}</span></td>
+<td><span class="tex">1</span></td>
+</tr>
+<tr>
+<td><span class="tex">\frac1{468}</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">0</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 5. The numerators for the two shares. Each is a whole number, and each step goes down, so the steps come to an end." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe numerators go down%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Cline x1='30' y1='240' x2='330' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M50 72h43q3 0 3 3v162q0 3 -3 3h-43z' fill='%23d9730d' fill-opacity='0.7' /%3E%3Ctext x='73' y='62' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E7%3C/text%3E%3Ctext x='73' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E7/15%3C/text%3E%3Cpath d='M120 192h43q3 0 3 3v42q0 3 -3 3h-43z' fill='%23d9730d' fill-opacity='0.7' /%3E%3Ctext x='143' y='182' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E2%3C/text%3E%3Ctext x='143' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2/15%3C/text%3E%3Cpath d='M190 216h43q3 0 3 3v18q0 3 -3 3h-43z' fill='%23d9730d' fill-opacity='0.7' /%3E%3Ctext x='213' y='206' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Ctext x='213' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/120%3C/text%3E%3Cpath d='M260 240h43q3 0 3 3v-6q0 3 -3 3h-43z' fill='%23d9730d' fill-opacity='0.7' /%3E%3Ctext x='283' y='230' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E0%3C/text%3E%3Ctext x='283' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ctext x='230' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eshare 7/15%3C/text%3E%3Cline x1='370' y1='240' x2='670' y2='240' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M390 144h43q3 0 3 3v90q0 3 -3 3h-43z' fill='%232a6fbb' fill-opacity='0.7' /%3E%3Ctext x='413' y='134' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E4%3C/text%3E%3Ctext x='413' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4/13%3C/text%3E%3Cpath d='M460 168h43q3 0 3 3v66q0 3 -3 3h-43z' fill='%232a6fbb' fill-opacity='0.7' /%3E%3Ctext x='483' y='158' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='483' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3/52%3C/text%3E%3Cpath d='M530 216h43q3 0 3 3v18q0 3 -3 3h-43z' fill='%232a6fbb' fill-opacity='0.7' /%3E%3Ctext x='553' y='206' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Ctext x='553' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/468%3C/text%3E%3Cpath d='M600 240h43q3 0 3 3v-6q0 3 -3 3h-43z' fill='%232a6fbb' fill-opacity='0.7' /%3E%3Ctext x='623' y='230' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E0%3C/text%3E%3Ctext x='623' y='264' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ctext x='570' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eshare 4/13%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The numerators for the two
+shares. Each is a whole number, and each step goes down, so the steps
+come to an end.</figcaption>
+</figure>
+<h2 id="does-the-baker-need-a-flag-twice">Does the baker need a flag
+twice?</h2>
+<p>Nobody had thought of the rule with the different flags while they
+were cutting. Was it luck that it was kept?</p>
+<p>If
+<span class="tex">\frac13</span>
+is the largest flag that fits, the share is smaller than
+<span class="keep"><span class="tex">\frac12</span>.</span>
+So the rest is smaller than the step from
+<span class="tex">\frac13</span>
+to
+<span class="keep"><span class="tex">\frac12</span>,</span>
+and this step is
+<span class="keep"><span class="tex">\frac12-\frac13=\frac16</span>.</span>
+A rest below
+<span class="tex">\frac16</span>
+has no room for a second
+<span class="keep"><span class="tex">\frac13</span>.</span></p>
+<figure>
+<img alt="Figure 6. The flags on the edge of the loaf. The step from one flag to the next larger one is never longer than the flag itself." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 240' width='700' height='240' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe flags on the edge of the loaf%3C/title%3E%3Crect width='700' height='240' fill='%23fff'/%3E%3Crect x='40' y='110' width='620' height='50' rx='4' fill='%23f5f1e8' fill-opacity='1' stroke='%23c98f4e' stroke-width='3'/%3E%3Cline x1='40' y1='110' x2='40' y2='184' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='40' y='204' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='620' y1='110' x2='620' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='620' y='48' width='44' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='642' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/2%3C/text%3E%3Cline x1='426.67' y1='110' x2='426.67' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='426.67' y='48' width='44' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='448.67' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/3%3C/text%3E%3Cline x1='330' y1='110' x2='330' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='330' y='48' width='44' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='352' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/4%3C/text%3E%3Cline x1='272' y1='110' x2='272' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='272' y='48' width='44' height='24' rx='2' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='294' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/5%3C/text%3E%3Cline x1='428.67' y1='128' x2='618' y2='128' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='523.33' y='150' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/6%3C/text%3E%3Cline x1='332' y1='128' x2='424.67' y2='128' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='378.33' y='150' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/12%3C/text%3E%3Cline x1='274' y1='128' x2='328' y2='128' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='301' y='150' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1/20%3C/text%3E%3Cline x1='42' y1='184' x2='426.67' y2='184' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='233.33' y='204' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe piece 1/3%3C/text%3E%3Cline x1='42' y1='220' x2='233.33' y2='220' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='245.33' y='226' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ea rest below 1/6%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The flags on the edge of the
+loaf. The step from one flag to the next larger one is never longer than
+the flag itself.</figcaption>
+</figure>
+<p>In the same way, a rest after
+<span class="tex">\frac14</span>
+is smaller than
+<span class="keep"><span class="tex">\frac13-\frac14=\frac1{12}</span>,</span>
+and after
+<span class="tex">\frac15</span>
+it is smaller than
+<span class="keep"><span class="tex">\frac14-\frac15=\frac1{20}</span>.</span>
+In general it is smaller than</p>
+<div class="tex-d">\frac1{n-1}-\frac1n=\frac1{n(n-1)},</div>
+<p>and this is never more than
+<span class="keep"><span class="tex">\frac1n</span>.</span>
+So the next flag is always a smaller one, and the baker needs none of
+them twice.</p>
+<h2 id="an-end-but-a-good-one">An end, but a good one?</h2>
+<p>The baker looked at the crumb with
+<span class="tex">\frac1{120}</span>
+and was not happy. He had another way:
+<span class="keep"><span class="tex">\frac13+\frac1{10}+\frac1{30}</span>.</span>
+That is
+<span class="tex">400</span>
+and
+<span class="tex">120</span>
+and
+<span class="tex">40</span>
+grams, also three pieces and also exactly
+<span class="keep"><span class="tex">560</span>,</span>
+and one can eat them all. The greedy rule had not seen this way, because
+it never looks ahead.</p>
+<p>With other shares it is worse. For
+<span class="tex">\frac{5}{121}</span>
+the greedy rule needs five pieces, and a program has worked them out.
+The flag of the last one has a
+<span class="tex">1</span>
+on top and a number with
+<span class="tex">25</span>
+digits below. The piece would be lighter than two molecules of sugar.
+Yet three pieces do it as well:</p>
+<div class="tex-d">\frac{5}{121}=\frac1{33}+\frac1{121}+\frac1{363}.</div>
+<p>With coins one sees it at one look. In one game of the arcade there
+are wooden coins with the values
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">4</span>,</span>
+and somebody wants to pay
+<span class="tex">6</span>
+with as few coins as possible. The greedy rule takes the
+<span class="keep"><span class="tex">4</span>,</span>
+and then it has to take
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+That makes three coins, and
+<span class="tex">3+3</span>
+needs only two. If the coins with
+<span class="tex">1</span>
+have run out, the greedy rule takes the
+<span class="tex">4</span>
+and is stuck, with
+<span class="tex">2</span>
+still to pay and nothing that fits.</p>
+<figure>
+<img alt="Figure 7. The amount 6. Greedy takes the 4 first and needs three coins. Two coins are enough. Without the coin 1, greedy gets stuck." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ECoins for the amount 6%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Ctext x='138' y='60' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Egreedy%3C/text%3E%3Crect x='152' y='26' width='244' height='54' rx='24' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='274' y='61' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E4%3C/text%3E%3Crect x='400' y='26' width='58' height='54' rx='24' fill='%23f5f1e8' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='429' y='61' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Crect x='462' y='26' width='58' height='54' rx='24' fill='%23f5f1e8' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='491' y='61' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E1%3C/text%3E%3Ctext x='534' y='60' fill='%232b2b2b' text-anchor='start' font-size='16'%3E3 coins%3C/text%3E%3Ctext x='138' y='140' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Efewest%3C/text%3E%3Crect x='152' y='106' width='182' height='54' rx='24' fill='%232a6fbb' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='243' y='141' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Crect x='338' y='106' width='182' height='54' rx='24' fill='%232a6fbb' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='429' y='141' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E3%3C/text%3E%3Ctext x='534' y='140' fill='%232b2b2b' text-anchor='start' font-size='16'%3E2 coins%3C/text%3E%3Ctext x='138' y='220' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Ewithout the 1%3C/text%3E%3Crect x='152' y='186' width='244' height='54' rx='24' fill='%23d9730d' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='274' y='221' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E4%3C/text%3E%3Cpath d='M400 186h120v54h-120Z' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' stroke-dasharray='6 5'/%3E%3Ctext x='460' y='221' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E?%3C/text%3E%3Ctext x='534' y='220' fill='%232b2b2b' text-anchor='start' font-size='16'%3E2 is left%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The amount 6. Greedy takes the
+4 first and needs three coins. Two coins are enough. Without the coin 1,
+greedy gets stuck.</figcaption>
+</figure>
+<p>So there are three questions about a greedy rule, and each needs its
+own answer. Does it ever get stuck? Does it come to an end? Is the
+result the best one? For the loaf the answers are no, yes and no: it
+never gets stuck, it ends, and another way can be better. With the coins
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">3</span>
+and
+<span class="tex">4</span>
+the three answers are the same. With the coins
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">5</span>
+and
+<span class="tex">10</span>
+the greedy way is always the one with the fewest coins. This needs a
+proof of its own, and here we take it on trust.</p>
+<p>Nolbren carried his bread home in three pieces. The crumb travelled
+in a matchbox, under its flag.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. From halving to a rule that comes to an end." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 205' width='700' height='205' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road of this tale%3C/title%3E%3Crect width='700' height='205' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHalving%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eless, but never nothing%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe largest flag%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/3, 1/8, 1/120%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EWhat falls?%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe numerator%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EWhy?%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eless than one portion%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENo flag twice%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe next one is smaller%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EIs it the best?%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enot always: 3 + 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From halving to a rule that
+comes to an end.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Seven, Two, One</strong></p>
+<div class="line-block">Halve what is missing, halve again,<br>
+From morning until night.<br>
+There’s always something missing then,<br>
+However small and slight.<br>
+<br>
+But watch the number on the top:<br>
+From seven down to two,<br>
+From two to one, and then a stop,<br>
+For nothing more is due.</div>
+</div>
+<p>A greedy builder never gives anything away. On Nolbren’s shelf stand
+four boxes with coins, and whoever plays with them in a greedy way ends
+with
+<span class="keep"><span class="tex">15</span>.</span>
+Is there a loss that pays?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>The greedy rule.</strong> Let
+<span class="tex">0&lt;\frac pq&lt;1</span>
+with whole numbers
+<span class="tex">p</span>
+and
+<span class="keep"><span class="tex">q</span>.</span>
+Take the largest
+<span class="tex">\frac1n</span>
+with
+<span class="keep"><span class="tex">\frac1n\le\frac pq</span>,</span>
+subtract it, and go on with the rest until nothing is left.</p>
+<p><strong>It ends.</strong> Since
+<span class="tex">\frac1{n-1}</span>
+is too large,
+<span class="keep"><span class="tex">(n-1)p&lt;q</span>,</span>
+so
+<span class="keep"><span class="tex">np-q&lt;p</span>.</span>
+The rest is
+<span class="keep"><span class="tex">\frac pq-\frac1n=\frac{np-q}{nq}</span>.</span>
+Its numerator is a whole number, not below zero and smaller than
+<span class="keep"><span class="tex">p</span>.</span>
+So there are at most
+<span class="tex">p</span>
+steps.</p>
+<p><strong>All flags are different.</strong> The rest is smaller than
+<span class="keep"><span class="tex">\frac1{n-1}-\frac1n=\frac1{n(n-1)}\le\frac1n</span>.</span>
+So each next flag is smaller than the one before.</p>
+<p><strong>No promise.</strong> A greedy rule that ends need not give
+the fewest pieces. With coins
+<span class="tex">1,3,4</span>
+it pays
+<span class="tex">6</span>
+as
+<span class="keep"><span class="tex">4+1+1</span>,</span>
+and
+<span class="tex">3+3</span>
+is shorter.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\frac pq</span>
+is
+<span class="tex">p</span>
+parts of a loaf that was cut into
+<span class="tex">q</span>
+equal parts. Here
+<span class="tex">p</span>
+is the numerator, the number on top. The sign
+<span class="tex">\le</span>
+means “is less than or equal to”. Since
+<span class="keep"><span class="tex">\frac pq&lt;1</span>,</span>
+the first flag has
+<span class="keep"><span class="tex">n\ge2</span>,</span>
+and so
+<span class="tex">n-1</span>
+is at least
+<span class="keep"><span class="tex">1</span>.</span>
+A fraction with
+<span class="tex">1</span>
+on top is called a unit fraction.</p>
+<p>In tale 3.2 the same two processes stood side by side: a cake of
+which one always takes half goes on for ever, and a whole number that
+falls at each step soon comes to its floor.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Less each time is not enough</td>
+<td>The same task, sixteen times smaller</td>
+<td>Do not trust a process only because its rest shrinks</td>
+</tr>
+<tr>
+<td>Greedy rule</td>
+<td>The largest board for the gap</td>
+<td>Build something without thinking far ahead</td>
+</tr>
+<tr>
+<td>The numerator falls</td>
+<td>Three portions stick out over one loaf</td>
+<td>Prove that the cutting ends</td>
+</tr>
+<tr>
+<td>The next flag is smaller</td>
+<td>The steps between the flags</td>
+<td>Prove that no flag comes twice</td>
+</tr>
+<tr>
+<td>An end is not yet the best end</td>
+<td>Two coins with
+<span class="tex">3</span>
+for the amount
+<span class="tex">6</span></td>
+<td>Ask separately whether the result is the best</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>What does the greedy rule do with the share
+<span class="keep"><span class="tex">\frac37</span>?</span>
+Write down the numerators too.</li>
+<li>Somebody’s share is
+<span class="tex">\frac{4}{q}</span>
+for some number
+<span class="tex">q</span>
+larger than
+<span class="keep"><span class="tex">4</span>.</span>
+What is the largest number of pieces that he can get by the greedy
+rule?</li>
+<li>Could Nolbren’s
+<span class="tex">\frac{7}{15}</span>
+also be made from only two pieces?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">\frac37=\frac13+\frac1{11}+\frac1{231}</span>.</span>
+The rest after
+<span class="tex">\frac13</span>
+is
+<span class="keep"><span class="tex">\frac2{21}</span>,</span>
+and after
+<span class="tex">\frac1{11}</span>
+it is
+<span class="keep"><span class="tex">\frac1{231}</span>.</span>
+The numerators are
+<span class="keep"><span class="tex">3,2,1,0</span>.</span></li>
+<li>Four, because the numerator falls at each cut. It can really be
+four:
+<span class="keep"><span class="tex">\frac4{17}=\frac15+\frac1{29}+\frac1{1233}+\frac1{3039345}</span>,</span>
+with the numerators
+<span class="keep"><span class="tex">4,3,2,1,0</span>.</span></li>
+<li>No. The larger of two pieces would have to be at least half of the
+share. Two fifths of the loaf would be
+<span class="keep"><span class="tex">\frac25=\frac6{15}</span>,</span>
+less than
+<span class="keep"><span class="tex">\frac7{15}</span>,</span>
+so the larger piece is
+<span class="tex">\frac13</span>
+or
+<span class="keep"><span class="tex">\frac14</span>.</span>
+Then
+<span class="tex">\frac2{15}</span>
+or
+<span class="tex">\frac{13}{60}</span>
+is left, and neither is a flag.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Flags on papyrus.</strong> The scribes of ancient Egypt wrote
+parts of a whole almost only as sums of different unit fractions. On the
+Rhind papyrus, copied by the scribe Ahmes around 1650 BC, a long table
+says how to write twice a unit fraction. Twice one fifth, for example,
+is written as
+<span class="keep"><span class="tex">\frac13+\frac1{15}</span>.</span>
+The table runs through the odd numbers up to
+<span class="keep"><span class="tex">101</span>.</span>
+Twice one seventeenth is there
+<span class="keep"><span class="tex">\frac1{12}+\frac1{51}+\frac1{68}</span>,</span>
+and the greedy rule would give
+<span class="keep"><span class="tex">\frac19+\frac1{153}</span>.</span>
+How the scribes chose their sums is still disputed.</p>
+<div class="source">
+<p>Source: MacTutor History of Mathematics Archive, University of St
+Andrews, <a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/">Egyptian
+papyri</a>.</p>
+</div>
+<p><strong>A rule found twice.</strong> Leonardo of Pisa, who is also
+called Fibonacci, described the greedy rule for unit fractions in a book
+of 1202. Nearly seven hundred years later the English mathematician
+James Joseph Sylvester found it again, and in 1880 he wrote about it.
+That the numerator falls at each step is the reason why the rule works
+for each fraction between
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+The sum with the fewest pieces is another matter. To find it, one has to
+search through finitely many cases.</p>
+<div class="source">
+<p>Source: E. W. Weisstein, MathWorld, <a href="https://mathworld.wolfram.com/EgyptianFraction.html">Egyptian
+Fraction</a>.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D11/11-02/">← 11.2 One Switch at a Time</a><a href="/tales/read/D11/">The tales of D11</a><a rel="next" href="/tales/read/D11/11-04/">11.4 Boxes That Breed Coins →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

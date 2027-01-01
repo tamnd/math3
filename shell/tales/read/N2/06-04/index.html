@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Board Gets a Bend: Math 3.0 Tales</title>
+<meta name="description" content="The Board Gets a Bend, a tale of Math 3.0. The Mountains of Change, chapter 6: The Bent Slope.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/N2/06-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/N2/06-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/N2/06-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/N2/06-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/N2/06-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/N2/">N2 · The Mountains of Change</a> · Chapter 6. The Bent Slope</p>
+<h1>The Board Gets a Bend</h1>
+</header>
+<div class="motto">
+<p>I used to be a straight character. Then I met a mountain.</p>
+<p>A plank, after one week on the summit</p>
+</div>
+<p>If one lays a plank on a round heap of snow and a cat on the plank,
+the cat can see all four directions without moving a paw. Oliver had
+built the heap on the summit and laid the plank on it to serve as a
+bench. It touched the heap in one point, and when Euclid the cat jumped
+onto the middle, it began to turn like the needle of a compass. Euclid
+looked at the east, at the south and at the west with the same calm
+face, and when the north came by for the second time it closed its
+eyes.</p>
+<p>Alice lay down in the snow and looked under the plank. Close to the
+middle there was no gap to be seen. Towards the ends one could put first
+a hand, then a whole boot into it.</p>
+<p>The snow warden had the same trouble with the whole mountain. On the
+slope, 100 metres east and 100 metres north of the summit, she wanted to
+put up a pole with its exact height painted on it. There was fog, and
+she could not go and measure. All she had was the signpost on the
+summit. Can one tell from the numbers at one place how high the ground
+is somewhere else?</p>
+<h2 id="what-the-flat-board-says">What the flat board says</h2>
+<p>On the large map of the hut one counts in kilometres. The summit lies
+at
+<span class="tex">(1,1)</span>
+and is 1600 metres high. The post says that the slopes are 0 to the east
+and 0 to the north. So the flat board that fits there, the tangent plane
+of Chapter 4, is level, and for the place
+<span class="tex">(1.1,1.1)</span>
+it gives the height 1600.</p>
+<p>In summer, without fog, the warden had measured the whole mountain.
+The height is</p>
+<div class="tex-d">1600-300(u^2+v^2)-100(u^3+v^3),</div>
+<p>if one goes
+<span class="tex">u</span>
+kilometres east and
+<span class="tex">v</span>
+kilometres north from the summit. We use this rule only to check the
+guesses. At
+<span class="tex">u=v=0.1</span>
+it gives
+<span class="keep"><span class="tex">1600-6-0.2=1593.8</span>.</span></p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Step east and north</th>
+<th>True height</th>
+<th>Flat board</th>
+<th>The board is too high by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200 m</td>
+<td>1574.4</td>
+<td>1600</td>
+<td>25.6 m</td>
+</tr>
+<tr>
+<td>100 m</td>
+<td>1593.8</td>
+<td>1600</td>
+<td>6.2 m</td>
+</tr>
+<tr>
+<td>50 m</td>
+<td>1598.475</td>
+<td>1600</td>
+<td>1.525 m</td>
+</tr>
+</tbody>
+</table>
+<p>If the step is halved, the mistake becomes about four times as small.
+So it behaves like the square of the step. The mountain bends away under
+the board. The post knows how much it bends, for there are four small
+numbers on it: the bends
+<span class="tex">-600</span>
+to the east and
+<span class="tex">-600</span>
+to the north, and twice 0 for the mixed derivatives. Nobody had used
+them yet.</p>
+<h2 id="where-the-one-half-comes-from">Where the one half comes
+from</h2>
+<p>Oliver knew what to do. The bend east is
+<span class="keep"><span class="tex">-600</span>,</span>
+so after a tenth of a kilometre the slope is
+<span class="tex">-600\cdot0.1=-60</span>
+metres for each kilometre. That makes 6 metres down, and to the north it
+is the same. So the pole stands at
+<span class="keep"><span class="tex">1600-12=1588</span>.</span></p>
+<p>That is as much too low as the flat board was too high, or nearly so.
+He had walked the whole way with the slope that is there only at its
+end. At the beginning the slope is 0. In between it grows evenly, and so
+on average it is half of what it is at the end.</p>
+<figure>
+<img alt="Figure 1. The slope along the way, for a bend b. The climb is the area under the line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA straight line that grows from 0 to bt, the triangle under it, and the rectangle twice as large%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cpolygon points='120,270 420,270 420,70' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Cpolygon points='120,270 120,70 420,70' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='120' y1='270' x2='420' y2='70' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='120' y1='270' x2='460' y2='270' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='470,270 459,274.95 459,265.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='120' y1='270' x2='120' y2='42' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='120,32 124.95,43 115.05,43' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='420' y1='270' x2='420' y2='70' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='120' y1='170' x2='420' y2='170' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='8 6'/%3E%3Ctext x='478' y='275' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eway%3C/text%3E%3Ctext x='130' y='38' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eslope%3C/text%3E%3Ctext x='420' y='294' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Et%3C/text%3E%3Ctext x='108' y='76' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ebt%3C/text%3E%3Ctext x='108' y='176' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ebt/2%3C/text%3E%3Ctext x='108' y='288' fill='%232b2b2b' text-anchor='end' font-size='16'%3E0%3C/text%3E%3Ctext x='434' y='176' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe average: half of bt%3C/text%3E%3Ctext x='434' y='76' fill='%232b2b2b' text-anchor='start' font-size='15'%3EOliver took this rectangle%3C/text%3E%3Ctext x='408' y='242' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eclimb = %C2%BD %C2%B7 b %C2%B7 t%C2%B2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The slope along the way, for a
+bend b. The climb is the area under the line.</figcaption>
+</figure>
+<p>In general: with the bend
+<span class="keep"><span class="tex">b</span>,</span>
+the slope after the way
+<span class="tex">t</span>
+is
+<span class="keep"><span class="tex">bt</span>.</span>
+On average it is
+<span class="keep"><span class="tex">\frac{bt}{2}</span>,</span>
+and on the way
+<span class="tex">t</span>
+one climbs
+<span class="keep"><span class="tex">\frac{bt}{2}\cdot t</span>.</span>
+So a bend brings the climb</p>
+<div class="tex-d">\frac12\,b\,t^2.</div>
+<p>For the pole this is
+<span class="tex">\frac12\cdot(-600)\cdot0.1^2=-3</span>
+metres to the east and the same to the north. Together that gives
+<span class="keep"><span class="tex">1600-3-3=1594</span>.</span>
+The true height is 1593.8. From one single place, without leaving it,
+Alice had told the height of a place about 140 metres away with a
+mistake of 20 centimetres.</p>
+<figure>
+<img alt="Figure 2. The mountain in section, from the summit towards the northeast. Blue is the flat board, orange the bent one. Each step goes equally far east and north. Heights are drawn four times too large." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe mountain near the summit in section, with the level board at 1600 and the bent board, which almost lies on the snow%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cpolygon points='39.69,345 39.69,86.01 44.29,85.12 48.88,84.26 53.48,83.45 58.08,82.67 62.67,81.93 67.27,81.22 71.87,80.56 76.46,79.93 81.06,79.33 85.65,78.78 90.25,78.26 94.85,77.78 99.44,77.34 104.04,76.93 108.63,76.57 113.23,76.24 117.83,75.95 122.42,75.7 127.02,75.49 131.62,75.31 136.21,75.18 140.81,75.08 145.4,75.02 150,75 154.6,75.02 159.19,75.08 163.79,75.18 168.38,75.31 172.98,75.49 177.58,75.71 182.17,75.96 186.77,76.26 191.37,76.59 195.96,76.97 200.56,77.38 205.15,77.84 209.75,78.33 214.35,78.87 218.94,79.44 223.54,80.06 228.13,80.72 232.73,81.41 237.33,82.15 241.92,82.93 246.52,83.75 251.12,84.61 255.71,85.51 260.31,86.46 264.9,87.44 269.5,88.47 274.1,89.54 278.69,90.64 283.29,91.8 287.88,92.99 292.48,94.22 297.08,95.5 301.67,96.82 306.27,98.18 310.87,99.58 315.46,101.03 320.06,102.52 324.65,104.05 329.25,105.62 333.85,107.24 338.44,108.9 343.04,110.6 347.63,112.35 352.23,114.14 356.83,115.97 361.42,117.84 366.02,119.76 370.62,121.73 375.21,123.73 379.81,125.78 384.4,127.88 389,130.01 393.6,132.19 398.19,134.42 402.79,136.69 407.38,139.01 411.98,141.36 416.58,143.77 421.17,146.22 425.77,148.71 430.37,151.25 434.96,153.83 439.56,156.46 444.15,159.13 448.75,161.85 453.35,164.61 457.94,167.42 462.54,170.28 467.13,173.18 471.73,176.12 476.33,179.12 480.92,182.15 485.52,185.24 490.12,188.37 494.71,191.54 499.31,194.77 503.9,198.03 508.5,201.35 513.1,204.71 517.69,208.12 522.29,211.58 526.88,215.08 531.48,218.63 536.08,222.22 540.67,225.87 545.27,229.56 549.87,233.3 554.46,237.08 554.46,345' fill='%23e9eef4' fill-opacity='1'/%3E%3Cline x1='39.69' y1='75' x2='554.46' y2='75' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolyline points='39.69,86.23 44.29,85.32 48.88,84.44 53.48,83.6 58.08,82.8 62.67,82.04 67.27,81.32 71.87,80.64 76.46,79.99 81.06,79.39 85.65,78.82 90.25,78.3 94.85,77.81 99.44,77.36 104.04,76.95 108.63,76.58 113.23,76.25 117.83,75.96 122.42,75.7 127.02,75.49 131.62,75.31 136.21,75.18 140.81,75.08 145.4,75.02 150,75 154.6,75.02 159.19,75.08 163.79,75.18 168.38,75.31 172.98,75.49 177.58,75.7 182.17,75.96 186.77,76.25 191.37,76.58 195.96,76.95 200.56,77.36 205.15,77.81 209.75,78.3 214.35,78.82 218.94,79.39 223.54,79.99 228.13,80.64 232.73,81.32 237.33,82.04 241.92,82.8 246.52,83.6 251.12,84.44 255.71,85.32 260.31,86.23 264.9,87.19 269.5,88.18 274.1,89.22 278.69,90.29 283.29,91.4 287.88,92.55 292.48,93.74 297.08,94.97 301.67,96.24 306.27,97.54 310.87,98.89 315.46,100.27 320.06,101.7 324.65,103.16 329.25,104.66 333.85,106.2 338.44,107.78 343.04,109.4 347.63,111.06 352.23,112.75 356.83,114.49 361.42,116.26 366.02,118.08 370.62,119.93 375.21,121.82 379.81,123.75 384.4,125.72 389,127.73 393.6,129.78 398.19,131.86 402.79,133.99 407.38,136.15 411.98,138.36 416.58,140.6 421.17,142.88 425.77,145.2 430.37,147.56 434.96,149.96 439.56,152.4 444.15,154.87 448.75,157.39 453.35,159.94 457.94,162.54 462.54,165.17 467.13,167.84 471.73,170.55 476.33,173.3 480.92,176.09 485.52,178.92 490.12,181.78 494.71,184.69 499.31,187.63 503.9,190.62 508.5,193.64 513.1,196.7 517.69,199.8 522.29,202.94 526.88,206.12 531.48,209.34 536.08,212.59 540.67,215.89 545.27,219.22 549.87,222.6 554.46,226.01' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='39.69,86.01 44.29,85.12 48.88,84.26 53.48,83.45 58.08,82.67 62.67,81.93 67.27,81.22 71.87,80.56 76.46,79.93 81.06,79.33 85.65,78.78 90.25,78.26 94.85,77.78 99.44,77.34 104.04,76.93 108.63,76.57 113.23,76.24 117.83,75.95 122.42,75.7 127.02,75.49 131.62,75.31 136.21,75.18 140.81,75.08 145.4,75.02 150,75 154.6,75.02 159.19,75.08 163.79,75.18 168.38,75.31 172.98,75.49 177.58,75.71 182.17,75.96 186.77,76.26 191.37,76.59 195.96,76.97 200.56,77.38 205.15,77.84 209.75,78.33 214.35,78.87 218.94,79.44 223.54,80.06 228.13,80.72 232.73,81.41 237.33,82.15 241.92,82.93 246.52,83.75 251.12,84.61 255.71,85.51 260.31,86.46 264.9,87.44 269.5,88.47 274.1,89.54 278.69,90.64 283.29,91.8 287.88,92.99 292.48,94.22 297.08,95.5 301.67,96.82 306.27,98.18 310.87,99.58 315.46,101.03 320.06,102.52 324.65,104.05 329.25,105.62 333.85,107.24 338.44,108.9 343.04,110.6 347.63,112.35 352.23,114.14 356.83,115.97 361.42,117.84 366.02,119.76 370.62,121.73 375.21,123.73 379.81,125.78 384.4,127.88 389,130.01 393.6,132.19 398.19,134.42 402.79,136.69 407.38,139.01 411.98,141.36 416.58,143.77 421.17,146.22 425.77,148.71 430.37,151.25 434.96,153.83 439.56,156.46 444.15,159.13 448.75,161.85 453.35,164.61 457.94,167.42 462.54,170.28 467.13,173.18 471.73,176.12 476.33,179.12 480.92,182.15 485.52,185.24 490.12,188.37 494.71,191.54 499.31,194.77 503.9,198.03 508.5,201.35 513.1,204.71 517.69,208.12 522.29,211.58 526.88,215.08 531.48,218.63 536.08,222.22 540.67,225.87 545.27,229.56 549.87,233.3 554.46,237.08' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='150' cy='75' r='6' fill='%232b2b2b'/%3E%3Ctext x='150' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esummit 1600%3C/text%3E%3Cline x1='333.85' y1='79' x2='333.85' y2='107.24' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='333.85' cy='107.24' r='5' fill='%232b2b2b'/%3E%3Ctext x='321.85' y='131.24' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E1593.8%3C/text%3E%3Ctext x='333.85' y='59' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Estep 100 m%3C/text%3E%3Cline x1='517.69' y1='79' x2='517.69' y2='208.12' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='517.69' cy='208.12' r='5' fill='%232b2b2b'/%3E%3Ctext x='505.69' y='232.12' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E1574.4%3C/text%3E%3Ctext x='517.69' y='59' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Estep 200 m%3C/text%3E%3Ctext x='568.46' y='80' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Eflat board%3C/text%3E%3Ctext x='568.46' y='228.01' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Ebent board%3C/text%3E%3Ctext x='300' y='325' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Emountain%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The mountain in section, from
+the summit towards the northeast. Blue is the flat board, orange the
+bent one. Each step goes equally far east and north. Heights are drawn
+four times too large.</figcaption>
+</figure>
+<p>The heap under the plank is much rounder than the mountain. One metre
+from the middle there is room for a boot. On the mountain itself the
+same sum gives
+<span class="tex">\frac12\cdot600\cdot0.001^2=0.0003</span>
+metres for a walk of one metre to the east, so there the gap is thinner
+than a fingernail. After 100 metres it is 3 metres.</p>
+<h2 id="round-the-corner">Round the corner</h2>
+<p>On the summit the mixed numbers are 0, and so one could simply add
+the east and the north. At the warden’s first post they are not. This is
+the place
+<span class="tex">(1,2)</span>
+of her slope
+<span class="keep"><span class="tex">x^3y+y^2</span>,</span>
+where she counts in ropes of 100 metres. There the slopes are 6 and 5,
+the bends are 12 and 2, and the mixed derivative is 3.</p>
+<p>Alice goes
+<span class="tex">h</span>
+to the east and then
+<span class="tex">k</span>
+to the north. The first leg has the slope 6 at its beginning and the
+bend 12. So it climbs
+<span class="keep"><span class="tex">6h+\frac12\cdot12\,h^2</span>.</span>
+At the corner the slope north is no longer 5. For each rope to the east
+it has grown by 3, so now it is
+<span class="keep"><span class="tex">5+3h</span>.</span>
+The second leg climbs
+<span class="keep"><span class="tex">(5+3h)k+\frac12\cdot2\,k^2</span>.</span></p>
+<p>For
+<span class="tex">h=0.1</span>
+and
+<span class="tex">k=0.2</span>
+the legs bring
+<span class="tex">0.66</span>
+and
+<span class="keep"><span class="tex">1.10</span>,</span>
+together
+<span class="keep"><span class="tex">1.76</span>.</span>
+The flat board says
+<span class="keep"><span class="tex">1.6</span>,</span>
+and by the rule of the slope the climb is
+<span class="keep"><span class="tex">1.7682</span>.</span></p>
+<figure>
+<img alt="Figure 3. The way round the corner on the map. At the corner the slope to the north is no longer 5 but 5.3. This is the work of the mixed derivative." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA map with a step of 0.1 ropes to the east and a step of 0.2 ropes to the north, and the climbs 0.66 and 1.10%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='105' y1='330' x2='332.5' y2='330' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='130' y1='355' x2='130' y2='33' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='105' y1='195' x2='332.5' y2='195' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='265' y1='355' x2='265' y2='33' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='105' y1='60' x2='332.5' y2='60' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='130' y1='330' x2='248' y2='330' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='258,330 247,334.95 247,325.05' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='265' y1='323' x2='265' y2='70' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='265,60 269.95,71 260.05,71' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='130' y1='330' x2='265' y2='60' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ccircle cx='130' cy='330' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='265' cy='330' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='265' cy='60' r='6' fill='%232b2b2b'/%3E%3Ctext x='116' y='320' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Epost%3C/text%3E%3Ctext x='197.5' y='356' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eh = 0.1%3C/text%3E%3Ctext x='253' y='221' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ek = 0.2%3C/text%3E%3Ctext x='310' y='336' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eslope east 6, bend 12%3C/text%3E%3Ctext x='310' y='312' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eclimbs 0.66%3C/text%3E%3Ctext x='310' y='205' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eslope north: no longer 5, but 5.3%3C/text%3E%3Ctext x='310' y='181' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eclimbs 1.10%3C/text%3E%3Ctext x='310' y='66' fill='%232b2b2b' text-anchor='start' font-size='18' font-weight='600'%3Etogether 1.76%3C/text%3E%3Cline x1='640' y1='60' x2='640' y2='28' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='640,20 644.05,29 635.95,29' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='600' y1='60' x2='632' y2='60' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='640,60 631,64.05 631,55.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='630' y='26' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enorth%3C/text%3E%3Ctext x='620' y='80' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eeast%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The way round the corner on the
+map. At the corner the slope to the north is no longer 5 but 5.3. This
+is the work of the mixed derivative.</figcaption>
+</figure>
+<p>If one puts letters in place of the numbers, one can read off what
+each of the numbers on a post is good for:</p>
+<div class="tex-d">\begin{gathered}f_x h+f_y k\\{}+\tfrac12f_{xx}h^2+f_{xy}\,hk+\tfrac12f_{yy}k^2.\end{gathered}</div>
+<p>The mixed term has no one half, and that looks untidy. But on the
+post there are two mixed numbers,
+<span class="tex">f_{xy}</span>
+and
+<span class="keep"><span class="tex">f_{yx}</span>,</span>
+and by Schwarz’s theorem of 6.2 they are equal. If we split
+<span class="tex">f_{xy}hk</span>
+into two halves, each of them gets one, and all four small numbers are
+treated alike. That is how the formula is usually written:</p>
+<div class="tex-d">\begin{gathered}T_2(h,k)=f+f_xh+f_yk\\{}+\tfrac12\left(f_{xx}h^2+2f_{xy}hk+f_{yy}k^2\right).\end{gathered}</div>
+<p>This is the <strong>Taylor polynomial of degree 2</strong> of
+<span class="tex">f</span>
+at the chosen place: the height there, the flat board, and then the
+bend. All the derivatives are taken at this one place, and only
+<span class="tex">h</span>
+and
+<span class="tex">k</span>
+move. Its graph is the bent board. It has the same height, the same
+slopes and the same four small numbers as the ground.</p>
+<h2 id="how-good-is-the-bent-board">How good is the bent board?</h2>
+<p>It is not exact, for it assumes that the four small numbers are the
+same on the whole way. In truth they change too. Suppose that on the way
+round the corner they differ from the numbers on the post by at most
+<span class="keep"><span class="tex">d</span>.</span>
+Then there are three mistakes, for
+<span class="tex">h</span>
+and
+<span class="tex">k</span>
+not below 0:</p>
+<ul>
+<li>On the first leg the slope is wrong by at most
+<span class="tex">dt</span>
+after a way
+<span class="keep"><span class="tex">t</span>.</span>
+By the same triangle as before the climb is wrong by at most
+<span class="keep"><span class="tex">\frac12dh^2</span>.</span></li>
+<li>At the corner the slope north is wrong by at most
+<span class="keep"><span class="tex">dh</span>.</span>
+This is carried along the whole second leg, and it makes at most
+<span class="keep"><span class="tex">dh\cdot k</span>.</span></li>
+<li>On the second leg the bend north is wrong, and that makes at most
+<span class="keep"><span class="tex">\frac12dk^2</span>.</span></li>
+</ul>
+<p>Together this is at most
+<span class="keep"><span class="tex">\frac12d\,(h+k)^2</span>.</span>
+If the ground belongs to the class
+<span class="tex">C^2</span>
+of 6.3, its second derivatives do not jump. So for shorter and shorter
+steps
+<span class="tex">d</span>
+goes to 0. This is the promise of the bent board: its mistake is small
+even when it is compared with the square of the step. The flat board can
+promise only that its mistake is small compared with the step
+itself.</p>
+<table>
+<thead>
+<tr>
+<th>Step east and north</th>
+<th>Flat board misses by</th>
+<th>Bent board misses by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200 m</td>
+<td>25.6 m</td>
+<td>1.6 m</td>
+</tr>
+<tr>
+<td>100 m</td>
+<td>6.2 m</td>
+<td>0.2 m</td>
+</tr>
+<tr>
+<td>50 m</td>
+<td>1.525 m</td>
+<td>0.025 m</td>
+</tr>
+</tbody>
+</table>
+<p>The last column even becomes eight times as small when the step is
+halved. What is still missing, the true height minus the bent board, is
+called the <strong>Taylor remainder</strong>.</p>
+<p>There is an exact form as well. For this we leave the corner and walk
+straight from the summit to the pole. On this way the bends change
+little by little from
+<span class="tex">-600</span>
+to
+<span class="keep"><span class="tex">-660</span>.</span>
+At one place they are
+<span class="keep"><span class="tex">-620</span>,</span>
+and there the formula gives
+<span class="keep"><span class="tex">1600-3.1-3.1=1593.8</span>,</span>
+without any mistake.</p>
+<p>Such a place always exists. On a straight way the three different
+second derivatives work together as one number, the bend along the
+way:</p>
+<div class="tex-d">q=f_{xx}h^2+2f_{xy}hk+f_{yy}k^2.</div>
+<p>With the smallest
+<span class="tex">q</span>
+on the way the formula gives too little or just enough. With the largest
+<span class="tex">q</span>
+it gives too much or just enough. And
+<span class="tex">q</span>
+does not jump, so it takes each value in between, and one of them is
+just right.</p>
+<h2 id="where-no-board-lies-well">Where no board lies well</h2>
+<p>Oliver’s first sledge run from 6.3 was level up to the joint and
+after it climbed by
+<span class="keep"><span class="tex">\frac{x^2}{4}</span>.</span>
+What bend shall the board have at the joint? With the bend 0 it fits on
+the left and misses on the right by a quarter of the square of the step.
+With the bend
+<span class="tex">\frac12</span>
+it is the other way round. With any bend in between it misses on both
+sides. The run is not in
+<span class="tex">C^2</span>
+there, and no polynomial of degree 2 keeps the promise.</p>
+<figure>
+<img alt="Figure 4. The joint of the sledge run. The board with the bend 0 is right only on the left, the board with the bend one half only on the right." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe sledge run near its joint with two boards. Each of them fits on one side only%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Cpolygon points='125.25,262 125.25,210 132.5,210 139.75,210 147,210 154.25,210 161.5,210 168.75,210 176,210 183.25,210 190.5,210 197.75,210 205,210 212.25,210 219.5,210 226.75,210 234,210 241.25,210 248.5,210 255.75,210 263,210 270.25,210 277.5,210 284.75,210 292,210 299.25,210 306.5,210 313.75,210 321,210 328.25,210 335.5,210 342.75,210 350,210 357.25,209.91 364.5,209.64 371.75,209.18 379,208.55 386.25,207.73 393.5,206.74 400.75,205.56 408,204.2 415.25,202.66 422.5,200.94 429.75,199.03 437,196.95 444.25,194.68 451.5,192.24 458.75,189.61 466,186.8 473.25,183.81 480.5,180.64 487.75,177.28 495,173.75 502.25,170.03 509.5,166.14 516.75,162.06 524,157.8 531.25,153.36 538.5,148.74 545.75,143.93 553,138.95 560.25,133.78 567.5,128.44 574.75,122.91 574.75,262' fill='%23e9eef4' fill-opacity='1'/%3E%3Cpolyline points='125.25,210 132.5,210 139.75,210 147,210 154.25,210 161.5,210 168.75,210 176,210 183.25,210 190.5,210 197.75,210 205,210 212.25,210 219.5,210 226.75,210 234,210 241.25,210 248.5,210 255.75,210 263,210 270.25,210 277.5,210 284.75,210 292,210 299.25,210 306.5,210 313.75,210 321,210 328.25,210 335.5,210 342.75,210 350,210 357.25,209.91 364.5,209.64 371.75,209.18 379,208.55 386.25,207.73 393.5,206.74 400.75,205.56 408,204.2 415.25,202.66 422.5,200.94 429.75,199.03 437,196.95 444.25,194.68 451.5,192.24 458.75,189.61 466,186.8 473.25,183.81 480.5,180.64 487.75,177.28 495,173.75 502.25,170.03 509.5,166.14 516.75,162.06 524,157.8 531.25,153.36 538.5,148.74 545.75,143.93 553,138.95 560.25,133.78 567.5,128.44 574.75,122.91' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='9' stroke-linejoin='round'/%3E%3Cpolyline points='125.25,122.91 132.5,128.44 139.75,133.78 147,138.95 154.25,143.93 161.5,148.74 168.75,153.36 176,157.8 183.25,162.06 190.5,166.14 197.75,170.03 205,173.75 212.25,177.28 219.5,180.64 226.75,183.81 234,186.8 241.25,189.61 248.5,192.24 255.75,194.68 263,196.95 270.25,199.03 277.5,200.94 284.75,202.66 292,204.2 299.25,205.56 306.5,206.74 313.75,207.73 321,208.55 328.25,209.18 335.5,209.64 342.75,209.91 350,210 357.25,209.91 364.5,209.64 371.75,209.18 379,208.55 386.25,207.73 393.5,206.74 400.75,205.56 408,204.2 415.25,202.66 422.5,200.94 429.75,199.03 437,196.95 444.25,194.68 451.5,192.24 458.75,189.61 466,186.8 473.25,183.81 480.5,180.64 487.75,177.28 495,173.75 502.25,170.03 509.5,166.14 516.75,162.06 524,157.8 531.25,153.36 538.5,148.74 545.75,143.93 553,138.95 560.25,133.78 567.5,128.44 574.75,122.91' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='125.25' y1='210' x2='574.75' y2='210' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='210' r='7' fill='%232b2b2b'/%3E%3Ctext x='350' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ejoint%3C/text%3E%3Ctext x='130' y='90' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ebend 1/2%3C/text%3E%3Ctext x='575' y='236' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ebend 0%3C/text%3E%3Ctext x='516' y='130' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Erun%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The joint of the sledge run.
+The board with the bend 0 is right only on the left, the board with the
+bend one half only on the right.</figcaption>
+</figure>
+<p>The other limit is the distance. Two kilometres west and two
+kilometres south of the summit is a hollow, 800 metres above the sea.
+There the board says
+<span class="keep"><span class="tex">1600-1200-1200=-800</span>.</span>
+The promise is only about steps that become small.</p>
+<figure>
+<img alt="Figure 5. The whole section from the hollow to the summit and beyond. Far from the summit the bent board dives below the sea." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 440' width='700' height='440' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe section through the mountain from the hollow to beyond the summit. The bent board falls below the sea to -800%3C/title%3E%3Crect width='700' height='440' fill='%23fff'/%3E%3Cpolygon points='90,270 90,158.54 94,159.22 98,159.82 102,160.34 106,160.79 110,161.16 114,161.47 118,161.7 122,161.87 126,161.97 130,162 134,161.97 138,161.87 142,161.71 146,161.5 150,161.22 154,160.88 158,160.49 162,160.04 166,159.53 170,158.98 174,158.37 178,157.71 182,157 186,156.24 190,155.44 194,154.59 198,153.7 202,152.76 206,151.79 210,150.77 214,149.71 218,148.62 222,147.49 226,146.32 230,145.12 234,143.89 238,142.63 242,141.34 246,140.02 250,138.67 254,137.3 258,135.9 262,134.48 266,133.04 270,131.57 274,130.09 278,128.59 282,127.07 286,125.53 290,123.98 294,122.42 298,120.85 302,119.27 306,117.67 310,116.07 314,114.47 318,112.85 322,111.24 326,109.62 330,108 334,106.38 338,104.76 342,103.15 346,101.53 350,99.93 354,98.33 358,96.73 362,95.15 366,93.58 370,92.02 374,90.47 378,88.93 382,87.41 386,85.91 390,84.43 394,82.96 398,81.52 402,80.1 406,78.7 410,77.33 414,75.98 418,74.66 422,73.37 426,72.11 430,70.88 434,69.68 438,68.51 442,67.38 446,66.29 450,65.23 454,64.21 458,63.24 462,62.3 466,61.41 470,60.56 474,59.76 478,59 482,58.29 486,57.63 490,57.02 494,56.47 498,55.96 502,55.51 506,55.12 510,54.78 514,54.5 518,54.29 522,54.13 526,54.03 530,54 534,54.03 538,54.13 542,54.3 546,54.53 550,54.84 554,55.21 558,55.66 562,56.18 566,56.78 570,57.46 574,58.21 578,59.04 582,59.95 586,60.94 590,62.02 594,63.18 598,64.42 602,65.76 606,67.18 610,68.69 614,70.29 618,71.98 618,270' fill='%23e9eef4' fill-opacity='1'/%3E%3Cline x1='70' y1='270' x2='692' y2='270' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='692' y='261' fill='%232b2b2b' text-anchor='end' font-size='15'%3Esea%3C/text%3E%3Cpolyline points='98,431.91 102,424.95 106,418.05 110,411.21 114,404.44 118,397.73 122,391.09 126,384.51 130,378 134,371.55 138,365.17 142,358.85 146,352.6 150,346.41 154,340.29 158,334.23 162,328.23 166,322.3 170,316.44 174,310.64 178,304.91 182,299.24 186,293.63 190,288.09 194,282.61 198,277.2 202,271.86 206,266.58 210,261.36 214,256.21 218,251.12 222,246.1 226,241.14 230,236.25 234,231.42 238,226.66 242,221.96 246,217.33 250,212.76 254,208.26 258,203.82 262,199.44 266,195.13 270,190.89 274,186.71 278,182.6 282,178.55 286,174.56 290,170.64 294,166.78 298,162.99 302,159.27 306,155.61 310,152.01 314,148.48 318,145.01 322,141.61 326,138.27 330,135 334,131.79 338,128.65 342,125.57 346,122.56 350,119.61 354,116.73 358,113.91 362,111.15 366,108.46 370,105.84 374,103.28 378,100.79 382,98.36 386,95.99 390,93.69 394,91.45 398,89.28 402,87.18 406,85.14 410,83.16 414,81.25 418,79.4 422,77.62 426,75.9 430,74.25 434,72.66 438,71.14 442,69.68 446,68.29 450,66.96 454,65.7 458,64.5 462,63.36 466,62.29 470,61.29 474,60.35 478,59.48 482,58.67 486,57.92 490,57.24 494,56.62 498,56.07 502,55.59 506,55.17 510,54.81 514,54.52 518,54.29 522,54.13 526,54.03 530,54 534,54.03 538,54.13 542,54.29 546,54.52 550,54.81 554,55.17 558,55.59 562,56.07 566,56.62 570,57.24 574,57.92 578,58.67 582,59.48 586,60.35 590,61.29 594,62.29 598,63.36 602,64.5 606,65.7 610,66.96 614,68.29 618,69.68' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='90,158.54 94,159.22 98,159.82 102,160.34 106,160.79 110,161.16 114,161.47 118,161.7 122,161.87 126,161.97 130,162 134,161.97 138,161.87 142,161.71 146,161.5 150,161.22 154,160.88 158,160.49 162,160.04 166,159.53 170,158.98 174,158.37 178,157.71 182,157 186,156.24 190,155.44 194,154.59 198,153.7 202,152.76 206,151.79 210,150.77 214,149.71 218,148.62 222,147.49 226,146.32 230,145.12 234,143.89 238,142.63 242,141.34 246,140.02 250,138.67 254,137.3 258,135.9 262,134.48 266,133.04 270,131.57 274,130.09 278,128.59 282,127.07 286,125.53 290,123.98 294,122.42 298,120.85 302,119.27 306,117.67 310,116.07 314,114.47 318,112.85 322,111.24 326,109.62 330,108 334,106.38 338,104.76 342,103.15 346,101.53 350,99.93 354,98.33 358,96.73 362,95.15 366,93.58 370,92.02 374,90.47 378,88.93 382,87.41 386,85.91 390,84.43 394,82.96 398,81.52 402,80.1 406,78.7 410,77.33 414,75.98 418,74.66 422,73.37 426,72.11 430,70.88 434,69.68 438,68.51 442,67.38 446,66.29 450,65.23 454,64.21 458,63.24 462,62.3 466,61.41 470,60.56 474,59.76 478,59 482,58.29 486,57.63 490,57.02 494,56.47 498,55.96 502,55.51 506,55.12 510,54.78 514,54.5 518,54.29 522,54.13 526,54.03 530,54 534,54.03 538,54.13 542,54.3 546,54.53 550,54.84 554,55.21 558,55.66 562,56.18 566,56.78 570,57.46 574,58.21 578,59.04 582,59.95 586,60.94 590,62.02 594,63.18 598,64.42 602,65.76 606,67.18 610,68.69 614,70.29 618,71.98' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='70' y1='54' x2='76' y2='54' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='64' y='59' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1600%3C/text%3E%3Cline x1='70' y1='162' x2='76' y2='162' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='64' y='167' fill='%238a8a8a' text-anchor='end' font-size='14'%3E800%3C/text%3E%3Cline x1='70' y1='378' x2='76' y2='378' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='64' y='383' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%92800%3C/text%3E%3Ccircle cx='530' cy='54' r='6' fill='%232b2b2b'/%3E%3Ctext x='530' y='38' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esummit%3C/text%3E%3Cline x1='130' y1='162' x2='130' y2='378' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Ccircle cx='130' cy='162' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='130' cy='378' r='6' fill='%23d9730d'/%3E%3Ctext x='122' y='144' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ehollow%3C/text%3E%3Ctext x='190' y='384' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3Ebent board%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The whole section from the
+hollow to the summit and beyond. Far from the summit the bent board
+dives below the sea.</figcaption>
+</figure>
+<h2 id="what-one-sees-in-the-bend">What one sees in the bend</h2>
+<p>At a place where both slopes are 0 the flat board is level, and the
+four small numbers tell the shape. On this mountain the mixed numbers
+are 0 everywhere. At the summit both bends are
+<span class="keep"><span class="tex">-600</span>.</span>
+So the board goes down in every direction, and it is a hat. In the
+hollow both are 600, and it is a bowl. On the pass at
+<span class="tex">(1,-1)</span>
+the bend to the east is
+<span class="tex">-600</span>
+and the bend to the north
+<span class="keep"><span class="tex">600</span>.</span>
+There the board goes down to the east and to the west and up to the
+north and to the south, like a saddle.</p>
+<p>Where the mixed number is not 0, one has to look at it too. If it is
+large enough, even two negative bends make a saddle.</p>
+<figure>
+<img alt="Figure 6. Three places with the slope 0 and their bent boards: a hat on the summit, a bowl in the hollow and a saddle on the pass." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree curved boards: a hat, a bowl and a saddle%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Cpolygon points='75.5,111.12 93.5,97.75 102,106.62 84,120' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='93.5,97.75 111.5,89.62 120,98.5 102,106.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='111.5,89.62 129.5,86.75 138,95.62 120,98.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='129.5,86.75 147.5,89.12 156,98 138,95.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='147.5,89.12 165.5,96.75 174,105.62 156,98' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='165.5,96.75 183.5,109.62 192,118.5 174,105.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='183.5,109.62 201.5,127.75 210,136.62 192,118.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='201.5,127.75 219.5,151.12 228,160 210,136.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='67,107.5 85,94.12 93.5,97.75 75.5,111.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='85,94.12 103,86 111.5,89.62 93.5,97.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='103,86 121,83.12 129.5,86.75 111.5,89.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='121,83.12 139,85.5 147.5,89.12 129.5,86.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='139,85.5 157,93.12 165.5,96.75 147.5,89.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='157,93.12 175,106 183.5,109.62 165.5,96.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='175,106 193,124.12 201.5,127.75 183.5,109.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='193,124.12 211,147.5 219.5,151.12 201.5,127.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='58.5,109.12 76.5,95.75 85,94.12 67,107.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='76.5,95.75 94.5,87.62 103,86 85,94.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='94.5,87.62 112.5,84.75 121,83.12 103,86' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='112.5,84.75 130.5,87.12 139,85.5 121,83.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='130.5,87.12 148.5,94.75 157,93.12 139,85.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='148.5,94.75 166.5,107.62 175,106 157,93.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='166.5,107.62 184.5,125.75 193,124.12 175,106' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='184.5,125.75 202.5,149.12 211,147.5 193,124.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='50,116 68,102.62 76.5,95.75 58.5,109.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='68,102.62 86,94.5 94.5,87.62 76.5,95.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='86,94.5 104,91.62 112.5,84.75 94.5,87.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='104,91.62 122,94 130.5,87.12 112.5,84.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='122,94 140,101.62 148.5,94.75 130.5,87.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='140,101.62 158,114.5 166.5,107.62 148.5,94.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='158,114.5 176,132.62 184.5,125.75 166.5,107.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='176,132.62 194,156 202.5,149.12 184.5,125.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='41.5,128.12 59.5,114.75 68,102.62 50,116' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='59.5,114.75 77.5,106.62 86,94.5 68,102.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='77.5,106.62 95.5,103.75 104,91.62 86,94.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='95.5,103.75 113.5,106.12 122,94 104,91.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='113.5,106.12 131.5,113.75 140,101.62 122,94' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='131.5,113.75 149.5,126.62 158,114.5 140,101.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='149.5,126.62 167.5,144.75 176,132.62 158,114.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='167.5,144.75 185.5,168.12 194,156 176,132.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='33,145.5 51,132.12 59.5,114.75 41.5,128.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='51,132.12 69,124 77.5,106.62 59.5,114.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='69,124 87,121.12 95.5,103.75 77.5,106.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='87,121.12 105,123.5 113.5,106.12 95.5,103.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='105,123.5 123,131.12 131.5,113.75 113.5,106.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='123,131.12 141,144 149.5,126.62 131.5,113.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='141,144 159,162.12 167.5,144.75 149.5,126.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='159,162.12 177,185.5 185.5,168.12 167.5,144.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='24.5,168.12 42.5,154.75 51,132.12 33,145.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='42.5,154.75 60.5,146.62 69,124 51,132.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='60.5,146.62 78.5,143.75 87,121.12 69,124' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='78.5,143.75 96.5,146.12 105,123.5 87,121.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='96.5,146.12 114.5,153.75 123,131.12 105,123.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='114.5,153.75 132.5,166.62 141,144 123,131.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='132.5,166.62 150.5,184.75 159,162.12 141,144' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='150.5,184.75 168.5,208.12 177,185.5 159,162.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='16,196 34,182.62 42.5,154.75 24.5,168.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='34,182.62 52,174.5 60.5,146.62 42.5,154.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='52,174.5 70,171.62 78.5,143.75 60.5,146.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='70,171.62 88,174 96.5,146.12 78.5,143.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='88,174 106,181.62 114.5,153.75 96.5,146.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='106,181.62 124,194.5 132.5,166.62 114.5,153.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='124,194.5 142,212.62 150.5,184.75 132.5,166.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='142,212.62 160,236 168.5,208.12 150.5,184.75' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolyline points='50,116 56,110.96 62,106.5 68,102.62 74,99.33 80,96.62 86,94.5 92,92.96 98,92 104,91.62 110,91.83 116,92.62 122,94 128,95.96 134,98.5 140,101.62 146,105.33 152,109.62 158,114.5 164,119.96 170,126 176,132.62 182,139.83 188,147.62 194,156' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolyline points='88,174 90.83,164.12 93.67,154.83 96.5,146.12 99.33,138 102.17,130.46 105,123.5 107.83,117.12 110.67,111.33 113.5,106.12 116.33,101.5 119.17,97.46 122,94 124.83,91.12 127.67,88.83 130.5,87.12 133.33,86 136.17,85.46 139,85.5 141.83,86.12 144.67,87.33 147.5,89.12 150.33,91.5 153.17,94.46 156,98' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='122' cy='94' r='5' fill='%232b2b2b'/%3E%3Ctext x='201' y='161' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eeast%3C/text%3E%3Ctext x='163' y='93' fill='%232b2b2b' text-anchor='start' font-size='14'%3Enorth%3C/text%3E%3Ctext x='122' y='262' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ehat%3C/text%3E%3Ctext x='122' y='282' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esummit%3C/text%3E%3Cpolygon points='303.5,83.88 321.5,107.25 330,79.38 312,56' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='321.5,107.25 339.5,125.38 348,97.5 330,79.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='339.5,125.38 357.5,138.25 366,110.38 348,97.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='357.5,138.25 375.5,145.88 384,118 366,110.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='375.5,145.88 393.5,148.25 402,120.38 384,118' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='393.5,148.25 411.5,145.38 420,117.5 402,120.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='411.5,145.38 429.5,137.25 438,109.38 420,117.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='429.5,137.25 447.5,123.88 456,96 438,109.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='295,106.5 313,129.88 321.5,107.25 303.5,83.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='313,129.88 331,148 339.5,125.38 321.5,107.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='331,148 349,160.88 357.5,138.25 339.5,125.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='349,160.88 367,168.5 375.5,145.88 357.5,138.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='367,168.5 385,170.88 393.5,148.25 375.5,145.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='385,170.88 403,168 411.5,145.38 393.5,148.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='403,168 421,159.88 429.5,137.25 411.5,145.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='421,159.88 439,146.5 447.5,123.88 429.5,137.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='286.5,123.88 304.5,147.25 313,129.88 295,106.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='304.5,147.25 322.5,165.38 331,148 313,129.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='322.5,165.38 340.5,178.25 349,160.88 331,148' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='340.5,178.25 358.5,185.88 367,168.5 349,160.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='358.5,185.88 376.5,188.25 385,170.88 367,168.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='376.5,188.25 394.5,185.38 403,168 385,170.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='394.5,185.38 412.5,177.25 421,159.88 403,168' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='412.5,177.25 430.5,163.88 439,146.5 421,159.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='278,136 296,159.38 304.5,147.25 286.5,123.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='296,159.38 314,177.5 322.5,165.38 304.5,147.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='314,177.5 332,190.38 340.5,178.25 322.5,165.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='332,190.38 350,198 358.5,185.88 340.5,178.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='350,198 368,200.38 376.5,188.25 358.5,185.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='368,200.38 386,197.5 394.5,185.38 376.5,188.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='386,197.5 404,189.38 412.5,177.25 394.5,185.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='404,189.38 422,176 430.5,163.88 412.5,177.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='269.5,142.88 287.5,166.25 296,159.38 278,136' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='287.5,166.25 305.5,184.38 314,177.5 296,159.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='305.5,184.38 323.5,197.25 332,190.38 314,177.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='323.5,197.25 341.5,204.88 350,198 332,190.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='341.5,204.88 359.5,207.25 368,200.38 350,198' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='359.5,207.25 377.5,204.38 386,197.5 368,200.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='377.5,204.38 395.5,196.25 404,189.38 386,197.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='395.5,196.25 413.5,182.88 422,176 404,189.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='261,144.5 279,167.88 287.5,166.25 269.5,142.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='279,167.88 297,186 305.5,184.38 287.5,166.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='297,186 315,198.88 323.5,197.25 305.5,184.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='315,198.88 333,206.5 341.5,204.88 323.5,197.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='333,206.5 351,208.88 359.5,207.25 341.5,204.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='351,208.88 369,206 377.5,204.38 359.5,207.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='369,206 387,197.88 395.5,196.25 377.5,204.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='387,197.88 405,184.5 413.5,182.88 395.5,196.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='252.5,140.88 270.5,164.25 279,167.88 261,144.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='270.5,164.25 288.5,182.38 297,186 279,167.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='288.5,182.38 306.5,195.25 315,198.88 297,186' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='306.5,195.25 324.5,202.88 333,206.5 315,198.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='324.5,202.88 342.5,205.25 351,208.88 333,206.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='342.5,205.25 360.5,202.38 369,206 351,208.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='360.5,202.38 378.5,194.25 387,197.88 369,206' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='378.5,194.25 396.5,180.88 405,184.5 387,197.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='244,132 262,155.38 270.5,164.25 252.5,140.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='262,155.38 280,173.5 288.5,182.38 270.5,164.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='280,173.5 298,186.38 306.5,195.25 288.5,182.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='298,186.38 316,194 324.5,202.88 306.5,195.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='316,194 334,196.38 342.5,205.25 324.5,202.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='334,196.38 352,193.5 360.5,202.38 342.5,205.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='352,193.5 370,185.38 378.5,194.25 360.5,202.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='370,185.38 388,172 396.5,180.88 378.5,194.25' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolyline points='278,136 284,144.38 290,152.17 296,159.38 302,166 308,172.04 314,177.5 320,182.38 326,186.67 332,190.38 338,193.5 344,196.04 350,198 356,199.38 362,200.17 368,200.38 374,200 380,199.04 386,197.5 392,195.38 398,192.67 404,189.38 410,185.5 416,181.04 422,176' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolyline points='316,194 318.83,197.54 321.67,200.5 324.5,202.88 327.33,204.67 330.17,205.88 333,206.5 335.83,206.54 338.67,206 341.5,204.88 344.33,203.17 347.17,200.88 350,198 352.83,194.54 355.67,190.5 358.5,185.88 361.33,180.67 364.17,174.88 367,168.5 369.83,161.54 372.67,154 375.5,145.88 378.33,137.17 381.17,127.88 384,118' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='350' cy='198' r='5' fill='%232b2b2b'/%3E%3Ctext x='429' y='181' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eeast%3C/text%3E%3Ctext x='391' y='113' fill='%232b2b2b' text-anchor='start' font-size='14'%3Enorth%3C/text%3E%3Ctext x='350' y='262' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ebowl%3C/text%3E%3Ctext x='350' y='282' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ehollow%3C/text%3E%3Cpolygon points='531.5,115.88 549.5,102.5 558,74.62 540,88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='549.5,102.5 567.5,94.38 576,66.5 558,74.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='567.5,94.38 585.5,91.5 594,63.62 576,66.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='585.5,91.5 603.5,93.88 612,66 594,63.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='603.5,93.88 621.5,101.5 630,73.62 612,66' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='621.5,101.5 639.5,114.38 648,86.5 630,73.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='639.5,114.38 657.5,132.5 666,104.62 648,86.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='657.5,132.5 675.5,155.88 684,128 666,104.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='523,138.5 541,125.12 549.5,102.5 531.5,115.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='541,125.12 559,117 567.5,94.38 549.5,102.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='559,117 577,114.12 585.5,91.5 567.5,94.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='577,114.12 595,116.5 603.5,93.88 585.5,91.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='595,116.5 613,124.12 621.5,101.5 603.5,93.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='613,124.12 631,137 639.5,114.38 621.5,101.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='631,137 649,155.12 657.5,132.5 639.5,114.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='649,155.12 667,178.5 675.5,155.88 657.5,132.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='514.5,155.88 532.5,142.5 541,125.12 523,138.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='532.5,142.5 550.5,134.38 559,117 541,125.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='550.5,134.38 568.5,131.5 577,114.12 559,117' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='568.5,131.5 586.5,133.88 595,116.5 577,114.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='586.5,133.88 604.5,141.5 613,124.12 595,116.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='604.5,141.5 622.5,154.38 631,137 613,124.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='622.5,154.38 640.5,172.5 649,155.12 631,137' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='640.5,172.5 658.5,195.88 667,178.5 649,155.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='506,168 524,154.62 532.5,142.5 514.5,155.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='524,154.62 542,146.5 550.5,134.38 532.5,142.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='542,146.5 560,143.62 568.5,131.5 550.5,134.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='560,143.62 578,146 586.5,133.88 568.5,131.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='578,146 596,153.62 604.5,141.5 586.5,133.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='596,153.62 614,166.5 622.5,154.38 604.5,141.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='614,166.5 632,184.62 640.5,172.5 622.5,154.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='632,184.62 650,208 658.5,195.88 640.5,172.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='497.5,174.88 515.5,161.5 524,154.62 506,168' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='515.5,161.5 533.5,153.38 542,146.5 524,154.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='533.5,153.38 551.5,150.5 560,143.62 542,146.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='551.5,150.5 569.5,152.88 578,146 560,143.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='569.5,152.88 587.5,160.5 596,153.62 578,146' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='587.5,160.5 605.5,173.38 614,166.5 596,153.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='605.5,173.38 623.5,191.5 632,184.62 614,166.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='623.5,191.5 641.5,214.88 650,208 632,184.62' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='489,176.5 507,163.12 515.5,161.5 497.5,174.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='507,163.12 525,155 533.5,153.38 515.5,161.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='525,155 543,152.12 551.5,150.5 533.5,153.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='543,152.12 561,154.5 569.5,152.88 551.5,150.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='561,154.5 579,162.12 587.5,160.5 569.5,152.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='579,162.12 597,175 605.5,173.38 587.5,160.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='597,175 615,193.12 623.5,191.5 605.5,173.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='615,193.12 633,216.5 641.5,214.88 623.5,191.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='480.5,172.88 498.5,159.5 507,163.12 489,176.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='498.5,159.5 516.5,151.38 525,155 507,163.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='516.5,151.38 534.5,148.5 543,152.12 525,155' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='534.5,148.5 552.5,150.88 561,154.5 543,152.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='552.5,150.88 570.5,158.5 579,162.12 561,154.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='570.5,158.5 588.5,171.38 597,175 579,162.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='588.5,171.38 606.5,189.5 615,193.12 597,175' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='606.5,189.5 624.5,212.88 633,216.5 615,193.12' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='472,164 490,150.62 498.5,159.5 480.5,172.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='490,150.62 508,142.5 516.5,151.38 498.5,159.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='508,142.5 526,139.62 534.5,148.5 516.5,151.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='526,139.62 544,142 552.5,150.88 534.5,148.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='544,142 562,149.62 570.5,158.5 552.5,150.88' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='562,149.62 580,162.5 588.5,171.38 570.5,158.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='580,162.5 598,180.62 606.5,189.5 588.5,171.38' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='598,180.62 616,204 624.5,212.88 606.5,189.5' fill='%23f5f1e8' fill-opacity='1' stroke='%23b9a27e' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolyline points='506,168 512,162.96 518,158.5 524,154.62 530,151.33 536,148.62 542,146.5 548,144.96 554,144 560,143.62 566,143.83 572,144.62 578,146 584,147.96 590,150.5 596,153.62 602,157.33 608,161.62 614,166.5 620,171.96 626,178 632,184.62 638,191.83 644,199.62 650,208' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolyline points='544,142 546.83,145.54 549.67,148.5 552.5,150.88 555.33,152.67 558.17,153.88 561,154.5 563.83,154.54 566.67,154 569.5,152.88 572.33,151.17 575.17,148.88 578,146 580.83,142.54 583.67,138.5 586.5,133.88 589.33,128.67 592.17,122.87 595,116.5 597.83,109.54 600.67,102 603.5,93.88 606.33,85.17 609.17,75.88 612,66' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='578' cy='146' r='5' fill='%232b2b2b'/%3E%3Ctext x='657' y='213' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eeast%3C/text%3E%3Ctext x='619' y='61' fill='%232b2b2b' text-anchor='start' font-size='14'%3Enorth%3C/text%3E%3Ctext x='578' y='262' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Esaddle%3C/text%3E%3Ctext x='578' y='282' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Epass%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Three places with the slope 0
+and their bent boards: a hat on the summit, a bowl in the hollow and a
+saddle on the pass.</figcaption>
+</figure>
+<p>The bent board also helps where there is no mountain at all. At
+<span class="tex">(0,0)</span>
+the function
+<span class="tex">e^x\cos y</span>
+has the value 1, the slopes 1 and 0, the bends 1 and
+<span class="keep"><span class="tex">-1</span>,</span>
+and 0 for the mixed derivative. So near this place it is about</p>
+<div class="tex-d">1+x+\tfrac12\left(x^2-y^2\right).</div>
+<p>At
+<span class="tex">(0.1,0.2)</span>
+that is
+<span class="keep"><span class="tex">1+0.1+0.005-0.02=1.085</span>,</span>
+and one can do it in one’s head. The flat board says 1.1, and a machine
+gives the value
+<span class="keep"><span class="tex">1.08314</span>.</span>
+In the same way one replaces a difficult function by one that consists
+only of sums and products, for as long as one stays near.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From a plank that turns to a board that fits. The one half comes from the triangle, the mixed term from the corner." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: flat board, triangle, corner, Taylor polynomial, small mistake, hat, bowl and saddle%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFlat board%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emisses by a square%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETriangle%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe one half%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECorner%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe mixed term%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETaylor polynomial%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eheight, slopes, bends%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESmall mistake%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eif the bends do not jump%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHat, bowl, saddle%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewhere the slope is 0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From a plank that turns to a
+board that fits. The one half comes from the triangle, the mixed term
+from the corner.</figcaption>
+</figure>
+<p>The warden hung the plank over the soup pot for an hour. Then she
+bent it over her knee until it had the bend of the heap. When the fog
+lifted, she found the 1594 on her pole 20 centimetres too high, and said
+that one could live with that. The plank lay on the heap as if it had
+grown there. Euclid sat on it, waited for the south and got down in
+disappointment.</p>
+<div class="verse">
+<p><strong>The Cat on the Plank</strong></p>
+<div class="line-block">The plank was flat. The heap was not.<br>
+They shared a single, lonely spot.<br>
+The cat climbed on and did not care.<br>
+It turned, and saw things everywhere.<br>
+<br>
+Then someone steamed the plank a bit<br>
+And bent it, and it came to fit.<br>
+It lay as still as boards can lie.<br>
+The cat got off and wondered why.<br>
+<br>
+But do not walk a mile or so:<br>
+The hill stays up, the board dives low.<br>
+It only learned one place by heart,<br>
+And farther off the two must part.</div>
+</div>
+<p>Twenty centimetres were still missing, and Oliver did not want to
+live with them. The bends change too, so let the next board know that as
+well. He began to write: the change of
+<span class="tex">f_{xx}</span>
+to the east, the change of
+<span class="tex">f_{xx}</span>
+to the north, the change of
+<span class="tex">f_{xy}</span>
+to the east, and soon he needed a second sheet. Does one really need
+eight new terms, and sixteen after them? And who will keep order among
+so many letters?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let
+<span class="tex">f</span>
+be of the class
+<span class="tex">C^2</span>
+near the point
+<span class="keep"><span class="tex">(a,b)</span>.</span>
+All derivatives without another note are taken at
+<span class="keep"><span class="tex">(a,b)</span>.</span></p>
+<p><strong>The Taylor polynomial of degree 2</strong> of
+<span class="tex">f</span>
+at
+<span class="tex">(a,b)</span>
+is</p>
+<div class="tex-d">\begin{gathered}T_2(h,k)=f+f_xh+f_yk\\{}+\tfrac12\left(f_{xx}h^2+2f_{xy}hk+f_{yy}k^2\right).\end{gathered}</div>
+<p><strong>The promise.</strong> If
+<span class="tex">(h,k)</span>
+goes to
+<span class="keep"><span class="tex">(0,0)</span>,</span>
+then</p>
+<div class="tex-d">\frac{f(a+h,b+k)-T_2(h,k)}{h^2+k^2}\to0.</div>
+<p><strong>The exact form.</strong> If the straight way from
+<span class="tex">(a,b)</span>
+to
+<span class="tex">(a+h,b+k)</span>
+lies in the region where
+<span class="tex">f</span>
+is of the class
+<span class="keep"><span class="tex">C^2</span>,</span>
+then there is a place
+<span class="tex">c</span>
+on this way with</p>
+<div class="tex-d">\begin{gathered}f(a+h,b+k)=f+f_xh+f_yk\\{}+\tfrac12\left(f_{xx}(c)h^2+2f_{xy}(c)hk+f_{yy}(c)k^2\right).\end{gathered}</div>
+<p>For more variables one writes the step as a column
+<span class="tex">\mathbf h</span>
+and the second derivatives as the Hessian matrix
+<span class="keep"><span class="tex">H</span>.</span>
+Then the last part is
+<span class="keep"><span class="tex">\tfrac12\,\mathbf h^{\mathsf T}H\,\mathbf h</span>.</span></p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">T_2</span>
+is the height of the bent board, and the small 2 is its degree.
+<span class="tex">h</span>
+and
+<span class="tex">k</span>
+are the steps to the east and to the north.
+<span class="tex">f_{xx}(c)</span>
+is the bend at the place
+<span class="keep"><span class="tex">c</span>.</span>
+<span class="tex">\mathbf h^{\mathsf T}</span>
+is the column
+<span class="tex">\mathbf h</span>
+written as a row. In two variables
+<span class="tex">\mathbf h^{\mathsf T}H\,\mathbf h</span>
+is exactly what stands in the brackets above. At the warden’s first
+post, with the step
+<span class="keep"><span class="tex">(0.1,0.2)</span>,</span>
+it is
+<span class="keep"><span class="tex">12\cdot0.01+2\cdot3\cdot0.02+2\cdot0.04=0.32</span>.</span>
+The half of it,
+<span class="keep"><span class="tex">0.16</span>,</span>
+leads from the
+<span class="tex">1.6</span>
+of the flat board to
+<span class="keep"><span class="tex">1.76</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The flat board misses by a square</td>
+<td>A plank that turns on the heap</td>
+<td>See that slopes alone do not suffice</td>
+</tr>
+<tr>
+<td>The one half</td>
+<td>The triangle under the slope</td>
+<td>Understand
+<span class="tex">\frac12bt^2</span></td>
+</tr>
+<tr>
+<td>The mixed term</td>
+<td>At the corner the slope is another one</td>
+<td>Steps that do not go straight east or north</td>
+</tr>
+<tr>
+<td>Taylor polynomial of degree 2</td>
+<td>The plank over the soup pot</td>
+<td>Calculate nearby values from one place</td>
+</tr>
+<tr>
+<td>The mistake</td>
+<td>1.6 m, then 0.2 m, then 0.025 m</td>
+<td>Know how far one may trust the board</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>The joint, and the board below the sea</td>
+<td>Ask for
+<span class="keep"><span class="tex">C^2</span>,</span>
+and stay near</td>
+</tr>
+<tr>
+<td>Hat, bowl, saddle</td>
+<td>Three boards without a slope</td>
+<td>Recognise summits, hollows and passes</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Find the Taylor polynomial of degree 2 of
+<span class="tex">\sin(x+2y)</span>
+at
+<span class="keep"><span class="tex">(0,0)</span>.</span>
+What happens to the bends?</li>
+<li>For
+<span class="tex">x^2y</span>
+at
+<span class="tex">(1,1)</span>
+the derivatives are
+<span class="keep"><span class="tex">f=1</span>,</span>
+<span class="keep"><span class="tex">f_x=2</span>,</span>
+<span class="keep"><span class="tex">f_y=1</span>,</span>
+<span class="keep"><span class="tex">f_{xx}=2</span>,</span>
+<span class="tex">f_{xy}=2</span>
+and
+<span class="keep"><span class="tex">f_{yy}=0</span>.</span>
+What does the bent board say for the step
+<span class="keep"><span class="tex">(0.1,0.2)</span>,</span>
+and by how much is it wrong?</li>
+<li>Oliver bends a second plank for a round dent in the snow and lays it
+on the heap by mistake. What does Euclid notice?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>At
+<span class="tex">(0,0)</span>
+the slopes are 1 and 2. All second derivatives are numbers times
+<span class="keep"><span class="tex">-\sin0</span>,</span>
+so they are 0. The polynomial is
+<span class="keep"><span class="tex">x+2y</span>:</span>
+here the flat board is at the same time the bent one.</li>
+<li>It says
+<span class="keep"><span class="tex">1+0.2+0.2+\frac12(0.02+2\cdot2\cdot0.02+0)=1.45</span>.</span>
+The value is
+<span class="keep"><span class="tex">1.1^2\cdot1.2=1.452</span>,</span>
+so it is wrong by 0.002.</li>
+<li>In a dent the bend is positive, and on the heap it is negative. So
+the ends of this plank point upwards. It touches the heap in one point
+only and turns again. Euclid is content.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Two in a coffeehouse.</strong> On 26 July 1712 Brook Taylor
+wrote to John Machin about a discovery. What had brought him to it, he
+said, was a remark that Machin had made in Child’s Coffeehouse. In 1715
+the result was printed in a book of Taylor’s. Others had had forms of it
+before him, among them James Gregory, Newton, Leibniz and Johann
+Bernoulli. How important it was, people saw only when Lagrange pointed
+it out in 1772. That one can read the surroundings of a place from the
+derivatives at the place had been in print for 57 years by then.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Brook Taylor”,
+MacTutor.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/N2/06-03/">← 6.3 How Smooth Is Smooth?</a><a href="/tales/read/N2/">The tales of N2</a><a rel="next" href="/tales/read/N2/06-05/">6.5 A Label for Each Term →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

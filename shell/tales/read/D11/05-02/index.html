@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neighbours on the Floor: Math 3.0 Tales</title>
+<meta name="description" content="Neighbours on the Floor, a tale of Math 3.0. The Contest Arcade, chapter 5: The Crowded Cloakroom.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D11/05-02/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D11/05-02/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D11/05-02/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D11/05-02/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D11/05-02/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D11/">D11 · The Contest Arcade</a> · Chapter 5. The Crowded Cloakroom</p>
+<h1>Neighbours on the Floor</h1>
+</header>
+<div class="motto">
+<p>I have nothing against Fifteen. But he is not the kind one borrows
+sugar from.</p>
+<p>Ticket 2, about the tile next door</p>
+</div>
+<p>There is a peg for each quarrel. Jorlisk, who looks after the coats
+of the Contest Arcade, believes that numbers are like guests: two who
+are far apart should not be put side by side, or there will be words. So
+when sixteen wet tickets lay drying on the sixteen tiles before the
+stove, she went along on her knees with a box of clothes-pegs and laid
+one peg wherever two neighbours did not suit each other. She needed
+twenty-three.</p>
+<p>The tickets carry the numbers
+<span class="tex">1</span>
+to
+<span class="keep"><span class="tex">16</span>,</span>
+one on each tile. Neighbours are two tiles with a common side. Tiles
+that meet only at a corner do not count, because at a corner, says
+Jorlisk, one can look the other way. And two neighbours suit each other
+if their numbers differ by
+<span class="tex">1</span>
+or
+<span class="keep"><span class="tex">2</span>.</span>
+From
+<span class="tex">3</span>
+upwards it is a quarrel.</p>
+<figure>
+<img alt="Figure 1. The tickets as they came out of the bucket. An orange peg lies on each side where two neighbours differ by 3 or more. Only 15 and 16 suit each other." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 304' width='700' height='304' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA floor of four by four tiles with the numbers 1 to 16. Pegs lie on 23 of the 24 common sides%3C/title%3E%3Crect width='700' height='304' fill='%23fff'/%3E%3Crect x='40' y='20' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='73' y='59.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Crect x='106' y='20' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='139' y='59.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='172' y='20' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='205' y='59.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E13%3C/text%3E%3Crect x='238' y='20' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='271' y='59.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='40' y='86' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='73' y='125.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='106' y='86' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='139' y='125.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E11%3C/text%3E%3Crect x='172' y='86' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='205' y='125.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Crect x='238' y='86' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='271' y='125.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='40' y='152' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='73' y='191.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E12%3C/text%3E%3Crect x='106' y='152' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='139' y='191.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='172' y='152' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='205' y='191.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='238' y='152' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='271' y='191.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E15%3C/text%3E%3Crect x='40' y='218' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='73' y='257.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='106' y='218' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='139' y='257.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E14%3C/text%3E%3Crect x='172' y='218' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='205' y='257.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E10%3C/text%3E%3Crect x='238' y='218' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='271' y='257.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E16%3C/text%3E%3Crect x='101.5' y='41' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='167.5' y='41' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233.5' y='41' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='101.5' y='107' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='167.5' y='107' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233.5' y='107' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='101.5' y='173' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='167.5' y='173' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233.5' y='173' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='101.5' y='239' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='167.5' y='239' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='233.5' y='239' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='61' y='81.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='127' y='81.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='193' y='81.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='259' y='81.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='61' y='147.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='127' y='147.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='193' y='147.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='259' y='147.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='61' y='213.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='127' y='213.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='193' y='213.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='40' y='20' width='264' height='264' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Crect x='370' y='24' width='26' height='26' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Crect x='396' y='24' width='26' height='26' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Crect x='370' y='50' width='26' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Crect x='396' y='50' width='26' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Ctext x='440' y='55' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eneighbours%3C/text%3E%3Crect x='370' y='92' width='26' height='26' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Crect x='396' y='92' width='26' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Crect x='370' y='118' width='26' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Crect x='396' y='118' width='26' height='26' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Ctext x='440' y='123' fill='%232b2b2b' text-anchor='start' font-size='16'%3Enot neighbours%3C/text%3E%3Crect x='370' y='200' width='34' height='34' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Ctext x='387' y='222' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E15%3C/text%3E%3Crect x='404' y='200' width='34' height='34' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Ctext x='421' y='222' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E16%3C/text%3E%3Ctext x='450' y='223' fill='%232b2b2b' text-anchor='start' font-size='16'%3E1 or 2: they suit%3C/text%3E%3Crect x='370' y='248' width='34' height='34' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Ctext x='387' y='270' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Crect x='404' y='248' width='34' height='34' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.5'/%3E%3Ctext x='421' y='270' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E15%3C/text%3E%3Crect x='399.5' y='253' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='450' y='271' fill='%232b2b2b' text-anchor='start' font-size='16'%3E3 or more: a peg%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The tickets as they came out of
+the bucket. An orange peg lies on each side where two neighbours differ
+by 3 or more. Only 15 and 16 suit each other.</figcaption>
+</figure>
+<p>Jorlisk wanted to see the floor without a single peg. Tickets can be
+moved, she said, which is more than one can say of guests.</p>
+<p>Before you read on, tear a sheet of paper into sixteen pieces, number
+them and lay them in a square. Any order is allowed. How small can you
+keep the largest difference between neighbours?</p>
+<h2 id="oliver-moves-house-for-everybody">Oliver moves house for
+everybody</h2>
+<p>Oliver began with the order in which people read. Then
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+and
+<span class="tex">4</span>
+get on very well, but under the
+<span class="tex">1</span>
+lies the
+<span class="keep"><span class="tex">5</span>,</span>
+and under the
+<span class="tex">2</span>
+the
+<span class="keep"><span class="tex">6</span>.</span>
+Each number has a neighbour below it that is larger by
+<span class="keep"><span class="tex">4</span>.</span>
+That costs twelve pegs.</p>
+<p>Next he laid the numbers as a snake crawls, to the right, one tile
+down, and to the left. Now only nine places needed a peg, but between
+<span class="tex">1</span>
+and
+<span class="tex">8</span>
+the difference was
+<span class="keep"><span class="tex">7</span>.</span>
+At last he laid them along the slanting lines, and the best he could
+reach was again a difference of
+<span class="keep"><span class="tex">4</span>.</span></p>
+<figure>
+<img alt="Figure 2. Three of Oliver’s floors: as one reads, as a snake crawls, and along slanting lines. Below each stands its largest difference." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree floors with the largest differences 4, 7 and 4%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Crect x='20' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='45.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='71' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='96.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='122' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='147.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='173' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='198.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='20' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='45.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Crect x='71' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='96.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Crect x='122' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='147.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='173' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='198.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Crect x='20' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='45.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E9%3C/text%3E%3Crect x='71' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='96.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10%3C/text%3E%3Crect x='122' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='147.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Crect x='173' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='198.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E12%3C/text%3E%3Crect x='20' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='45.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E13%3C/text%3E%3Crect x='71' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='96.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E14%3C/text%3E%3Crect x='122' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='147.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='173' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='198.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16%3C/text%3E%3Crect x='33.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='84.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='135.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='186.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='33.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='84.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='135.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='186.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='33.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='84.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='135.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='186.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='20' y='42' width='204' height='204' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Ctext x='122' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eas one reads%3C/text%3E%3Ctext x='122' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Elargest: 4%3C/text%3E%3Crect x='248' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='273.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='299' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='324.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='350' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='375.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='401' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='426.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='248' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='273.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Crect x='299' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='324.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='350' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='375.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Crect x='401' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='426.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Crect x='248' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='273.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E9%3C/text%3E%3Crect x='299' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='324.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10%3C/text%3E%3Crect x='350' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='375.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Crect x='401' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='426.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E12%3C/text%3E%3Crect x='248' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='273.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16%3C/text%3E%3Crect x='299' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='324.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='350' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='375.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E14%3C/text%3E%3Crect x='401' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='426.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E13%3C/text%3E%3Crect x='261.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='312.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='363.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='312.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='363.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='414.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='261.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='312.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='363.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='248' y='42' width='204' height='204' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Ctext x='350' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eas a snake crawls%3C/text%3E%3Ctext x='350' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Elargest: 7%3C/text%3E%3Crect x='476' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='501.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='527' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='552.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='578' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='603.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='629' y='42' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='654.5' y='73.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Crect x='476' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='501.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='527' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='552.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Crect x='578' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='603.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Crect x='629' y='93' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='654.5' y='124.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Crect x='476' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='501.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Crect x='527' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='552.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E9%3C/text%3E%3Crect x='578' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='603.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E12%3C/text%3E%3Crect x='629' y='144' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='654.5' y='175.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E14%3C/text%3E%3Crect x='476' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='501.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10%3C/text%3E%3Crect x='527' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='552.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E13%3C/text%3E%3Crect x='578' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='603.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='629' y='195' width='51' height='51' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='654.5' y='226.1' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16%3C/text%3E%3Crect x='624.5' y='55.5' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='573.5' y='106.5' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='624.5' y='106.5' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='522.5' y='157.5' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='573.5' y='157.5' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='522.5' y='208.5' width='9' height='24' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='540.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='591.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='642.5' y='88.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='489.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='540.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='591.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='642.5' y='139.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='489.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='540.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='591.5' y='190.5' width='24' height='9' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='476' y='42' width='204' height='204' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Ctext x='578' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eslanting lines%3C/text%3E%3Ctext x='578' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Elargest: 4%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Three of Oliver’s floors: as
+one reads, as a snake crawls, and along slanting lines. Below each
+stands its largest difference.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Floor</th>
+<th>Largest difference</th>
+<th>Pegs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>As it came from the bucket</td>
+<td>13</td>
+<td>23</td>
+</tr>
+<tr>
+<td>As one reads</td>
+<td>4</td>
+<td>12</td>
+</tr>
+<tr>
+<td>As a snake crawls</td>
+<td>7</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Along slanting lines</td>
+<td>4</td>
+<td>16</td>
+</tr>
+</tbody>
+</table>
+<p>He could have gone on for some time. For the first tile there are
+<span class="tex">16</span>
+tickets to choose from, for the second
+<span class="keep"><span class="tex">15</span>,</span>
+and so on, and
+<span class="tex">16\cdot15\cdots2\cdot1</span>
+makes
+<span class="tex">\text{20,922}{,}\text{789,888}{,}000</span>
+floors, almost twenty-one million millions. With one floor in each
+second this takes more than six hundred thousand years, and the arcade
+closes at eleven.</p>
+<p>So he looked for a reason why a quarrel must come. A floor of four by
+four tiles has
+<span class="tex">24</span>
+common sides, let us call them fences: three in each of the four rows,
+and three in each of the four columns. The fences could be the boxes, he
+thought, and the differences would be shared out among them. But how
+much is there to share? He added up all differences. On the floor from
+the bucket they made
+<span class="keep"><span class="tex">158</span>,</span>
+on the floor as one reads
+<span class="keep"><span class="tex">60</span>.</span>
+There is no fixed amount. If one does not know how much is handed out,
+one cannot say how much anybody gets, and here his thought broke
+off.</p>
+<h2 id="a-walk-across-the-tiles">A walk across the tiles</h2>
+<p>Alice took off her shoes, so that the tickets should not stick to
+them, and stood on the
+<span class="keep"><span class="tex">1</span>.</span>
+She wanted to go to the
+<span class="keep"><span class="tex">16</span>,</span>
+and only from neighbour to neighbour.</p>
+<p>One can always do that in the same way. First one walks along the
+row, until one stands in the column of the
+<span class="keep"><span class="tex">16</span>.</span>
+Then one walks up or down this column. In a row of four tiles one makes
+at most three steps, and in a column also at most three. So it takes at
+most six steps, wherever the two numbers lie.</p>
+<figure>
+<img alt="Figure 3. Alice’s walk on the floor from the bucket: along the row to the last column, then down. Five steps lead from 1 to 16." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 296' width='700' height='296' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe walk 1, 11, 6, 3, 15, 16 on the floor: along the row and then down the last column%3C/title%3E%3Crect width='700' height='296' fill='%23fff'/%3E%3Crect x='218' y='16' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='251' y='55.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Crect x='284' y='16' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='317' y='55.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='350' y='16' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='383' y='55.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E13%3C/text%3E%3Crect x='416' y='16' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='449' y='55.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='218' y='82' width='66' height='66' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='251' y='121.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='284' y='82' width='66' height='66' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='317' y='121.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E11%3C/text%3E%3Crect x='350' y='82' width='66' height='66' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='383' y='121.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Crect x='416' y='82' width='66' height='66' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='449' y='121.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='218' y='148' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='251' y='187.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E12%3C/text%3E%3Crect x='284' y='148' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='317' y='187.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='350' y='148' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='383' y='187.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='416' y='148' width='66' height='66' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='449' y='187.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E15%3C/text%3E%3Crect x='218' y='214' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='251' y='253.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='284' y='214' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='317' y='253.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E14%3C/text%3E%3Crect x='350' y='214' width='66' height='66' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='383' y='253.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E10%3C/text%3E%3Crect x='416' y='214' width='66' height='66' rx='0' fill='%23cfe0f3' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='449' y='253.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E16%3C/text%3E%3Crect x='218' y='16' width='264' height='264' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Cline x1='268' y1='115' x2='290' y2='115' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='300,115 289,119.95 289,110.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='334' y1='115' x2='356' y2='115' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='366,115 355,119.95 355,110.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='400' y1='115' x2='422' y2='115' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='432,115 421,119.95 421,110.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='449' y1='134' x2='449' y2='154' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='449,164 444.05,153 453.95,153' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='449' y1='200' x2='449' y2='220' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='449,230 444.05,219 453.95,219' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='204' y='121' fill='%232a6fbb' text-anchor='end' font-size='16' font-weight='600'%3Ealong the row%3C/text%3E%3Ctext x='496' y='213.4' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Edown the column%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Alice’s walk on the floor from
+the bucket: along the row to the last column, then down. Five steps lead
+from 1 to 16.</figcaption>
+</figure>
+<p>On the wet floor she walked over
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">11</span>,</span>
+<span class="keep"><span class="tex">6</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="tex">15</span>
+and
+<span class="keep"><span class="tex">16</span>.</span>
+She went up by
+<span class="keep"><span class="tex">10</span>,</span>
+down by
+<span class="keep"><span class="tex">5</span>,</span>
+down by
+<span class="keep"><span class="tex">3</span>,</span>
+up by
+<span class="tex">12</span>
+and up by
+<span class="keep"><span class="tex">1</span>:</span></p>
+<div class="tex-d">10-5-3+12+1=15.</div>
+<p>That it comes to
+<span class="tex">15</span>
+is no accident. Whoever starts at the height
+<span class="tex">1</span>
+and arrives at the height
+<span class="tex">16</span>
+has climbed
+<span class="tex">15</span>
+in all, if what goes down is taken away again. What lies between makes
+no difference. So here is the fixed amount that Oliver was missing. All
+the fences together have no fixed total, and the fences on one walk from
+the
+<span class="tex">1</span>
+to the
+<span class="tex">16</span>
+have one.</p>
+<figure>
+<img alt="Figure 4. The same walk from the side. The heights are the numbers on the tiles. Up and down together always make 15." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 276' width='700' height='276' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe heights 1, 11, 6, 3, 15, 16 along the walk, with the differences up 10, down 5, down 3, up 12, up 1%3C/title%3E%3Crect width='700' height='276' fill='%23fff'/%3E%3Cline x1='100' y1='248' x2='630' y2='248' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='92' y='253' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='100' y1='206' x2='630' y2='206' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='92' y='211' fill='%232b2b2b' text-anchor='end' font-size='15'%3E4%3C/text%3E%3Cline x1='100' y1='150' x2='630' y2='150' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='92' y='155' fill='%232b2b2b' text-anchor='end' font-size='15'%3E8%3C/text%3E%3Cline x1='100' y1='94' x2='630' y2='94' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='92' y='99' fill='%232b2b2b' text-anchor='end' font-size='15'%3E12%3C/text%3E%3Cline x1='100' y1='38' x2='630' y2='38' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='92' y='43' fill='%232b2b2b' text-anchor='end' font-size='15'%3E16%3C/text%3E%3Ctext x='20' y='24' fill='%232b2b2b' text-anchor='start' font-size='15'%3Enumber%3C/text%3E%3Cpolyline points='110,248 210,108 310,178 410,220 510,52 610,38' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='4' stroke-linejoin='round'/%3E%3Ctext x='150' y='166' fill='%23d9730d' text-anchor='end' font-size='18' font-weight='600'%3E+10%3C/text%3E%3Ctext x='268' y='131' fill='%23d9730d' text-anchor='start' font-size='18' font-weight='600'%3E%E2%88%925%3C/text%3E%3Ctext x='368' y='187' fill='%23d9730d' text-anchor='start' font-size='18' font-weight='600'%3E%E2%88%923%3C/text%3E%3Ctext x='450' y='124' fill='%23d9730d' text-anchor='end' font-size='18' font-weight='600'%3E+12%3C/text%3E%3Ctext x='568' y='29' fill='%232b2b2b' text-anchor='start' font-size='18' font-weight='600'%3E+1%3C/text%3E%3Ccircle cx='110' cy='248' r='15' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='110' y='254' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='210' cy='108' r='15' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='210' y='114' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E11%3C/text%3E%3Ccircle cx='310' cy='178' r='15' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='310' y='184' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Ccircle cx='410' cy='220' r='15' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='410' y='226' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='510' cy='52' r='15' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='510' y='58' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15%3C/text%3E%3Ccircle cx='610' cy='38' r='15' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='610' y='44' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16%3C/text%3E%3Cline x1='652' y1='248' x2='652' y2='48' stroke='%232f7f6f' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='652,38 656.95,49 647.05,49' fill='%232f7f6f' fill-opacity='1'/%3E%3Ctext x='660' y='149' fill='%232f7f6f' text-anchor='start' font-size='18' font-weight='600'%3E15%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The same walk from the side.
+The heights are the numbers on the tiles. Up and down together always
+make 15.</figcaption>
+</figure>
+<p>Now suppose that somebody has found the peaceful floor, with no
+difference above
+<span class="keep"><span class="tex">2</span>.</span>
+Alice walks across it. She starts at
+<span class="keep"><span class="tex">1</span>.</span>
+After one step she stands on
+<span class="tex">3</span>
+at most, after two steps on
+<span class="tex">5</span>
+at most, then
+<span class="keep"><span class="tex">7</span>,</span>
+<span class="keep"><span class="tex">9</span>,</span>
+<span class="keep"><span class="tex">11</span>,</span>
+and after six steps on
+<span class="tex">13</span>
+at most. But she stands on the
+<span class="keep"><span class="tex">16</span>,</span>
+for there she stopped. Six steps of at most
+<span class="tex">2</span>
+give no more than
+<span class="keep"><span class="tex">12</span>,</span>
+and she needs
+<span class="keep"><span class="tex">15</span>.</span>
+So there is no peaceful floor, and Jorlisk needs at least one peg,
+whatever anybody lays there. No order was tried for this, and none was
+left out.</p>
+<div class="verse">
+<p><strong>The Mouse from One</strong></p>
+<div class="line-block">From One to Sixteen, tile by tile,<br>
+    A mouse can walk in a little while.<br>
+Six steps will do from door to door,<br>
+    However you have laid the floor.<br>
+<br>
+With steps of two she’d reach, at most,<br>
+    Thirteen, and miss her Sunday roast.<br>
+She came to Sixteen. She was fed.<br>
+    “One step was steep,” was all she said.</div>
+</div>
+<h2 id="one-step-must-reach-the-mean">One step must reach the mean</h2>
+<p>Alice shares
+<span class="tex">15</span>
+among six steps. That makes
+<span class="tex">\frac{15}6=2.5</span>
+for each step, the <strong>mean</strong>, or average. Not every step can
+lie below the mean, for then the sum would be less than
+<span class="keep"><span class="tex">15</span>.</span>
+So at least one step is at least
+<span class="keep"><span class="tex">2.5</span>,</span>
+and because differences of whole numbers are whole, it is at least
+<span class="keep"><span class="tex">3</span>.</span></p>
+<p>This is the pigeonhole principle once more, but this time nobody was
+shown the boxes. The boxes are the steps of the walk, and into them go
+the
+<span class="tex">15</span>
+units that have to be climbed. And if a step goes down? Then only the
+steps that go up are boxes, and they must hold the
+<span class="tex">15</span>
+units and all that was lost as well. On the wet floor that was
+<span class="tex">10+12+1=23</span>
+units in three boxes. If the way is shorter than six steps, there are
+also fewer boxes. Both make the largest step only larger.</p>
+<figure>
+<img alt="Figure 5. The walk on the slanting floor: six steps, drawn as six bars. Together they are 15, and the line shows the mean 2.5. At least one bar reaches it, here three do." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 284' width='700' height='284' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix bars with the heights 1, 2, 3, 4, 3, 2 and a line at the mean 2.5%3C/title%3E%3Crect width='700' height='284' fill='%23fff'/%3E%3Cline x1='120' y1='178' x2='564' y2='178' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='120' y1='134' x2='564' y2='134' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='110' y='139' fill='%232b2b2b' text-anchor='end' font-size='15'%3E2%3C/text%3E%3Cline x1='120' y1='90' x2='564' y2='90' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='110' y='95' fill='%232b2b2b' text-anchor='end' font-size='15'%3E3%3C/text%3E%3Cline x1='120' y1='46' x2='564' y2='46' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='110' y='51' fill='%232b2b2b' text-anchor='end' font-size='15'%3E4%3C/text%3E%3Crect x='132' y='178' width='50' height='44' rx='3' fill='%239db8d6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='157' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Crect x='206' y='134' width='50' height='88' rx='3' fill='%239db8d6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='231' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Crect x='280' y='90' width='50' height='132' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='305' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Crect x='354' y='46' width='50' height='176' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='379' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Crect x='428' y='90' width='50' height='132' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='453' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Crect x='502' y='134' width='50' height='88' rx='3' fill='%239db8d6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='527' y='242' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Cline x1='120' y1='222' x2='564' y2='222' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='116' y1='112' x2='572' y2='112' stroke='%232f7f6f' stroke-width='3' stroke-linecap='round' stroke-dasharray='8 6'/%3E%3Ctext x='578' y='117' fill='%232f7f6f' text-anchor='start' font-size='15' font-weight='600'%3Emean 2.5%3C/text%3E%3Ctext x='20' y='24' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eclimb%3C/text%3E%3Ctext x='578' y='242' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estep%3C/text%3E%3Ctext x='342' y='268' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 + 2 + 3 + 4 + 3 + 2 = 15%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The walk on the slanting floor:
+six steps, drawn as six bars. Together they are 15, and the line shows
+the mean 2.5. At least one bar reaches it, here three do.</figcaption>
+</figure>
+<p>Why must it be a short walk? On the snake floor one can also go from
+<span class="tex">1</span>
+to
+<span class="tex">16</span>
+over all tiles, one number after the other. That is a walk too, and it
+also climbs
+<span class="keep"><span class="tex">15</span>.</span>
+But it has
+<span class="tex">15</span>
+steps, the mean is
+<span class="keep"><span class="tex">1</span>,</span>
+and nobody needs to be told that two different whole numbers differ by
+at least
+<span class="keep"><span class="tex">1</span>.</span>
+The more steps there are, the less each has to carry.</p>
+<figure>
+<img alt="Figure 6. The long walk on the snake floor: fifteen steps of 1 each. Its mean says nothing about a quarrel." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA snake through all sixteen tiles from 1 to 16 in fifteen steps of 1%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Crect x='130' y='16' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='161' y='53.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='192' y='16' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='223' y='53.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='254' y='16' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='285' y='53.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='316' y='16' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='347' y='53.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='130' y='78' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='161' y='115.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='192' y='78' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='223' y='115.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='254' y='78' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='285' y='115.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Crect x='316' y='78' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='347' y='115.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='130' y='140' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='161' y='177.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Crect x='192' y='140' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='223' y='177.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E10%3C/text%3E%3Crect x='254' y='140' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='285' y='177.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E11%3C/text%3E%3Crect x='316' y='140' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='347' y='177.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E12%3C/text%3E%3Crect x='130' y='202' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='161' y='239.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E16%3C/text%3E%3Crect x='192' y='202' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='223' y='239.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E15%3C/text%3E%3Crect x='254' y='202' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='285' y='239.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E14%3C/text%3E%3Crect x='316' y='202' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='347' y='239.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E13%3C/text%3E%3Crect x='130' y='16' width='248' height='248' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Cline x1='177' y1='47' x2='197' y2='47' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='207,47 196,51.95 196,42.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='239' y1='47' x2='259' y2='47' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='269,47 258,51.95 258,42.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='301' y1='47' x2='321' y2='47' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='331,47 320,51.95 320,42.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='347' y1='63' x2='347' y2='83' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='347,93 342.05,82 351.95,82' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='331' y1='109' x2='311' y2='109' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='301,109 312,104.05 312,113.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='269' y1='109' x2='249' y2='109' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='239,109 250,104.05 250,113.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='207' y1='109' x2='187' y2='109' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='177,109 188,104.05 188,113.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='161' y1='125' x2='161' y2='145' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='161,155 156.05,144 165.95,144' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='177' y1='171' x2='197' y2='171' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='207,171 196,175.95 196,166.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='239' y1='171' x2='259' y2='171' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='269,171 258,175.95 258,166.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='301' y1='171' x2='321' y2='171' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='331,171 320,175.95 320,166.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='347' y1='187' x2='347' y2='207' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='347,217 342.05,206 351.95,206' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='331' y1='233' x2='311' y2='233' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='301,233 312,228.05 312,237.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='269' y1='233' x2='249' y2='233' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='239,233 250,228.05 250,237.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='207' y1='233' x2='187' y2='233' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='177,233 188,228.05 188,237.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='430' y='120' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E15 steps of 1%3C/text%3E%3Ctext x='430' y='150' fill='%232b2b2b' text-anchor='start' font-size='16'%3Emean 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The long walk on the snake
+floor: fifteen steps of 1 each. Its mean says nothing about a
+quarrel.</figcaption>
+</figure>
+<p>The same walk works on other square floors. With
+<span class="tex">n</span>
+tiles in a row, the numbers go up to
+<span class="keep"><span class="tex">n\cdot n</span>.</span>
+The walk climbs
+<span class="tex">n\cdot n-1</span>
+and has at most
+<span class="tex">n-1</span>
+steps in the row and
+<span class="tex">n-1</span>
+in the column.</p>
+<table>
+
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Tiles</th>
+<th>To climb</th>
+<th>Steps at most</th>
+<th>Mean</th>
+<th>So some step is at least</th>
+<th>Best floor that there is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 by 2</td>
+<td>3</td>
+<td>2</td>
+<td>1.5</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3 by 3</td>
+<td>8</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4 by 4</td>
+<td>15</td>
+<td>6</td>
+<td>2.5</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>8 by 8</td>
+<td>63</td>
+<td>14</td>
+<td>4.5</td>
+<td>5</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-the-mean-does-not-see">What the mean does not see</h2>
+<p>The last column does not come from the mean. On the floor as one
+reads, the largest difference is the number of tiles in a row, so
+<span class="tex">4</span>
+on our floor, and nobody has ever gone below that. In fact nobody can.
+There is always a difference of at least
+<span class="keep"><span class="tex">4</span>,</span>
+and the reason is puzzle 9 of the workshop at the end of this chapter,
+where it has room. Until then you may take it on trust.</p>
+<p>On three by three tiles you can see the gap yourself. The mean is
+<span class="tex">\frac84=2</span>
+and promises a step of
+<span class="keep"><span class="tex">2</span>.</span>
+But lay nine pieces of paper as you like, and each time you will meet a
+difference of
+<span class="tex">3</span>
+or more. Trying alone cannot show that it is always so. This too comes
+from puzzle 9.</p>
+<figure>
+<img alt="Figure 7. The best floors with two by two and with three by three tiles. The mean promises 2 both times. The first floor keeps to it, the second one has a 3." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 272' width='700' height='272' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA floor of two by two tiles with the largest difference 2, and one of three by three tiles with the largest difference 3%3C/title%3E%3Crect width='700' height='272' fill='%23fff'/%3E%3Crect x='110' y='20' width='80' height='80' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='150' y='66.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='190' y='20' width='80' height='80' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='230' y='66.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='110' y='100' width='80' height='80' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='150' y='146.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='190' y='100' width='80' height='80' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='230' y='146.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='110' y='20' width='160' height='160' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Ccircle cx='150.0' cy='100.0' r='11' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='150' y='105' fill='%23d9730d' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='230.0' cy='100.0' r='11' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='230' y='105' fill='%23d9730d' text-anchor='middle' font-size='14' font-weight='600'%3E2%3C/text%3E%3Ctext x='190' y='232' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Epromised: 2%3C/text%3E%3Ctext x='190' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Elargest: 2%3C/text%3E%3Crect x='420' y='20' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='451' y='57.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='482' y='20' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='513' y='57.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='544' y='20' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='575' y='57.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='420' y='82' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='451' y='119.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='482' y='82' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='513' y='119.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='544' y='82' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='575' y='119.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='420' y='144' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='451' y='181.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Crect x='482' y='144' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='513' y='181.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='544' y='144' width='62' height='62' rx='0' fill='%23efe6d6' fill-opacity='1' stroke='%238c8273' stroke-width='1.6'/%3E%3Ctext x='575' y='181.3' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Crect x='420' y='20' width='186' height='186' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4'/%3E%3Ccircle cx='513.0' cy='82.0' r='11' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='513' y='87' fill='%23d9730d' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='575.0' cy='82.0' r='11' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='575' y='87' fill='%23d9730d' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='451.0' cy='144.0' r='11' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='451' y='149' fill='%23d9730d' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='513.0' cy='144.0' r='11' fill='%23fff' stroke='%23d9730d' stroke-width='2.5'/%3E%3Ctext x='513' y='149' fill='%23d9730d' text-anchor='middle' font-size='14' font-weight='600'%3E3%3C/text%3E%3Ctext x='513' y='232' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Epromised: 2%3C/text%3E%3Ctext x='513' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Elargest: 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The best floors with two by two
+and with three by three tiles. The mean promises 2 both times. The first
+floor keeps to it, the second one has a 3.</figcaption>
+</figure>
+<p>So the mean gives a true bound and perhaps not the best one. It looks
+at one walk only and does not know what goes on beside it. It also does
+not say at which fence the quarrel is. It says “at least one among these
+six”, and Alice has to look.</p>
+<p>One recognises such puzzles by two things. They promise that
+somewhere something is large. And there is a total that stays fixed
+whatever one does, and that can be shared among few. If no fixed total
+is in sight, one has to look for it as Alice did, and leave out
+everything that only adds more parts. With the other half of the
+sentence one finds something small: at least one part is at most the
+mean.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. From the large number of floors to one short walk." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: too many floors, no fixed total, the climb of 15, six steps, the mean, and the truth 4%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16 tickets, 16 tiles%3C/text%3E%3Ctext x='115' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etoo many floors to try%3C/text%3E%3Cline x1='222' y1='48' x2='233' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='243,48 232,52.95 232,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E24 fences%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno fixed total%3C/text%3E%3Cline x1='457' y1='48' x2='468' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='478,48 467,52.95 467,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFrom 1 to 16%3C/text%3E%3Ctext x='585' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eclimb 15 in all%3C/text%3E%3Cline x1='585' y1='86' x2='585' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='585,128 580.05,117 589.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAt most 6 steps%3C/text%3E%3Ctext x='585' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe row, then the column%3C/text%3E%3Cline x1='478' y1='166' x2='467' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='457,166 468,161.05 468,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E15 %C3%B7 6 = 2.5%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eso some step is at least 3%3C/text%3E%3Cline x1='243' y1='166' x2='232' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='222,166 233,161.05 233,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe truth is 4%3C/text%3E%3Ctext x='115' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe mean does not see it%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From the large number of floors
+to one short walk.</figcaption>
+</figure>
+<p>Jorlisk took the pegs from the floor, and for each she had a piece of
+a song.</p>
+<div class="verse">
+<p><strong>Fifteen Buns</strong></p>
+<div class="line-block">Six plates, and fifteen buns to share.<br>
+    The cook puts two on each with care.<br>
+That makes a dozen. Three still wait,<br>
+    And each must climb upon a plate.</div>
+</div>
+<p>One peg she kept in her apron, because one is always needed. Oliver
+gathered up the dry tickets. Under the
+<span class="tex">9</span>
+there was a blue stain. It went on under the
+<span class="keep"><span class="tex">4</span>,</span>
+the
+<span class="tex">1</span>
+and the
+<span class="keep"><span class="tex">11</span>,</span>
+across the joints, as if it had never heard of tiles. Somebody had spilt
+paint here, and the stain looked larger than a whole tile. A stain has
+no numbers, and nobody can count its points. What could one put into
+boxes here?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Mean.</strong> If
+<span class="tex">k</span>
+numbers have the sum
+<span class="keep"><span class="tex">S</span>,</span>
+then at least one of them is at least
+<span class="keep"><span class="tex">\dfrac Sk</span>,</span>
+and at least one is at most
+<span class="keep"><span class="tex">\dfrac Sk</span>.</span></p>
+<p><strong>The floor.</strong> The numbers
+<span class="tex">1</span>
+to
+<span class="tex">16</span>
+lie on four by four tiles, in any order. Then two tiles with a common
+side differ by at least
+<span class="keep"><span class="tex">3</span>.</span></p>
+<p><strong>Why.</strong> A walk of at most
+<span class="tex">6</span>
+steps leads from
+<span class="tex">1</span>
+to
+<span class="keep"><span class="tex">16</span>.</span>
+Its differences, up minus down, have the sum
+<span class="keep"><span class="tex">15</span>.</span>
+So one of them is at least
+<span class="keep"><span class="tex">\frac{15}6=2.5</span>,</span>
+and as a whole number at least
+<span class="keep"><span class="tex">3</span>.</span></p>
+<p><strong>What it does not say:</strong> where the two tiles are. And
+<span class="tex">3</span>
+is not the best number that one can prove: that is
+<span class="keep"><span class="tex">4</span>,</span>
+here on trust.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">S</span>
+is the fixed total,
+<span class="tex">k</span>
+the number of parts, and
+<span class="tex">\frac Sk</span>
+is the total shared out equally. If all parts were smaller than
+<span class="keep"><span class="tex">\frac Sk</span>,</span>
+the sum would be smaller than
+<span class="keep"><span class="tex">k\cdot\frac Sk=S</span>.</span>
+If all were larger, the sum would be larger than
+<span class="keep"><span class="tex">S</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The mean as a bound</td>
+<td>Fifteen buns on six plates</td>
+<td>Find something large without searching</td>
+</tr>
+<tr>
+<td>A fixed total</td>
+<td>From 1 to 16 one climbs 15</td>
+<td>Know how much there is to share</td>
+</tr>
+<tr>
+<td>Few parts</td>
+<td>Six steps and not fifteen</td>
+<td>Get a strong bound</td>
+</tr>
+<tr>
+<td>A bound is not the best number</td>
+<td>3 by 3 tiles: promised 2, found 3</td>
+<td>Keep apart what is proved and what is true</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Why is it no help to Jorlisk if some steps of the walk go down?</li>
+<li>What if the floor were one long row of sixteen tiles? What does the
+mean promise then, and is there a floor without quarrels?</li>
+<li>What if neighbours could also meet at a corner? How many steps does
+one need at most from
+<span class="tex">1</span>
+to
+<span class="keep"><span class="tex">16</span>,</span>
+and what does the mean promise?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>A step down makes the walk lower, and the other steps have to climb
+that as well. Up minus down stays
+<span class="keep"><span class="tex">15</span>,</span>
+so fewer steps have to climb more.</li>
+<li>From
+<span class="tex">1</span>
+to
+<span class="tex">16</span>
+there can be
+<span class="tex">15</span>
+steps, so the mean promises only
+<span class="keep"><span class="tex">1</span>.</span>
+And in fact the order
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+up to
+<span class="tex">16</span>
+has no quarrel at all.</li>
+<li>One may now walk slantwise, and then three steps are enough: each
+step can bring one nearer by a row and by a column. The mean is
+<span class="keep"><span class="tex">\frac{15}3=5</span>,</span>
+so some neighbours differ by at least
+<span class="keep"><span class="tex">5</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Twenty-one girls and twenty-one boys.</strong> In July 2001
+the young people at the mathematical olympiad in Washington got a
+problem about a contest like their own. Twenty-one girls and twenty-one
+boys take part, each solves at most six problems, and for each girl and
+each boy there is a problem that both have solved. One has to prove that
+some problem was solved by at least three girls and at least three boys.
+A first step is a mean: a girl shares a problem with each of
+<span class="tex">21</span>
+boys and has only six problems for it, which makes
+<span class="tex">3.5</span>
+boys for one problem. So each girl has a problem that at least four boys
+have solved. For the rest one needs a second mean, over the boys, and a
+table with
+<span class="tex">21\cdot21</span>
+cells.</p>
+<div class="source">
+<p>Source: <a href="https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf">42nd
+International Mathematical Olympiad, Washington, 2001</a>, problem
+3.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D11/05-01/">← 5.1 What Is on Your Ticket?</a><a href="/tales/read/D11/">The tales of D11</a><a rel="next" href="/tales/read/D11/05-03/">5.3 A Stain of Paint →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

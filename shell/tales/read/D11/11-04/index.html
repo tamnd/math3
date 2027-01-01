@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boxes That Breed Coins: Math 3.0 Tales</title>
+<meta name="description" content="Boxes That Breed Coins, a tale of Math 3.0. The Contest Arcade, chapter 11: The Workshop under the Stairs.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D11/11-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D11/11-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D11/11-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D11/11-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D11/11-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D11/">D11 · The Contest Arcade</a> · Chapter 11. The Workshop under the Stairs</p>
+<h1>Boxes That Breed Coins</h1>
+</header>
+<div class="motto">
+<p>I put in one coin and got two. Then I put in one coin and got
+nothing. I blame the second button.</p>
+<p>From the notes that hang beside the boxes</p>
+</div>
+<p>Things that nobody has ordered stay on the upper shelf of the
+workshop for a year. After that Nolbren opens them. On this evening the
+year was over for a long parcel, and Alice, Oliver and Professor Abel
+had come to watch. In it were four iron boxes, screwed side by side onto
+a board.</p>
+<p>They are called
+<span class="keep"><span class="tex">A</span>,</span>
+<span class="keep"><span class="tex">B</span>,</span>
+<span class="tex">C</span>
+and
+<span class="keep"><span class="tex">D</span>,</span>
+from left to right, and in each lay one brass coin. On the lids were
+buttons.
+<span class="tex">A</span>
+and
+<span class="tex">B</span>
+had a round one and a square one,
+<span class="tex">C</span>
+had only a round one, and
+<span class="tex">D</span>
+had none. Alice pressed the round button of
+<span class="keep"><span class="tex">C</span>.</span>
+The coin in
+<span class="tex">C</span>
+was gone, and
+<span class="tex">D</span>
+now held three. So two had come into
+<span class="tex">D</span>
+out of nowhere, or at least nobody could say from where.</p>
+<p>After half an hour they knew what the buttons do.</p>
+<table>
+
+
+
+
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>round</td>
+<td>One coin of this box is gone for good. Two new coins come into the
+next box on the right</td>
+</tr>
+<tr>
+<td>square</td>
+<td>One coin of this box is gone for good. The next two boxes on the
+right exchange their contents</td>
+</tr>
+</tbody>
+</table>
+<p>If a box is empty, its buttons do nothing.</p>
+<figure>
+<img alt="Figure 1. Four boxes with one coin each. Below: what the round button of A does to this row, and what the square button of B does to another one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour boxes and what two buttons do%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Crect x='190' y='74' width='108' height='84' rx='6' fill='%238b98a3' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Crect x='188' y='58' width='112' height='18' rx='4' fill='%236f7c87' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='222' cy='47' r='8' fill='%23d9730d'/%3E%3Crect x='258.5' y='39.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='244' cy='110' r='15' fill='%23d9a92e'/%3E%3Ctext x='244' y='149' fill='%23fff' text-anchor='middle' font-size='18' font-weight='600'%3EA%3C/text%3E%3Crect x='308' y='74' width='108' height='84' rx='6' fill='%238b98a3' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Crect x='306' y='58' width='112' height='18' rx='4' fill='%236f7c87' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='340' cy='47' r='8' fill='%23d9730d'/%3E%3Crect x='376.5' y='39.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='362' cy='110' r='15' fill='%23d9a92e'/%3E%3Ctext x='362' y='149' fill='%23fff' text-anchor='middle' font-size='18' font-weight='600'%3EB%3C/text%3E%3Crect x='426' y='74' width='108' height='84' rx='6' fill='%238b98a3' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Crect x='424' y='58' width='112' height='18' rx='4' fill='%236f7c87' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='480' cy='47' r='8' fill='%23d9730d'/%3E%3Ccircle cx='480' cy='110' r='15' fill='%23d9a92e'/%3E%3Ctext x='480' y='149' fill='%23fff' text-anchor='middle' font-size='18' font-weight='600'%3EC%3C/text%3E%3Crect x='544' y='74' width='108' height='84' rx='6' fill='%238b98a3' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Crect x='542' y='58' width='112' height='18' rx='4' fill='%236f7c87' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='598' cy='110' r='15' fill='%23d9a92e'/%3E%3Ctext x='598' y='149' fill='%23fff' text-anchor='middle' font-size='18' font-weight='600'%3ED%3C/text%3E%3Cg transform='translate(90 166) scale(1.1 1.1)'%3E%3Cpath d='M-6 -22.8 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.8 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -98.0 L11 -98.0 L15 -18.8 L-15 -18.8 Z' fill='%237c8a4a' stroke='%237c8a4a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-92.0' x2='48.4' y2='-99.3' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-92.0' x2='48.4' y2='-99.3' stroke='%237c8a4a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-99.3' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-117.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-13 -113.0 C-12 -95.0 -4 -75.0 4 -73.0 C12 -79.0 16 -99.0 14 -112.0 C8 -108.0 -6 -107.0 -13 -113.0 Z' fill='%23a8713c' stroke='%23b5b5b5'/%3E%3Ccircle cx='4' cy='-118.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-118.0' r='1.7' fill='%233b3a36'/%3E%3Cg fill='none' stroke='%233b3a36' stroke-width='1.2'%3E%3Ccircle cx='3.4' cy='-118.0' r='4'/%3E%3Ccircle cx='11.6' cy='-118.0' r='4'/%3E%3C/g%3E%3C/g%3E%3Ctext x='90' y='190' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3ENolbren%3C/text%3E%3Ccircle cx='30' cy='237' r='8' fill='%23d9730d'/%3E%3Ctext x='48' y='243' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EA, round%3C/text%3E%3Crect x='152' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='177' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='208' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='233' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='264' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='289' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='320' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='345' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Cline x1='388' y1='235' x2='426' y2='235' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='436,235 425,239.95 425,230.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='450' y='214' width='50' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='475' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='506' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='531' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='562' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='587' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='618' y='214' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='643' y='242' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='22.5' y='301.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='48' y='315' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EB, square%3C/text%3E%3Crect x='152' y='286' width='50' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='177' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='208' y='286' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='233' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='264' y='286' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='289' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='320' y='286' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='345' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Cline x1='388' y1='307' x2='426' y2='307' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='436,307 425,311.95 425,302.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='450' y='286' width='50' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='475' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='506' y='286' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='531' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='562' y='286' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='587' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='618' y='286' width='50' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='643' y='314' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Four boxes with one coin each.
+Below: what the round button of A does to this row, and what the square
+button of B does to another one.</figcaption>
+</figure>
+<p>The coins are good for nothing, not even on the pier. But a box that
+makes two coins out of one puts a question into anybody’s head. How many
+coins can one get into the last box,
+<span class="keep"><span class="tex">D</span>?</span></p>
+<p>Four cups and some dry beans are enough to try it at home. Put one
+bean in each cup, and write down the largest number that you get in the
+last one. Oliver wrote his down as well.</p>
+<h2 id="fifteen">Fifteen</h2>
+<div class="verse">
+<p><strong>Two Buttons</strong></p>
+<div class="line-block">The round one takes one coin away<br>
+And puts two more next door.<br>
+The square one takes one too. You pay,<br>
+And nobody has more.<br>
+<br>
+One coin is gone, two boxes swap<br>
+Whatever they contain.<br>
+Said Oliver, “I think I’ll stop<br>
+Before I press again.”</div>
+</div>
+<p>So he used the round buttons only. He pressed
+<span class="tex">A</span>
+once and had
+<span class="keep"><span class="tex">0,3,1,1</span>.</span>
+He pressed
+<span class="tex">B</span>
+three times and had
+<span class="keep"><span class="tex">0,0,7,1</span>.</span>
+He pressed
+<span class="tex">C</span>
+seven times, and there were
+<span class="tex">15</span>
+coins in
+<span class="tex">D</span>
+and none anywhere else.</p>
+<p>Would another order have given more? He tried
+<span class="tex">C</span>
+first, and then
+<span class="tex">B</span>
+first. Each time it was
+<span class="keep"><span class="tex">15</span>.</span>
+“I find nothing better,” he began, and then he looked at Alice and shut
+his mouth again.</p>
+<p>There is a reason, and it takes the shape of a price list. Let a coin
+in
+<span class="tex">D</span>
+be worth
+<span class="keep"><span class="tex">1</span>.</span>
+A coin in
+<span class="tex">C</span>
+can be made into two coins in
+<span class="keep"><span class="tex">D</span>,</span>
+so let it be worth
+<span class="keep"><span class="tex">2</span>.</span>
+A coin in
+<span class="tex">B</span>
+is worth
+<span class="keep"><span class="tex">4</span>,</span>
+and a coin in
+<span class="tex">A</span>
+is worth
+<span class="keep"><span class="tex">8</span>.</span>
+Each round button takes one coin and gives two that are worth half as
+much. So the worth of all coins together does not change. At the
+beginning it is
+<span class="keep"><span class="tex">8+4+2+1=15</span>,</span>
+and it stays
+<span class="keep"><span class="tex">15</span>.</span>
+In
+<span class="tex">D</span>
+each coin is worth
+<span class="keep"><span class="tex">1</span>,</span>
+so there can never be more than
+<span class="tex">15</span>
+of them.</p>
+<figure>
+<img alt="Figure 2. Only round buttons: 15 coins at the end. The worth of a coin is 8, 4, 2 or 1, and the whole worth stays 15." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFifteen coins with round buttons only%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='94' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%3C/text%3E%3Crect x='80' y='36' width='28' height='48' rx='2' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='94' y='102' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E8%3C/text%3E%3Ctext x='170' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EB%3C/text%3E%3Crect x='156' y='36' width='28' height='24' rx='2' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='170' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Ctext x='246' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%3C/text%3E%3Crect x='232' y='36' width='28' height='12' rx='2' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='246' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='322' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%3C/text%3E%3Crect x='308' y='36' width='28' height='6' rx='2' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='322' y='60' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='380' y='62' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eworth: 8, 4, 2, 1%3C/text%3E%3Crect x='60' y='116' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='94' y='143' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='136' y='116' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='170' y='143' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='212' y='116' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='246' y='143' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='288' y='116' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='322' y='143' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='380' y='142' fill='%232b2b2b' text-anchor='start' font-size='16'%3E1%C2%B78 + 1%C2%B74 + 1%C2%B72 + 1%C2%B71 = 15%3C/text%3E%3Crect x='60' y='169' width='68' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='94' y='196' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='136' y='169' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='170' y='196' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='212' y='169' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='246' y='196' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='288' y='169' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='322' y='196' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='380' y='195' fill='%232b2b2b' text-anchor='start' font-size='16'%3E3%C2%B74 + 1%C2%B72 + 1%C2%B71 = 15%3C/text%3E%3Crect x='60' y='222' width='68' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='94' y='249' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='136' y='222' width='68' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='170' y='249' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='212' y='222' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='246' y='249' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='288' y='222' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='322' y='249' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ctext x='380' y='248' fill='%232b2b2b' text-anchor='start' font-size='16'%3E7%C2%B72 + 1%C2%B71 = 15%3C/text%3E%3Crect x='60' y='275' width='68' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='94' y='302' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='136' y='275' width='68' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='170' y='302' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='212' y='275' width='68' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='246' y='302' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='288' y='275' width='68' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='322' y='302' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E15%3C/text%3E%3Ctext x='380' y='301' fill='%232b2b2b' text-anchor='start' font-size='16'%3E15%C2%B71 = 15%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Only round buttons: 15 coins at
+the end. The worth of a coin is 8, 4, 2 or 1, and the whole worth stays
+15.</figcaption>
+</figure>
+<p>The reason holds for all orders, and the example with
+<span class="tex">15</span>
+is on the table. Both halves are there. But they are halves for the
+round buttons only.</p>
+<h2 id="what-a-swap-costs-and-what-it-brings">What a swap costs, and
+what it brings</h2>
+<p>The square button takes a coin and makes none. Who would press
+it?</p>
+<p>Alice looked at its line in the price list. The swap by
+<span class="tex">B</span>
+costs one coin in
+<span class="keep"><span class="tex">B</span>,</span>
+so
+<span class="keep"><span class="tex">4</span>.</span>
+But then the coins of
+<span class="tex">D</span>
+lie in
+<span class="keep"><span class="tex">C</span>,</span>
+and there each is worth
+<span class="tex">2</span>
+and not
+<span class="keep"><span class="tex">1</span>.</span>
+The coins of
+<span class="tex">C</span>
+lie in
+<span class="tex">D</span>
+and have lost half their worth. So the swap pays only if it lifts many
+coins and lowers few:
+<span class="tex">D</span>
+must hold more than four coins more than
+<span class="keep"><span class="tex">C</span>.</span></p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Button</th>
+<th>The price</th>
+<th>What changes in worth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>round,
+<span class="keep"><span class="tex">A</span>,</span>
+<span class="tex">B</span>
+or
+<span class="tex">C</span></td>
+<td>one coin</td>
+<td>nothing in all: two coins of half the worth</td>
+</tr>
+<tr>
+<td>square,
+<span class="tex">B</span></td>
+<td><span class="tex">4</span></td>
+<td>each coin from
+<span class="tex">D</span>
+gains
+<span class="keep"><span class="tex">1</span>,</span>
+each coin from
+<span class="tex">C</span>
+loses
+<span class="tex">1</span></td>
+</tr>
+<tr>
+<td>square,
+<span class="tex">A</span></td>
+<td><span class="tex">8</span></td>
+<td>each coin from
+<span class="tex">C</span>
+gains
+<span class="keep"><span class="tex">2</span>,</span>
+each coin from
+<span class="tex">B</span>
+loses
+<span class="tex">2</span></td>
+</tr>
+</tbody>
+</table>
+<p>Take three boxes with
+<span class="tex">1,3,0</span>
+coins, as a small test. Their coins are worth
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">1</span>,</span>
+so the worth is
+<span class="keep"><span class="tex">4+6=10</span>.</span>
+With round buttons one gets
+<span class="tex">10</span>
+coins into the last box. Now empty the middle box first. This gives
+<span class="keep"><span class="tex">1,0,6</span>.</span>
+Then press the square button of the first box. It costs
+<span class="keep"><span class="tex">4</span>,</span>
+but six coins move up and gain
+<span class="tex">1</span>
+each. Now there is
+<span class="keep"><span class="tex">0,6,0</span>,</span>
+and the end is
+<span class="tex">12</span>
+coins.</p>
+<figure>
+<img alt="Figure 3. Three boxes with 1, 3, 0 coins. With round buttons only, 10 coins come out. With one swap at the right moment, 12." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree boxes with and without a swap%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Ctext x='20' y='30' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eround buttons only%3C/text%3E%3Crect x='20' y='42' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='41' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='66' y='42' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='87' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='112' y='42' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='133' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='87' y='104' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 10%3C/text%3E%3Crect x='194' y='42' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='215' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='240' y='42' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='261' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Crect x='286' y='42' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='307' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='261' y='104' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 10%3C/text%3E%3Cline x1='162' y1='62' x2='179' y2='62' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='189,62 178,66.95 178,57.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='368' y='42' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='389' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='414' y='42' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='435' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='460' y='42' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='481' y='69' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E10%3C/text%3E%3Ctext x='435' y='104' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 10%3C/text%3E%3Cline x1='336' y1='62' x2='353' y2='62' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='363,62 352,66.95 352,57.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='20' y='142' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ewith one swap%3C/text%3E%3Crect x='20' y='154' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='41' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='66' y='154' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='87' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='112' y='154' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='133' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='87' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 10%3C/text%3E%3Crect x='194' y='154' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='215' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='240' y='154' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='261' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='286' y='154' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='307' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Ctext x='261' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 10%3C/text%3E%3Cline x1='162' y1='174' x2='179' y2='174' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='189,174 178,178.95 178,169.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='368' y='154' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='389' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='414' y='154' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='435' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E6%3C/text%3E%3Crect x='460' y='154' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='481' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='435' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 12%3C/text%3E%3Cline x1='336' y1='174' x2='353' y2='174' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='363,174 352,178.95 352,169.05' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='542' y='154' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='563' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='588' y='154' width='42' height='40' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='609' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='634' y='154' width='42' height='40' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='655' y='181' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E12%3C/text%3E%3Ctext x='609' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eworth in all: 12%3C/text%3E%3Cline x1='510' y1='174' x2='527' y2='174' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='537,174 526,178.95 526,169.05' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Three boxes with 1, 3, 0 coins.
+With round buttons only, 10 coins come out. With one swap at the right
+moment, 12.</figcaption>
+</figure>
+<p>So the swap is a loss that pays, if many coins lie far to the right
+and few beside it. First let the coins breed, then lift the whole heap
+one box back, and let it breed again.</p>
+<h2 id="twenty-eight">Twenty-eight</h2>
+<p>With four boxes they now went to work on purpose. The boxes to the
+right of
+<span class="tex">A</span>
+hold only one coin each, so a swap by
+<span class="tex">A</span>
+would bring nothing. Its coin goes to
+<span class="tex">B</span>
+with the round button, and
+<span class="tex">B</span>
+has three coins. These three are the workers. One makes coins, and the
+other two lift.</p>
+<table>
+<thead>
+<tr>
+<th>What they pressed</th>
+<th><span class="tex">A</span></th>
+<th><span class="tex">B</span></th>
+<th><span class="tex">C</span></th>
+<th><span class="tex">D</span></th>
+<th>Worth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>start</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>15</td>
+</tr>
+<tr>
+<td><span class="tex">A</span>
+round</td>
+<td>0</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>15</td>
+</tr>
+<tr>
+<td><span class="tex">B</span>
+round</td>
+<td>0</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+<td>15</td>
+</tr>
+<tr>
+<td><span class="tex">C</span>
+round, 3 times</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>7</td>
+<td>15</td>
+</tr>
+<tr>
+<td><span class="tex">B</span>
+square</td>
+<td>0</td>
+<td>1</td>
+<td>7</td>
+<td>0</td>
+<td>18</td>
+</tr>
+<tr>
+<td><span class="tex">C</span>
+round, 7 times</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>14</td>
+<td>18</td>
+</tr>
+<tr>
+<td><span class="tex">B</span>
+square</td>
+<td>0</td>
+<td>0</td>
+<td>14</td>
+<td>0</td>
+<td>28</td>
+</tr>
+<tr>
+<td><span class="tex">C</span>
+round, 14 times</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>28</td>
+<td>28</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 4. The way to 28. The worth of the coins rises only at the two swaps." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe way to 28 coins%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Crect x='150' y='14' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='204' y='14' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='258' y='14' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='282' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='312' y='14' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='336' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Cpath d='M392 21h124.5q3 0 3 3v16q0 3 -3 3h-124.5z' fill='%232a6fbb' fill-opacity='0.65' /%3E%3Ctext x='527.5' y='38' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='150' y='61' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='61' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='258' y='61' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='282' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='312' y='61' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='336' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='24' cy='79' r='8' fill='%232b2b2b'/%3E%3Ctext x='42' y='85' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EA%3C/text%3E%3Cpath d='M392 68h124.5q3 0 3 3v16q0 3 -3 3h-124.5z' fill='%232a6fbb' fill-opacity='0.65' /%3E%3Ctext x='527.5' y='85' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='150' y='108' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='133' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='108' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='133' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='258' y='108' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='282' y='133' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='312' y='108' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='336' y='133' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='24' cy='126' r='8' fill='%232b2b2b'/%3E%3Ctext x='42' y='132' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EB%3C/text%3E%3Cpath d='M392 115h124.5q3 0 3 3v16q0 3 -3 3h-124.5z' fill='%232a6fbb' fill-opacity='0.65' /%3E%3Ctext x='527.5' y='132' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='150' y='155' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='180' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='155' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='180' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='258' y='155' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='282' y='180' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='312' y='155' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='336' y='180' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Ccircle cx='24' cy='173' r='8' fill='%232b2b2b'/%3E%3Ctext x='42' y='179' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EC  %C3%97 3%3C/text%3E%3Cpath d='M392 162h124.5q3 0 3 3v16q0 3 -3 3h-124.5z' fill='%232a6fbb' fill-opacity='0.65' /%3E%3Ctext x='527.5' y='179' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E15%3C/text%3E%3Crect x='150' y='202' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='227' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='202' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='227' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='258' y='202' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='282' y='227' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Crect x='312' y='202' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='336' y='227' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='16.5' y='212.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='42' y='226' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EB%3C/text%3E%3Cpath d='M392 209h150q3 0 3 3v16q0 3 -3 3h-150z' fill='%23d9730d' fill-opacity='0.65' /%3E%3Ctext x='553' y='226' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E18%3C/text%3E%3Crect x='150' y='249' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='274' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='249' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='274' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='258' y='249' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='282' y='274' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='312' y='249' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='336' y='274' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E14%3C/text%3E%3Ccircle cx='24' cy='267' r='8' fill='%232b2b2b'/%3E%3Ctext x='42' y='273' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EC  %C3%97 7%3C/text%3E%3Cpath d='M392 256h150q3 0 3 3v16q0 3 -3 3h-150z' fill='%23d9730d' fill-opacity='0.65' /%3E%3Ctext x='553' y='273' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E18%3C/text%3E%3Crect x='150' y='296' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='321' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='296' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='321' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='258' y='296' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='282' y='321' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E14%3C/text%3E%3Crect x='312' y='296' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='336' y='321' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='16.5' y='306.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='42' y='320' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EB%3C/text%3E%3Cpath d='M392 303h235q3 0 3 3v16q0 3 -3 3h-235z' fill='%23d9730d' fill-opacity='0.65' /%3E%3Ctext x='638' y='320' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E28%3C/text%3E%3Crect x='150' y='343' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='368' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='204' y='343' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='228' y='368' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='258' y='343' width='48' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='282' y='368' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='312' y='343' width='48' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='336' y='368' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E28%3C/text%3E%3Ccircle cx='24' cy='361' r='8' fill='%232b2b2b'/%3E%3Ctext x='42' y='367' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EC  %C3%97 14%3C/text%3E%3Cpath d='M392 350h235q3 0 3 3v16q0 3 -3 3h-235z' fill='%23d9730d' fill-opacity='0.65' /%3E%3Ctext x='638' y='367' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E28%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The way to 28. The worth of the
+coins rises only at the two swaps.</figcaption>
+</figure>
+<p>Twenty-eight. Is that the largest number? They tried for the rest of
+the evening and found nothing better, and by now everybody in the
+workshop knew how much that is worth.</p>
+<p>It can be settled here in another way. A program has gone through
+every position that can come out of
+<span class="tex">1,1,1,1</span>
+with any buttons in any order. There are
+<span class="tex">275</span>
+of them, and in none of them does
+<span class="tex">D</span>
+hold more than
+<span class="tex">28</span>
+coins. This is a complete answer for these four boxes with these four
+coins, as long as the program has no mistake. But the list does not tell
+us why
+<span class="tex">28</span>
+is the end, and it says nothing about five boxes, or about two coins in
+the first. Professor Abel wrote the
+<span class="tex">28</span>
+on the wall of the workshop, and under it, smaller: known from a
+list.</p>
+<h2 id="a-crank-on-the-side">A crank on the side</h2>
+<p>Nolbren had stopped counting long ago. He had noticed something else.
+“You always do the same piece of work,” he said. “Empty the middle box,
+swap, empty the middle box, swap. I would put a crank on that.”</p>
+<p>Here is the piece of work alone. Take three boxes in a row, with
+<span class="tex">3</span>
+coins in the first and nothing in the other two.</p>
+<table>
+<thead>
+<tr>
+<th>What is done</th>
+<th>First</th>
+<th>Middle</th>
+<th>Last</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>start</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>first box round</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>middle box round until it is empty</td>
+<td>2</td>
+<td>0</td>
+<td>4</td>
+</tr>
+<tr>
+<td>first box square</td>
+<td>1</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td>middle box round until it is empty</td>
+<td>1</td>
+<td>0</td>
+<td>8</td>
+</tr>
+<tr>
+<td>first box square</td>
+<td>0</td>
+<td>8</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>The first coin starts the work and puts
+<span class="tex">2</span>
+coins into the middle box. Each further coin pays for one round, and a
+round doubles the middle number. So after one coin we have
+<span class="keep"><span class="tex">2</span>,</span>
+after two coins
+<span class="keep"><span class="tex">4</span>,</span>
+and after three coins
+<span class="keep"><span class="tex">2\cdot2\cdot2=2^3=8</span>.</span>
+With more coins it goes on in the same way, and after
+<span class="tex">a</span>
+coins the middle box holds
+<span class="keep"><span class="tex">2^a</span>.</span></p>
+<p>So Nolbren drew a case around these moves and a crank at its side. He
+called it the <strong>Small Crank</strong>. It turns
+<span class="tex">a,0,0</span>
+into
+<span class="keep"><span class="tex">0,2^a,0</span>.</span>
+We have looked inside once and know that it works. From now on it is one
+move, and nobody has to think of what is in it.</p>
+<figure>
+<img alt="Figure 5. The Small Crank. Left: what happens inside for 3 coins. Right: what one sees from outside." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 380' width='700' height='380' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe Small Crank for 3 coins%3C/title%3E%3Crect width='700' height='380' fill='%23fff'/%3E%3Ctext x='150' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Einside%3C/text%3E%3Crect x='60' y='44' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='88' y='70' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='122' y='44' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='150' y='70' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='184' y='44' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='212' y='70' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='60' y='98' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='88' y='124' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='122' y='98' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='150' y='124' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='184' y='98' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='212' y='124' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='30' cy='117' r='8' fill='%232b2b2b'/%3E%3Crect x='60' y='152' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='88' y='178' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='122' y='152' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='150' y='178' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='184' y='152' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='212' y='178' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='30' cy='171' r='8' fill='%232b2b2b'/%3E%3Ctext x='254' y='177' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E%C3%97 2%3C/text%3E%3Crect x='60' y='206' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='88' y='232' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='122' y='206' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='150' y='232' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='184' y='206' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='212' y='232' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='22.5' y='217.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='60' y='260' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='88' y='286' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='122' y='260' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='150' y='286' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='184' y='260' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='212' y='286' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Ccircle cx='30' cy='279' r='8' fill='%232b2b2b'/%3E%3Ctext x='254' y='285' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E%C3%97 2%3C/text%3E%3Crect x='60' y='314' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='88' y='340' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='122' y='314' width='56' height='38' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='150' y='340' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='184' y='314' width='56' height='38' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='212' y='340' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='22.5' y='325.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='500' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efrom outside%3C/text%3E%3Crect x='390' y='120' width='230' height='120' rx='12' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='3.5'/%3E%3Ctext x='505' y='188' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3ESmall Crank%3C/text%3E%3Cline x1='622' y1='180' x2='644' y2='180' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='644' y1='180' x2='644' y2='150' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='644' cy='144' r='8' fill='%23d9730d'/%3E%3Crect x='405' y='60' width='60' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='435' y='88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='471' y='60' width='60' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='501' y='88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='537' y='60' width='60' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='567' y='88' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='405' y='262' width='60' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='435' y='290' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='471' y='262' width='60' height='42' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='501' y='290' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E8%3C/text%3E%3Crect x='537' y='262' width='60' height='42' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='567' y='290' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Cline x1='505' y1='104' x2='505' y2='110.6' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='505,118 501.22,109.6 508.78,109.6' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='505' y1='242' x2='505' y2='250.2' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='505,260 500.14,249.2 509.86,249.2' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The Small Crank. Left: what
+happens inside for 3 coins. Right: what one sees from
+outside.</figcaption>
+</figure>
+<h2 id="a-crank-in-the-crank">A crank in the crank</h2>
+<p>Who can use a button can also use a crank as a button. Take four
+boxes with
+<span class="tex">4,0,0,0</span>
+coins, and let the Small Crank stand on the last three.</p>
+<table>
+<thead>
+<tr>
+<th>What is done</th>
+<th><span class="tex">A</span></th>
+<th><span class="tex">B</span></th>
+<th><span class="tex">C</span></th>
+<th><span class="tex">D</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>start</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><span class="tex">A</span>
+round</td>
+<td>3</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Small Crank on
+<span class="tex">B,C,D</span></td>
+<td>3</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td><span class="tex">A</span>
+square</td>
+<td>2</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Small Crank on
+<span class="tex">B,C,D</span></td>
+<td>2</td>
+<td>0</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td><span class="tex">A</span>
+square</td>
+<td>1</td>
+<td>16</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Small Crank on
+<span class="tex">B,C,D</span></td>
+<td>1</td>
+<td>0</td>
+<td>65,536</td>
+<td>0</td>
+</tr>
+<tr>
+<td><span class="tex">A</span>
+square</td>
+<td>0</td>
+<td>65,536</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>The rounds look the same as before, only that in the middle of each
+there is no longer a doubling but a whole Small Crank. It turns
+<span class="tex">2</span>
+into
+<span class="keep"><span class="tex">2^2=4</span>,</span>
+then
+<span class="tex">4</span>
+into
+<span class="keep"><span class="tex">2^4=16</span>,</span>
+and
+<span class="tex">16</span>
+into
+<span class="keep"><span class="tex">2^{16}=\text{65,536}</span>.</span>
+Put a case around all this, and you have the <strong>Large
+Crank</strong>. It is a table with a few lines, and it is short only
+because one line stands for a whole machine.</p>
+<figure>
+<img alt="Figure 6. The Large Crank. In each round it lets the Small Crank do a complete job." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 420' width='700' height='420' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe Large Crank for 4 coins%3C/title%3E%3Crect width='700' height='420' fill='%23fff'/%3E%3Crect x='180' y='14' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='270' y='14' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='308' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='360' y='14' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='398' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='450' y='14' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='39' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='180' y='64' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='89' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='270' y='64' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='308' y='89' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='360' y='64' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='398' y='89' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='450' y='64' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='89' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='124' cy='82' r='8' fill='%232b2b2b'/%3E%3Ctext x='162' y='88' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3EA%3C/text%3E%3Crect x='258' y='109' width='274' height='46' rx='8' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Cline x1='533' y1='138' x2='555' y2='138' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='555' y1='138' x2='555' y2='108' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='555' cy='102' r='8' fill='%23d9730d'/%3E%3Crect x='180' y='114' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='139' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='270' y='114' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='308' y='139' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='360' y='114' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='398' y='139' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='450' y='114' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='139' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='162' y='138' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3ESmall Crank%3C/text%3E%3Crect x='180' y='164' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='189' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='270' y='164' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='308' y='189' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='360' y='164' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='398' y='189' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='450' y='164' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='189' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='116.5' y='174.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='162' y='188' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3EA%3C/text%3E%3Crect x='258' y='209' width='274' height='46' rx='8' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Cline x1='533' y1='238' x2='555' y2='238' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='555' y1='238' x2='555' y2='208' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='555' cy='202' r='8' fill='%23d9730d'/%3E%3Crect x='180' y='214' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='239' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='270' y='214' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='308' y='239' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='360' y='214' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='398' y='239' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E16%3C/text%3E%3Crect x='450' y='214' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='239' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='162' y='238' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3ESmall Crank%3C/text%3E%3Crect x='180' y='264' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='289' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='270' y='264' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='308' y='289' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E16%3C/text%3E%3Crect x='360' y='264' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='398' y='289' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='450' y='264' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='289' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='116.5' y='274.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='162' y='288' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3EA%3C/text%3E%3Crect x='258' y='309' width='274' height='46' rx='8' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Cline x1='533' y1='338' x2='555' y2='338' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='555' y1='338' x2='555' y2='308' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='555' cy='302' r='8' fill='%23d9730d'/%3E%3Crect x='180' y='314' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='339' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='270' y='314' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='308' y='339' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='360' y='314' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='398' y='339' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E65,536%3C/text%3E%3Crect x='450' y='314' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='339' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='162' y='338' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3ESmall Crank%3C/text%3E%3Crect x='180' y='364' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='218' y='389' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='270' y='364' width='76' height='36' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5'/%3E%3Ctext x='308' y='389' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E65,536%3C/text%3E%3Crect x='360' y='364' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='398' y='389' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='450' y='364' width='76' height='36' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='488' y='389' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='116.5' y='374.5' width='15' height='15' rx='1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='162' y='388' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3EA%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The Large Crank. In each round
+it lets the Small Crank do a complete job.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Coins in the first box</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Small Crank</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Large Crank</td>
+<td>2</td>
+<td>4</td>
+<td>16</td>
+<td>65,536</td>
+</tr>
+</tbody>
+</table>
+<p>If you want to do the last entry by hand, one press each second, it
+takes
+<span class="tex">\text{65,576}</span>
+presses, and you are busy for a little more than
+<span class="tex">18</span>
+hours. With five coins the Large Crank gives
+<span class="tex">2^{\text{65,536}}</span>
+coins. That is a number with
+<span class="tex">\text{19,729}</span>
+digits, and there are not so many beans in the world.</p>
+<p>Can it go on for ever, then? No. Nothing ever puts a coin into
+<span class="keep"><span class="tex">A</span>,</span>
+and each press on
+<span class="tex">A</span>
+takes one away. So
+<span class="tex">A</span>
+is pressed only as often as it has coins. Between two presses on
+<span class="keep"><span class="tex">A</span>,</span>
+no other button puts a coin into
+<span class="keep"><span class="tex">B</span>,</span>
+so
+<span class="tex">B</span>
+too is pressed only a limited number of times. And between two presses
+on
+<span class="tex">A</span>
+or
+<span class="keep"><span class="tex">B</span>,</span>
+the same is true for
+<span class="keep"><span class="tex">C</span>.</span>
+So there is an end to all pressing, whatever one does.</p>
+<figure>
+<img alt="Figure 7. The first lines of the table, a case around the whole table, and the case inside the next one. What was proved once is used as one move." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFrom moves to a machine in a machine%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Ctext x='90' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esingle moves%3C/text%3E%3Crect x='40' y='52' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='55' y='74' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Crect x='74' y='52' width='30' height='30' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='89' y='74' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='108' y='52' width='30' height='30' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='123' y='74' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='40' y='92' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='55' y='114' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='74' y='92' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='89' y='114' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='108' y='92' width='30' height='30' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='123' y='114' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='40' y='132' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='55' y='154' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Crect x='74' y='132' width='30' height='30' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='89' y='154' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Crect x='108' y='132' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='123' y='154' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='40' y='172' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='55' y='194' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Crect x='74' y='172' width='30' height='30' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='89' y='194' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Crect x='108' y='172' width='30' height='30' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='123' y='194' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0%3C/text%3E%3Ctext x='89' y='220' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E...%3C/text%3E%3Cline x1='152' y1='126' x2='176' y2='126' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='186,126 175,130.95 175,121.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='196' y='56' width='168' height='140' rx='10' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='3'/%3E%3Ctext x='280' y='84' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3ESmall Crank%3C/text%3E%3Crect x='246' y='98' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='256' y='113' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='269' y='98' width='20' height='16' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='279' y='113' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='292' y='98' width='20' height='16' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='302' y='113' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='246' y='120' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='256' y='135' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='269' y='120' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='279' y='135' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='292' y='120' width='20' height='16' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='302' y='135' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='246' y='142' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='256' y='157' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='269' y='142' width='20' height='16' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='279' y='157' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='292' y='142' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='302' y='157' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='246' y='164' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='256' y='179' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='269' y='164' width='20' height='16' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='279' y='179' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Crect x='292' y='164' width='20' height='16' rx='5' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='302' y='179' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E%3C/text%3E%3Cline x1='365' y1='130' x2='387' y2='130' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='387' y1='130' x2='387' y2='100' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='387' cy='94' r='8' fill='%23d9730d'/%3E%3Cline x1='402' y1='126' x2='422' y2='126' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='432,126 421,130.95 421,121.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='442' y='24' width='214' height='190' rx='10' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='3'/%3E%3Ctext x='549' y='52' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3ELarge Crank%3C/text%3E%3Crect x='470' y='68' width='120' height='36' rx='6' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='530' y='92' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ESmall Crank%3C/text%3E%3Cline x1='591' y1='92' x2='604' y2='92' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='604' y1='92' x2='604' y2='76' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='604' cy='74' r='4.5' fill='%23d9730d'/%3E%3Crect x='470' y='114' width='120' height='36' rx='6' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='530' y='138' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ESmall Crank%3C/text%3E%3Cline x1='591' y1='138' x2='604' y2='138' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='604' y1='138' x2='604' y2='122' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='604' cy='120' r='4.5' fill='%23d9730d'/%3E%3Crect x='470' y='160' width='120' height='36' rx='6' fill='%23e6e6e6' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='530' y='184' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ESmall Crank%3C/text%3E%3Cline x1='591' y1='184' x2='604' y2='184' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='604' y1='184' x2='604' y2='168' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='604' cy='166' r='4.5' fill='%23d9730d'/%3E%3Cline x1='657' y1='126' x2='679' y2='126' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='679' y1='126' x2='679' y2='96' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='679' cy='90' r='8' fill='%23d9730d'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The first lines of the table, a
+case around the whole table, and the case inside the next one. What was
+proved once is used as one move.</figcaption>
+</figure>
+<p>Nolbren closed the lids. He had
+<span class="tex">28</span>
+coins that buy nothing and two drawings of cranks, and he hung the
+drawings above the bench.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. From single buttons to a machine made of machines." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 205' width='700' height='205' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road of this tale%3C/title%3E%3Crect width='700' height='205' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERound buttons%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe worth stays: 15%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESquare button%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea loss that can pay%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFirst breed, then lift%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E28 coins%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EIs 28 the best?%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eyes, by a list of 275%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESmall Crank%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea coins give 2%E1%B5%83%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ELarge Crank%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe small one inside%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From single buttons to a
+machine made of machines.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Case with the Crank</strong></p>
+<div class="line-block">A trick of many moves is long<br>
+And hard to keep in mind.<br>
+So look inside, that nothing’s wrong,<br>
+Then close the case behind.<br>
+<br>
+Now turn the crank and count it one,<br>
+And build with it some more.<br>
+The second crank is quickly done:<br>
+It has the first in store.</div>
+</div>
+<p>One thing stays on the bench tonight. That
+<span class="tex">28</span>
+is the largest number, we know only because a program has looked at
+every position. Can one find out what is best without a list of all
+cases, even when it is hard to see where the limit comes from?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Round buttons only.</strong> Count
+<span class="tex">8,4,2,1</span>
+for a coin in
+<span class="keep"><span class="tex">A,B,C,D</span>.</span>
+This weight never changes, so at most
+<span class="tex">15</span>
+coins come into
+<span class="tex">D</span>
+from
+<span class="keep"><span class="tex">(1,1,1,1)</span>,</span>
+and
+<span class="tex">15</span>
+can be reached.</p>
+<p><strong>With swaps.</strong> From
+<span class="tex">(1,1,1,1)</span>
+one can reach
+<span class="keep"><span class="tex">(0,0,0,28)</span>.</span>
+That no position has more than
+<span class="tex">28</span>
+coins in
+<span class="tex">D</span>
+was found by going through all
+<span class="tex">275</span>
+positions.</p>
+<p><strong>Small Crank.</strong> For
+<span class="keep"><span class="tex">a\ge1</span>:</span>
+<span class="keep"><span class="tex">(a,0,0)\to(0,2^a,0)</span>.</span>
+Proof: the first coin gives
+<span class="keep"><span class="tex">(a-1,2,0)</span>.</span>
+If
+<span class="tex">(a-j,2^j,0)</span>
+is reached and
+<span class="keep"><span class="tex">j&lt;a</span>,</span>
+empty the middle box to get
+<span class="keep"><span class="tex">(a-j,0,2^{j+1})</span>,</span>
+and swap to get
+<span class="keep"><span class="tex">(a-j-1,2^{j+1},0)</span>.</span></p>
+<p><strong>Large Crank.</strong> For
+<span class="keep"><span class="tex">a\ge1</span>:</span>
+<span class="keep"><span class="tex">(a,0,0,0)\to(0,P_a,0,0)</span>,</span>
+where
+<span class="tex">P_1=2</span>
+and
+<span class="keep"><span class="tex">P_{j+1}=2^{P_j}</span>.</span>
+The proof is the same, with a Small Crank in each round instead of a
+doubling.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">(1,1,1,1)</span>
+is a list of the numbers of coins in the boxes, from left to right. The
+arrow means “can be turned into”.
+<span class="tex">2^a</span>
+is the product of
+<span class="tex">a</span>
+twos.
+<span class="tex">P_a</span>
+is a name for the result of the Large Crank with
+<span class="tex">a</span>
+coins:
+<span class="keep"><span class="tex">P_1=2</span>,</span>
+<span class="keep"><span class="tex">P_2=2^2=4</span>,</span>
+<span class="keep"><span class="tex">P_3=2^4=16</span>,</span>
+<span class="keep"><span class="tex">P_4=2^{16}=\text{65,536}</span>.</span>
+The letter
+<span class="tex">j</span>
+counts how many coins have been used.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Worth of a coin</td>
+<td>The price list
+<span class="tex">8,4,2,1</span></td>
+<td>Prove that round buttons end with
+<span class="tex">15</span></td>
+</tr>
+<tr>
+<td>A loss that pays</td>
+<td>One coin gone, a heap lifted</td>
+<td>Look at a bad move together with what comes after it</td>
+</tr>
+<tr>
+<td>Machine with a name</td>
+<td>The case with the crank</td>
+<td>Use many moves as one</td>
+</tr>
+<tr>
+<td>A machine in a machine</td>
+<td>The Large Crank with the small one inside</td>
+<td>Build things that are too long to write down</td>
+</tr>
+<tr>
+<td>List of all positions</td>
+<td>The program with its
+<span class="tex">275</span>
+positions</td>
+<td>Know what is best, but without a reason</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Three boxes hold
+<span class="tex">1,1,1</span>
+coins. How many coins can come into the last box with round buttons
+only?</li>
+<li>Write down all positions when the Small Crank is used on
+<span class="keep"><span class="tex">2,0,0</span>,</span>
+press by press.</li>
+<li>In four boxes there are
+<span class="tex">0,1,2,9</span>
+coins. Does the swap by
+<span class="tex">B</span>
+raise the worth? And with
+<span class="keep"><span class="tex">0,1,9,2</span>?</span></li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">7</span>,</span>
+because the coins are worth
+<span class="keep"><span class="tex">4+2+1</span>,</span>
+and round buttons do not change this. With swaps one does not get more
+here either, as one sees by going through the few positions.</li>
+<li><span class="keep"><span class="tex">(2,0,0)</span>,</span>
+<span class="keep"><span class="tex">(1,2,0)</span>,</span>
+<span class="keep"><span class="tex">(1,1,2)</span>,</span>
+<span class="keep"><span class="tex">(1,0,4)</span>,</span>
+<span class="keep"><span class="tex">(0,4,0)</span>.</span></li>
+<li>Yes: it costs
+<span class="keep"><span class="tex">4</span>,</span>
+nine coins gain
+<span class="tex">1</span>
+and two lose
+<span class="keep"><span class="tex">1</span>,</span>
+so
+<span class="keep"><span class="tex">-4+9-2=3</span>.</span>
+With
+<span class="tex">0,1,9,2</span>
+it is a bad move:
+<span class="keep"><span class="tex">-4+2-9=-11</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Six boxes and a giant.</strong> At the International
+Mathematical Olympiad 2010 there were six boxes in a row with one coin
+each, and the same two moves. The question was whether one can empty the
+first five boxes and have exactly
+<span class="tex">2010^{2010^{2010}}</span>
+coins in the last. The answer is yes. In five presses one comes from
+<span class="tex">(1,1,1,1,1,1)</span>
+to
+<span class="keep"><span class="tex">(0,3,0,0,0,0)</span>.</span>
+The Large Crank, used twice, then gives far more coins than are needed,
+and the square button throws away the ones that are too many: if the
+next two boxes are empty, the swap changes nothing there, and exactly
+one coin is gone.</p>
+<div class="source">
+<p>Source: International Mathematical Olympiad 2010, <a href="https://www.imo-official.org/assets/documents/problems/2010/2010_eng.pdf">Problem
+5</a>.</p>
+</div>
+<p><strong>Towers have a sign of their own.</strong> Numbers like
+<span class="tex">2^{2^{2^2}}=\text{65,536}</span>
+are called power towers. They grow so fast that the usual way of writing
+soon runs out of paper. In 1976 the computer scientist Donald Knuth
+published an article in the journal Science about such finite but
+enormous numbers. In it he used arrows. One arrow means a power, two
+arrows mean a tower of powers, and three arrows mean that towers are
+used to build towers. Each arrow is a machine that uses the one before
+it, as our cranks do.</p>
+<div class="source">
+<p>Source: E. W. Weisstein, MathWorld, <a href="https://mathworld.wolfram.com/KnuthUp-ArrowNotation.html">Knuth
+Up-Arrow Notation</a>.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D11/11-03/">← 11.3 The Largest Piece First</a><a href="/tales/read/D11/">The tales of D11</a><a rel="next" href="/tales/read/D11/11-05/">11.5 A Red Lamp in Each Row →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

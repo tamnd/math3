@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrows on a Wheel: Math 3.0 Tales</title>
+<meta name="description" content="Arrows on a Wheel, a tale of Math 3.0. The Contest Arcade, chapter 7: The Hall of Mirrors.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D11/07-02/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D11/07-02/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D11/07-02/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D11/07-02/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D11/07-02/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D11/">D11 · The Contest Arcade</a> · Chapter 7. The Hall of Mirrors</p>
+<h1>Arrows on a Wheel</h1>
+</header>
+<div class="motto">
+<p>I have been running all evening, and I have been in front the whole
+time.</p>
+<p>A wooden horse on the merry-go-round</p>
+</div>
+<p>Mirrors have one weakness. If you breathe on the glass and draw in
+the mist with your finger, the drawing is gone when the mist is gone,
+but it comes back with the next breath. The mirror cleaner had already
+polished the little man away four times that week. And four times some
+visitor with a cold had leaned too close, and there he stood again, with
+his ladder, his very small socks and a challenge written beside him:</p>
+<p><strong>I climb three rungs up and two rungs down, one rung with each
+arrow. In how many orders can I do it, if after each arrow I must be
+above the floor?</strong></p>
+<p>Below that stood in smaller letters: “And how many orders are there
+with four rungs up and three down?”</p>
+<figure>
+<img alt="Figure 1. The little man starts on the floor, which is height 0. The floor has just been mopped. After each arrow he must stand on rung 1 or higher." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA little man on the floor beside a ladder with rungs 1 to 4, and three arrows up and two arrows down%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='150' y='14' width='300' height='296' rx='8' fill='%23eceff1' fill-opacity='1' stroke='%238a8a8a' stroke-width='5'/%3E%3Cline x1='154' y1='268' x2='446' y2='268' stroke='%237fb2d9' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='270' y1='266' x2='270' y2='44' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='326' y1='266' x2='326' y2='44' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='270' y1='218' x2='326' y2='218' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='340' y='223' fill='%232b2b2b' text-anchor='start' font-size='15'%3Erung 1%3C/text%3E%3Cline x1='270' y1='168' x2='326' y2='168' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='340' y='173' fill='%232b2b2b' text-anchor='start' font-size='15'%3Erung 2%3C/text%3E%3Cline x1='270' y1='118' x2='326' y2='118' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='340' y='123' fill='%232b2b2b' text-anchor='start' font-size='15'%3Erung 3%3C/text%3E%3Cline x1='270' y1='68' x2='326' y2='68' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='340' y='73' fill='%232b2b2b' text-anchor='start' font-size='15'%3Erung 4%3C/text%3E%3Ccircle cx='222' cy='215' r='8' fill='%232b2b2b'/%3E%3Cline x1='222' y1='223' x2='222' y2='247' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='222' y1='247' x2='214' y2='263' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='222' y1='247' x2='230' y2='263' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='222' y1='229' x2='208' y2='237' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='222' y1='229' x2='238' y2='219' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='209' y1='263' x2='218' y2='263' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='227' y1='263' x2='236' y2='263' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='300' y='294' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Efloor, height 0%3C/text%3E%3Cg transform='translate(74 310) scale(1.15 1.15)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%23446' stroke='%23446' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='26.7' y2='-44.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='26.7' y2='-44.9' stroke='%23446' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-44.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23222'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23222'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='470' y='120' width='38' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Cline x1='489' y1='165' x2='489' y2='141' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='489,131 493.95,142 484.05,142' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='513' y='120' width='38' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Cline x1='532' y1='165' x2='532' y2='141' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='532,131 536.95,142 527.05,142' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='556' y='120' width='38' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Cline x1='575' y1='165' x2='575' y2='141' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='575,131 579.95,142 570.05,142' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='599' y='120' width='38' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Cline x1='618' y1='131' x2='618' y2='155' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='618,165 613.05,154 622.95,154' fill='%23b4442e' fill-opacity='1'/%3E%3Crect x='642' y='120' width='38' height='56' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Cline x1='661' y1='131' x2='661' y2='155' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='661,165 656.05,154 665.95,154' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='576' y='98' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethree arrows up, two arrows down%3C/text%3E%3Ctext x='576' y='204' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ein which order?%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The little man starts on the
+floor, which is height 0. The floor has just been mopped. After each
+arrow he must stand on rung 1 or higher.</figcaption>
+</figure>
+<p>He begins on the floor, and nobody minds that. But from the first
+arrow on he may not touch it again, not even for a moment, because the
+floor of the hall is wet and his socks are all he has. At the end he
+stands on rung 1, whatever the order was, since three up and two down
+make one up. We shall call an order of the arrows a
+<strong>row</strong>, and a row that keeps his socks dry a <strong>good
+row</strong>.</p>
+<p>This can be tried without a mirror. Take five coins, let heads be up
+and tails be down, lay three heads and two tails in a row, and move a
+button up and down on a ladder of paper. How many good rows do you find?
+And if you have them all, can you say why there are that many?</p>
+<h2 id="a-fifth-of-them-or-so-it-seemed">A fifth of them, or so it
+seemed</h2>
+<p>Alice wrote down all the rows. Two of the five places belong to the
+arrows down, and two places out of five can be chosen in
+<span class="tex">5\cdot4\div2=10</span>
+ways, just like the two cuts among the five marks of tale 7.1. She
+climbed through each row with her finger.</p>
+<figure>
+<img alt="Figure 2. The ten rows of three up and two down, each drawn as a climb. The blue line is the wet floor. Only two climbs stay above it after each arrow." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETen small climbs. Two of them stay above the floor%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Crect x='12' y='12' width='128' height='178' rx='7' fill='%23fff6e6' fill-opacity='1' stroke='%23d9730d' stroke-width='3'/%3E%3Cline x1='20' y1='108' x2='132' y2='108' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='26' y1='108' x2='46' y2='86' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='46' y1='86' x2='66' y2='64' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='66' y1='64' x2='86' y2='42' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='86' y1='42' x2='106' y2='64' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='106' y1='64' x2='126' y2='86' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='36' y1='182' x2='36' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='36,162 40.95,173 31.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='56' y1='182' x2='56' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='56,162 60.95,173 51.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='76' y1='182' x2='76' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='76,162 80.95,173 71.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='96' y1='162' x2='96' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='96,182 91.05,171 100.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='116' y1='162' x2='116' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='116,182 111.05,171 120.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Crect x='148' y='12' width='128' height='178' rx='7' fill='%23fff6e6' fill-opacity='1' stroke='%23d9730d' stroke-width='3'/%3E%3Cline x1='156' y1='108' x2='268' y2='108' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='162' y1='108' x2='182' y2='86' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='182' y1='86' x2='202' y2='64' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='202' y1='64' x2='222' y2='86' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='222' y1='86' x2='242' y2='64' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='242' y1='64' x2='262' y2='86' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='172' y1='182' x2='172' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='172,162 176.95,173 167.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='192' y1='182' x2='192' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,162 196.95,173 187.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='212' y1='162' x2='212' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='212,182 207.05,171 216.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='232' y1='182' x2='232' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='232,162 236.95,173 227.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='252' y1='162' x2='252' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='252,182 247.05,171 256.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Crect x='284' y='12' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='292' y1='108' x2='404' y2='108' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='298' y1='108' x2='318' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='318' y1='86' x2='338' y2='64' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='338' y1='64' x2='358' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='358' y1='86' x2='378' y2='108' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='378' y1='108' x2='398' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='378' cy='108' r='4' fill='%23b4442e'/%3E%3Cline x1='308' y1='182' x2='308' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='308,162 312.95,173 303.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='328' y1='182' x2='328' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='328,162 332.95,173 323.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='348' y1='162' x2='348' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='348,182 343.05,171 352.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='368' y1='162' x2='368' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='368,182 363.05,171 372.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='388' y1='182' x2='388' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='388,162 392.95,173 383.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='420' y='12' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='428' y1='108' x2='540' y2='108' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='434' y1='108' x2='454' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='454' y1='86' x2='474' y2='108' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='474' y1='108' x2='494' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='494' y1='86' x2='514' y2='64' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='514' y1='64' x2='534' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='474' cy='108' r='4' fill='%23b4442e'/%3E%3Cline x1='444' y1='182' x2='444' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='444,162 448.95,173 439.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='464' y1='162' x2='464' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='464,182 459.05,171 468.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='484' y1='182' x2='484' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='484,162 488.95,173 479.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='504' y1='182' x2='504' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='504,162 508.95,173 499.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='524' y1='162' x2='524' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='524,182 519.05,171 528.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Crect x='556' y='12' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='564' y1='108' x2='676' y2='108' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='570' y1='108' x2='590' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='590' y1='86' x2='610' y2='108' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='610' y1='108' x2='630' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='630' y1='86' x2='650' y2='108' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='650' y1='108' x2='670' y2='86' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='610' cy='108' r='4' fill='%23b4442e'/%3E%3Ccircle cx='650' cy='108' r='4' fill='%23b4442e'/%3E%3Cline x1='580' y1='182' x2='580' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='580,162 584.95,173 575.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='600' y1='162' x2='600' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='600,182 595.05,171 604.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='620' y1='182' x2='620' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='620,162 624.95,173 615.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='640' y1='162' x2='640' y2='172' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='640,182 635.05,171 644.95,171' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='660' y1='182' x2='660' y2='172' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='660,162 664.95,173 655.05,173' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='12' y='208' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='20' y1='304' x2='132' y2='304' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='26' y1='304' x2='46' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='46' y1='282' x2='66' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='66' y1='304' x2='86' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='86' y1='326' x2='106' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='106' y1='304' x2='126' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='66' cy='304' r='4' fill='%23b4442e'/%3E%3Ccircle cx='86' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='106' cy='304' r='4' fill='%23b4442e'/%3E%3Cline x1='36' y1='378' x2='36' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='36,358 40.95,369 31.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='56' y1='358' x2='56' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='56,378 51.05,367 60.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='76' y1='358' x2='76' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='76,378 71.05,367 80.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='96' y1='378' x2='96' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='96,358 100.95,369 91.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='116' y1='378' x2='116' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='116,358 120.95,369 111.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='148' y='208' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='156' y1='304' x2='268' y2='304' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='162' y1='304' x2='182' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='182' y1='326' x2='202' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='202' y1='304' x2='222' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='222' y1='282' x2='242' y2='260' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='242' y1='260' x2='262' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='182' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='202' cy='304' r='4' fill='%23b4442e'/%3E%3Cline x1='172' y1='358' x2='172' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='172,378 167.05,367 176.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='192' y1='378' x2='192' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,358 196.95,369 187.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='212' y1='378' x2='212' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='212,358 216.95,369 207.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='232' y1='378' x2='232' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='232,358 236.95,369 227.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='252' y1='358' x2='252' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='252,378 247.05,367 256.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Crect x='284' y='208' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='292' y1='304' x2='404' y2='304' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='298' y1='304' x2='318' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='318' y1='326' x2='338' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='338' y1='304' x2='358' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='358' y1='282' x2='378' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='378' y1='304' x2='398' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='318' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='338' cy='304' r='4' fill='%23b4442e'/%3E%3Ccircle cx='378' cy='304' r='4' fill='%23b4442e'/%3E%3Cline x1='308' y1='358' x2='308' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='308,378 303.05,367 312.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='328' y1='378' x2='328' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='328,358 332.95,369 323.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='348' y1='378' x2='348' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='348,358 352.95,369 343.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='368' y1='358' x2='368' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='368,378 363.05,367 372.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='388' y1='378' x2='388' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='388,358 392.95,369 383.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='420' y='208' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='428' y1='304' x2='540' y2='304' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='434' y1='304' x2='454' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='454' y1='326' x2='474' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='474' y1='304' x2='494' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='494' y1='326' x2='514' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='514' y1='304' x2='534' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='454' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='474' cy='304' r='4' fill='%23b4442e'/%3E%3Ccircle cx='494' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='514' cy='304' r='4' fill='%23b4442e'/%3E%3Cline x1='444' y1='358' x2='444' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='444,378 439.05,367 448.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='464' y1='378' x2='464' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='464,358 468.95,369 459.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='484' y1='358' x2='484' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='484,378 479.05,367 488.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='504' y1='378' x2='504' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='504,358 508.95,369 499.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='524' y1='378' x2='524' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='524,358 528.95,369 519.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='556' y='208' width='128' height='178' rx='7' fill='none' fill-opacity='1' stroke='%23e6e6e6' stroke-width='1.3'/%3E%3Cline x1='564' y1='304' x2='676' y2='304' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='570' y1='304' x2='590' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='590' y1='326' x2='610' y2='348' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='610' y1='348' x2='630' y2='326' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='630' y1='326' x2='650' y2='304' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Cline x1='650' y1='304' x2='670' y2='282' stroke='%232b2b2b' stroke-width='2.3' stroke-linecap='round'/%3E%3Ccircle cx='590' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='610' cy='348' r='4' fill='%23b4442e'/%3E%3Ccircle cx='630' cy='326' r='4' fill='%23b4442e'/%3E%3Ccircle cx='650' cy='304' r='4' fill='%23b4442e'/%3E%3Cline x1='580' y1='358' x2='580' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='580,378 575.05,367 584.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='600' y1='358' x2='600' y2='368' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='600,378 595.05,367 604.95,367' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='620' y1='378' x2='620' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='620,358 624.95,369 615.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='640' y1='378' x2='640' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='640,358 644.95,369 635.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='660' y1='378' x2='660' y2='368' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='660,358 664.95,369 655.05,369' fill='%232f7d5b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The ten rows of three up and
+two down, each drawn as a climb. The blue line is the wet floor. Only
+two climbs stay above it after each arrow.</figcaption>
+</figure>
+<p>Two rows are good. They are “up, up, up, down, down” and “up, up,
+down, up, down”. In all others the socks get wet at some point.</p>
+<div class="verse">
+<p><strong>Wet Socks</strong></p>
+<div class="line-block">Three arrows up, two arrows down,<br>
+    The floor is wet below.<br>
+Up first, of course, and up again,<br>
+    But then which way to go?<br>
+<br>
+Two up, then down, then up, then down:<br>
+    His socks are dry as yet.<br>
+Two up, two down, and up too late:<br>
+    And that’s how socks get wet.</div>
+</div>
+<p>“Two of ten is a fifth,” said Oliver, and since he liked to be done
+with things, he turned to the small letters at once. With four up and
+three down there are seven places, and three of them go down. That makes
+<span class="tex">7\cdot6\cdot5\div6=35</span>
+rows, for one divides by 6 because three places can be named in six
+orders. A fifth of 35 is 7. He wrote a 7 on the glass.</p>
+<p>Alice needed a quarter of an hour and a good deal of mist for the 35
+climbs. She found 5 good rows. She looked for two more until the glass
+had dried, and there were none.</p>
+<p>Oliver’s 7 was no wild guess. One fifth was quite right in the first
+case. But he had taken the fraction along without asking where it came
+from, and so he could not see that it would change. In the first case
+one row out of 5 is good, and in the second case one out of 7. What did
+the first rows have five of, and the second ones seven?</p>
+<h2 id="the-row-loses-its-beginning">The row loses its beginning</h2>
+<p>The mirror cleaner had been waiting for the mirror, and her bucket
+had been waiting with her. It stood on a cart with four wheels, and each
+wheel had five spokes, and so five gaps between the spokes. She took the
+soap, wrote the five arrows of one of Alice’s bad rows into the gaps,
+all the way round, and gave the wheel a push.</p>
+<p>It was still the same arrows in the same order. But when the wheel
+stood still, nobody could say any more which arrow was the first
+one.</p>
+<figure>
+<img alt="Figure 3. The row down, up, down, up, up is bent to a wheel. One can start to read at any of the five places, always clockwise." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe row down, up, down, up, up, and the same arrows on a wheel with five places%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Ctext x='150' y='62' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ethe row%3C/text%3E%3Crect x='40' y='92' width='42' height='62' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cline x1='61' y1='105' x2='61' y2='131' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='61,141 56.05,130 65.95,130' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='61' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='86' y='92' width='42' height='62' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cline x1='107' y1='141' x2='107' y2='115' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='107,105 111.95,116 102.05,116' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='107' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='132' y='92' width='42' height='62' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cline x1='153' y1='105' x2='153' y2='131' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='153,141 148.05,130 157.95,130' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='153' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Crect x='178' y='92' width='42' height='62' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cline x1='199' y1='141' x2='199' y2='115' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='199,105 203.95,116 194.05,116' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='199' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Crect x='224' y='92' width='42' height='62' rx='5' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Cline x1='245' y1='141' x2='245' y2='115' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='245,105 249.95,116 240.05,116' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='245' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Cline x1='292' y1='123' x2='356' y2='123' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='366,123 355,127.95 355,118.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cellipse cx='508' cy='152' rx='108' ry='108' fill='none' stroke='%232b2b2b' stroke-width='7'/%3E%3Cellipse cx='508' cy='152' rx='101' ry='101' fill='none' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='515.05' y1='142.29' x2='566.78' y2='71.1' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='508' y1='66.04' x2='508' y2='94.04' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='508,104.04 503.05,93.04 512.95,93.04' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='508' y='31' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='519.41' y1='155.71' x2='603.11' y2='182.9' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='571.68' y1='150.31' x2='571.68' y2='122.31' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='571.68,112.31 576.63,123.31 566.73,123.31' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='627.83' y='118.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='508' y1='164' x2='508' y2='252' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='547.36' y1='187.17' x2='547.36' y2='215.17' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='547.36,225.17 542.41,214.17 552.31,214.17' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='582.06' y='258.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='496.59' y1='155.71' x2='412.89' y2='182.9' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='468.64' y1='225.17' x2='468.64' y2='197.17' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='468.64,187.17 473.59,198.17 463.69,198.17' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='433.94' y='258.94' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='500.95' y1='142.29' x2='449.22' y2='71.1' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='444.32' y1='150.31' x2='444.32' y2='122.31' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='444.32,112.31 449.27,123.31 439.37,123.31' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='388.17' y='118.06' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='508' cy='152' r='11' fill='%232b2b2b'/%3E%3Ctext x='326' y='104' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ethe wheel%3C/text%3E%3Cpath d='M634 78A146 146 0 0 1 652 176' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' /%3E%3Cline x1='653' y1='170' x2='651.62' y2='177.38' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='650,186 647.48,175.59 656.12,177.21' fill='%232a6fbb' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The row down, up, down, up, up
+is bent to a wheel. One can start to read at any of the five places,
+always clockwise.</figcaption>
+</figure>
+<p>On a wheel one may start where one likes, and so a single wheel gives
+five rows. Alice tried all five starts.</p>
+<table>
+<thead>
+<tr>
+<th>Start at place</th>
+<th>The row</th>
+<th>Heights after each arrow</th>
+<th>Dry socks?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>down, up, down, up, up</td>
+<td>−1, 0, −1, 0, 1</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2</td>
+<td>up, down, up, up, down</td>
+<td>1, 0, 1, 2, 1</td>
+<td>no</td>
+</tr>
+<tr>
+<td>3</td>
+<td>down, up, up, down, up</td>
+<td>−1, 0, 1, 0, 1</td>
+<td>no</td>
+</tr>
+<tr>
+<td>4</td>
+<td>up, up, down, up, down</td>
+<td>1, 2, 1, 2, 1</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>5</td>
+<td>up, down, up, down, up</td>
+<td>1, 0, 1, 0, 1</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p>A height of −1 lies one step below the floor. We let the little man
+go there in our thoughts, so that the count does not stop.</p>
+<p>Exactly one of the five starts was good. The other wheel, with three
+arrows up side by side, has exactly one good start as well. Two wheels
+are not much to go by, however. If one good start belongs to each wheel,
+there must be something about wheels that makes it so.</p>
+<h2 id="twice-around">Twice around</h2>
+<p>Let him climb round the wheel from place 1, and when he has finished
+the round, let him simply go on and climb it a second time.</p>
+<figure>
+<img alt="Figure 4. The climb over two rounds of the same wheel. The second round is the first one, lifted by one rung. The ring marks the last moment at the lowest height, and the dashed ring marks the same moment one round later, one rung higher." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 372' width='700' height='372' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA climb of ten arrows, from height 0 over the lowest height -1 up to height 2. The last lowest moment of the first round has a ring%3C/title%3E%3Crect width='700' height='372' fill='%23fff'/%3E%3Crect x='84' y='44' width='280' height='250' rx='0' fill='%23eef4fa' fill-opacity='1'/%3E%3Crect x='364' y='44' width='280' height='250' rx='0' fill='%23fdf3e4' fill-opacity='1'/%3E%3Cline x1='84' y1='266' x2='644' y2='266' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='271' fill='%232b2b2b' text-anchor='end' font-size='15'%3E%E2%88%921%3C/text%3E%3Cline x1='84' y1='220' x2='644' y2='220' stroke='%237fb2d9' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='70' y='225' fill='%232b2b2b' text-anchor='end' font-size='15'%3E0%3C/text%3E%3Cline x1='84' y1='174' x2='644' y2='174' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='179' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='84' y1='128' x2='644' y2='128' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='133' fill='%232b2b2b' text-anchor='end' font-size='15'%3E2%3C/text%3E%3Cline x1='84' y1='82' x2='644' y2='82' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='87' fill='%232b2b2b' text-anchor='end' font-size='15'%3E3%3C/text%3E%3Ctext x='18' y='30' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight%3C/text%3E%3Ctext x='224' y='66' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efirst round%3C/text%3E%3Ctext x='504' y='66' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esecond round%3C/text%3E%3Cline x1='84' y1='220' x2='140' y2='266' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='140' y1='266' x2='196' y2='220' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='196' y1='220' x2='252' y2='266' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='252' y1='266' x2='308' y2='220' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='308' y1='220' x2='364' y2='174' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='364' y1='174' x2='420' y2='220' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='420' y1='220' x2='476' y2='174' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='476' y1='174' x2='532' y2='220' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='532' y1='220' x2='588' y2='174' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='588' y1='174' x2='644' y2='128' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='84' cy='220' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='140' cy='266' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='196' cy='220' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='252' cy='266' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='308' cy='220' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='364' cy='174' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='420' cy='220' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='476' cy='174' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='532' cy='220' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='588' cy='174' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='644' cy='128' r='5' fill='%232b2b2b'/%3E%3Cellipse cx='252' cy='266' rx='15' ry='15' fill='none' stroke='%23d9730d' stroke-width='4'/%3E%3Cellipse cx='532' cy='220' rx='15' ry='15' fill='none' stroke='%23d9730d' stroke-width='2.5' stroke-dasharray='5 4'/%3E%3Ctext x='276' y='286' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Elast moment at the lowest height%3C/text%3E%3Ctext x='112' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='168' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='224' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='280' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='336' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='392' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='448' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='504' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='560' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='616' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='364' y='346' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplace%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The climb over two rounds of
+the same wheel. The second round is the first one, lifted by one rung.
+The ring marks the last moment at the lowest height, and the dashed ring
+marks the same moment one round later, one rung higher.</figcaption>
+</figure>
+<p>After a full round he stands one rung higher, because there is one
+arrow more up than down. So the second round looks just like the first,
+only everything happens one rung higher. This is all that we need.</p>
+<p>Each start brings its own floor with it, namely the height at which
+one starts. A start is good if the next five arrows never bring him back
+to that height or below it. Now look for the lowest height of the first
+round. The round has five moments, one just before each arrow, and the
+very beginning is one of them. On the other wheel, “up, up, up, down,
+down”, he is at the lowest height 0 only at the beginning, and so place
+1 is the good start. In Figure 4 the lowest height is −1, and he is
+there twice. Take the <strong>last</strong> of these moments. It comes
+just before the arrow at place 4. All the starts of the round are of
+three kinds.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>The start</th>
+<th>What happens in the next five arrows</th>
+<th>Good?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>at the last lowest moment</td>
+<td>The rest of the first round is higher, or else this was not the last
+lowest moment. In the second round everything is at least one rung above
+the lowest height</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>earlier than that</td>
+<td>He is at least as high as the lowest height. The last lowest moment
+is still to come in this round, so he comes down to his own height or
+below it</td>
+<td>no</td>
+</tr>
+<tr>
+<td>later than that</td>
+<td>He is at least one rung above the lowest height. Before five arrows
+are over, the same lowest moment comes back in the second round, one
+rung higher, and that is not above him</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p>Look at the table once more and search it for the number five. It
+occurs only as the length of one round. The reason holds for each wheel,
+with as many arrows as you like, as long as there is one arrow more up
+than down. Each such wheel has exactly one good start.</p>
+<h2 id="ten-divided-by-five">Ten divided by five</h2>
+<p>Now the count is short. Take all ten rows and put together those that
+come from the same wheel. Does each wheel really give five different
+rows, or could two starts give the same row? If they did, the wheel
+would look the same after some turn. Then this turn would carry the good
+start to another good start, and we know that there is only one. So the
+five rows are different, each wheel takes five rows out of the ten, and
+one of the five is good:</p>
+<div class="tex-d">10\div5=2</div>
+<figure>
+<img alt="Figure 5. The ten rows on their two wheels. Each wheel has one good start, marked by a ring, and below it stands the good row." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 440' width='700' height='440' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo wheels with five places and the five rows of each. One row of each wheel is good%3C/title%3E%3Crect width='700' height='440' fill='%23fff'/%3E%3Cellipse cx='175' cy='126' rx='88' ry='88' fill='none' stroke='%232b2b2b' stroke-width='7'/%3E%3Cellipse cx='175' cy='126' rx='81' ry='81' fill='none' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='182.05' y1='116.29' x2='222.02' y2='61.28' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cellipse cx='175' cy='71.44' rx='23.4' ry='23.4' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Cline x1='175' y1='86.44' x2='175' y2='66.44' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='175,56.44 179.95,67.44 170.05,67.44' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='175' y='25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='186.41' y1='129.71' x2='251.08' y2='150.72' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='226.89' y1='124.14' x2='226.89' y2='104.14' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='226.89,94.14 231.84,105.14 221.94,105.14' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='275.81' y='98.24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='175' y1='138' x2='175' y2='206' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='207.07' y1='185.14' x2='207.07' y2='165.14' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='207.07,155.14 212.02,166.14 202.12,166.14' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='237.31' y='216.76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='163.59' y1='129.71' x2='98.92' y2='150.72' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='142.93' y1='155.14' x2='142.93' y2='175.14' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='142.93,185.14 137.98,174.14 147.88,174.14' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='112.69' y='216.76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='167.95' y1='116.29' x2='127.98' y2='61.28' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='123.11' y1='94.14' x2='123.11' y2='114.14' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='123.11,124.14 118.16,113.14 128.06,113.14' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='74.19' y='98.24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='175' cy='126' r='11' fill='%232b2b2b'/%3E%3Crect x='49' y='239' width='252' height='34' rx='6' fill='%23fff6e6' fill-opacity='1' stroke='%23d9730d' stroke-width='3'/%3E%3Ctext x='61' y='261' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Estart 1%3C/text%3E%3Cline x1='165' y1='266.5' x2='165' y2='255.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='165,245.5 169.95,256.5 160.05,256.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='192' y1='266.5' x2='192' y2='255.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,245.5 196.95,256.5 187.05,256.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='219' y1='266.5' x2='219' y2='255.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='219,245.5 223.95,256.5 214.05,256.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='246' y1='245.5' x2='246' y2='256.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='246,266.5 241.05,255.5 250.95,255.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='273' y1='245.5' x2='273' y2='256.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='273,266.5 268.05,255.5 277.95,255.5' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='61' y='297' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 2%3C/text%3E%3Cline x1='165' y1='302.5' x2='165' y2='291.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='165,281.5 169.95,292.5 160.05,292.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='192' y1='302.5' x2='192' y2='291.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,281.5 196.95,292.5 187.05,292.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='219' y1='281.5' x2='219' y2='292.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='219,302.5 214.05,291.5 223.95,291.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='246' y1='281.5' x2='246' y2='292.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='246,302.5 241.05,291.5 250.95,291.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='273' y1='302.5' x2='273' y2='291.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='273,281.5 277.95,292.5 268.05,292.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='61' y='333' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 3%3C/text%3E%3Cline x1='165' y1='338.5' x2='165' y2='327.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='165,317.5 169.95,328.5 160.05,328.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='192' y1='317.5' x2='192' y2='328.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,338.5 187.05,327.5 196.95,327.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='219' y1='317.5' x2='219' y2='328.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='219,338.5 214.05,327.5 223.95,327.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='246' y1='338.5' x2='246' y2='327.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='246,317.5 250.95,328.5 241.05,328.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='273' y1='338.5' x2='273' y2='327.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='273,317.5 277.95,328.5 268.05,328.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='61' y='369' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 4%3C/text%3E%3Cline x1='165' y1='353.5' x2='165' y2='364.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='165,374.5 160.05,363.5 169.95,363.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='192' y1='353.5' x2='192' y2='364.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,374.5 187.05,363.5 196.95,363.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='219' y1='374.5' x2='219' y2='363.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='219,353.5 223.95,364.5 214.05,364.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='246' y1='374.5' x2='246' y2='363.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='246,353.5 250.95,364.5 241.05,364.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='273' y1='374.5' x2='273' y2='363.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='273,353.5 277.95,364.5 268.05,364.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='61' y='405' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 5%3C/text%3E%3Cline x1='165' y1='389.5' x2='165' y2='400.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='165,410.5 160.05,399.5 169.95,399.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='192' y1='410.5' x2='192' y2='399.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='192,389.5 196.95,400.5 187.05,400.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='219' y1='410.5' x2='219' y2='399.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='219,389.5 223.95,400.5 214.05,400.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='246' y1='410.5' x2='246' y2='399.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='246,389.5 250.95,400.5 241.05,400.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='273' y1='389.5' x2='273' y2='400.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='273,410.5 268.05,399.5 277.95,399.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cellipse cx='525' cy='126' rx='88' ry='88' fill='none' stroke='%232b2b2b' stroke-width='7'/%3E%3Cellipse cx='525' cy='126' rx='81' ry='81' fill='none' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='532.05' y1='116.29' x2='572.02' y2='61.28' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='525' y1='56.44' x2='525' y2='76.44' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='525,86.44 520.05,75.44 529.95,75.44' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='525' y='25' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='536.41' y1='129.71' x2='601.08' y2='150.72' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='576.89' y1='124.14' x2='576.89' y2='104.14' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='576.89,94.14 581.84,105.14 571.94,105.14' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='625.81' y='98.24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='525' y1='138' x2='525' y2='206' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='557.07' y1='155.14' x2='557.07' y2='175.14' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='557.07,185.14 552.12,174.14 562.02,174.14' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='587.31' y='216.76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='513.59' y1='129.71' x2='448.92' y2='150.72' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cellipse cx='492.93' cy='170.14' rx='23.4' ry='23.4' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Cline x1='492.93' y1='185.14' x2='492.93' y2='165.14' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='492.93,155.14 497.88,166.14 487.98,166.14' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='462.69' y='216.76' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='517.95' y1='116.29' x2='477.98' y2='61.28' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='473.11' y1='124.14' x2='473.11' y2='104.14' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='473.11,94.14 478.06,105.14 468.16,105.14' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='424.19' y='98.24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='525' cy='126' r='11' fill='%232b2b2b'/%3E%3Ctext x='411' y='261' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 1%3C/text%3E%3Cline x1='515' y1='245.5' x2='515' y2='256.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='515,266.5 510.05,255.5 519.95,255.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='542' y1='266.5' x2='542' y2='255.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='542,245.5 546.95,256.5 537.05,256.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='569' y1='245.5' x2='569' y2='256.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='569,266.5 564.05,255.5 573.95,255.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='596' y1='266.5' x2='596' y2='255.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='596,245.5 600.95,256.5 591.05,256.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='623' y1='266.5' x2='623' y2='255.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='623,245.5 627.95,256.5 618.05,256.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='411' y='297' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 2%3C/text%3E%3Cline x1='515' y1='302.5' x2='515' y2='291.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='515,281.5 519.95,292.5 510.05,292.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='542' y1='281.5' x2='542' y2='292.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='542,302.5 537.05,291.5 546.95,291.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='569' y1='302.5' x2='569' y2='291.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='569,281.5 573.95,292.5 564.05,292.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='596' y1='302.5' x2='596' y2='291.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='596,281.5 600.95,292.5 591.05,292.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='623' y1='281.5' x2='623' y2='292.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='623,302.5 618.05,291.5 627.95,291.5' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='411' y='333' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 3%3C/text%3E%3Cline x1='515' y1='317.5' x2='515' y2='328.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='515,338.5 510.05,327.5 519.95,327.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='542' y1='338.5' x2='542' y2='327.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='542,317.5 546.95,328.5 537.05,328.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='569' y1='338.5' x2='569' y2='327.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='569,317.5 573.95,328.5 564.05,328.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='596' y1='317.5' x2='596' y2='328.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='596,338.5 591.05,327.5 600.95,327.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='623' y1='338.5' x2='623' y2='327.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='623,317.5 627.95,328.5 618.05,328.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Crect x='399' y='347' width='252' height='34' rx='6' fill='%23fff6e6' fill-opacity='1' stroke='%23d9730d' stroke-width='3'/%3E%3Ctext x='411' y='369' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Estart 4%3C/text%3E%3Cline x1='515' y1='374.5' x2='515' y2='363.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='515,353.5 519.95,364.5 510.05,364.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='542' y1='374.5' x2='542' y2='363.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='542,353.5 546.95,364.5 537.05,364.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='569' y1='353.5' x2='569' y2='364.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='569,374.5 564.05,363.5 573.95,363.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='596' y1='374.5' x2='596' y2='363.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='596,353.5 600.95,364.5 591.05,364.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='623' y1='353.5' x2='623' y2='364.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='623,374.5 618.05,363.5 627.95,363.5' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='411' y='405' fill='%232b2b2b' text-anchor='start' font-size='15'%3Estart 5%3C/text%3E%3Cline x1='515' y1='410.5' x2='515' y2='399.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='515,389.5 519.95,400.5 510.05,400.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='542' y1='389.5' x2='542' y2='400.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='542,410.5 537.05,399.5 546.95,399.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='569' y1='410.5' x2='569' y2='399.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='569,389.5 573.95,400.5 564.05,400.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='596' y1='389.5' x2='596' y2='400.5' stroke='%23b4442e' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='596,410.5 591.05,399.5 600.95,399.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='623' y1='410.5' x2='623' y2='399.5' stroke='%232f7d5b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpolygon points='623,389.5 627.95,400.5 618.05,400.5' fill='%232f7d5b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The ten rows on their two
+wheels. Each wheel has one good start, marked by a ring, and below it
+stands the good row.</figcaption>
+</figure>
+<p>This is a pairing too, though not one to one as the planks of tale
+7.1 were with their answers. Here five rows belong to one good row, and
+always exactly five, and that is why one may divide. Oliver went back to
+the small letters. Seven arrows make a wheel with seven places, each
+wheel has one good start, and so
+<span class="keep"><span class="tex">35\div7=5</span>.</span></p>
+<table>
+<thead>
+<tr>
+<th>Arrows up</th>
+<th>Arrows down</th>
+<th>All rows</th>
+<th>Places on the wheel</th>
+<th>Good rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>10</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3</td>
+<td>35</td>
+<td>7</td>
+<td>5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>4</td>
+<td>126</td>
+<td>9</td>
+<td>14</td>
+</tr>
+</tbody>
+</table>
+<p>Whoever has read “Shirts within Shirts”, tale 7.4 of volume D1, will
+know these numbers. The 1, 2, 5, 14 are the <strong>Catalan
+numbers</strong>, which count there, among other things, in how many
+ways one can cut a polygon into triangles. There they came out of a rule
+that leads from one number to the next. Here each comes out of one
+division.</p>
+<h2 id="where-the-wheel-helps-and-where-it-does-not">Where the wheel
+helps, and where it does not</h2>
+<p>You recognise the trick by a condition that depends on where one
+begins. Then it is worth while to close the row to a ring and to ask how
+many starts are good. Somebody draws votes from a box, three for the cat
+and two for the dog, one by one. How often is the cat in front after
+every single vote? That is the little man again, so it happens in one
+fifth of all orders.</p>
+<p>But the one arrow too many is really needed. Give him two up and two
+down.</p>
+<figure>
+<img alt="Figure 6. Two up and two down: both wheels bring him back to his own height after one round. The second wheel looks the same after half a turn." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo wheels with two arrows up and two down, and the climb of each, which ends at height 0%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Cellipse cx='90' cy='108' rx='66' ry='66' fill='none' stroke='%232b2b2b' stroke-width='7'/%3E%3Cellipse cx='90' cy='108' rx='59' ry='59' fill='none' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='98.49' y1='99.51' x2='131.01' y2='66.99' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='90' y1='79.58' x2='90' y2='64.58' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='90,54.58 94.95,65.58 85.05,65.58' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='98.49' y1='116.49' x2='131.01' y2='149.01' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='130.92' y1='120.5' x2='130.92' y2='105.5' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='130.92,95.5 135.87,106.5 125.97,106.5' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='81.51' y1='116.49' x2='48.99' y2='149.01' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='90' y1='136.42' x2='90' y2='151.42' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='90,161.42 85.05,150.42 94.95,150.42' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='81.51' y1='99.51' x2='48.99' y2='66.99' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='49.08' y1='95.5' x2='49.08' y2='110.5' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='49.08,120.5 44.13,109.5 54.03,109.5' fill='%23b4442e' fill-opacity='1'/%3E%3Ccircle cx='90' cy='108' r='11' fill='%232b2b2b'/%3E%3Cline x1='184' y1='150' x2='316' y2='150' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='190' y1='150' x2='220' y2='114' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='220' y1='114' x2='250' y2='78' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='250' y1='78' x2='280' y2='114' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='280' y1='114' x2='310' y2='150' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='310' cy='150' r='6' fill='%23b4442e'/%3E%3Ctext x='250' y='180' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eback at height 0%3C/text%3E%3Ctext x='170' y='228' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4 different rows%3C/text%3E%3Cellipse cx='440' cy='108' rx='66' ry='66' fill='none' stroke='%232b2b2b' stroke-width='7'/%3E%3Cellipse cx='440' cy='108' rx='59' ry='59' fill='none' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='448.49' y1='99.51' x2='481.01' y2='66.99' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='440' y1='79.58' x2='440' y2='64.58' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='440,54.58 444.95,65.58 435.05,65.58' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='448.49' y1='116.49' x2='481.01' y2='149.01' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='480.92' y1='95.5' x2='480.92' y2='110.5' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='480.92,120.5 475.97,109.5 485.87,109.5' fill='%23b4442e' fill-opacity='1'/%3E%3Cline x1='431.51' y1='116.49' x2='398.99' y2='149.01' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='440' y1='161.42' x2='440' y2='146.42' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='440,136.42 444.95,147.42 435.05,147.42' fill='%232f7d5b' fill-opacity='1'/%3E%3Cline x1='431.51' y1='99.51' x2='398.99' y2='66.99' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='399.08' y1='95.5' x2='399.08' y2='110.5' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='399.08,120.5 394.13,109.5 404.03,109.5' fill='%23b4442e' fill-opacity='1'/%3E%3Ccircle cx='440' cy='108' r='11' fill='%232b2b2b'/%3E%3Cline x1='534' y1='150' x2='666' y2='150' stroke='%237fb2d9' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='540' y1='150' x2='570' y2='114' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='570' y1='114' x2='600' y2='150' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='600' y1='150' x2='630' y2='114' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='630' y1='114' x2='660' y2='150' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='660' cy='150' r='6' fill='%23b4442e'/%3E%3Ctext x='600' y='180' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eback at height 0%3C/text%3E%3Ctext x='520' y='228' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eonly 2 different rows%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Two up and two down: both
+wheels bring him back to his own height after one round. The second
+wheel looks the same after half a turn.</figcaption>
+</figure>
+<p>After the last arrow he is on the floor again, whatever he does, so
+none of the six rows is good, and no start is good. The division breaks
+down as well. The wheel up, up, down, down gives four different rows,
+and the wheel up, down, up, down gives only two, because half a turn
+changes nothing. Six rows, divided by four places, would be one and a
+half.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The road from the row to the number, for three up and two down. The small line gives the number or the fact behind each step." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive steps: ten rows, two wheels, two rounds, one good start, divide by five%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10 rows%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etwo places of five%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBend to wheels%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5 starts on each%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EClimb twice%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone rung up per round%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne good start%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe last lowest step%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDivide%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10 %C3%B7 5 = 2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The road from the row to the
+number, for three up and two down. The small line gives the number or
+the fact behind each step.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Twice Around</strong></p>
+<div class="line-block">A row has got a first and last,<br>
+    A wheel has none at all.<br>
+Go round it twice, and watch for where<br>
+    The lowest footsteps fall.<br>
+<br>
+The last of them is where to start,<br>
+    For after that you rise,<br>
+Start elsewhere, and the floor comes back<br>
+    To catch you by surprise.</div>
+</div>
+<p>The mirror cleaner polished the glass for the fifth time and looked
+at it with satisfaction until somebody sneezed. At the far end of the
+hall a band was tuning up, and on a chair beside it lay two heaps of
+coins, one from the teams that had to pay and one for the teams that
+would be paid. So far each of our pairings has kept everybody. What is
+it good for if each pair, as soon as it has found itself,
+disappears?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>One good start.</strong> Write
+<span class="tex">a</span>
+arrows up and
+<span class="tex">b</span>
+arrows down around a wheel, with
+<span class="keep"><span class="tex">a=b+1</span>.</span>
+Exactly one of the
+<span class="tex">a+b</span>
+starts gives a row whose height is above
+<span class="tex">0</span>
+after each arrow. It is the start at the last moment of the first round
+at which the climb has its lowest height.</p>
+<p><strong>The count.</strong> With
+<span class="tex">n+1</span>
+arrows up and
+<span class="tex">n</span>
+arrows down there are
+</p>
+<div class="tex-d">C_n=\frac1{2n+1}\binom{2n+1}{n}</div>
+<p>
+good rows. These are the <strong>Catalan numbers</strong>.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\binom{2n+1}{n}</span>
+is the number of ways to choose the
+<span class="tex">n</span>
+places for the arrows down among all
+<span class="tex">2n+1</span>
+places. The fraction in front divides by the number of places on the
+wheel. For
+<span class="tex">n=2</span>
+this is
+<span class="keep"><span class="tex">\frac15\cdot10=2</span>.</span></p>
+<p>Now let there be
+<span class="tex">k</span>
+arrows more up than down. Then a round ends
+<span class="tex">k</span>
+rungs higher, and exactly
+<span class="tex">k</span>
+of the starts are good. To see this, let the man climb on and on, round
+after round. He comes to each height for a last time, and the good
+starts are these last moments, because after them he is always higher.
+Each round ends
+<span class="tex">k</span>
+rungs higher, so there are
+<span class="tex">k</span>
+new last moments in each round.</p>
+<figure>
+<img alt="Figure 8. Four up and two down, so k=2. The man is at height 0 for the last time before place 3, and at height 1 for the last time before place 4. These are the two good starts. The next round has the same two places, two rungs higher." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA wheel with four arrows up and two down, and its climb over two rounds. The places 3 and 4 have rings, and so have the last moments at the heights 0 and 1%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cellipse cx='112' cy='142' rx='84' ry='84' fill='none' stroke='%232b2b2b' stroke-width='7'/%3E%3Cellipse cx='112' cy='142' rx='77' ry='77' fill='none' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Cline x1='118' y1='131.61' x2='150' y2='76.18' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='112' y1='103.92' x2='112' y2='85.92' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='112,75.92 116.95,86.92 107.05,86.92' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='112' y='45' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Cline x1='124' y1='142' x2='188' y2='142' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='157.1' y1='101.96' x2='157.1' y2='119.96' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='157.1,129.96 152.15,118.96 162.05,118.96' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='200.33' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='118' y1='152.39' x2='150' y2='207.82' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cellipse cx='157.1' cy='168.04' rx='21.84' ry='21.84' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Cline x1='157.1' y1='182.04' x2='157.1' y2='164.04' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='157.1,154.04 162.05,165.04 152.15,165.04' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='200.33' y='198' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Cline x1='106' y1='152.39' x2='74' y2='207.82' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cellipse cx='112' cy='194.08' rx='21.84' ry='21.84' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Cline x1='112' y1='208.08' x2='112' y2='190.08' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='112,180.08 116.95,191.08 107.05,191.08' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='112' y='249' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='100' y1='142' x2='36' y2='142' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='66.9' y1='182.04' x2='66.9' y2='164.04' stroke='%232f7d5b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='66.9,154.04 71.85,165.04 61.95,165.04' fill='%232f7d5b' fill-opacity='1'/%3E%3Ctext x='23.67' y='198' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Cline x1='106' y1='131.61' x2='74' y2='76.18' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='66.9' y1='101.96' x2='66.9' y2='119.96' stroke='%23b4442e' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='66.9,129.96 61.95,118.96 71.85,118.96' fill='%23b4442e' fill-opacity='1'/%3E%3Ctext x='23.67' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Ccircle cx='112' cy='142' r='11' fill='%232b2b2b'/%3E%3Crect x='268' y='34' width='198' height='222' rx='0' fill='%23eef4fa' fill-opacity='1'/%3E%3Crect x='466' y='34' width='198' height='222' rx='0' fill='%23fdf3e4' fill-opacity='1'/%3E%3Cline x1='268' y1='226' x2='664' y2='226' stroke='%237fb2d9' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='256' y='231' fill='%232b2b2b' text-anchor='end' font-size='15'%3E0%3C/text%3E%3Cline x1='268' y1='194' x2='664' y2='194' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='256' y='199' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='268' y1='162' x2='664' y2='162' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='256' y='167' fill='%232b2b2b' text-anchor='end' font-size='15'%3E2%3C/text%3E%3Cline x1='268' y1='130' x2='664' y2='130' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='256' y='135' fill='%232b2b2b' text-anchor='end' font-size='15'%3E3%3C/text%3E%3Cline x1='268' y1='98' x2='664' y2='98' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='256' y='103' fill='%232b2b2b' text-anchor='end' font-size='15'%3E4%3C/text%3E%3Cline x1='268' y1='66' x2='664' y2='66' stroke='%23cfcfca' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='256' y='71' fill='%232b2b2b' text-anchor='end' font-size='15'%3E5%3C/text%3E%3Ctext x='256' y='24' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eheight%3C/text%3E%3Ctext x='367' y='24' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Efirst round%3C/text%3E%3Ctext x='565' y='24' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Esecond round%3C/text%3E%3Cline x1='268' y1='226' x2='301' y2='194' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='301' y1='194' x2='334' y2='226' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='334' y1='226' x2='367' y2='194' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='367' y1='194' x2='400' y2='162' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='400' y1='162' x2='433' y2='130' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='433' y1='130' x2='466' y2='162' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='466' y1='162' x2='499' y2='130' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='499' y1='130' x2='532' y2='162' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='532' y1='162' x2='565' y2='130' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='565' y1='130' x2='598' y2='98' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='598' y1='98' x2='631' y2='66' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cline x1='631' y1='66' x2='664' y2='98' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='268' cy='226' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='301' cy='194' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='334' cy='226' r='4.5' fill='%232b2b2b'/%3E%3Cellipse cx='334' cy='226' rx='12' ry='12' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Ccircle cx='367' cy='194' r='4.5' fill='%232b2b2b'/%3E%3Cellipse cx='367' cy='194' rx='12' ry='12' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Ccircle cx='400' cy='162' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='433' cy='130' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='466' cy='162' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='499' cy='130' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='532' cy='162' r='4.5' fill='%232b2b2b'/%3E%3Cellipse cx='532' cy='162' rx='12' ry='12' fill='none' stroke='%23d9730d' stroke-width='3' stroke-dasharray='5 4'/%3E%3Ccircle cx='565' cy='130' r='4.5' fill='%232b2b2b'/%3E%3Cellipse cx='565' cy='130' rx='12' ry='12' fill='none' stroke='%23d9730d' stroke-width='3' stroke-dasharray='5 4'/%3E%3Ccircle cx='598' cy='98' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='631' cy='66' r='4.5' fill='%232b2b2b'/%3E%3Ccircle cx='664' cy='98' r='4.5' fill='%232b2b2b'/%3E%3Ctext x='284.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Ctext x='317.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ctext x='350.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Ctext x='383.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E4%3C/text%3E%3Ctext x='416.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5%3C/text%3E%3Ctext x='449.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E6%3C/text%3E%3Ctext x='482.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Ctext x='515.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ctext x='548.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Ctext x='581.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E4%3C/text%3E%3Ctext x='614.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5%3C/text%3E%3Ctext x='647.5' y='278' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E6%3C/text%3E%3Ctext x='256' y='278' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eplace%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. Four up and two down, so
+<span class="keep"><span class="tex">k=2</span>.</span>
+The man is at height 0 for the last time before place 3, and at height 1
+for the last time before place 4. These are the two good starts. The
+next round has the same two places, two rungs higher.</figcaption>
+</figure>
+<p>Such a wheel can look the same after a part of a turn, so here one
+does not count wheels. One counts pairs of a row and a good start. For
+four up and two down there are 15 rows with 2 good starts each, which
+makes 30 pairs. Each good row comes out of 6 pairs, one for each place
+where the start can be. So there are
+<span class="tex">30\div6=5</span>
+good rows. In the same way the good rows are always the part
+<span class="tex">\frac{a-b}{a+b}</span>
+of all rows. It matters that an arrow never goes up by more than one
+rung. With one step of three up and one step of one down, a round ends
+two rungs higher, but only one start is good.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A fraction without a reason</td>
+<td>The 7 on the glass</td>
+<td>Ask where a fraction comes from before you use it again</td>
+</tr>
+<tr>
+<td>The wheel</td>
+<td>The cart wheel with five arrows</td>
+<td>Take the beginning away from a row</td>
+</tr>
+<tr>
+<td>The good start</td>
+<td>The last lowest step of two rounds</td>
+<td>Know that each wheel has exactly one</td>
+</tr>
+<tr>
+<td>Five to one</td>
+<td>Two wheels with five rows each</td>
+<td>Count by dividing</td>
+</tr>
+<tr>
+<td>No arrow too many</td>
+<td>Two up and two down</td>
+<td>Know when the wheel gives nothing</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Read this row round a wheel: up, down, down, up, up, down, up. At
+which place is the good start?</li>
+<li>The little man climbs five up and two down. How many good rows are
+there? The last part of the secret helps.</li>
+<li>Why does the good row never begin with up, down?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>At place 4. The heights are 0, then 1, 0, −1, 0, 1, 0, 1. The lowest
+height −1 comes only once, after the third arrow. The row from there is
+up, up, down, up, up, down, down.</li>
+<li>There are
+<span class="tex">7\cdot6\div2=21</span>
+rows, and three of seven starts are good, so there are
+<span class="tex">21\cdot3\div7=9</span>
+good rows.</li>
+<li>After up, down he is on the floor again, with the second arrow
+already.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Half a page about votes.</strong> In 1887 Joseph Bertrand
+printed a note of half a page. Two candidates get
+<span class="tex">m</span>
+and
+<span class="tex">n</span>
+votes, and
+<span class="tex">m</span>
+is the larger number. How likely is it that the first one leads during
+the whole count? His answer was
+<span class="keep"><span class="tex">\frac{m-n}{m+n}</span>,</span>
+and he added that such a simple result could probably be shown in a more
+direct way. In the same year and in the same journal Désiré André gave a
+short proof. Books often say that André used a mirror, and reflected a
+part of the path in the line of the floor. That method came later, in a
+paper by Dmitry Mirimanoff in 1923.</p>
+<div class="source">
+<p>Source: I. Pak, “History of Catalan Numbers”, arXiv:1408.5711,
+2014.</p>
+</div>
+<p><strong>One wrong line in 1758.</strong> Johann Andreas von Segner
+counted in how many ways a polygon can be cut into triangles. He found a
+rule that leads from each number to the next, and worked out a table
+with it. But in one line, where 742,900 should stand, he made a mistake
+in the sum, and after that all larger numbers were wrong too. Leonhard
+Euler had Segner’s paper printed, with a summary of his own in front, in
+which he praised it, corrected the table and carried it further.</p>
+<div class="source">
+<p>Source: I. Pak, “History of Catalan Numbers”, arXiv:1408.5711,
+2014.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D11/07-01/">← 7.1 Saw or Do Not Saw</a><a href="/tales/read/D11/">The tales of D11</a><a rel="next" href="/tales/read/D11/07-03/">7.3 Who Dances Alone? →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

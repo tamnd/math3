@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine Poles in the Snow: Math 3.0 Tales</title>
+<meta name="description" content="Nine Poles in the Snow, a tale of Math 3.0. The Mountains of Change, chapter 7: Three Kinds of Flat.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/N2/07-06/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/N2/07-06/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/N2/07-06/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/N2/07-06/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/N2/07-06/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/N2/">N2 · The Mountains of Change</a> · Chapter 7. Three Kinds of Flat</p>
+<h1>Nine Poles in the Snow</h1>
+</header>
+<div class="motto">
+<p>I agree with each of them a little. That is why nobody invites me to
+dinner.</p>
+<p>A board that was asked to settle a quarrel</p>
+</div>
+<p>Oliver brought a saw. He thought that this would shorten the
+tale.</p>
+<p>Behind the Round Hut stood nine poles, three by three, each one metre
+from the next, and on them a roof for the goat was to lie. The keeper
+had driven them in during the winter, and not one of them had asked how
+deep its neighbours went. Now they stuck out of the snow as they
+pleased. If one cut them all to the same height, said Oliver, every
+board would lie on all nine. The keeper took the saw out of his hand.
+Each pole marks the place where something lies under the snow, and he
+would rather have a crooked roof than look for his potatoes until
+June.</p>
+<p>So the poles stayed, and the board had to give way.</p>
+<div class="verse">
+<p><strong>The Board</strong></p>
+<div class="line-block">Nine poles, and each one wants me near,<br>
+    And none will give an inch.<br>
+As soon as I please one, I hear<br>
+    The others feel the pinch.<br>
+<br>
+So now I lie between them all,<br>
+    A bit too high or low,<br>
+And since the faults are rather small<br>
+    They let the matter go.</div>
+</div>
+<h2 id="nine-heights">Nine heights</h2>
+<p>The keeper measured in spans, from his thumb to his little finger. We
+take the middle pole as the origin and go
+<span class="tex">x</span>
+metres to the east and
+<span class="tex">y</span>
+metres to the north.</p>
+<table>
+<thead>
+<tr>
+<th>Height in spans</th>
+<th><span class="keep"><span class="tex">x=-1</span>,</span>
+west</th>
+<th><span class="tex">x=0</span></th>
+<th><span class="keep"><span class="tex">x=1</span>,</span>
+east</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="keep"><span class="tex">y=1</span>,</span>
+north</td>
+<td>1</td>
+<td>4</td>
+<td>7</td>
+</tr>
+<tr>
+<td><span class="tex">y=0</span></td>
+<td>1</td>
+<td>3</td>
+<td>5</td>
+</tr>
+<tr>
+<td><span class="keep"><span class="tex">y=-1</span>,</span>
+south</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>Each line from west to east climbs evenly, and that looks hopeful.
+But the northern line climbs by
+<span class="tex">3</span>
+for each metre, the middle one by
+<span class="tex">2</span>
+and the southern one by
+<span class="keep"><span class="tex">1</span>.</span>
+A flat board has the same slope to the east everywhere. So no board
+touches all nine poles.</p>
+<figure>
+<img alt="Figure 1. Nine poles behind the hut. The map shows how far each of them sticks out." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ENine poles of different heights, on the map and seen from the south%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Ctext x='190' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe map%3C/text%3E%3Ctext x='510' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efrom the south%3C/text%3E%3Cline x1='110' y1='66.5' x2='110' y2='273.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='96.5' y1='80' x2='303.5' y2='80' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='200' y1='66.5' x2='200' y2='273.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='96.5' y1='170' x2='303.5' y2='170' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='290' y1='66.5' x2='290' y2='273.5' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='96.5' y1='260' x2='303.5' y2='260' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ccircle cx='110' cy='80' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='110' cy='80' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='110' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='200' cy='80' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='200' cy='80' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='200' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E4%3C/text%3E%3Ccircle cx='290' cy='80' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='290' cy='80' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='290' y='86' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Ccircle cx='110' cy='170' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='110' cy='170' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='110' y='176' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='200' cy='170' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='200' cy='170' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='200' y='176' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='290' cy='170' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='290' cy='170' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='290' y='176' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E5%3C/text%3E%3Ccircle cx='110' cy='260' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='110' cy='260' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='110' y='266' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='200' cy='260' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='200' cy='260' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='200' y='266' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='290' cy='260' r='21' fill='%23f5f1e8'/%3E%3Cellipse cx='290' cy='260' rx='21' ry='21' fill='none' stroke='%238a6d46' stroke-width='2.5'/%3E%3Ctext x='290' y='266' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ctext x='215' y='316' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheights in spans%3C/text%3E%3Cline x1='30' y1='300' x2='68' y2='300' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='76,300 67,304.05 67,295.95' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='30' y1='300' x2='30' y2='262' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='30,254 34.05,263 25.95,263' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='82' y='305' fill='%238a8a8a' text-anchor='start' font-size='14'%3Eeast%3C/text%3E%3Ctext x='30' y='246' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Enorth%3C/text%3E%3Cpolygon points='357.09,275.31 575.61,323.95 672.91,214.69 454.39,166.05' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1' stroke-linejoin='round'/%3E%3Cline x1='468.37' y1='184.27' x2='468.37' y2='161.75' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='468.37' cy='161.75' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='468.37' y='152.75' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Cline x1='552.42' y1='202.98' x2='552.42' y2='112.91' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='552.42' cy='112.91' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='552.42' y='103.91' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E4%3C/text%3E%3Cline x1='636.47' y1='221.69' x2='636.47' y2='64.07' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='636.47' cy='64.07' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='636.47' y='55.07' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E7%3C/text%3E%3Cline x1='430.95' y1='226.29' x2='430.95' y2='203.77' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='430.95' cy='203.77' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='430.95' y='194.77' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Cline x1='515' y1='245' x2='515' y2='177.45' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='515' cy='177.45' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='515' y='168.45' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Cline x1='599.05' y1='263.71' x2='599.05' y2='151.13' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='599.05' cy='151.13' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='599.05' y='142.13' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5%3C/text%3E%3Cline x1='393.53' y1='268.31' x2='393.53' y2='245.8' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='393.53' cy='245.8' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='393.53' y='236.8' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Cline x1='477.58' y1='287.02' x2='477.58' y2='241.99' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='477.58' cy='241.99' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='477.58' y='232.99' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Cline x1='561.63' y1='305.73' x2='561.63' y2='238.18' stroke='%238a6d46' stroke-width='8' stroke-linecap='round'/%3E%3Cellipse cx='561.63' cy='238.18' rx='7' ry='4' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='561.63' y='229.18' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Nine poles behind the hut. The
+map shows how far each of them sticks out.</figcaption>
+</figure>
+<p>A flat board is given by three numbers: its height
+<span class="tex">p</span>
+above the middle pole, its slope
+<span class="tex">q</span>
+to the east, and its slope
+<span class="tex">r</span>
+to the north. At the place
+<span class="tex">(x,y)</span>
+it has the height
+<span class="keep"><span class="tex">p+qx+ry</span>.</span>
+The <strong>miss</strong> of a pole is the height of the pole minus the
+height of the board there. Books also call it the
+<strong>residual</strong>. If the miss is positive the pole sticks out,
+and if it is negative there is a gap under the board.</p>
+<p>Oliver, without his saw, had another idea at once: the best board is
+the one that touches the most poles.</p>
+<h2 id="three-poles-and-one-number">Three poles and one number</h2>
+<p>Alice first tried it with three poles, of the heights
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">7</span>,</span>
+and with a board that stays level. Then only one number is free, the
+height
+<span class="keep"><span class="tex">m</span>.</span>
+If the board touches as many poles as possible, it lies at
+<span class="keep"><span class="tex">1</span>,</span>
+touches two of them, and misses the third by
+<span class="keep"><span class="tex">6</span>.</span></p>
+<p>What is a fair price for a miss? One cannot simply add the misses,
+because a gap would pay for a pole that sticks out. So one squares them.
+Then every miss costs something, and a large one costs a lot. This is a
+choice. Whoever adds the misses without their signs gets another best
+board, and here it would even be Oliver’s. But the squares have slopes
+everywhere, and with slopes we can search.</p>
+<div class="tex-d">E(m)=(1-m)^2+(1-m)^2+(7-m)^2</div>
+<table>
+<thead>
+<tr>
+<th>Height
+<span class="tex">m</span>
+of the board</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">E(m)</span></td>
+<td>36</td>
+<td>27</td>
+<td>24</td>
+<td>27</td>
+</tr>
+</tbody>
+</table>
+<p>The slope is
+<span class="keep"><span class="tex">-2(1-m)-2(1-m)-2(7-m)=6m-18</span>.</span>
+It is
+<span class="tex">0</span>
+at
+<span class="keep"><span class="tex">m=3</span>,</span>
+and
+<span class="tex">3</span>
+is the mean of
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">7</span>.</span>
+The best level board touches no pole at all. It works like this for any
+number of poles: the slope is
+<span class="tex">0</span>
+when the misses add up to
+<span class="keep"><span class="tex">0</span>,</span>
+and that happens at the mean.</p>
+<figure>
+<img alt="Figure 2. Oliver’s board is blue, the best one is orange. On the right you see what each height costs." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree poles and a level board: the sum of the squares is smallest at the height 3%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='20' y1='270' x2='290' y2='270' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='65.5' y='240' width='12' height='30' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6d46' stroke-width='1.5'/%3E%3Ctext x='71.5' y='292' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Crect x='170.5' y='240' width='12' height='30' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6d46' stroke-width='1.5'/%3E%3Ctext x='176.5' y='292' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Crect x='275.5' y='60' width='12' height='210' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%238a6d46' stroke-width='1.5'/%3E%3Ctext x='281.5' y='292' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E7%3C/text%3E%3Cline x1='29.5' y1='180' x2='313' y2='180' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='29.5' y1='240' x2='313' y2='240' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round' stroke-dasharray='8 6'/%3E%3Ctext x='40' y='170' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ebest: 3%3C/text%3E%3Ctext x='40' y='230' fill='%232b2b2b' text-anchor='start' font-size='15'%3Etouches two: 1%3C/text%3E%3Cline x1='390' y1='270' x2='658.8' y2='270' stroke='%238a8a8a' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='380' y='275' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='390' y1='171.6' x2='658.8' y2='171.6' stroke='%23e6e6e6' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='380' y='176.6' fill='%238a8a8a' text-anchor='end' font-size='14'%3E24%3C/text%3E%3Cline x1='390' y1='122.4' x2='658.8' y2='122.4' stroke='%23e6e6e6' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='380' y='127.4' fill='%238a8a8a' text-anchor='end' font-size='14'%3E36%3C/text%3E%3Cline x1='390' y1='60.9' x2='658.8' y2='60.9' stroke='%23e6e6e6' stroke-width='1.3' stroke-linecap='round'/%3E%3Ctext x='380' y='65.9' fill='%238a8a8a' text-anchor='end' font-size='14'%3E51%3C/text%3E%3Ctext x='390' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='432' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='474' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='516' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='558' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='600' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='642' y='290' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cpolyline points='390,60.9 392.1,64.56 394.2,68.16 396.3,71.69 398.4,75.17 400.5,78.58 402.6,81.93 404.7,85.22 406.8,88.45 408.9,91.62 411,94.73 413.1,97.77 415.2,100.75 417.3,103.67 419.4,106.53 421.5,109.33 423.6,112.07 425.7,114.74 427.8,117.36 429.9,119.91 432,122.4 434.1,124.83 436.2,127.2 438.3,129.5 440.4,131.75 442.5,133.93 444.6,136.05 446.7,138.11 448.8,140.11 450.9,142.05 453,143.93 455.1,145.74 457.2,147.49 459.3,149.18 461.4,150.81 463.5,152.38 465.6,153.89 467.7,155.33 469.8,156.72 471.9,158.04 474,159.3 476.1,160.5 478.2,161.64 480.3,162.71 482.4,163.73 484.5,164.68 486.6,165.57 488.7,166.4 490.8,167.17 492.9,167.88 495,168.53 497.1,169.11 499.2,169.63 501.3,170.09 503.4,170.49 505.5,170.83 507.6,171.11 509.7,171.32 511.8,171.48 513.9,171.57 516,171.6 518.1,171.57 520.2,171.48 522.3,171.32 524.4,171.11 526.5,170.83 528.6,170.49 530.7,170.09 532.8,169.63 534.9,169.11 537,168.53 539.1,167.88 541.2,167.17 543.3,166.4 545.4,165.57 547.5,164.68 549.6,163.73 551.7,162.71 553.8,161.64 555.9,160.5 558,159.3 560.1,158.04 562.2,156.72 564.3,155.33 566.4,153.89 568.5,152.38 570.6,150.81 572.7,149.18 574.8,147.49 576.9,145.74 579,143.93 581.1,142.05 583.2,140.11 585.3,138.11 587.4,136.05 589.5,133.93 591.6,131.75 593.7,129.5 595.8,127.2 597.9,124.83 600,122.4 602.1,119.91 604.2,117.36 606.3,114.74 608.4,112.07 610.5,109.33 612.6,106.53 614.7,103.67 616.8,100.75 618.9,97.77 621,94.73 623.1,91.62 625.2,88.45 627.3,85.22 629.4,81.93 631.5,78.58 633.6,75.17 635.7,71.69 637.8,68.16 639.9,64.56 642,60.9' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='432' cy='122.4' r='7' fill='%232a6fbb'/%3E%3Ccircle cx='516' cy='171.6' r='7' fill='%23d9730d'/%3E%3Ctext x='520.2' y='318' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eheight m of the board%3C/text%3E%3Ctext x='345' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esum of squares%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Oliver’s board is blue, the
+best one is orange. On the right you see what each height
+costs.</figcaption>
+</figure>
+<h2 id="a-board-is-a-place">A board is a place</h2>
+<p>Now back to the nine poles. Oliver’s first board lay on the three
+northern poles and on the three western ones. Since one pole stands in
+both lines, that makes five. It has the height
+<span class="keep"><span class="tex">4+3x</span>.</span>
+In the southeast it lies at
+<span class="keep"><span class="tex">7</span>,</span>
+and the pole there has only
+<span class="keep"><span class="tex">3</span>.</span>
+The misses that are not
+<span class="tex">0</span>
+are
+<span class="keep"><span class="tex">-1</span>,</span>
+<span class="keep"><span class="tex">-2</span>,</span>
+<span class="tex">-2</span>
+and
+<span class="keep"><span class="tex">-4</span>,</span>
+and so the sum of the squares is</p>
+<div class="tex-d">E=1+4+4+16=25.</div>
+<p>His second board,
+<span class="keep"><span class="tex">3+2x+y</span>,</span>
+touches five poles as well, those in the middle line of both directions.
+At the four corners it misses by
+<span class="tex">1</span>
+span, and so
+<span class="keep"><span class="tex">E=4</span>.</span>
+So to count the poles that it touches does not tell a good board from a
+bad one. And if one lifts this second board by a tenth of a span, it
+touches not one pole, and still it costs only
+<span class="keep"><span class="tex">4.09</span>.</span></p>
+<figure>
+<img alt="Figure 3. Two boards, both touch five poles. Each square is as large as the squared miss at its pole." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo boards that both touch five poles. The squares show the squared misses%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Ctext x='175' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etouches five%3C/text%3E%3Cline x1='83' y1='74.2' x2='83' y2='285.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='69.2' y1='88' x2='280.8' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='175' y1='74.2' x2='175' y2='285.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='69.2' y1='180' x2='280.8' y2='180' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='267' y1='74.2' x2='267' y2='285.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='69.2' y1='272' x2='280.8' y2='272' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ccircle cx='83' cy='88' r='7' fill='%238a6d46'/%3E%3Ccircle cx='175' cy='88' r='7' fill='%238a6d46'/%3E%3Ccircle cx='267' cy='88' r='7' fill='%238a6d46'/%3E%3Ccircle cx='83' cy='180' r='7' fill='%238a6d46'/%3E%3Crect x='164.5' y='169.5' width='21' height='21' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='175' y='185' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%921%3C/text%3E%3Crect x='246' y='159' width='42' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='267' y='185' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%922%3C/text%3E%3Ccircle cx='83' cy='272' r='7' fill='%238a6d46'/%3E%3Crect x='154' y='251' width='42' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='175' y='277' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%922%3C/text%3E%3Crect x='225' y='230' width='84' height='84' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='267' y='277' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%924%3C/text%3E%3Ctext x='175' y='342' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esum of the squares: 25%3C/text%3E%3Ctext x='525' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ealso touches five%3C/text%3E%3Cline x1='433' y1='74.2' x2='433' y2='285.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='419.2' y1='88' x2='630.8' y2='88' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='525' y1='74.2' x2='525' y2='285.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='419.2' y1='180' x2='630.8' y2='180' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='617' y1='74.2' x2='617' y2='285.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='419.2' y1='272' x2='630.8' y2='272' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Crect x='422.5' y='77.5' width='21' height='21' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='433' y='93' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%921%3C/text%3E%3Ccircle cx='525' cy='88' r='7' fill='%238a6d46'/%3E%3Crect x='606.5' y='77.5' width='21' height='21' rx='0' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='617' y='93' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E+1%3C/text%3E%3Ccircle cx='433' cy='180' r='7' fill='%238a6d46'/%3E%3Ccircle cx='525' cy='180' r='7' fill='%238a6d46'/%3E%3Ccircle cx='617' cy='180' r='7' fill='%238a6d46'/%3E%3Crect x='422.5' y='261.5' width='21' height='21' rx='0' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='433' y='277' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E+1%3C/text%3E%3Ccircle cx='525' cy='272' r='7' fill='%238a6d46'/%3E%3Crect x='606.5' y='261.5' width='21' height='21' rx='0' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='617' y='277' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E%E2%88%921%3C/text%3E%3Ctext x='525' y='342' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esum of the squares: 4%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Two boards, both touch five
+poles. Each square is as large as the squared miss at its
+pole.</figcaption>
+</figure>
+<p>But how does one find the best of all boards, when there are
+endlessly many? Alice remembered the map. A place on a map is two
+numbers, and each place has a height. A board is three numbers
+<span class="keep"><span class="tex">(p,q,r)</span>,</span>
+and each board has its
+<span class="keep"><span class="tex">E</span>.</span>
+So the boards are the places of a new country, and
+<span class="tex">E</span>
+is the height there. One looks for the lowest place, and there every
+slope is
+<span class="keep"><span class="tex">0</span>.</span></p>
+<p>There are three slopes, because one can move a board in three ways.
+Professor Abel lay down in the snow under the board and did it on
+command. If he lifts the board by a small
+<span class="keep"><span class="tex">d</span>,</span>
+each miss becomes smaller by
+<span class="keep"><span class="tex">d</span>.</span>
+Then he makes the slope
+<span class="tex">q</span>
+larger by
+<span class="keep"><span class="tex">d</span>.</span>
+The east side of the board goes up by
+<span class="keep"><span class="tex">d</span>,</span>
+the west side goes down by
+<span class="keep"><span class="tex">d</span>,</span>
+and the line in the middle stays. So at each pole the miss becomes
+smaller by
+<span class="keep"><span class="tex">dx</span>.</span>
+With the slope
+<span class="tex">r</span>
+it is the same from south to north, and the miss becomes smaller by
+<span class="keep"><span class="tex">dy</span>.</span></p>
+<p>And the squares? If a miss
+<span class="tex">m</span>
+becomes
+<span class="keep"><span class="tex">m-d</span>,</span>
+its square becomes
+<span class="keep"><span class="tex">m^2-2md+d^2</span>.</span>
+For a small
+<span class="tex">d</span>
+the last part hardly counts, and the square changes by
+<span class="keep"><span class="tex">-2md</span>.</span>
+So
+<span class="tex">-2m</span>
+is the slope for lifting. For the other two it is
+<span class="tex">-2mx</span>
+and
+<span class="keep"><span class="tex">-2my</span>.</span>
+Added over all nine poles, the three slopes are</p>
+<div class="tex-d">\begin{gathered}-2\cdot(\text{sum of the misses}),\\ -2\cdot(\text{sum of } x \text{ times the miss}),\\ -2\cdot(\text{sum of } y \text{ times the miss}).\end{gathered}</div>
+<p>Lowest place, in words: the misses add up to
+<span class="keep"><span class="tex">0</span>,</span>
+those in the east weigh as much as those in the west, and those in the
+north as much as those in the south. For Oliver’s first board the sum of
+the misses was
+<span class="keep"><span class="tex">-9</span>,</span>
+so the first slope was
+<span class="keep"><span class="tex">18</span>,</span>
+and the professor was told to come down.</p>
+<h2 id="three-equations">Three equations</h2>
+<p>If the misses add up to
+<span class="keep"><span class="tex">0</span>,</span>
+poles and board have the same sum. The heights of the poles add up to
+<span class="keep"><span class="tex">27</span>.</span>
+The board
+<span class="tex">p+qx+ry</span>
+adds up to
+<span class="keep"><span class="tex">9p</span>,</span>
+because the parts with
+<span class="tex">x</span>
+and with
+<span class="tex">y</span>
+cancel between west and east and between south and north. So the first
+equation is
+<span class="keep"><span class="tex">9p=27</span>.</span></p>
+<p>For the second one multiplies by
+<span class="tex">x</span>
+before adding. That counts the east with
+<span class="keep"><span class="tex">1</span>,</span>
+the middle with
+<span class="tex">0</span>
+and the west with
+<span class="keep"><span class="tex">-1</span>,</span>
+so it is the east minus the west. The poles give
+<span class="keep"><span class="tex">(7+5+3)-(1+1+1)=12</span>.</span>
+The three places of the board in the east add up to
+<span class="keep"><span class="tex">3p+3q</span>,</span>
+those in the west to
+<span class="keep"><span class="tex">3p-3q</span>,</span>
+and the difference is
+<span class="keep"><span class="tex">6q</span>.</span>
+For the third, the north minus the south gives
+<span class="keep"><span class="tex">12-6=6</span>,</span>
+and the board gives
+<span class="tex">6r</span>
+in the same way.</p>
+<div class="tex-d">9p=27,\qquad 6q=12,\qquad 6r=6.</div>
+<p>So
+<span class="keep"><span class="tex">p=3</span>,</span>
+<span class="keep"><span class="tex">q=2</span>,</span>
+<span class="keep"><span class="tex">r=1</span>:</span>
+Oliver’s second board, which he had found by luck, fulfils all three.
+These equations are called the <strong>normal equations</strong>. Each
+has only one unknown here because the poles stand so evenly around the
+middle. Usually all unknowns stand in all equations, and one solves them
+as in Volume A1.</p>
+<p>The method does not care whether the numbers come from poles. One of
+the keeper’s potatoes had sprouted on the window sill, and Alice had
+measured the sprout on three days:
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+and
+<span class="tex">7</span>
+centimetres. No straight line goes through these three points. If she
+counts the days from the middle one,
+<span class="keep"><span class="tex">x=-1,0,1</span>,</span>
+and looks for the best line
+<span class="keep"><span class="tex">p+qx</span>,</span>
+the same sums give
+<span class="tex">3p=12</span>
+and
+<span class="keep"><span class="tex">2q=7-2</span>.</span>
+So
+<span class="tex">p=4</span>
+and
+<span class="keep"><span class="tex">q=2.5</span>:</span>
+the sprout grows by about
+<span class="tex">2.5</span>
+centimetres a day, and for the next day,
+<span class="keep"><span class="tex">x=2</span>,</span>
+she can expect about
+<span class="keep"><span class="tex">9</span>.</span>
+This is how people draw a line through measurements of all kinds.</p>
+<figure>
+<img alt="Figure 4. The best board. Two corners stick out by one span and two stay below it by one span. At the black points it touches." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe best board with the misses at the four corners%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cpolygon points='46.71,295.1 314.2,354.64 433.29,220.9 165.8,161.36' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1' stroke-linejoin='round'/%3E%3Cline x1='178.17' y1='177.46' x2='178.17' y2='152.35' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='289.62' y1='202.27' x2='289.62' y2='101.81' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='401.07' y1='227.08' x2='401.07' y2='76.4' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='128.55' y1='233.19' x2='128.55' y2='208.07' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='240' y1='258' x2='240' y2='182.66' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='351.45' y1='282.81' x2='351.45' y2='157.24' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='78.93' y1='288.92' x2='78.93' y2='288.92' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='190.38' y1='313.73' x2='190.38' y2='263.5' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='301.83' y1='338.54' x2='301.83' y2='263.19' stroke='%238a6d46' stroke-width='7' stroke-linecap='round'/%3E%3Cpolygon points='54.76,304.85 311.11,246.39 425.24,60.46 168.89,118.92' fill='%23f2dfc4' fill-opacity='0.72' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='178.17' y1='152.35' x2='178.17' y2='127.23' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='178.2' cy='127.2' r='5' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ctext x='166.17' y='121.23' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E%E2%88%921%3C/text%3E%3Ccircle cx='289.62' cy='101.81' r='4' fill='%232b2b2b'/%3E%3Cline x1='401.07' y1='76.4' x2='401.07' y2='51.28' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='387.07' y='57.28' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E+1%3C/text%3E%3Ccircle cx='128.55' cy='208.07' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='240' cy='182.66' r='4' fill='%232b2b2b'/%3E%3Ccircle cx='351.45' cy='157.24' r='4' fill='%232b2b2b'/%3E%3Cline x1='78.93' y1='288.92' x2='78.93' y2='263.8' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='64.93' y='269.8' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E+1%3C/text%3E%3Ccircle cx='190.38' cy='263.5' r='4' fill='%232b2b2b'/%3E%3Cline x1='301.83' y1='263.19' x2='301.83' y2='238.08' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='301.8' cy='238.1' r='5' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ctext x='315.83' y='254.08' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E%E2%88%921%3C/text%3E%3Crect x='462' y='130' width='10' height='30' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='484' y='150' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe pole sticks out%3C/text%3E%3Ccircle cx='467' cy='190' r='5' fill='%23fff' stroke='%232a6fbb' stroke-width='2.5'/%3E%3Ctext x='484' y='195' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethere is a gap under the board%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The best board. Two corners
+stick out by one span and two stay below it by one span. At the black
+points it touches.</figcaption>
+</figure>
+<h2 id="is-it-really-the-lowest-place">Is it really the lowest
+place?</h2>
+<p>That all slopes are
+<span class="tex">0</span>
+means little, as we know since the sign in the hollow. The bends could
+decide, but here one can see the whole country at once. Take the best
+board and change its three numbers by
+<span class="keep"><span class="tex">a</span>,</span>
+<span class="keep"><span class="tex">b</span>,</span>
+<span class="keep"><span class="tex">c</span>.</span>
+Then at each pole the miss becomes smaller by
+<span class="keep"><span class="tex">a+bx+cy</span>.</span>
+If one squares and adds, there are three parts. The first is the old
+sum,
+<span class="keep"><span class="tex">4</span>.</span>
+The second is
+<span class="tex">-2</span>
+times the sum of (miss times change), and it is
+<span class="keep"><span class="tex">0</span>,</span>
+because the normal equations say just that for each of
+<span class="keep"><span class="tex">a</span>,</span>
+<span class="tex">b</span>
+and
+<span class="keep"><span class="tex">c</span>.</span>
+The third is the sum of the squared changes, and a sum of squares is
+never negative. With our poles it is</p>
+<div class="tex-d">E(3+a,2+b,1+c)=4+9a^2+6b^2+6c^2.</div>
+<p>So every other board costs more, near or far. The question that the
+goat left us is answered: there is a best board, and only one. We did
+not need a fence, because this ground is a bowl as far as it goes.</p>
+<p>The first two parts come out like this for any poles. So a board with
+three slopes
+<span class="tex">0</span>
+is always a best one. But is it always the only one? The third part is
+<span class="tex">0</span>
+only if the change is
+<span class="tex">0</span>
+at each pole. If all poles stand in one line, there is such a change:
+one turns the board around this line, and no pole notices. Then the bowl
+becomes a gutter. Every board on the lowest line of the gutter is a best
+one, and the normal equations have endlessly many solutions.</p>
+<figure>
+<img alt="Figure 5. The land of the boards with p = 3. On the left nine poles, on the right only the three in the middle line from west to east. The best boards there are the blue line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 462' width='700' height='462' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe sum of squares as ground: a bowl for nine poles, a gutter for three poles in a line%3C/title%3E%3Crect width='700' height='462' fill='%23fff'/%3E%3Ctext x='175' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Enine poles%3C/text%3E%3Cline x1='48' y1='352' x2='48' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='48' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='100' y1='352' x2='100' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='152' y1='352' x2='152' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='152' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='204' y1='352' x2='204' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='204' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='256' y1='352' x2='256' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='256' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='308' y1='352' x2='308' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='308' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='48' y1='352' x2='308' y2='352' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='40' y='357' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='48' y1='300' x2='308' y2='300' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='40' y='305' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='48' y1='248' x2='308' y2='248' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='40' y='253' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='48' y1='196' x2='308' y2='196' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='40' y='201' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='48' y1='144' x2='308' y2='144' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='40' y='149' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='48' y1='92' x2='308' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='40' y='97' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cpolyline points='230,248 229.98,247.09 229.94,246.19 229.86,245.28 229.75,244.38 229.61,243.49 229.43,242.59 229.23,241.71 228.99,240.83 228.73,239.97 228.43,239.11 228.11,238.26 227.75,237.42 227.37,236.6 226.96,235.79 226.52,235 226.05,234.22 225.55,233.46 225.03,232.72 224.49,231.99 223.92,231.29 223.32,230.6 222.7,229.94 222.06,229.3 221.4,228.68 220.71,228.08 220.01,227.51 219.28,226.97 218.54,226.45 217.78,225.95 217,225.48 216.21,225.04 215.4,224.63 214.58,224.25 213.74,223.89 212.89,223.57 212.03,223.27 211.17,223.01 210.29,222.77 209.41,222.57 208.51,222.39 207.62,222.25 206.72,222.14 205.81,222.06 204.91,222.02 204,222 203.09,222.02 202.19,222.06 201.28,222.14 200.38,222.25 199.49,222.39 198.59,222.57 197.71,222.77 196.83,223.01 195.97,223.27 195.11,223.57 194.26,223.89 193.42,224.25 192.6,224.63 191.79,225.04 191,225.48 190.22,225.95 189.46,226.45 188.72,226.97 187.99,227.51 187.29,228.08 186.6,228.68 185.94,229.3 185.3,229.94 184.68,230.6 184.08,231.29 183.51,231.99 182.97,232.72 182.45,233.46 181.95,234.22 181.48,235 181.04,235.79 180.63,236.6 180.25,237.42 179.89,238.26 179.57,239.11 179.27,239.97 179.01,240.83 178.77,241.71 178.57,242.59 178.39,243.49 178.25,244.38 178.14,245.28 178.06,246.19 178.02,247.09 178,248 178.02,248.91 178.06,249.81 178.14,250.72 178.25,251.62 178.39,252.51 178.57,253.41 178.77,254.29 179.01,255.17 179.27,256.03 179.57,256.89 179.89,257.74 180.25,258.58 180.63,259.4 181.04,260.21 181.48,261 181.95,261.78 182.45,262.54 182.97,263.28 183.51,264.01 184.08,264.71 184.68,265.4 185.3,266.06 185.94,266.7 186.6,267.32 187.29,267.92 187.99,268.49 188.72,269.03 189.46,269.55 190.22,270.05 191,270.52 191.79,270.96 192.6,271.37 193.42,271.75 194.26,272.11 195.11,272.43 195.97,272.73 196.83,272.99 197.71,273.23 198.59,273.43 199.49,273.61 200.38,273.75 201.28,273.86 202.19,273.94 203.09,273.98 204,274 204.91,273.98 205.81,273.94 206.72,273.86 207.62,273.75 208.51,273.61 209.41,273.43 210.29,273.23 211.17,272.99 212.03,272.73 212.89,272.43 213.74,272.11 214.58,271.75 215.4,271.37 216.21,270.96 217,270.52 217.78,270.05 218.54,269.55 219.28,269.03 220.01,268.49 220.71,267.92 221.4,267.32 222.06,266.7 222.7,266.06 223.32,265.4 223.92,264.71 224.49,264.01 225.03,263.28 225.55,262.54 226.05,261.78 226.52,261 226.96,260.21 227.37,259.4 227.75,258.58 228.11,257.74 228.43,256.89 228.73,256.03 228.99,255.17 229.23,254.29 229.43,253.41 229.61,252.51 229.75,251.62 229.86,250.72 229.94,249.81 229.98,248.91 230,248' fill='none' fill-opacity='1' stroke='%23c9a27c' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='256,248 255.97,246.19 255.87,244.37 255.72,242.56 255.49,240.76 255.21,238.97 254.86,237.19 254.46,235.42 253.99,233.67 253.45,231.93 252.86,230.21 252.21,228.52 251.5,226.85 250.74,225.2 249.91,223.59 249.03,222 248.1,220.44 247.11,218.92 246.07,217.44 244.98,215.99 243.83,214.58 242.64,213.21 241.41,211.88 240.12,210.59 238.79,209.36 237.42,208.17 236.01,207.02 234.56,205.93 233.08,204.89 231.56,203.9 230,202.97 228.41,202.09 226.8,201.26 225.15,200.5 223.48,199.79 221.79,199.14 220.07,198.55 218.33,198.01 216.58,197.54 214.81,197.14 213.03,196.79 211.24,196.51 209.44,196.28 207.63,196.13 205.81,196.03 204,196 202.19,196.03 200.37,196.13 198.56,196.28 196.76,196.51 194.97,196.79 193.19,197.14 191.42,197.54 189.67,198.01 187.93,198.55 186.21,199.14 184.52,199.79 182.85,200.5 181.2,201.26 179.59,202.09 178,202.97 176.44,203.9 174.92,204.89 173.44,205.93 171.99,207.02 170.58,208.17 169.21,209.36 167.88,210.59 166.59,211.88 165.36,213.21 164.17,214.58 163.02,215.99 161.93,217.44 160.89,218.92 159.9,220.44 158.97,222 158.09,223.59 157.26,225.2 156.5,226.85 155.79,228.52 155.14,230.21 154.55,231.93 154.01,233.67 153.54,235.42 153.14,237.19 152.79,238.97 152.51,240.76 152.28,242.56 152.13,244.37 152.03,246.19 152,248 152.03,249.81 152.13,251.63 152.28,253.44 152.51,255.24 152.79,257.03 153.14,258.81 153.54,260.58 154.01,262.33 154.55,264.07 155.14,265.79 155.79,267.48 156.5,269.15 157.26,270.8 158.09,272.41 158.97,274 159.9,275.56 160.89,277.08 161.93,278.56 163.02,280.01 164.17,281.42 165.36,282.79 166.59,284.12 167.88,285.41 169.21,286.64 170.58,287.83 171.99,288.98 173.44,290.07 174.92,291.11 176.44,292.1 178,293.03 179.59,293.91 181.2,294.74 182.85,295.5 184.52,296.21 186.21,296.86 187.93,297.45 189.67,297.99 191.42,298.46 193.19,298.86 194.97,299.21 196.76,299.49 198.56,299.72 200.37,299.87 202.19,299.97 204,300 205.81,299.97 207.63,299.87 209.44,299.72 211.24,299.49 213.03,299.21 214.81,298.86 216.58,298.46 218.33,297.99 220.07,297.45 221.79,296.86 223.48,296.21 225.15,295.5 226.8,294.74 228.41,293.91 230,293.03 231.56,292.1 233.08,291.11 234.56,290.07 236.01,288.98 237.42,287.83 238.79,286.64 240.12,285.41 241.41,284.12 242.64,282.79 243.83,281.42 244.98,280.01 246.07,278.56 247.11,277.08 248.1,275.56 249.03,274 249.91,272.41 250.74,270.8 251.5,269.15 252.21,267.48 252.86,265.79 253.45,264.07 253.99,262.33 254.46,260.58 254.86,258.81 255.21,257.03 255.49,255.24 255.72,253.44 255.87,251.63 255.97,249.81 256,248' fill='none' fill-opacity='1' stroke='%23c9a27c' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='282,248 281.95,245.28 281.81,242.56 281.57,239.85 281.24,237.14 280.82,234.46 280.3,231.78 279.68,229.13 278.98,226.5 278.18,223.9 277.3,221.32 276.32,218.78 275.26,216.27 274.11,213.81 272.87,211.38 271.55,209 270.15,206.67 268.66,204.38 267.1,202.15 265.46,199.98 263.75,197.86 261.97,195.81 260.11,193.82 258.18,191.89 256.19,190.03 254.14,188.25 252.02,186.54 249.85,184.9 247.62,183.34 245.33,181.85 243,180.45 240.62,179.13 238.19,177.89 235.73,176.74 233.22,175.68 230.68,174.7 228.1,173.82 225.5,173.02 222.87,172.32 220.22,171.7 217.54,171.18 214.86,170.76 212.15,170.43 209.44,170.19 206.72,170.05 204,170 201.28,170.05 198.56,170.19 195.85,170.43 193.14,170.76 190.46,171.18 187.78,171.7 185.13,172.32 182.5,173.02 179.9,173.82 177.32,174.7 174.78,175.68 172.27,176.74 169.81,177.89 167.38,179.13 165,180.45 162.67,181.85 160.38,183.34 158.15,184.9 155.98,186.54 153.86,188.25 151.81,190.03 149.82,191.89 147.89,193.82 146.03,195.81 144.25,197.86 142.54,199.98 140.9,202.15 139.34,204.38 137.85,206.67 136.45,209 135.13,211.38 133.89,213.81 132.74,216.27 131.68,218.78 130.7,221.32 129.82,223.9 129.02,226.5 128.32,229.13 127.7,231.78 127.18,234.46 126.76,237.14 126.43,239.85 126.19,242.56 126.05,245.28 126,248 126.05,250.72 126.19,253.44 126.43,256.15 126.76,258.86 127.18,261.54 127.7,264.22 128.32,266.87 129.02,269.5 129.82,272.1 130.7,274.68 131.68,277.22 132.74,279.73 133.89,282.19 135.13,284.62 136.45,287 137.85,289.33 139.34,291.62 140.9,293.85 142.54,296.02 144.25,298.14 146.03,300.19 147.89,302.18 149.82,304.11 151.81,305.97 153.86,307.75 155.98,309.46 158.15,311.1 160.38,312.66 162.67,314.15 165,315.55 167.38,316.87 169.81,318.11 172.27,319.26 174.78,320.32 177.32,321.3 179.9,322.18 182.5,322.98 185.13,323.68 187.78,324.3 190.46,324.82 193.14,325.24 195.85,325.57 198.56,325.81 201.28,325.95 204,326 206.72,325.95 209.44,325.81 212.15,325.57 214.86,325.24 217.54,324.82 220.22,324.3 222.87,323.68 225.5,322.98 228.1,322.18 230.68,321.3 233.22,320.32 235.73,319.26 238.19,318.11 240.62,316.87 243,315.55 245.33,314.15 247.62,312.66 249.85,311.1 252.02,309.46 254.14,307.75 256.19,305.97 258.18,304.11 260.11,302.18 261.97,300.19 263.75,298.14 265.46,296.02 267.1,293.85 268.66,291.62 270.15,289.33 271.55,287 272.87,284.62 274.11,282.19 275.26,279.73 276.32,277.22 277.3,274.68 278.18,272.1 278.98,269.5 279.68,266.87 280.3,264.22 280.82,261.54 281.24,258.86 281.57,256.15 281.81,253.44 281.95,250.72 282,248' fill='none' fill-opacity='1' stroke='%23c9a27c' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='308,248 307.94,244.37 307.75,240.75 307.43,237.13 306.99,233.53 306.42,229.94 305.73,226.38 304.91,222.84 303.97,219.33 302.91,215.86 301.73,212.43 300.43,209.04 299.01,205.7 297.47,202.41 295.83,199.17 294.07,196 292.2,192.89 290.22,189.84 288.14,186.87 285.95,183.97 283.67,181.15 281.29,178.41 278.81,175.76 276.24,173.19 273.59,170.71 270.85,168.33 268.03,166.05 265.13,163.86 262.16,161.78 259.11,159.8 256,157.93 252.83,156.17 249.59,154.53 246.3,152.99 242.96,151.57 239.57,150.27 236.14,149.09 232.67,148.03 229.16,147.09 225.62,146.27 222.06,145.58 218.47,145.01 214.87,144.57 211.25,144.25 207.63,144.06 204,144 200.37,144.06 196.75,144.25 193.13,144.57 189.53,145.01 185.94,145.58 182.38,146.27 178.84,147.09 175.33,148.03 171.86,149.09 168.43,150.27 165.04,151.57 161.7,152.99 158.41,154.53 155.17,156.17 152,157.93 148.89,159.8 145.84,161.78 142.87,163.86 139.97,166.05 137.15,168.33 134.41,170.71 131.76,173.19 129.19,175.76 126.71,178.41 124.33,181.15 122.05,183.97 119.86,186.87 117.78,189.84 115.8,192.89 113.93,196 112.17,199.17 110.53,202.41 108.99,205.7 107.57,209.04 106.27,212.43 105.09,215.86 104.03,219.33 103.09,222.84 102.27,226.38 101.58,229.94 101.01,233.53 100.57,237.13 100.25,240.75 100.06,244.37 100,248 100.06,251.63 100.25,255.25 100.57,258.87 101.01,262.47 101.58,266.06 102.27,269.62 103.09,273.16 104.03,276.67 105.09,280.14 106.27,283.57 107.57,286.96 108.99,290.3 110.53,293.59 112.17,296.83 113.93,300 115.8,303.11 117.78,306.16 119.86,309.13 122.05,312.03 124.33,314.85 126.71,317.59 129.19,320.24 131.76,322.81 134.41,325.29 137.15,327.67 139.97,329.95 142.87,332.14 145.84,334.22 148.89,336.2 152,338.07 155.17,339.83 158.41,341.47 161.7,343.01 165.04,344.43 168.43,345.73 171.86,346.91 175.33,347.97 178.84,348.91 182.38,349.73 185.94,350.42 189.53,350.99 193.13,351.43 196.75,351.75 200.37,351.94 204,352 207.63,351.94 211.25,351.75 214.87,351.43 218.47,350.99 222.06,350.42 225.62,349.73 229.16,348.91 232.67,347.97 236.14,346.91 239.57,345.73 242.96,344.43 246.3,343.01 249.59,341.47 252.83,339.83 256,338.07 259.11,336.2 262.16,334.22 265.13,332.14 268.03,329.95 270.85,327.67 273.59,325.29 276.24,322.81 278.81,320.24 281.29,317.59 283.67,314.85 285.95,312.03 288.14,309.13 290.22,306.16 292.2,303.11 294.07,300 295.83,296.83 297.47,293.59 299.01,290.3 300.43,286.96 301.73,283.57 302.91,280.14 303.97,276.67 304.91,273.16 305.73,269.62 306.42,266.06 306.99,262.47 307.43,258.87 307.75,255.25 307.94,251.63 308,248' fill='none' fill-opacity='1' stroke='%23c9a27c' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='306.44,167.96 303.59,164.44 300.61,161.01 297.51,157.69 294.31,154.49 290.99,151.39 287.56,148.41 284.04,145.56 280.41,142.83 276.7,140.23 272.89,137.75 269,135.42 265.03,133.22 260.99,131.16 256.88,129.24 252.7,127.47 248.46,125.84 244.17,124.36 239.83,123.04 235.45,121.86 231.03,120.84 226.57,119.97 222.09,119.27 217.59,118.71 213.07,118.32 208.54,118.08 204,118 199.46,118.08 194.93,118.32 190.41,118.71 185.91,119.27 181.43,119.97 176.97,120.84 172.55,121.86 168.17,123.04 163.83,124.36 159.54,125.84 155.3,127.47 151.12,129.24 147.01,131.16 142.97,133.22 139,135.42 135.11,137.75 131.3,140.23 127.59,142.83 123.96,145.56 120.44,148.41 117.01,151.39 113.69,154.49 110.49,157.69 107.39,161.01 104.41,164.44 101.56,167.96 98.83,171.59 96.23,175.3 93.75,179.11 91.42,183 89.22,186.97 87.16,191.01 85.24,195.12 83.47,199.3 81.84,203.54 80.36,207.83 79.04,212.17 77.86,216.55 76.84,220.97 75.97,225.43 75.27,229.91 74.71,234.41 74.32,238.93 74.08,243.46 74,248 74.08,252.54 74.32,257.07 74.71,261.59 75.27,266.09 75.97,270.57 76.84,275.03 77.86,279.45 79.04,283.83 80.36,288.17 81.84,292.46 83.47,296.7 85.24,300.88 87.16,304.99 89.22,309.03 91.42,313 93.75,316.89 96.23,320.7 98.83,324.41 101.56,328.04 104.41,331.56 107.39,334.99 110.49,338.31 113.69,341.51 117.01,344.61 120.44,347.59 123.96,350.44' fill='none' fill-opacity='1' stroke='%23c9a27c' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolyline points='284.04,350.44 287.56,347.59 290.99,344.61 294.31,341.51 297.51,338.31 300.61,334.99 303.59,331.56 306.44,328.04' fill='none' fill-opacity='1' stroke='%23c9a27c' stroke-width='1.8' stroke-linejoin='round'/%3E%3Crect x='191' y='187' width='26' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='204' y='201' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Crect x='191' y='135' width='26' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='204' y='149' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E28%3C/text%3E%3Ccircle cx='100' cy='300' r='6' fill='%23d9730d'/%3E%3Ccircle cx='204' cy='248' r='7' fill='%232a6fbb'/%3E%3Ctext x='175' y='394' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eslope to the east, q%3C/text%3E%3Ctext x='20' y='70' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eslope to the north, r%3C/text%3E%3Ctext x='525' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethree poles in a line%3C/text%3E%3Cline x1='398' y1='352' x2='398' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='398' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='450' y1='352' x2='450' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='450' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='502' y1='352' x2='502' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='502' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='554' y1='352' x2='554' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='554' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='606' y1='352' x2='606' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='606' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='658' y1='352' x2='658' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='658' y='372' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='398' y1='352' x2='658' y2='352' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='357' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='398' y1='300' x2='658' y2='300' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='305' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='398' y1='248' x2='658' y2='248' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='253' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='398' y1='196' x2='658' y2='196' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='201' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='398' y1='144' x2='658' y2='144' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='149' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='398' y1='92' x2='658' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='390' y='97' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='528' y1='352' x2='528' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='580' y1='352' x2='580' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='502' y1='352' x2='502' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='606' y1='352' x2='606' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='476' y1='352' x2='476' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='632' y1='352' x2='632' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='450' y1='352' x2='450' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='658' y1='352' x2='658' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='424' y1='352' x2='424' y2='92' stroke='%23c9a27c' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='554' y1='352' x2='554' y2='92' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='441' y='161' width='18' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='450' y='175' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Crect x='493' y='161' width='18' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='502' y='175' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Crect x='545' y='161' width='18' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='554' y='175' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Crect x='597' y='161' width='18' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='606' y='175' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Crect x='649' y='161' width='18' height='18' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='658' y='175' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Ctext x='525' y='394' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eslope to the east, q%3C/text%3E%3Ctext x='370' y='70' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eslope to the north, r%3C/text%3E%3Ctext x='525' y='48' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eeach board on this line is a best one%3C/text%3E%3Ccircle cx='40' cy='420' r='6' fill='%232a6fbb'/%3E%3Ctext x='54' y='425' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ethe best board: 4%3C/text%3E%3Ccircle cx='250' cy='420' r='6' fill='%23d9730d'/%3E%3Ctext x='264' y='425' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ethe level board: 34%3C/text%3E%3Ctext x='34' y='449' fill='%232b2b2b' text-anchor='start' font-size='14'%3EThe numbers on the lines are the sums of the squares.%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The land of the boards with p =
+3. On the left nine poles, on the right only the three in the middle
+line from west to east. The best boards there are the blue
+line.</figcaption>
+</figure>
+<p>For three poles that do not stand in a line there is a board that
+touches all of them, and then the smallest
+<span class="tex">E</span>
+is
+<span class="keep"><span class="tex">0</span>.</span>
+That is why three-legged stools do not rock. And one should know a
+weakness of the squares: a single pole that was measured wrongly by much
+pulls the whole board towards it, because its square is so large.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From a board to the best board." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 110' width='700' height='110' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road from a board to the best board%3C/title%3E%3Crect width='700' height='110' fill='%23fff'/%3E%3Crect x='8' y='20' width='156' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='86' y='49' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EA board%3C/text%3E%3Ctext x='86' y='71' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethree numbers p, q, r%3C/text%3E%3Cline x1='165' y1='54' x2='173' y2='54' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='180,54 172,57.6 172,50.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='181' y='20' width='156' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='259' y='49' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EThe misses%3C/text%3E%3Ctext x='259' y='71' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esquared and added%3C/text%3E%3Cline x1='338' y1='54' x2='346' y2='54' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='353,54 345,57.6 345,50.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='354' y='20' width='156' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='432' y='49' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EThree slopes 0%3C/text%3E%3Ctext x='432' y='71' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe misses balance%3C/text%3E%3Cline x1='511' y1='54' x2='519' y2='54' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='526,54 518,57.6 518,50.4' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='527' y='20' width='156' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='605' y='49' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EAny change costs%3C/text%3E%3Ctext x='605' y='71' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone only adds%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From a board to the best
+board.</figcaption>
+</figure>
+<p>Two poles were too long for the board. So the keeper bored two holes
+in it for them, nailed it down and called the goat. It looked at the
+roof for a while. Then it climbed on top, went to the northeast corner,
+which is the highest, and laid its chin on the pole that stuck out
+there. Alice was still thinking about the equations. They had been kind,
+each with one letter only. On other ground the slopes contain sines, or
+sixth powers, or nobody knows a formula at all. What does one do if one
+wants to get down and cannot solve a single equation?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>The sum of squares:</strong>
+<span class="keep"><span class="tex">E(\mathbf u)=\|A\mathbf u-\mathbf h\|^2</span>.</span>
+Here
+<span class="tex">\mathbf u</span>
+holds the unknown numbers of the board,
+<span class="tex">\mathbf h</span>
+the measured heights, and each pole has one row of
+<span class="keep"><span class="tex">A</span>.</span></p>
+<p><strong>Gradient and bends:</strong>
+<span class="keep"><span class="tex">\nabla E(\mathbf u)=2A^{\mathsf T}(A\mathbf u-\mathbf h)</span>,</span>
+and the Hessian matrix is
+<span class="tex">2A^{\mathsf T}A</span>
+everywhere.</p>
+<p><strong>Least squares solution:</strong>
+<span class="tex">\mathbf u</span>
+gives the smallest value of
+<span class="tex">E</span>
+if and only if
+<span class="keep"><span class="tex">A^{\mathsf T}A\,\mathbf u=A^{\mathsf T}\mathbf h</span>.</span>
+These are the normal equations.</p>
+<p><strong>Only one:</strong> if the columns of
+<span class="tex">A</span>
+are linearly independent,
+<span class="tex">A^{\mathsf T}A</span>
+is positive definite and there is exactly one solution.</p>
+</blockquote>
+<p>For our poles
+<span class="keep"><span class="tex">\mathbf u=(p,q,r)</span>,</span>
+and the row of the pole at
+<span class="tex">(x,y)</span>
+is
+<span class="keep"><span class="tex">(1,x,y)</span>.</span>
+So
+<span class="tex">A\mathbf u</span>
+lists the nine heights of the board. From the northwest to the
+southeast, and with the three sums of the tale, this is</p>
+<div class="tex-d">A=\begin{pmatrix}1&amp;-1&amp;1\\1&amp;0&amp;1\\1&amp;1&amp;1\\1&amp;-1&amp;0\\1&amp;0&amp;0\\1&amp;1&amp;0\\1&amp;-1&amp;-1\\1&amp;0&amp;-1\\1&amp;1&amp;-1\end{pmatrix},\quad \mathbf h=\begin{pmatrix}1\\4\\7\\1\\3\\5\\1\\2\\3\end{pmatrix}</div>
+<p>and</p>
+<div class="tex-d">A^{\mathsf T}A=\begin{pmatrix}9&amp;0&amp;0\\0&amp;6&amp;0\\0&amp;0&amp;6\end{pmatrix},\quad A^{\mathsf T}\mathbf h=\begin{pmatrix}27\\12\\6\end{pmatrix}.</div>
+<p>The equations say that each column of
+<span class="keep"><span class="tex">A</span>,</span>
+multiplied place by place with the misses, adds up to
+<span class="keep"><span class="tex">0</span>.</span>
+So the list of the misses is at a right angle to each column, and
+“normal” is an old word for “at a right angle”.
+<span class="tex">A^{\mathsf T}</span>
+is
+<span class="tex">A</span>
+with rows and columns exchanged, and
+<span class="tex">\|\;\|^2</span>
+is the sum of the squares of all entries. The reason for the box is the
+sum of three parts from the tale: if
+<span class="tex">\mathbf u</span>
+solves the equations, then
+<span class="keep"><span class="tex">E(\mathbf u+\mathbf k)=E(\mathbf u)+\|A\mathbf k\|^2</span>.</span>
+The columns are independent when
+<span class="tex">A\mathbf k=\mathbf 0</span>
+happens only for
+<span class="keep"><span class="tex">\mathbf k=\mathbf 0</span>,</span>
+so when every change is noticed by some pole.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Miss</td>
+<td>Pole minus board</td>
+<td>Say how wrong a board is at one place</td>
+</tr>
+<tr>
+<td>Sum of squares</td>
+<td>Squares on the map</td>
+<td>One number for the whole board</td>
+</tr>
+<tr>
+<td>Normal equations</td>
+<td>East weighs as much as west</td>
+<td>Find the best board</td>
+</tr>
+<tr>
+<td>Mean</td>
+<td>A level board on 1, 1, 7</td>
+<td>The smallest example</td>
+</tr>
+<tr>
+<td>Gutter</td>
+<td>Poles in one line</td>
+<td>See when there are many best boards</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Four poles stand at the corners
+<span class="keep"><span class="tex">(-1,-1)</span>,</span>
+<span class="keep"><span class="tex">(1,-1)</span>,</span>
+<span class="tex">(-1,1)</span>
+and
+<span class="tex">(1,1)</span>
+with the heights
+<span class="keep"><span class="tex">1,1,1,5</span>.</span>
+Which board is the best, and what does it cost?</li>
+<li>Why do three poles not in a line always give
+<span class="tex">E=0</span>
+for the best board?</li>
+<li>Oliver misread the pole in the northeast and wrote
+<span class="tex">16</span>
+in place of
+<span class="keep"><span class="tex">7</span>.</span>
+How does the best board change?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">4p=8</span>,</span>
+<span class="tex">4q=6-2</span>
+and
+<span class="keep"><span class="tex">4r=6-2</span>,</span>
+so the board is
+<span class="keep"><span class="tex">2+x+y</span>.</span>
+The misses are
+<span class="keep"><span class="tex">1,-1,-1,1</span>,</span>
+and
+<span class="keep"><span class="tex">E=4</span>.</span></li>
+<li>Three points that are not in a line lie in exactly one plane, and
+here it is never upright, because no pole stands above another. So all
+misses can be
+<span class="keep"><span class="tex">0</span>,</span>
+and less than
+<span class="tex">0</span>
+is not possible.</li>
+<li>The sums become
+<span class="keep"><span class="tex">36</span>,</span>
+<span class="tex">21</span>
+and
+<span class="keep"><span class="tex">15</span>.</span>
+So
+<span class="keep"><span class="tex">p=4</span>,</span>
+<span class="tex">q=\frac72</span>
+and
+<span class="keep"><span class="tex">r=\frac52</span>.</span>
+One wrong number has moved all three.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Twenty-seven equations for a spot on the moon.</strong> The
+moon wobbles a little. Tobias Mayer wanted to know how much, and from
+April 1748 to March 1749 he measured the crater Manilius again and
+again. In his paper of 1750 he had twenty-seven equations and only three
+unknowns. He did not throw twenty-four of them away. He put them into
+three groups of nine, added up each group, and solved the three
+equations that came out. That was not yet our rule, because every miss
+counted the same way in its group, and no square occurred. But it was
+the same need: many poles and only one board.</p>
+<div class="source">
+<p>Source: HistData, “Mayer’s Data on the Libration of the Moon”, after
+S. M. Stigler, The History of Statistics, 1986, and MacTutor, “Tobias
+Mayer”.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/N2/07-05/">← 7.5 Do Not Forget the Fence</a><a href="/tales/read/N2/">The tales of N2</a><a rel="next" href="/tales/read/N2/07-07/">7.7 Always a Little Down →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

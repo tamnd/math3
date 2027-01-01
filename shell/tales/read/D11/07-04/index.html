@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marbles in Heaps: Math 3.0 Tales</title>
+<meta name="description" content="Marbles in Heaps, a tale of Math 3.0. The Contest Arcade, chapter 7: The Hall of Mirrors.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D11/07-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D11/07-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D11/07-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D11/07-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D11/07-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D11/">D11 · The Contest Arcade</a> · Chapter 7. The Hall of Mirrors</p>
+<h1>Marbles in Heaps</h1>
+</header>
+<div class="motto">
+<p>I have lain in a heap of four and in a heap of one. The view is the
+same, but the talk is not.</p>
+<p>A green marble</p>
+</div>
+<p>Six marbles on a tray never stay where one puts them, at least not in
+a hall that stands on wooden legs in the sea. The mirror cleaner was
+about to have her tea, and so she had saucers at hand. She set them out,
+one for each heap, and now the marbles kept the peace.</p>
+<p>One may put the six marbles into heaps as one likes. A single marble
+counts as a heap too. It does not matter which saucer stands where. All
+that counts is how large the heaps are, so
+<span class="tex">4+1+1</span>
+and
+<span class="tex">1+4+1</span>
+are the same way. In all there are 11 ways. But Alice and Oliver each
+had a rule.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Whose rule</th>
+<th>What is not allowed</th>
+<th>An example that breaks it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oliver’s</td>
+<td>a heap that three people can share with nothing left over</td>
+<td><span class="tex">3+3</span></td>
+</tr>
+<tr>
+<td>Alice’s</td>
+<td>a size that comes three times or more</td>
+<td><span class="tex">2+2+2</span></td>
+</tr>
+</tbody>
+</table>
+<p>Oliver said that such a heap always brings three people who want to
+share it. Alice thought that two equal heaps are a pair, but three equal
+heaps look like a fault in the mirror.</p>
+<figure>
+<img alt="Figure 1. Two ways to lay six marbles on saucers. Each of them is allowed by one rule and not by the other." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3E3 + 3 breaks the rule of Oliver, 2 + 2 + 2 breaks the rule of Alice%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='25' y='12' width='310' height='226' rx='10' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ccircle cx='139.4' cy='66' r='33.6' fill='%238a8a8a'/%3E%3Ccircle cx='139.4' cy='66' r='32.3' fill='%23fff'/%3E%3Ccircle cx='139.4' cy='49.87' r='12' fill='%234a8a52'/%3E%3Ccircle cx='153.37' cy='74.06' r='12' fill='%234a8a52'/%3E%3Ccircle cx='125.43' cy='74.06' r='12' fill='%234a8a52'/%3E%3Ccircle cx='220.6' cy='66' r='33.6' fill='%238a8a8a'/%3E%3Ccircle cx='220.6' cy='66' r='32.3' fill='%23fff'/%3E%3Ccircle cx='220.6' cy='49.87' r='12' fill='%234a8a52'/%3E%3Ccircle cx='234.57' cy='74.06' r='12' fill='%234a8a52'/%3E%3Ccircle cx='206.63' cy='74.06' r='12' fill='%234a8a52'/%3E%3Ctext x='180' y='128' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E3 + 3%3C/text%3E%3Ctext x='42' y='164' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EOliver%3C/text%3E%3Ctext x='108' y='164' fill='%23b4442e' text-anchor='start' font-size='16'%3E%E2%9C%97 not allowed%3C/text%3E%3Ctext x='108' y='182' fill='%23b4442e' text-anchor='start' font-size='14'%3Ethree people can share it%3C/text%3E%3Ctext x='42' y='206' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EAlice%3C/text%3E%3Ctext x='108' y='206' fill='%232b2b2b' text-anchor='start' font-size='16'%3E%E2%9C%93 allowed%3C/text%3E%3Crect x='365' y='12' width='310' height='226' rx='10' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ccircle cx='443.6' cy='66' r='31.2' fill='%238a8a8a'/%3E%3Ccircle cx='443.6' cy='66' r='29.9' fill='%23fff'/%3E%3Ccircle cx='457.46' cy='66' r='12' fill='%234a8a52'/%3E%3Ccircle cx='429.74' cy='66' r='12' fill='%234a8a52'/%3E%3Ccircle cx='520' cy='66' r='31.2' fill='%238a8a8a'/%3E%3Ccircle cx='520' cy='66' r='29.9' fill='%23fff'/%3E%3Ccircle cx='533.86' cy='66' r='12' fill='%234a8a52'/%3E%3Ccircle cx='506.14' cy='66' r='12' fill='%234a8a52'/%3E%3Ccircle cx='596.4' cy='66' r='31.2' fill='%238a8a8a'/%3E%3Ccircle cx='596.4' cy='66' r='29.9' fill='%23fff'/%3E%3Ccircle cx='610.26' cy='66' r='12' fill='%234a8a52'/%3E%3Ccircle cx='582.54' cy='66' r='12' fill='%234a8a52'/%3E%3Ctext x='520' y='128' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2 + 2 + 2%3C/text%3E%3Ctext x='382' y='164' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EOliver%3C/text%3E%3Ctext x='448' y='164' fill='%232b2b2b' text-anchor='start' font-size='16'%3E%E2%9C%93 allowed%3C/text%3E%3Ctext x='382' y='206' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EAlice%3C/text%3E%3Ctext x='448' y='206' fill='%23b4442e' text-anchor='start' font-size='16'%3E%E2%9C%97 not allowed%3C/text%3E%3Ctext x='448' y='224' fill='%23b4442e' text-anchor='start' font-size='14'%3Ea size three times%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Two ways to lay six marbles on
+saucers. Each of them is allowed by one rule and not by the
+other.</figcaption>
+</figure>
+<p><strong>How many ways does each rule allow? And if the two numbers
+are equal, is there a reason for it that would also hold for seven
+marbles, or for a hundred?</strong></p>
+<p>Take six dried beans and some paper, and write down both lists. Then
+try to find for each way of Oliver’s a partner in Alice’s list.</p>
+<h2 id="first-with-first-second-with-second">First with first, second
+with second</h2>
+<p>Oliver’s list has seven ways, and Alice’s list has seven ways too.
+Alice wrote them side by side, in each list the largest heaps first, and
+drew a line from the first to the first, from the second to the second,
+and so on to the end.</p>
+<figure>
+<img alt="Figure 2. Alice’s lines. The two lists stand in order, and each way is joined to the one beside it." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 372%22 width=%22700%22 height=%22372%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3ETwo lists of seven ways, joined straight across%3C/title%3E%3Crect width=%22700%22 height=%22372%22 fill=%22%23fff%22/%3E%3Ctext x=%22160%22 y=%2226%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3EOliver's list%3C/text%3E%3Ctext x=%22545%22 y=%2226%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3EAlice's list%3C/text%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%2219%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%2217.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22270.76%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22253.24%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22253.24%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22270.76%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22231%22 y=%2267%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E5 + 1%3C/text%3E%3Ccircle cx=%22439.5%22 cy=%2262%22 r=%2219.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22439.5%22 cy=%2262%22 r=%2218.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22429%22 cy=%2256.23%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.5%22 cy=%2256.23%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22450%22 cy=%2256.23%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429%22 cy=%2267.78%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.5%22 cy=%2267.78%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22450%22 cy=%2267.78%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22471%22 y=%2267%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E6%3C/text%3E%3Ccircle cx=%22258.5%22 cy=%22108%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22258.5%22 cy=%22108%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22264.29%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22252.71%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22252.71%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22264.29%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22291%22 cy=%22108%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22291%22 cy=%22108%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22296.77%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22285.23%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22231%22 y=%22113%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E4 + 2%3C/text%3E%3Ccircle cx=%22439%22 cy=%22108%22 r=%2219%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22439%22 cy=%22108%22 r=%2217.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22439%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22447.76%22 cy=%22116.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22430.24%22 cy=%22116.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22430.24%22 cy=%2299.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22447.76%22 cy=%2299.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22471.5%22 cy=%22108%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22471.5%22 cy=%22108%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22471.5%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22493%22 y=%22113%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E5 + 1%3C/text%3E%3Ccircle cx=%22242.5%22 cy=%22154%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22242.5%22 cy=%22154%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.29%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22236.71%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22236.71%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.29%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22215%22 y=%22159%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E4 + 1 + 1%3C/text%3E%3Ccircle cx=%22435.5%22 cy=%22154%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22435.5%22 cy=%22154%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22441.29%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22441.29%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22468%22 cy=%22154%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22468%22 cy=%22154%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22473.77%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22462.23%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22493%22 y=%22159%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E4 + 2%3C/text%3E%3Ccircle cx=%22231%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22231%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22236.78%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.22%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22261%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22261%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22266.77%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22255.22%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22291%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22291%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22296.77%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22285.23%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22206%22 y=%22205%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 2 + 2%3C/text%3E%3Ccircle cx=%22435.5%22 cy=%22200%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22435.5%22 cy=%22200%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22441.29%22 cy=%22205.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22205.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22194.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22441.29%22 cy=%22194.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22464.5%22 cy=%22200%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22464.5%22 cy=%22200%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22464.5%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22487.5%22 cy=%22200%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22487.5%22 cy=%22200%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22487.5%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22509%22 y=%22205%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E4 + 1 + 1%3C/text%3E%3Ccircle cx=%22215%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22215%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22220.78%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22209.22%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22245%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22245%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22250.78%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22239.22%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22190%22 y=%22251%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 2 + 1 + 1%3C/text%3E%3Ccircle cx=%22434%22 cy=%22246%22 r=%2214%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22434%22 cy=%22246%22 r=%2212.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22434%22 cy=%22239.28%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.82%22 cy=%22249.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22428.18%22 cy=%22249.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22466%22 cy=%22246%22 r=%2214%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22466%22 cy=%22246%22 r=%2212.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22466%22 cy=%22239.28%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22471.82%22 cy=%22249.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22460.18%22 cy=%22249.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22492%22 y=%22251%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E3 + 3%3C/text%3E%3Ccircle cx=%22199%22 cy=%22292%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22199%22 cy=%22292%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22204.78%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22193.22%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22174%22 y=%22297%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 1 + 1 + 1 + 1%3C/text%3E%3Ccircle cx=%22434%22 cy=%22292%22 r=%2214%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22434%22 cy=%22292%22 r=%2212.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22434%22 cy=%22285.28%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.82%22 cy=%22295.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22428.18%22 cy=%22295.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22465%22 cy=%22292%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22465%22 cy=%22292%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22470.77%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22459.23%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22491.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22491.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22491.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22513%22 y=%22297%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E3 + 2 + 1%3C/text%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22158%22 y=%22343%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E1 + 1 + 1 + 1 + 1 + 1%3C/text%3E%3Ccircle cx=%22433%22 cy=%22338%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22433%22 cy=%22338%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22438.77%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22427.23%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22463%22 cy=%22338%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22463%22 cy=%22338%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22468.77%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22457.23%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22489.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22489.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22489.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22512.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22512.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22512.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22534%22 y=%22343%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E2 + 2 + 1 + 1%3C/text%3E%3Cline x1=%22312%22 y1=%2262%22 x2=%22412%22 y2=%2262%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22108%22 x2=%22412%22 y2=%22108%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22154%22 x2=%22412%22 y2=%22154%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22200%22 x2=%22412%22 y2=%22200%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22246%22 x2=%22412%22 y2=%22246%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22292%22 x2=%22412%22 y2=%22292%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22338%22 x2=%22412%22 y2=%22338%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Alice’s lines. The two lists
+stand in order, and each way is joined to the one beside
+it.</figcaption>
+</figure>
+<p>Seven lines, no way without a partner, no partner taken twice. Nobody
+could find a fault in it. Then the mirror cleaner emptied her pocket and
+put a seventh marble on the tray.</p>
+<p>Now the drawing was of no use at all. Alice had to write both lists
+again, with 9 ways in each of them, and draw nine new lines. And for
+eight marbles she would have to begin once more. She asked her own
+drawing why
+<span class="tex">5+1</span>
+belongs to
+<span class="keep"><span class="tex">6</span>,</span>
+and it had only one answer: because both stand at the top. Such lines
+can be drawn between any two lists of the same length. So they do not
+tell why the lists have the same length. They only use it.</p>
+<p>She needed a rule that looks at one way alone, without any list, and
+finds its partner from the heaps themselves.</p>
+<h2 id="a-saucer-for-the-tea">A saucer for the tea</h2>
+<p>Oliver had just laid
+<span class="keep"><span class="tex">2+2+2</span>,</span>
+and so three saucers were in use. The mirror cleaner asked whether she
+could have one for her cup. He pushed the three heaps together on one
+saucer, gave her the other two, and looked at what was left. It was a
+heap of 6. His own rule did not allow it, and Alice’s rule did.</p>
+<p>So he tried this with his other ways: <strong>push three equal heaps
+together</strong>. (For short, a heap of 3 is called a 3, and a heap of
+1 is called a 1.) The way
+<span class="tex">2+1+1+1+1</span>
+has four heaps of one. Three of them became a heap of 3, and the result
+was
+<span class="keep"><span class="tex">3+2+1</span>,</span>
+which is in Alice’s list. The way with six heaps of one became
+<span class="keep"><span class="tex">3+1+1+1</span>.</span>
+That was a disappointment, for this way is in neither list. It has a
+heap of 3 and three equal heaps as well.</p>
+<p>But there are three equal heaps in it, so one can push again. Then it
+is
+<span class="keep"><span class="tex">3+3</span>,</span>
+and that is in Alice’s list.</p>
+<figure>
+<img alt="Figure 3. The machine at work on three of Oliver’s ways. The ring marks the three equal heaps that are pushed together next." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree chains: 2+2+2 to 6, 2+1+1+1+1 to 3+2+1, and six ones over 3+1+1+1 to 3+3%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Ccircle cx='80.6' cy='42' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='80.6' cy='42' r='16.9' fill='%23fff'/%3E%3Ccircle cx='88.69' cy='42' r='7' fill='%234a8a52'/%3E%3Ccircle cx='72.52' cy='42' r='7' fill='%234a8a52'/%3E%3Ccircle cx='122' cy='42' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='122' cy='42' r='16.9' fill='%23fff'/%3E%3Ccircle cx='130.09' cy='42' r='7' fill='%234a8a52'/%3E%3Ccircle cx='113.92' cy='42' r='7' fill='%234a8a52'/%3E%3Ccircle cx='163.4' cy='42' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='163.4' cy='42' r='16.9' fill='%23fff'/%3E%3Ccircle cx='171.49' cy='42' r='7' fill='%234a8a52'/%3E%3Ccircle cx='155.31' cy='42' r='7' fill='%234a8a52'/%3E%3Crect x='59.9' y='19.8' width='124.2' height='44.4' rx='22.2' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='122' y='86' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2 + 2 + 2%3C/text%3E%3Ccircle cx='372' cy='42' r='27.3' fill='%238a8a8a'/%3E%3Ccircle cx='372' cy='42' r='26' fill='%23fff'/%3E%3Ccircle cx='357.3' cy='33.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='372' cy='33.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='386.7' cy='33.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='357.3' cy='50.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='372' cy='50.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='386.7' cy='50.09' r='7' fill='%234a8a52'/%3E%3Ctext x='372' y='86' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E6%3C/text%3E%3Cline x1='230' y1='42' x2='278' y2='42' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='288,42 277,46.95 277,37.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='58.8' cy='126' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='58.8' cy='126' r='16.9' fill='%23fff'/%3E%3Ccircle cx='66.89' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='50.72' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='95.3' cy='126' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='95.3' cy='126' r='12' fill='%23fff'/%3E%3Ccircle cx='95.3' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='126.9' cy='126' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='126.9' cy='126' r='12' fill='%23fff'/%3E%3Ccircle cx='126.9' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='158.5' cy='126' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='158.5' cy='126' r='12' fill='%23fff'/%3E%3Ccircle cx='158.5' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='190.1' cy='126' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='190.1' cy='126' r='12' fill='%23fff'/%3E%3Ccircle cx='190.1' cy='126' r='7' fill='%234a8a52'/%3E%3Crect x='79.5' y='108.7' width='94.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='122' y='170' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2 + 1 + 1 + 1 + 1%3C/text%3E%3Ccircle cx='335.5' cy='126' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='335.5' cy='126' r='18.3' fill='%23fff'/%3E%3Ccircle cx='335.5' cy='116.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='343.65' cy='130.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='327.35' cy='130.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='378.3' cy='126' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='378.3' cy='126' r='16.9' fill='%23fff'/%3E%3Ccircle cx='386.38' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='370.22' cy='126' r='7' fill='%234a8a52'/%3E%3Ccircle cx='414.8' cy='126' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='414.8' cy='126' r='12' fill='%23fff'/%3E%3Ccircle cx='414.8' cy='126' r='7' fill='%234a8a52'/%3E%3Ctext x='372' y='170' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3 + 2 + 1%3C/text%3E%3Cline x1='230' y1='126' x2='278' y2='126' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='288,126 277,130.95 277,121.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='43' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='43' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='43' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='74.6' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='74.6' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='74.6' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='106.2' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='106.2' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='106.2' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='137.8' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='137.8' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='137.8' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='169.4' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='169.4' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='169.4' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='201' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='201' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='201' cy='210' r='7' fill='%234a8a52'/%3E%3Crect x='27.2' y='192.7' width='94.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='122' y='254' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1 + 1 + 1 + 1 + 1 + 1%3C/text%3E%3Ccircle cx='324.6' cy='210' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='324.6' cy='210' r='18.3' fill='%23fff'/%3E%3Ccircle cx='324.6' cy='200.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='332.75' cy='214.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='316.45' cy='214.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='362.5' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='362.5' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='362.5' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='394.1' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='394.1' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='394.1' cy='210' r='7' fill='%234a8a52'/%3E%3Ccircle cx='425.7' cy='210' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='425.7' cy='210' r='12' fill='%23fff'/%3E%3Ccircle cx='425.7' cy='210' r='7' fill='%234a8a52'/%3E%3Crect x='346.7' y='192.7' width='94.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='372' y='254' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3 + 1 + 1 + 1%3C/text%3E%3Cline x1='230' y1='210' x2='278' y2='210' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='288,210 277,214.95 277,205.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='579.9' cy='210' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='579.9' cy='210' r='18.3' fill='%23fff'/%3E%3Ccircle cx='579.9' cy='200.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='588.05' cy='214.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='571.75' cy='214.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='624.1' cy='210' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='624.1' cy='210' r='18.3' fill='%23fff'/%3E%3Ccircle cx='624.1' cy='200.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='632.25' cy='214.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='615.95' cy='214.7' r='7' fill='%234a8a52'/%3E%3Ctext x='602' y='254' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3 + 3%3C/text%3E%3Cline x1='482' y1='210' x2='526' y2='210' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='536,210 525,214.95 525,205.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='24' y='272' width='40' height='20' rx='10' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='74' y='287' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethree equal heaps: push three together%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The machine at work on three of
+Oliver’s ways. The ring marks the three equal heaps that are pushed
+together next.</figcaption>
+</figure>
+<p>So this is the machine: as long as three heaps are equal, push three
+equal heaps together into one. It must stop some time, because each push
+makes the number of heaps smaller by two. And when it stops, no size
+comes three times, so it always stops in Alice’s list. The other four
+ways of Oliver’s have no three equal heaps at all. They are in both
+lists, and the machine leaves them alone.</p>
+<div class="verse">
+<p><strong>The Machine</strong></p>
+<div class="line-block">Three heaps alike? Then make them one,<br>
+    And look for three once more.<br>
+Each push will leave two fewer heaps<br>
+    Than there had been before.<br>
+<br>
+And if you want to travel back,<br>
+    Then share in three each heap<br>
+That three can share with nothing left.<br>
+    The rest are yours to keep.</div>
+</div>
+<h2 id="the-machine-runs-backwards">The machine runs backwards</h2>
+<p>The second verse has already told the way back. Take a way of
+Alice’s. As long as there is a heap that three people can share,
+<strong>share it out into three equal heaps</strong>. From
+<span class="tex">3+3</span>
+one comes to
+<span class="tex">3+1+1+1</span>
+and then to six heaps of one. This stops too: each sharing makes two
+heaps more, and six marbles cannot lie in more than six heaps. When no
+heap can be shared by three any more, one is in Oliver’s list.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Oliver’s way</th>
+<th>Pushing</th>
+<th>Alice’s way</th>
+<th>Sharing out again</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">5+1</span></td>
+<td>nothing to do</td>
+<td><span class="tex">5+1</span></td>
+<td>nothing to do</td>
+</tr>
+<tr>
+<td><span class="tex">4+2</span></td>
+<td>nothing to do</td>
+<td><span class="tex">4+2</span></td>
+<td>nothing to do</td>
+</tr>
+<tr>
+<td><span class="tex">4+1+1</span></td>
+<td>nothing to do</td>
+<td><span class="tex">4+1+1</span></td>
+<td>nothing to do</td>
+</tr>
+<tr>
+<td><span class="tex">2+2+2</span></td>
+<td>three 2s make a 6</td>
+<td><span class="tex">6</span></td>
+<td>the 6 gives three 2s</td>
+</tr>
+<tr>
+<td><span class="tex">2+2+1+1</span></td>
+<td>nothing to do</td>
+<td><span class="tex">2+2+1+1</span></td>
+<td>nothing to do</td>
+</tr>
+<tr>
+<td><span class="tex">2+1+1+1+1</span></td>
+<td>three 1s make a 3</td>
+<td><span class="tex">3+2+1</span></td>
+<td>the 3 gives three 1s</td>
+</tr>
+<tr>
+<td><span class="tex">1+1+1+1+1+1</span></td>
+<td>two times three 1s make a 3</td>
+<td><span class="tex">3+3</span></td>
+<td>each 3 gives three 1s</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 4. All seven pairs. To the right one pushes three equal heaps together, to the left one shares a heap out in three. Four ways are their own partners." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 400%22 width=%22700%22 height=%22400%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3ESeven ways on the left, seven on the right, joined by the machine. Four are joined to themselves%3C/title%3E%3Crect width=%22700%22 height=%22400%22 fill=%22%23fff%22/%3E%3Ctext x=%22160%22 y=%2226%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3EOliver's list%3C/text%3E%3Ctext x=%22545%22 y=%2226%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3EAlice's list%3C/text%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%2219%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%2217.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22270.76%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22253.24%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22253.24%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22270.76%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22231%22 y=%2267%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E5 + 1%3C/text%3E%3Ccircle cx=%22439%22 cy=%2262%22 r=%2219%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22439%22 cy=%2262%22 r=%2217.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22439%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22447.76%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22430.24%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22430.24%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22447.76%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22471.5%22 cy=%2262%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22471.5%22 cy=%2262%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22471.5%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22493%22 y=%2267%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E5 + 1%3C/text%3E%3Ccircle cx=%22258.5%22 cy=%22108%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22258.5%22 cy=%22108%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22264.29%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22252.71%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22252.71%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22264.29%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22291%22 cy=%22108%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22291%22 cy=%22108%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22296.77%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22285.23%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22231%22 y=%22113%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E4 + 2%3C/text%3E%3Ccircle cx=%22435.5%22 cy=%22108%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22435.5%22 cy=%22108%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22441.29%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22441.29%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22468%22 cy=%22108%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22468%22 cy=%22108%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22473.77%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22462.23%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22493%22 y=%22113%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E4 + 2%3C/text%3E%3Ccircle cx=%22242.5%22 cy=%22154%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22242.5%22 cy=%22154%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.29%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22236.71%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22236.71%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.29%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22215%22 y=%22159%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E4 + 1 + 1%3C/text%3E%3Ccircle cx=%22435.5%22 cy=%22154%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22435.5%22 cy=%22154%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22441.29%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429.71%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22441.29%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22464.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22464.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22464.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22487.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22487.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22487.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22509%22 y=%22159%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E4 + 1 + 1%3C/text%3E%3Ccircle cx=%22231%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22231%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22236.78%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.22%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22261%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22261%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22266.77%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22255.22%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22291%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22291%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22296.77%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22285.23%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22206%22 y=%22205%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 2 + 2%3C/text%3E%3Ccircle cx=%22439.5%22 cy=%22200%22 r=%2219.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22439.5%22 cy=%22200%22 r=%2218.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22429%22 cy=%22194.22%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.5%22 cy=%22194.22%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22450%22 cy=%22194.22%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22429%22 cy=%22205.78%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.5%22 cy=%22205.78%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22450%22 cy=%22205.78%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22471%22 y=%22205%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E6%3C/text%3E%3Ccircle cx=%22215%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22215%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22220.78%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22209.22%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22245%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22245%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22250.78%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22239.22%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22190%22 y=%22251%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 2 + 1 + 1%3C/text%3E%3Ccircle cx=%22433%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22433%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22438.77%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22427.23%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22463%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22463%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22468.77%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22457.23%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22489.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22489.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22489.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22512.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22512.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22512.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22534%22 y=%22251%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E2 + 2 + 1 + 1%3C/text%3E%3Ccircle cx=%22199%22 cy=%22292%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22199%22 cy=%22292%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22204.78%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22193.22%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22174%22 y=%22297%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 1 + 1 + 1 + 1%3C/text%3E%3Ccircle cx=%22434%22 cy=%22292%22 r=%2214%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22434%22 cy=%22292%22 r=%2212.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22434%22 cy=%22285.28%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.82%22 cy=%22295.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22428.18%22 cy=%22295.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22465%22 cy=%22292%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22465%22 cy=%22292%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22470.77%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22459.23%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22491.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22491.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22491.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22513%22 y=%22297%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E3 + 2 + 1%3C/text%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22158%22 y=%22343%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E1 + 1 + 1 + 1 + 1 + 1%3C/text%3E%3Ccircle cx=%22434%22 cy=%22338%22 r=%2214%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22434%22 cy=%22338%22 r=%2212.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22434%22 cy=%22331.28%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22439.82%22 cy=%22341.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22428.18%22 cy=%22341.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22466%22 cy=%22338%22 r=%2214%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22466%22 cy=%22338%22 r=%2212.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22466%22 cy=%22331.28%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22471.82%22 cy=%22341.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22460.18%22 cy=%22341.36%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22492%22 y=%22343%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2215%22%3E3 + 3%3C/text%3E%3Cline x1=%22312%22 y1=%2260%22 x2=%22412%22 y2=%2260%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%2264%22 x2=%22412%22 y2=%2264%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22106%22 x2=%22412%22 y2=%22106%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22110%22 x2=%22412%22 y2=%22110%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22152%22 x2=%22412%22 y2=%22152%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22156%22 x2=%22412%22 y2=%22156%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22195%22 x2=%22402%22 y2=%22195%22 stroke=%22%23d9730d%22 stroke-width=%222.6%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22412,195 401,199.95 401,190.05%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Cline x1=%22412%22 y1=%22206%22 x2=%22322%22 y2=%22206%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%225 4%22/%3E%3Cpolygon points=%22312,206 323,201.05 323,210.95%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Cline x1=%22312%22 y1=%22244%22 x2=%22412%22 y2=%22244%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22248%22 x2=%22412%22 y2=%22248%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22312%22 y1=%22287%22 x2=%22402%22 y2=%22287%22 stroke=%22%23d9730d%22 stroke-width=%222.6%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22412,287 401,291.95 401,282.05%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Cline x1=%22412%22 y1=%22298%22 x2=%22322%22 y2=%22298%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%225 4%22/%3E%3Cpolygon points=%22312,298 323,293.05 323,302.95%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Cline x1=%22312%22 y1=%22333%22 x2=%22402%22 y2=%22333%22 stroke=%22%23d9730d%22 stroke-width=%222.6%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22412,333 401,337.95 401,328.05%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Cline x1=%22412%22 y1=%22344%22 x2=%22322%22 y2=%22344%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%225 4%22/%3E%3Cpolygon points=%22312,344 323,339.05 323,348.95%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Cline x1=%2220%22 y1=%22381%22 x2=%2244%22 y2=%22381%22 stroke=%22%23d9730d%22 stroke-width=%222.6%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%2254,381 43,385.95 43,376.05%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Ctext x=%2260%22 y=%22386%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2214%22%3Epush three together%3C/text%3E%3Cline x1=%22294%22 y1=%22381%22 x2=%22270%22 y2=%22381%22 stroke=%22%232b2b2b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%225 4%22/%3E%3Cpolygon points=%22260,381 271,376.05 271,385.95%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Ctext x=%22300%22 y=%22386%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2214%22%3Eshare out in three%3C/text%3E%3Cline x1=%22500%22 y1=%22379%22 x2=%22534%22 y2=%22379%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22500%22 y1=%22383%22 x2=%22534%22 y2=%22383%22 stroke=%22%238a8a8a%22 stroke-width=%221.6%22 stroke-linecap=%22round%22/%3E%3Ctext x=%22542%22 y=%22386%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2214%22%3Eits own partner%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. All seven pairs. To the right
+one pushes three equal heaps together, to the left one shares a heap out
+in three. Four ways are their own partners.</figcaption>
+</figure>
+<p>Each of the seven came home. That is the proof for six marbles, and
+this time the lines come from the heaps. For seven marbles nobody has to
+write a list first.</p>
+<h2 id="who-may-push-first">Who may push first?</h2>
+<p>With more marbles there is a doubt. Lay
+<span class="keep"><span class="tex">2+2+2+1+1+1</span>.</span>
+Now there are three 2s and also three 1s. Alice reached for the twos and
+Oliver for the ones. If the end depends on who is quicker, then a way
+would have two partners, and the whole pairing would be worth
+nothing.</p>
+<figure>
+<img alt="Figure 5. Nine marbles. Whether the twos or the ones are pushed first, both roads end at 6 + 3." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFrom 2+2+2+1+1+1 two roads lead over 6+1+1+1 and over 3+2+2+2 to 6+3%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ccircle cx='31.2' cy='136' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='31.2' cy='136' r='16.9' fill='%23fff'/%3E%3Ccircle cx='39.28' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='23.11' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='72.6' cy='136' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='72.6' cy='136' r='16.9' fill='%23fff'/%3E%3Ccircle cx='80.69' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='64.51' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='114' cy='136' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='114' cy='136' r='16.9' fill='%23fff'/%3E%3Ccircle cx='122.09' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='105.91' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='150.5' cy='136' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='150.5' cy='136' r='12' fill='%23fff'/%3E%3Ccircle cx='150.5' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='182.1' cy='136' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='182.1' cy='136' r='12' fill='%23fff'/%3E%3Ccircle cx='182.1' cy='136' r='7' fill='%234a8a52'/%3E%3Ccircle cx='213.7' cy='136' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='213.7' cy='136' r='12' fill='%23fff'/%3E%3Ccircle cx='213.7' cy='136' r='7' fill='%234a8a52'/%3E%3Ctext x='120' y='182' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2 + 2 + 2 + 1 + 1 + 1%3C/text%3E%3Ccircle cx='324.6' cy='56' r='27.3' fill='%238a8a8a'/%3E%3Ccircle cx='324.6' cy='56' r='26' fill='%23fff'/%3E%3Ccircle cx='309.9' cy='47.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='324.6' cy='47.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='339.3' cy='47.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='309.9' cy='64.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='324.6' cy='64.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='339.3' cy='64.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='370.2' cy='56' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='370.2' cy='56' r='12' fill='%23fff'/%3E%3Ccircle cx='370.2' cy='56' r='7' fill='%234a8a52'/%3E%3Ccircle cx='401.8' cy='56' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='401.8' cy='56' r='12' fill='%23fff'/%3E%3Ccircle cx='401.8' cy='56' r='7' fill='%234a8a52'/%3E%3Ccircle cx='433.4' cy='56' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='433.4' cy='56' r='12' fill='%23fff'/%3E%3Ccircle cx='433.4' cy='56' r='7' fill='%234a8a52'/%3E%3Ctext x='372' y='102' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E6 + 1 + 1 + 1%3C/text%3E%3Ccircle cx='309.9' cy='216' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='309.9' cy='216' r='18.3' fill='%23fff'/%3E%3Ccircle cx='309.9' cy='206.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='318.05' cy='220.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='301.75' cy='220.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='352.7' cy='216' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='352.7' cy='216' r='16.9' fill='%23fff'/%3E%3Ccircle cx='360.79' cy='216' r='7' fill='%234a8a52'/%3E%3Ccircle cx='344.62' cy='216' r='7' fill='%234a8a52'/%3E%3Ccircle cx='394.1' cy='216' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='394.1' cy='216' r='16.9' fill='%23fff'/%3E%3Ccircle cx='402.19' cy='216' r='7' fill='%234a8a52'/%3E%3Ccircle cx='386.02' cy='216' r='7' fill='%234a8a52'/%3E%3Ccircle cx='435.5' cy='216' r='18.2' fill='%238a8a8a'/%3E%3Ccircle cx='435.5' cy='216' r='16.9' fill='%23fff'/%3E%3Ccircle cx='443.58' cy='216' r='7' fill='%234a8a52'/%3E%3Ccircle cx='427.42' cy='216' r='7' fill='%234a8a52'/%3E%3Ctext x='372' y='262' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3 + 2 + 2 + 2%3C/text%3E%3Ccircle cx='583.9' cy='136' r='27.3' fill='%238a8a8a'/%3E%3Ccircle cx='583.9' cy='136' r='26' fill='%23fff'/%3E%3Ccircle cx='569.2' cy='127.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='583.9' cy='127.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='598.6' cy='127.91' r='7' fill='%234a8a52'/%3E%3Ccircle cx='569.2' cy='144.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='583.9' cy='144.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='598.6' cy='144.09' r='7' fill='%234a8a52'/%3E%3Ccircle cx='635.8' cy='136' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='635.8' cy='136' r='18.3' fill='%23fff'/%3E%3Ccircle cx='635.8' cy='126.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='643.95' cy='140.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='627.65' cy='140.7' r='7' fill='%234a8a52'/%3E%3Ctext x='606' y='182' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E6 + 3%3C/text%3E%3Cline x1='200' y1='108' x2='267.15' y2='72.66' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='276,68 268.57,77.5 263.96,68.74' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='200' y1='164' x2='267.15' y2='199.34' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='276,204 263.96,203.26 268.57,194.5' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='462' y1='68' x2='529.15' y2='103.34' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='538,108 525.96,107.26 530.57,98.5' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='462' y1='204' x2='529.15' y2='168.66' stroke='%232b2b2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpolygon points='538,164 530.57,173.5 525.96,164.74' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='206' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Etwos first%3C/text%3E%3Ctext x='206' y='222' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eones first%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Nine marbles. Whether the twos
+or the ones are pushed first, both roads end at 6 + 3.</figcaption>
+</figure>
+<p>Here both came to the same end. To see that it is always so, look at
+what can become of a heap. A heap of 1 can go into a heap of 3, this one
+into a heap of 9, and then 27. A heap of 2 can go into 6, then 18. These
+sizes form a <strong>family</strong>, and the smallest of them cannot be
+shared by three.</p>
+<table>
+<thead>
+<tr>
+<th>Smallest heap of the family</th>
+<th>The others</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>3, 9, 27 and so on, each three times as large as the one before</td>
+</tr>
+<tr>
+<td>2</td>
+<td>6, 18, 54 and so on</td>
+</tr>
+<tr>
+<td>4</td>
+<td>12, 36, 108 and so on</td>
+</tr>
+<tr>
+<td>5</td>
+<td>15, 45, 135 and so on</td>
+</tr>
+</tbody>
+</table>
+<p>Three equal heaps are of the same family, and the new heap is of this
+family again. So the families never mix, and each family keeps its
+number of marbles from the beginning to the end.</p>
+<p>Suppose that the family of 1 has 14 marbles. At the end it may have
+no size three times. How many 1s are there then? All other heaps of the
+family, the 3s, 9s and 27s, hold a number of marbles that three can
+share, and there are at most two 1s. So the 1s must be what is left over
+when 14 is shared by three, and that is 2.</p>
+<figure>
+<img alt="Figure 6. Fourteen marbles in the family of 1. Two 1s must stay, because there are at most two. Of the four threes one must stay, and the other three make a 9." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 312' width='700' height='312' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFourteen heaps of 1 with four rings around three each, then four heaps of 3 with one ring around three, then one heap of 9, one of 3 and two of 1%3C/title%3E%3Crect width='700' height='312' fill='%23fff'/%3E%3Ctext x='30' y='32' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Efourteen 1s: four threes and 2 over%3C/text%3E%3Ccircle cx='43.3' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='43.3' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='43.3' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='77.9' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='77.9' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='77.9' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='112.5' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='112.5' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='112.5' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='147.1' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='147.1' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='147.1' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='181.7' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='181.7' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='181.7' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='216.3' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='216.3' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='216.3' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='250.9' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='250.9' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='250.9' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='285.5' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='285.5' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='285.5' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='320.1' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='320.1' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='320.1' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='354.7' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='354.7' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='354.7' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='389.3' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='389.3' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='389.3' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='423.9' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='423.9' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='423.9' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='458.5' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='458.5' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='458.5' cy='66' r='7' fill='%234a8a52'/%3E%3Ccircle cx='493.1' cy='66' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='493.1' cy='66' r='12' fill='%23fff'/%3E%3Ccircle cx='493.1' cy='66' r='7' fill='%234a8a52'/%3E%3Crect x='28' y='48.7' width='99.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Crect x='131.8' y='48.7' width='99.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Crect x='235.6' y='48.7' width='99.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Crect x='339.4' y='48.7' width='99.8' height='34.6' rx='17.299999999999997' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='518.4' y='71' fill='%23b4442e' text-anchor='start' font-size='15'%3E%E2%86%90 must stay: 1 + 1%3C/text%3E%3Ctext x='30' y='124' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Efour 3s: one three of them and 1 over%3C/text%3E%3Ccircle cx='49.6' cy='158' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='49.6' cy='158' r='18.3' fill='%23fff'/%3E%3Ccircle cx='49.6' cy='148.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='57.75' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='41.45' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='96.8' cy='158' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='96.8' cy='158' r='18.3' fill='%23fff'/%3E%3Ccircle cx='96.8' cy='148.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='104.95' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='88.65' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='144' cy='158' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='144' cy='158' r='18.3' fill='%23fff'/%3E%3Ccircle cx='144' cy='148.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='152.15' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='135.85' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='191.2' cy='158' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='191.2' cy='158' r='18.3' fill='%23fff'/%3E%3Ccircle cx='191.2' cy='148.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='199.35' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='183.05' cy='162.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='232.1' cy='158' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='232.1' cy='158' r='12' fill='%23fff'/%3E%3Ccircle cx='232.1' cy='158' r='7' fill='%234a8a52'/%3E%3Ccircle cx='266.7' cy='158' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='266.7' cy='158' r='12' fill='%23fff'/%3E%3Ccircle cx='266.7' cy='158' r='7' fill='%234a8a52'/%3E%3Crect x='28' y='134.4' width='137.6' height='47.2' rx='23.599999999999998' fill='None' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4'/%3E%3Ctext x='292' y='163' fill='%23b4442e' text-anchor='start' font-size='15'%3E%E2%86%90 must stay: 3 + 1 + 1%3C/text%3E%3Ctext x='30' y='224' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3Ethe end: 9 + 3 + 1 + 1%3C/text%3E%3Ccircle cx='60.8' cy='264' r='30.8' fill='%238a8a8a'/%3E%3Ccircle cx='60.8' cy='264' r='29.5' fill='%23fff'/%3E%3Ccircle cx='46.1' cy='249.3' r='7' fill='%234a8a52'/%3E%3Ccircle cx='60.8' cy='249.3' r='7' fill='%234a8a52'/%3E%3Ccircle cx='75.5' cy='249.3' r='7' fill='%234a8a52'/%3E%3Ccircle cx='46.1' cy='264' r='7' fill='%234a8a52'/%3E%3Ccircle cx='60.8' cy='264' r='7' fill='%234a8a52'/%3E%3Ccircle cx='75.5' cy='264' r='7' fill='%234a8a52'/%3E%3Ccircle cx='46.1' cy='278.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='60.8' cy='278.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='75.5' cy='278.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='119.2' cy='264' r='19.6' fill='%238a8a8a'/%3E%3Ccircle cx='119.2' cy='264' r='18.3' fill='%23fff'/%3E%3Ccircle cx='119.2' cy='254.59' r='7' fill='%234a8a52'/%3E%3Ccircle cx='127.35' cy='268.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='111.05' cy='268.7' r='7' fill='%234a8a52'/%3E%3Ccircle cx='160.1' cy='264' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='160.1' cy='264' r='12' fill='%23fff'/%3E%3Ccircle cx='160.1' cy='264' r='7' fill='%234a8a52'/%3E%3Ccircle cx='194.7' cy='264' r='13.3' fill='%238a8a8a'/%3E%3Ccircle cx='194.7' cy='264' r='12' fill='%23fff'/%3E%3Ccircle cx='194.7' cy='264' r='7' fill='%234a8a52'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Fourteen marbles in the family
+of 1. Two 1s must stay, because there are at most two. Of the four
+threes one must stay, and the other three make a 9.</figcaption>
+</figure>
+<p>The other 12 marbles make four threes. A heap of 9 uses up three of
+these threes, and there are at most two 3s. So the number of 3s is what
+is left over when 4 is shared by three, and that is 1. What remains is
+one heap of 9. So the end is
+<span class="keep"><span class="tex">9+3+1+1</span>,</span>
+and there is no other. Any number of marbles can be treated in the same
+way, step by step, and in the family of 2 one counts in twos instead of
+ones. <strong>At each step there is nothing to choose.</strong> So the
+end does not depend on who pushes first.</p>
+<p>This also shows that both round trips come home, for any number of
+marbles. Begin with a way of Oliver’s, push, and share out again. Each
+family has its old marbles, and they lie in the smallest heaps of the
+family, as they did at the beginning. Begin with a way of Alice’s, share
+out, and push. Each family has its old marbles, and there is only one
+end without three equal heaps. So it is the way from which one began.
+The two lists are equally long, always.</p>
+<table>
+<thead>
+<tr>
+<th>Marbles</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ways in Oliver’s list</td>
+<td>5</td>
+<td>7</td>
+<td>9</td>
+<td>13</td>
+<td>16</td>
+<td>22</td>
+</tr>
+<tr>
+<td>Ways in Alice’s list</td>
+<td>5</td>
+<td>7</td>
+<td>9</td>
+<td>13</td>
+<td>16</td>
+<td>22</td>
+</tr>
+</tbody>
+</table>
+<p>These numbers come from lists that were written out in full. The
+machine does not tell us the 22. It only tells us that the 22 must stand
+there twice.</p>
+<h2 id="what-a-machine-must-have">What a machine must have</h2>
+<p>You may look for such a machine if two lists with quite different
+rules turn out equally long again and again. Tale 7.5 of volume D1,
+“Only Odd Coins, or No Coin Twice”, had such a case: as many ways with
+odd coins only as with coins that are all different. There one pushes
+two equal coins together instead of three.</p>
+<p>But “again and again” is only a hint. Suppose that Oliver had been
+lazy and had said: no heap of 3, and no heap of 6. Up to eight marbles
+this is the same as his real rule, and the lists agree eight times in a
+row. With nine marbles the heap of 9 gets through. Then he has 17 ways,
+and Alice has 16.</p>
+<p>And not each machine has a way back. Let us push <strong>two</strong>
+equal heaps together, as long as there are two, and begin with Oliver’s
+seven ways.</p>
+<figure>
+<img alt="Figure 7. The machine that pushes two equal heaps together. Six of the seven ways end at 4 + 2, and from there nobody can tell where they came from." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 384%22 width=%22700%22 height=%22384%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3ESeven ways on the left. Six arrows end at 4+2 and one at 5+1%3C/title%3E%3Crect width=%22700%22 height=%22384%22 fill=%22%23fff%22/%3E%3Ctext x=%22160%22 y=%2226%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3EOliver's seven ways%3C/text%3E%3Ctext x=%22560%22 y=%2226%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2216%22 font-weight=%22600%22%3Ewhere the machine stops%3C/text%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%2219%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%2217.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22262%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22270.76%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22253.24%22 cy=%2270.76%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22253.24%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22270.76%22 cy=%2253.24%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%2262%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22231%22 y=%2267%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E5 + 1%3C/text%3E%3Cline x1=%22314%22 y1=%2262%22 x2=%22460%22 y2=%2262%22 stroke=%22%238a8a8a%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,62 459,66.95 459,57.05%22 fill=%22%238a8a8a%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22258.5%22 cy=%22108%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22258.5%22 cy=%22108%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22264.29%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22252.71%22 cy=%22113.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22252.71%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22264.29%22 cy=%22102.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22291%22 cy=%22108%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22291%22 cy=%22108%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22296.77%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22285.23%22 cy=%22108%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22231%22 y=%22113%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E4 + 2%3C/text%3E%3Cline x1=%22314%22 y1=%22108%22 x2=%22462.33%22 y2=%22232.08%22 stroke=%22%23b4442e%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,238.5 458.39,235.24 464.74,227.65%22 fill=%22%23b4442e%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22242.5%22 cy=%22154%22 r=%2215.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22242.5%22 cy=%22154%22 r=%2214.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.29%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22236.71%22 cy=%22159.79%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22236.71%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.29%22 cy=%22148.21%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22154%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22215%22 y=%22159%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E4 + 1 + 1%3C/text%3E%3Cline x1=%22314%22 y1=%22154%22 x2=%22461.28%22 y2=%22236.61%22 stroke=%22%23b4442e%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,241.5 457.98,240.44 462.83,231.8%22 fill=%22%23b4442e%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22231%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22231%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22236.78%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.22%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22261%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22261%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22266.77%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22255.22%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22291%22 cy=%22200%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22291%22 cy=%22200%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22296.77%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22285.23%22 cy=%22200%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22206%22 y=%22205%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 2 + 2%3C/text%3E%3Cline x1=%22314%22 y1=%22200%22 x2=%22460.38%22 y2=%22241.76%22 stroke=%22%23b4442e%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,244.5 458.06,246.24 460.78,236.72%22 fill=%22%23b4442e%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22215%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22215%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22220.78%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22209.22%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22245%22 cy=%22246%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22245%22 cy=%22246%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22250.78%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22239.22%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22246%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22190%22 y=%22251%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 2 + 1 + 1%3C/text%3E%3Cline x1=%22314%22 y1=%22246%22 x2=%22460%22 y2=%22247.4%22 stroke=%22%23b4442e%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,247.5 458.95,252.34 459.05,242.44%22 fill=%22%23b4442e%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22199%22 cy=%22292%22 r=%2213%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22199%22 cy=%22292%22 r=%2211.7%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22204.78%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22193.22%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22225.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22292%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22174%22 y=%22297%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E2 + 1 + 1 + 1 + 1%3C/text%3E%3Cline x1=%22314%22 y1=%22292%22 x2=%22460.34%22 y2=%22253.07%22 stroke=%22%23b4442e%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,250.5 460.64,258.11 458.1,248.54%22 fill=%22%23b4442e%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22179.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22202.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22225.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22248.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22271.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%229.5%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%228.2%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22294.5%22 cy=%22338%22 r=%225%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22158%22 y=%22343%22 fill=%22%232b2b2b%22 text-anchor=%22end%22 font-size=%2215%22%3E1 + 1 + 1 + 1 + 1 + 1%3C/text%3E%3Cline x1=%22314%22 y1=%22338%22 x2=%22461.21%22 y2=%22258.26%22 stroke=%22%23b4442e%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22470,253.5 462.69,263.09 457.97,254.39%22 fill=%22%23b4442e%22 fill-opacity=%221%22/%3E%3Ccircle cx=%22512.6%22 cy=%2262%22 r=%2226.6%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22512.6%22 cy=%2262%22 r=%2225.3%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22512.6%22 cy=%2262%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22524.87%22 cy=%2274.27%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22500.33%22 cy=%2274.27%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22500.33%22 cy=%2249.73%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22524.87%22 cy=%2249.73%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22557.5%22 cy=%2262%22 r=%2213.3%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22557.5%22 cy=%2262%22 r=%2212%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22557.5%22 cy=%2262%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22600%22 y=%2267%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2216%22 font-weight=%22600%22%3E5 + 1%3C/text%3E%3Ccircle cx=%22507.7%22 cy=%22246%22 r=%2221.7%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22507.7%22 cy=%22246%22 r=%2220.4%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22515.81%22 cy=%22254.11%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22499.59%22 cy=%22254.11%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22499.59%22 cy=%22237.89%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22515.81%22 cy=%22237.89%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22552.6%22 cy=%22246%22 r=%2218.2%22 fill=%22%238a8a8a%22/%3E%3Ccircle cx=%22552.6%22 cy=%22246%22 r=%2216.9%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22560.69%22 cy=%22246%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ccircle cx=%22544.51%22 cy=%22246%22 r=%227%22 fill=%22%234a8a52%22/%3E%3Ctext x=%22600%22 y=%22251%22 fill=%22%232b2b2b%22 text-anchor=%22start%22 font-size=%2216%22 font-weight=%22600%22%3E4 + 2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The machine that pushes two
+equal heaps together. Six of the seven ways end at 4 + 2, and from there
+nobody can tell where they came from.</figcaption>
+</figure>
+<p>It runs just as well and always stops. But 1, 2 and 4 are now one
+family, and Oliver’s list does not only have the smallest heaps of it.
+So the way back is lost. All one can still say is that there are
+<strong>at most</strong> as many ends as beginnings: here 2 ends from 7
+ways.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. The round trip of the tale, with the three facts that it stands on." src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 700 268%22 width=%22700%22 height=%22268%22 role=%22img%22 font-family=%22Helvetica, Arial, Liberation Sans, sans-serif%22%3E%3Ctitle%3EA round trip between the two lists, and three facts below it%3C/title%3E%3Crect width=%22700%22 height=%22268%22 fill=%22%23fff%22/%3E%3Crect x=%2220%22 y=%2224%22 width=%22190%22 height=%22104%22 rx=%2210%22 fill=%22%23f5f1e8%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%22115%22 y=%2256%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2217%22 font-weight=%22600%22%3EOliver's list%3C/text%3E%3Ctext x=%22115%22 y=%2284%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Eonly the smallest%3C/text%3E%3Ctext x=%22115%22 y=%22106%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Eheaps of a family%3C/text%3E%3Crect x=%22490%22 y=%2224%22 width=%22190%22 height=%22104%22 rx=%2210%22 fill=%22%23e6e6e6%22 fill-opacity=%221%22 stroke=%22%232b2b2b%22 stroke-width=%221.5%22/%3E%3Ctext x=%22585%22 y=%2256%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2217%22 font-weight=%22600%22%3EAlice's list%3C/text%3E%3Ctext x=%22585%22 y=%2284%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Eno size%3C/text%3E%3Ctext x=%22585%22 y=%22106%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Ethree times%3C/text%3E%3Cline x1=%22218%22 y1=%2254%22 x2=%22472%22 y2=%2254%22 stroke=%22%23d9730d%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpolygon points=%22482,54 471,58.95 471,49.05%22 fill=%22%23d9730d%22 fill-opacity=%221%22/%3E%3Ctext x=%22350%22 y=%2242%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Epush three equal heaps%3C/text%3E%3Cline x1=%22482%22 y1=%22100%22 x2=%22228%22 y2=%22100%22 stroke=%22%232b2b2b%22 stroke-width=%222.4%22 stroke-linecap=%22round%22 stroke-dasharray=%226 4%22/%3E%3Cpolygon points=%22218,100 229,95.05 229,104.95%22 fill=%22%232b2b2b%22 fill-opacity=%221%22/%3E%3Ctext x=%22350%22 y=%22124%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Eshare out in three%3C/text%3E%3Crect x=%2220%22 y=%22176%22 width=%22212%22 height=%2272%22 rx=%2210%22 fill=%22%23fff%22 fill-opacity=%221%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22/%3E%3Ctext x=%22126%22 y=%22206%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3EIt stops: each push%3C/text%3E%3Ctext x=%22126%22 y=%22228%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Etakes two heaps away%3C/text%3E%3Crect x=%22244%22 y=%22176%22 width=%22212%22 height=%2272%22 rx=%2210%22 fill=%22%23fff%22 fill-opacity=%221%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22/%3E%3Ctext x=%22350%22 y=%22206%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3EFamilies keep their%3C/text%3E%3Ctext x=%22350%22 y=%22228%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Enumber of marbles%3C/text%3E%3Crect x=%22468%22 y=%22176%22 width=%22212%22 height=%2272%22 rx=%2210%22 fill=%22%23fff%22 fill-opacity=%221%22 stroke=%22%238a8a8a%22 stroke-width=%221.5%22/%3E%3Ctext x=%22574%22 y=%22206%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3EIn each family only%3C/text%3E%3Ctext x=%22574%22 y=%22228%22 fill=%22%232b2b2b%22 text-anchor=%22middle%22 font-size=%2215%22%3Eone end is possible%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. The round trip of the tale,
+with the three facts that it stands on.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Who Goes First?</strong></p>
+<div class="line-block">The twos may go before the ones,<br>
+    The ones before the twos.<br>
+They never mix, and so the end<br>
+    Is nobody’s to choose.<br>
+<br>
+But push by twos, and six old ways<br>
+    Will end as four and two.<br>
+Then ask that way from where it came:<br>
+    It has not got a clue.</div>
+</div>
+<p>The mirror cleaner drank her tea and took her saucers back. Two
+couples stood in a row before the largest mirror and looked at
+themselves. Then they changed places and looked again, and they meant to
+go on until they had tried every order. Is there more often a couple
+side by side, or more often none? This time there is a step in one
+direction only, and no machine that brings everybody back. Is half a
+pairing worth anything?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Partition.</strong> A <strong>partition</strong> of a whole
+number
+<span class="tex">n</span>
+is a way to write
+<span class="tex">n</span>
+as a sum of positive whole numbers, called <strong>parts</strong>. The
+order of the parts does not count.</p>
+<p><strong>Glaisher’s theorem.</strong> Let
+<span class="keep"><span class="tex">k\ge2</span>.</span>
+The partitions of
+<span class="tex">n</span>
+in which no part can be divided by
+<span class="tex">k</span>
+are as many as the partitions of
+<span class="tex">n</span>
+in which no part comes
+<span class="tex">k</span>
+times or more.</p>
+</blockquote>
+<p>How to read it: a partition is a way to put
+<span class="tex">n</span>
+marbles into heaps, and the parts are the sizes of the heaps. In our
+tale
+<span class="tex">n=6</span>
+and
+<span class="keep"><span class="tex">k=3</span>.</span>
+For other
+<span class="tex">k</span>
+the machine pushes
+<span class="tex">k</span>
+equal heaps together, and the family of a size
+<span class="tex">p</span>
+is
+<span class="keep"><span class="tex">p</span>,</span>
+<span class="keep"><span class="tex">pk</span>,</span>
+<span class="tex">pk^2</span>
+and so on, where
+<span class="tex">p</span>
+cannot be divided by
+<span class="keep"><span class="tex">k</span>.</span>
+If a family has
+<span class="tex">m</span>
+times
+<span class="tex">p</span>
+marbles, one writes
+<span class="tex">m</span>
+with the digits of base
+<span class="keep"><span class="tex">k</span>:</span></p>
+<div class="tex-d">m=d_0+d_1k+d_2k^2+\cdots,\quad 0\le d_j&lt;k</div>
+<p>Here
+<span class="tex">d_j</span>
+is the number of heaps of the size
+<span class="tex">pk^j</span>
+at the end. For
+<span class="tex">14</span>
+and
+<span class="tex">k=3</span>
+this is
+<span class="keep"><span class="tex">14=2+1\cdot3+1\cdot9</span>.</span>
+Each number has only one such form, and that is the reason why nobody
+can choose the end.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lines in the order of the list</td>
+<td>The seventh marble</td>
+<td>See that such lines use the equal length and do not explain it</td>
+</tr>
+<tr>
+<td>The machine</td>
+<td>Three saucers become one</td>
+<td>Find a partner from the heaps alone</td>
+</tr>
+<tr>
+<td>The way back</td>
+<td>A 6 is shared out into three 2s</td>
+<td>Show that two lists are equally long</td>
+</tr>
+<tr>
+<td>Families</td>
+<td>1, 3, 9 and 2, 6, 18</td>
+<td>Show that the order of the pushing does not matter</td>
+</tr>
+<tr>
+<td>No way back</td>
+<td>Six ways end at
+<span class="tex">4+2</span></td>
+<td>Know that only “at most” is left</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Where does the machine bring
+<span class="keep"><span class="tex">4+4+4+1+1+1+1</span>?</span></li>
+<li>Alice has
+<span class="keep"><span class="tex">9+6+1</span>.</span>
+Which way of Oliver’s is the partner?</li>
+<li>Somebody allows no heap that two people can share, and somebody else
+allows no two equal heaps. Write both lists for six marbles. How many
+are there?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Three 4s make a 12, and three of the four 1s make a 3. The end is
+<span class="keep"><span class="tex">12+3+1</span>.</span></li>
+<li>The 9 gives three 3s, and these give nine 1s. The 6 gives three 2s.
+Together with the single 1 this is
+<span class="tex">2+2+2</span>
+and ten heaps of 1.</li>
+<li>Four in each list. The first has
+<span class="keep"><span class="tex">5+1</span>,</span>
+<span class="keep"><span class="tex">3+3</span>,</span>
+<span class="tex">3+1+1+1</span>
+and six heaps of 1. The second has
+<span class="keep"><span class="tex">6</span>,</span>
+<span class="keep"><span class="tex">5+1</span>,</span>
+<span class="tex">4+2</span>
+and
+<span class="keep"><span class="tex">3+2+1</span>.</span>
+In this order the partners are
+<span class="tex">5+1</span>
+and
+<span class="keep"><span class="tex">5+1</span>,</span>
+<span class="tex">3+3</span>
+and
+<span class="keep"><span class="tex">6</span>,</span>
+<span class="tex">3+1+1+1</span>
+and
+<span class="keep"><span class="tex">3+2+1</span>,</span>
+six 1s and
+<span class="keep"><span class="tex">4+2</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A collector.</strong> James Whitbread Lee Glaisher, after
+whom the theorem is named, wrote over 400 articles on mathematics,
+astronomy and their history. He also collected old pottery, first from
+Delft and then from England. Forsyth, who wrote about his life, tells
+how it filled his rooms, even the bedroom, then some more rooms at the
+top of his staircase, and then a sort of warehouse that he had
+hired.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “James Whitbread Lee
+Glaisher”, MacTutor, University of St Andrews.</p>
+</div>
+<p><strong>Two ways to pair the same lists.</strong> For odd parts and
+different parts there are two well-known pairings. One is by Glaisher,
+and it is our machine for
+<span class="keep"><span class="tex">k=2</span>.</span>
+The other one is by James Joseph Sylvester, and it works with a drawing
+of the heaps. The two do not make the same pairs. Sylvester remarked
+that a pairing is “rather a creation of the mind than a property
+inherent in the things associated”.</p>
+<div class="source">
+<p>Source: I. Pak, “Partition Bijections, a Survey”, in the notes at the
+end, where Sylvester is quoted.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D11/07-03/">← 7.3 Who Dances Alone?</a><a href="/tales/read/D11/">The tales of D11</a><a rel="next" href="/tales/read/D11/07-05/">7.5 Side by Side →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

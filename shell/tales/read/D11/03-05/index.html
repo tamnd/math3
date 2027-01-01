@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Until Every Coin Is Tails: Math 3.0 Tales</title>
+<meta name="description" content="Until Every Coin Is Tails, a tale of Math 3.0. The Contest Arcade, chapter 3: The Marble Run.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/D11/03-05/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/D11/03-05/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/D11/03-05/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/D11/03-05/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/D11/03-05/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/D11/">D11 · The Contest Arcade</a> · Chapter 3. The Marble Run</p>
+<h1>Until Every Coin Is Tails</h1>
+</header>
+<div class="motto">
+<p>Nobody has ever asked me how I wanted to be boiled.</p>
+<p>An egg, at the fourth minute</p>
+</div>
+<p>Corbren boils his eggs by three coins. The salt in the air has eaten
+the hands of every clock on the pier, but it can do nothing to
+coins.</p>
+<p>The coins lie in a row on the window sill above the little stove, and
+they have places that are counted from the left: 1, 2, 3. Once in a
+minute a marble comes round on its long way through the hall and rings a
+bell. Each time it rings, Corbren makes one move.</p>
+<p><strong>Count the coins that show heads. If there are
+<span class="tex">k</span>
+of them, turn over the coin at place
+<span class="keep"><span class="tex">k</span>.</span>
+If no coin shows heads, the egg is done.</strong> There are never more
+heads than coins, so there is always a coin at place
+<span class="keep"><span class="tex">k</span>.</span></p>
+<figure>
+<img alt="Figure 1. One move. Two coins show heads (H), so the coin at place 2 is turned. Now it shows tails (T)." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree coins T, H, H; the coin at place 2 is turned and the row is T, T, H%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Ccircle cx='90.0' cy='86.0' r='28' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='90' y='92' fill='%232b2b2b' text-anchor='middle' font-size='17'%3ET%3C/text%3E%3Cellipse cx='170' cy='86' rx='33' ry='33' fill='none' stroke='%23d9730d' stroke-width='3'/%3E%3Ccircle cx='170.0' cy='86.0' r='28' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='170' y='92' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='250.0' cy='86.0' r='28' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='250' y='92' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ctext x='90' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='170' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Ctext x='250' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Ctext x='50' y='146' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eplace%3C/text%3E%3Ccircle cx='450.0' cy='86.0' r='28' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='450' y='92' fill='%232b2b2b' text-anchor='middle' font-size='17'%3ET%3C/text%3E%3Ccircle cx='530.0' cy='86.0' r='28' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='530' y='92' fill='%232b2b2b' text-anchor='middle' font-size='17'%3ET%3C/text%3E%3Ccircle cx='610.0' cy='86.0' r='28' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='610' y='92' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ctext x='450' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='530' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Ctext x='610' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cline x1='308' y1='86' x2='384' y2='86' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='394,86 383,90.95 383,81.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='170' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etwo heads, so k = 2%3C/text%3E%3Ctext x='350' y='190' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eturn the coin at place 2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. One move. Two coins show heads
+(H), so the coin at place 2 is turned. Now it shows tails
+(T).</figcaption>
+</figure>
+<p>On that day there were to be three eggs, and Professor Abel had asked
+for a hard one. The day before, Corbren had laid down the coins just as
+they came out of his pocket, and the professor’s egg had run across his
+notes.</p>
+<p>Lay three coins in a row and try it. Does it stop from each start?
+And how many minutes does it take?</p>
+<h2 id="an-egg-for-six-minutes">An egg for six minutes</h2>
+<p>Alice laid the first coin with tails up and the other two with heads
+up,
+<span class="keep"><span class="tex">\text{THH}</span>.</span>
+The egg went into the water, and they wrote down the coins after each
+bell.</p>
+<table>
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Minute</th>
+<th>Coins</th>
+<th>Heads,
+<span class="tex">k</span></th>
+<th>The heads lie at</th>
+<th>Sum of these places,
+<span class="tex">P</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>THH</td>
+<td>2</td>
+<td>2, 3</td>
+<td>5</td>
+</tr>
+<tr>
+<td>1</td>
+<td>TTH</td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HTH</td>
+<td>2</td>
+<td>1, 3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>HHH</td>
+<td>3</td>
+<td>1, 2, 3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>HHT</td>
+<td>2</td>
+<td>1, 2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>5</td>
+<td>HTT</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>6</td>
+<td>TTT</td>
+<td>0</td>
+<td>none</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>After six minutes the egg was done. But how could they have known it
+before? The number of heads does not tell. It begins with
+<span class="keep"><span class="tex">2</span>,</span>
+and at the third minute it is
+<span class="keep"><span class="tex">3</span>,</span>
+more than at the start. Alice thought that a head far to the right might
+count for more, and so she added up the places. This sum also falls,
+rises and falls again, and after three minutes it is larger than it ever
+was.</p>
+<p>So they played all the eight rows that three coins can make. Each of
+them comes to an end, and together they make one picture, a river with
+one side arm.</p>
+<figure>
+<img alt="Figure 2. All eight rows, with one arrow for each move. The number below is the number of minutes until all coins show tails." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe eight rows of three coins; THH leads over six moves to TTT, and THT joins at HHT%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Cline x1='555' y1='74' x2='566' y2='74' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='574,74 565,78.05 565,69.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='461' y1='74' x2='472' y2='74' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='480,74 471,78.05 471,69.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='358' y1='162' x2='402.79' y2='118.93' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='410,112 405.5,123.19 398.64,116.06' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='367' y1='74' x2='378' y2='74' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='386,74 377,78.05 377,69.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='273' y1='74' x2='284' y2='74' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='292,74 283,78.05 283,69.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='179' y1='74' x2='190' y2='74' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='198,74 189,78.05 189,69.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='85' y1='74' x2='96' y2='74' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='104,74 95,78.05 95,69.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='576' y='56' width='72' height='36' rx='8' fill='%23e6e6e6' fill-opacity='1'/%3E%3Ccircle cx='589.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='589' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='612.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='612' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='635.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='635' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ctext x='612' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E0%3C/text%3E%3Crect x='482' y='56' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='495.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='495' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='518.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='518' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='541.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='541' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ctext x='518' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Crect x='388' y='56' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='401.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='401' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='424.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='424' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='447.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='447' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ctext x='424' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='294' y='168' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='307.0' cy='186.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='307' y='191' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='330.0' cy='186.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='330' y='191' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='353.0' cy='186.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='353' y='191' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ctext x='330' y='224' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E3%3C/text%3E%3Crect x='294' y='56' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='307.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='307' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='330.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='330' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='353.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='353' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ctext x='330' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E3%3C/text%3E%3Crect x='200' y='56' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='213.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='213' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='236.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='236' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='259.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='259' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ctext x='236' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Crect x='106' y='56' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='119.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='119' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='142.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='142' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='165.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='165' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ctext x='142' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E5%3C/text%3E%3Crect x='12' y='56' width='72' height='36' rx='8' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ccircle cx='25.0' cy='74.0' r='11' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='25' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14'%3ET%3C/text%3E%3Ccircle cx='48.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='48' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='71.0' cy='74.0' r='11' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='71' y='79' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3EH%3C/text%3E%3Ctext x='48' y='112' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E6%3C/text%3E%3Ctext x='624' y='112' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eminutes%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. All eight rows, with one arrow
+for each move. The number below is the number of minutes until all coins
+show tails.</figcaption>
+</figure>
+<p>If one may look at the river, everything is known:
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="tex">5</span>
+and
+<span class="tex">6</span>
+minutes,
+<span class="tex">24</span>
+together. So whoever throws his coins down with his eyes shut waits
+<span class="tex">24:8=3</span>
+minutes on average. But with four coins there are
+<span class="tex">16</span>
+rows and with ten coins
+<span class="keep"><span class="tex">1024</span>,</span>
+and nobody wants to draw all that for an egg. Can one read off the
+minutes from the row itself?</p>
+<h2 id="what-a-single-head-costs">What a single head costs</h2>
+<p>What they were looking for is a special monovariant: the number of
+minutes that are left. It falls by <strong>exactly one</strong> with
+each move, so one can use it as a clock. They knew what this clock had
+to show. They only did not know how to get it from the coins.</p>
+<p>They began with the rows that have one single head. At place 1 it
+takes
+<span class="tex">1</span>
+minute, at place 2 it takes
+<span class="tex">3</span>
+and at place 3 it takes
+<span class="keep"><span class="tex">5</span>.</span>
+These are the odd numbers, and the head at place
+<span class="tex">p</span>
+costs
+<span class="tex">2p-1</span>
+minutes.</p>
+<p>“Then the heads at 2 and 3 take three and five, which is eight,” said
+Oliver.</p>
+<p>It was six. So they compared the other rows too.</p>
+<table>
+<thead>
+<tr>
+<th>Coins</th>
+<th>Single heads would take</th>
+<th>It really takes</th>
+<th>Saved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HHT</td>
+<td><span class="tex">1+3=4</span></td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>HTH</td>
+<td><span class="tex">1+5=6</span></td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>THH</td>
+<td><span class="tex">3+5=8</span></td>
+<td>6</td>
+<td>2</td>
+</tr>
+<tr>
+<td>HHH</td>
+<td><span class="tex">1+3+5=9</span></td>
+<td>3</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>Two heads save two minutes, wherever they lie. Three heads save six,
+and among three heads there are three pairs: 1 and 2, 1 and 3, 2 and 3.
+So it looks as if each pair of heads saves two minutes.</p>
+<p>Why two? If the head at place 2 is alone, the run is THT, HHT, HTT,
+TTT. The coin at place 1 is turned up and later down again, and these
+are two of the three minutes. In THH the head at place 3 counts too, so
+<span class="tex">k</span>
+is
+<span class="tex">2</span>
+from the start, and the coin at place 2 is turned at once. The coin at
+place 1 is left alone, and two minutes are saved. Then the head at place
+3 takes its full five.</p>
+<figure>
+<img alt="Figure 3. What each head costs in minutes, and what the pairs save. Each arc joins a pair and saves two minutes." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour rows of coins with the prices 1, 3, 5 and an arc for each pair of heads%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Ccircle cx='66.0' cy='100.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='66' y='106' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='128.0' cy='100.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='128' y='106' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='190.0' cy='100.0' r='20' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='190' y='106' fill='%232b2b2b' text-anchor='middle' font-size='17'%3ET%3C/text%3E%3Cpath d='M66 76Q97.0 24 128 76' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' /%3E%3Ctext x='97' y='70' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%922%3C/text%3E%3Ctext x='66' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 min%3C/text%3E%3Ctext x='128' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 min%3C/text%3E%3Ctext x='234' y='86' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eprice: 4%3C/text%3E%3Ctext x='234' y='110' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esaved: 2%3C/text%3E%3Ctext x='234' y='136' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eit takes 2%3C/text%3E%3Ccircle cx='412.0' cy='100.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='412' y='106' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='474.0' cy='100.0' r='20' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='474' y='106' fill='%232b2b2b' text-anchor='middle' font-size='17'%3ET%3C/text%3E%3Ccircle cx='536.0' cy='100.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='536' y='106' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Cpath d='M412 76Q474.0 -24 536 76' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' /%3E%3Ctext x='474' y='46' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%922%3C/text%3E%3Ctext x='412' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 min%3C/text%3E%3Ctext x='536' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5 min%3C/text%3E%3Ctext x='580' y='86' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eprice: 6%3C/text%3E%3Ctext x='580' y='110' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esaved: 2%3C/text%3E%3Ctext x='580' y='136' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eit takes 4%3C/text%3E%3Ccircle cx='66.0' cy='286.0' r='20' fill='%23cfd3d6' stroke='%238a8a8a' stroke-width='1.8'/%3E%3Ctext x='66' y='292' fill='%232b2b2b' text-anchor='middle' font-size='17'%3ET%3C/text%3E%3Ccircle cx='128.0' cy='286.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='128' y='292' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='190.0' cy='286.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='190' y='292' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Cpath d='M128 262Q159.0 210 190 262' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' /%3E%3Ctext x='159' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%922%3C/text%3E%3Ctext x='128' y='330' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 min%3C/text%3E%3Ctext x='190' y='330' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5 min%3C/text%3E%3Ctext x='234' y='272' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eprice: 8%3C/text%3E%3Ctext x='234' y='296' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esaved: 2%3C/text%3E%3Ctext x='234' y='322' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eit takes 6%3C/text%3E%3Ccircle cx='412.0' cy='286.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='412' y='292' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='474.0' cy='286.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='474' y='292' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Ccircle cx='536.0' cy='286.0' r='20' fill='%23e8b64c' stroke='%238f6a17' stroke-width='1.8'/%3E%3Ctext x='536' y='292' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EH%3C/text%3E%3Cpath d='M412 262Q443.0 210 474 262' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' /%3E%3Ctext x='443' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%922%3C/text%3E%3Cpath d='M412 262Q474.0 162 536 262' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' /%3E%3Ctext x='474' y='232' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%922%3C/text%3E%3Cpath d='M474 262Q505.0 210 536 262' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' /%3E%3Ctext x='505' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%922%3C/text%3E%3Ctext x='412' y='330' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1 min%3C/text%3E%3Ctext x='474' y='330' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 min%3C/text%3E%3Ctext x='536' y='330' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5 min%3C/text%3E%3Ctext x='580' y='272' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eprice: 9%3C/text%3E%3Ctext x='580' y='296' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esaved: 6%3C/text%3E%3Ctext x='580' y='322' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eit takes 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. What each head costs in
+minutes, and what the pairs save. Each arc joins a pair and saves two
+minutes.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Price of Heads</strong></p>
+<div class="line-block">A head at Two will cost you three,<br>
+    A head at Three costs five.<br>
+“That’s eight,” I said. The egg said, “Six,<br>
+    If both of them arrive.”<br>
+<br>
+A head alone must pay in full<br>
+    And wait the minutes through.<br>
+But let a pair go arm in arm:<br>
+    The bill goes down by two.</div>
+</div>
+<p>Now this can be written shorter. If
+<span class="tex">k</span>
+heads have the sum of places
+<span class="keep"><span class="tex">P</span>,</span>
+then the single prices
+<span class="tex">2p-1</span>
+add up to
+<span class="keep"><span class="tex">2P-k</span>.</span>
+Each of the
+<span class="tex">k</span>
+heads forms a pair with each of the
+<span class="tex">k-1</span>
+others. If one counts like this, each pair is counted twice, and that is
+just right, because each pair saves two. So
+<span class="tex">k(k-1)=k^2-k</span>
+minutes are saved:</p>
+<div class="tex-d">(2P-k)-(k^2-k)=2P-k^2</div>
+<p>Twice the sum of the places, minus the square of the number of heads.
+At the start THH this is
+<span class="keep"><span class="tex">2\cdot5-2^2=6</span>.</span></p>
+<h2 id="why-it-is-one-less-each-time">Why it is one less each time</h2>
+<p>The formula fits eight rows. That is a good reason to believe in it,
+and it says nothing about a ninth row with four coins. So let us look at
+the move itself. Let
+<span class="tex">k</span>
+coins show heads, in a row of any length. The coin at place
+<span class="tex">k</span>
+is turned, and it shows either heads or tails.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>The coin at place
+<span class="tex">k</span>
+shows</th>
+<th><span class="tex">2P</span></th>
+<th><span class="tex">k^2</span></th>
+<th><span class="tex">2P-k^2</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>heads, and now tails</td>
+<td>falls by
+<span class="tex">2k</span></td>
+<td>becomes
+<span class="keep"><span class="tex">(k-1)^2</span>,</span>
+falls by
+<span class="tex">2k-1</span></td>
+<td>falls by 1</td>
+</tr>
+<tr>
+<td>tails, and now heads</td>
+<td>rises by
+<span class="tex">2k</span></td>
+<td>becomes
+<span class="keep"><span class="tex">(k+1)^2</span>,</span>
+rises by
+<span class="tex">2k+1</span></td>
+<td>falls by 1</td>
+</tr>
+</tbody>
+</table>
+<p>Why do the squares change like that? One can see it with a board of
+little squares.</p>
+<figure>
+<img alt="Figure 4. From 3 · 3 to 2 · 2 an edge of 5 squares goes away. From 2 · 2 to 3 · 3 an edge of 5 comes back. In general, the edge between k · k and the next smaller square has 2k − 1 squares." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA square of 3 by 3 and a square of 2 by 2, which differ by an edge of five small squares%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Crect x='120' y='166' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='120' y='120' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='120' y='74' width='42' height='42' rx='4' fill='%23d9730d' fill-opacity='0.85'/%3E%3Crect x='166' y='166' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='166' y='120' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='166' y='74' width='42' height='42' rx='4' fill='%23d9730d' fill-opacity='0.85'/%3E%3Crect x='212' y='166' width='42' height='42' rx='4' fill='%23d9730d' fill-opacity='0.85'/%3E%3Crect x='212' y='120' width='42' height='42' rx='4' fill='%23d9730d' fill-opacity='0.85'/%3E%3Crect x='212' y='74' width='42' height='42' rx='4' fill='%23d9730d' fill-opacity='0.85'/%3E%3Ctext x='188' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ek = 3%3C/text%3E%3Crect x='460' y='166' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='460' y='120' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='506' y='166' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='506' y='120' width='42' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.45'/%3E%3Crect x='552' y='166' width='42' height='42' rx='4' fill='none' stroke='%23d9730d' stroke-width='1.6' stroke-dasharray='5 4'/%3E%3Crect x='552' y='120' width='42' height='42' rx='4' fill='none' stroke='%23d9730d' stroke-width='1.6' stroke-dasharray='5 4'/%3E%3Crect x='552' y='74' width='42' height='42' rx='4' fill='none' stroke='%23d9730d' stroke-width='1.6' stroke-dasharray='5 4'/%3E%3Crect x='460' y='74' width='42' height='42' rx='4' fill='none' stroke='%23d9730d' stroke-width='1.6' stroke-dasharray='5 4'/%3E%3Crect x='506' y='74' width='42' height='42' rx='4' fill='none' stroke='%23d9730d' stroke-width='1.6' stroke-dasharray='5 4'/%3E%3Ctext x='528' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ek = 2%3C/text%3E%3Cline x1='284' y1='124' x2='426' y2='124' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='436,124 425,128.95 425,119.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='436' y1='150' x2='294' y2='150' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='284,150 295,145.05 295,154.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='360' y='110' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%925 or +5%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. From 3 · 3 to 2 · 2 an edge of
+5 squares goes away. From 2 · 2 to 3 · 3 an edge of 5 comes back. In
+general, the edge between k · k and the next smaller square has 2k − 1
+squares.</figcaption>
+</figure>
+<p>Take
+<span class="tex">k=3</span>
+and a head at place 3. Then
+<span class="tex">2P</span>
+falls by
+<span class="keep"><span class="tex">6</span>.</span>
+The square is taken away from
+<span class="keep"><span class="tex">2P</span>,</span>
+and it falls from
+<span class="tex">9</span>
+to
+<span class="keep"><span class="tex">4</span>,</span>
+so we take away
+<span class="tex">5</span>
+less than before. Together that is
+<span class="keep"><span class="tex">-6+5=-1</span>.</span>
+If there are tails at place 3, then
+<span class="tex">2P</span>
+rises by
+<span class="keep"><span class="tex">6</span>,</span>
+and the square rises from
+<span class="tex">9</span>
+to
+<span class="keep"><span class="tex">16</span>,</span>
+so we take away
+<span class="tex">7</span>
+more:
+<span class="keep"><span class="tex">6-7=-1</span>.</span>
+With any other
+<span class="tex">k</span>
+it is the same:
+<span class="tex">-2k+(2k-1)=-1</span>
+and
+<span class="keep"><span class="tex">2k-(2k+1)=-1</span>.</span>
+There is no third kind of move.</p>
+<p>Here is the run of the first egg once more.
+<span class="tex">2P</span>
+and
+<span class="tex">k^2</span>
+go up and down, and the last column only goes down.</p>
+<table>
+<thead>
+<tr>
+<th>Minute</th>
+<th>Coins</th>
+<th><span class="tex">2P</span></th>
+<th><span class="tex">k^2</span></th>
+<th><span class="tex">2P-k^2</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>THH</td>
+<td>10</td>
+<td>4</td>
+<td>6</td>
+</tr>
+<tr>
+<td>1</td>
+<td>TTH</td>
+<td>6</td>
+<td>1</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HTH</td>
+<td>8</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>HHH</td>
+<td>12</td>
+<td>9</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>HHT</td>
+<td>6</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>HTT</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>6</td>
+<td>TTT</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>One thing is still missing. Might the number fall past
+<span class="tex">0</span>
+while there are still heads in the row? No. If there are
+<span class="tex">k</span>
+heads, then their places are
+<span class="tex">k</span>
+different whole numbers from 1 on, so their sum is at least
+<span class="keep"><span class="tex">1+2+\cdots+k</span>.</span>
+Twice this sum is
+<span class="keep"><span class="tex">k(k+1)</span>,</span>
+as one sees in Figure 5. So
+<span class="tex">2P-k^2</span>
+is at least
+<span class="keep"><span class="tex">k^2+k-k^2=k</span>.</span>
+As long as a single head is there, the clock shows at least
+<span class="keep"><span class="tex">1</span>.</span></p>
+<figure>
+<img alt="Figure 5. Two equal stairs 1 + 2 + 3 + 4 fill a rectangle of 4 · 5. So twice the sum 1 + 2 + … + k is k(k + 1)." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo equal stairs of little squares that fill a rectangle of 4 by 5%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='240' y='168' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='240' y='124' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='240' y='80' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='240' y='36' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='284' y='168' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='284' y='124' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='284' y='80' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='284' y='36' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='328' y='168' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='328' y='124' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='328' y='80' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='328' y='36' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='372' y='168' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='372' y='124' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='372' y='80' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='372' y='36' width='40' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Crect x='416' y='168' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='416' y='124' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='416' y='80' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Crect x='416' y='36' width='40' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.6'/%3E%3Ctext x='350' y='236' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2 %C2%B7 (1 + 2 + 3 + 4) = 4 %C2%B7 5 = 20%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Two equal stairs 1 + 2 + 3 + 4
+fill a rectangle of 4 · 5. So twice the sum 1 + 2 + … + k is k(k +
+1).</figcaption>
+</figure>
+<p>So the clock falls by one each minute, it shows
+<span class="tex">0</span>
+only when all coins are tails, and it never stops before. <strong>It
+shows at the start exactly how many minutes it will take.</strong></p>
+<h2 id="four-coins-and-a-hard-egg">Four coins and a hard egg</h2>
+<p>Now Corbren could boil to order. For Alice he laid HTH, which is
+<span class="tex">2\cdot4-2^2=4</span>
+minutes, and a bell rang when the white was firm and the middle was
+still soft. The professor wanted ten minutes. Three coins never take
+more than six, so a fourth coin came out of the tea tin.</p>
+<figure>
+<img alt="Figure 6. All sixteen rows of four coins with their minutes. In each row the top coin is at place 1. The average is 5, and TTHH takes the longest time, 10." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESixteen bars for the rows of four coins, from 0 to 10 minutes%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cline x1='50' y1='262' x2='690' y2='262' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='42' y='267' fill='%232b2b2b' text-anchor='end' font-size='15'%3E0%3C/text%3E%3Cline x1='50' y1='222' x2='690' y2='222' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='42' y='227' fill='%232b2b2b' text-anchor='end' font-size='15'%3E2%3C/text%3E%3Cline x1='50' y1='182' x2='690' y2='182' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='42' y='187' fill='%232b2b2b' text-anchor='end' font-size='15'%3E4%3C/text%3E%3Cline x1='50' y1='142' x2='690' y2='142' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='42' y='147' fill='%232b2b2b' text-anchor='end' font-size='15'%3E6%3C/text%3E%3Cline x1='50' y1='102' x2='690' y2='102' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='42' y='107' fill='%232b2b2b' text-anchor='end' font-size='15'%3E8%3C/text%3E%3Cline x1='50' y1='62' x2='690' y2='62' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='42' y='67' fill='%232b2b2b' text-anchor='end' font-size='15'%3E10%3C/text%3E%3Crect x='58' y='262' width='30' height='0' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='73' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='73' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='73' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='73' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='97.5' y='242' width='30' height='20' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='112.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='112.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='112.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='112.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='137' y='222' width='30' height='40' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='152' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='152' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='152' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='152' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='176.5' y='202' width='30' height='60' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='191.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='191.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='191.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='191.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='216' y='202' width='30' height='60' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='231' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='231' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='231' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='231' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='255.5' y='182' width='30' height='80' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='270.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='270.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='270.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='270.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='295' y='182' width='30' height='80' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='310' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='310' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='310' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='310' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='334.5' y='162' width='30' height='100' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='349.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='349.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='349.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='349.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='374' y='162' width='30' height='100' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='389' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='389' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='389' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='389' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='413.5' y='142' width='30' height='120' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='428.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='428.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='428.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='428.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Crect x='453' y='142' width='30' height='120' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='468' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='468' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='468' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='468' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='492.5' y='122' width='30' height='140' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='507.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='507.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='507.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='507.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='532' y='122' width='30' height='140' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='547' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='547' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='547' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='547' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='571.5' y='102' width='30' height='160' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='586.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='586.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='586.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='586.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='611' y='82' width='30' height='180' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='626' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='626' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='626' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='626' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Crect x='650.5' y='62' width='30' height='200' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='665.5' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='665.5' y='303' fill='%232b2b2b' text-anchor='middle' font-size='15'%3ET%3C/text%3E%3Ctext x='665.5' y='322' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Ctext x='665.5' y='341' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3EH%3C/text%3E%3Cline x1='50' y1='162' x2='690' y2='162' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='8 5'/%3E%3Ctext x='60' y='153' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eaverage 5%3C/text%3E%3Ctext x='42' y='34' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eminutes%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. All sixteen rows of four coins
+with their minutes. In each row the top coin is at place 1. The average
+is 5, and TTHH takes the longest time, 10.</figcaption>
+</figure>
+<p>The row TTHH takes
+<span class="tex">2\cdot(3+4)-2^2=10</span>
+minutes. And how long does one wait for four coins that fall as they
+like? Look at the prices. Each head costs its
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">3</span>,</span>
+<span class="tex">5</span>
+or
+<span class="tex">7</span>
+minutes, and it is there in half of all rows. Each of the six pairs
+saves its two minutes only if both coins show heads, and this happens in
+a quarter of all rows. So the average is</p>
+<div class="tex-d">\tfrac12(1+3+5+7)-\tfrac14\cdot6\cdot2=8-3=5</div>
+<p>For three coins the same sum gives
+<span class="keep"><span class="tex">4.5-1.5=3</span>,</span>
+just as in the river.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<p>The sign for this tale is the question “how long”. If it is asked, a
+number that merely falls is not enough. Look for one that falls by
+exactly one and is
+<span class="tex">0</span>
+just at the end. One finds it by writing down the true number of moves
+for small cases and asking what it is made of.</p>
+<p>But there is not always such a clock. Think of a bag with one single
+ball with a 2, for which one may put in as many balls with a 1 as one
+likes. From this start there is a run with
+<span class="tex">1</span>
+move and a run with
+<span class="tex">101</span>
+moves. No number that is fixed at the start can be right for both.
+Corbren’s coins leave him no choice, and so each row has just one number
+of minutes.</p>
+<figure>
+<img alt="Figure 7. How the clock was found, and how it was checked. The last box is the condition that is easily forgotten." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive steps: two first tries, all small rows, price and discount, each kind of move, one time only%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo first tries%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eboth rise and fall%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAll small rows%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe true minutes%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPrice and discount%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2P %E2%88%92 k%C2%B2%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEach kind of move%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eexactly one less%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne time only%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eor there is no clock%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. How the clock was found, and
+how it was checked. The last box is the condition that is easily
+forgotten.</figcaption>
+</figure>
+<p>The professor’s egg came out of the water after ten minutes. It
+rolled off the table, bounced twice, and remained whole. He was very
+pleased with it.</p>
+<p>Alice collected the coins from the sill. All sixteen rows had run to
+the same end, and only the time was different. What if a thing could
+come to rest in many different places? Could one say at the start
+where?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>The rule.</strong> In a row of
+<span class="tex">n</span>
+coins,
+<span class="tex">k</span>
+coins show heads. If
+<span class="keep"><span class="tex">k\ge1</span>,</span>
+the coin at place
+<span class="tex">k</span>
+is turned over. If
+<span class="keep"><span class="tex">k=0</span>,</span>
+it is the end.</p>
+<p><strong>The clock.</strong> Let
+<span class="tex">P</span>
+be the sum of the places with heads. Each move makes
+<span class="tex">2P-k^2</span>
+smaller by exactly
+<span class="keep"><span class="tex">1</span>:</span></p>
+<div class="tex-d">-2k+(2k-1)=-1,\qquad +2k-(2k+1)=-1</div>
+<p><strong>The floor.</strong> From
+<span class="tex">P\ge1+2+\cdots+k=\frac{k(k+1)}2</span>
+comes
+<span class="keep"><span class="tex">2P-k^2\ge k</span>.</span>
+So the clock shows
+<span class="tex">0</span>
+only at the end, and at the start it shows the number of moves.</p>
+<p><strong>On average</strong> over all
+<span class="tex">2^n</span>
+rows it takes
+<span class="tex">\dfrac{n(n+1)}4</span>
+moves.</p>
+</blockquote>
+<p>The average comes as in the story: half of
+<span class="keep"><span class="tex">1+3+\cdots+(2n-1)=n^2</span>,</span>
+minus a quarter of
+<span class="keep"><span class="tex">n(n-1)</span>,</span>
+because
+<span class="tex">\frac{n(n-1)}2</span>
+pairs save two moves each.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A number that falls by exactly one</td>
+<td>The bell in each minute</td>
+<td>Know when it ends, and not only that it ends</td>
+</tr>
+<tr>
+<td>Small cases first</td>
+<td>A river with eight rows</td>
+<td>Find out what the clock must show</td>
+</tr>
+<tr>
+<td>Price and discount</td>
+<td>1, 3, 5 minutes, and each pair saves two</td>
+<td>Build the formula from simple pieces</td>
+</tr>
+<tr>
+<td>Check both kinds of moves</td>
+<td>An edge of little squares</td>
+<td>Turn a good guess into a proof</td>
+</tr>
+<tr>
+<td>Zero only at the end</td>
+<td>Two equal stairs</td>
+<td>Be sure that the clock does not stop too early</td>
+</tr>
+<tr>
+<td>One time for each start</td>
+<td>The bag with one 2</td>
+<td>See when no such clock can exist</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>How many minutes does HTHT take? Calculate first, and then play
+it.</li>
+<li>Oliver wants an egg for eight minutes, and he has four coins. Which
+row should he lay?</li>
+<li>What is the longest time that one can set with ten coins?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The heads lie at the places 1 and 3, so it takes
+<span class="tex">2\cdot4-2^2=4</span>
+minutes: HTHT, HHHT, HHTT, HTTT, TTTT.</li>
+<li>THTH, because
+<span class="keep"><span class="tex">2\cdot(2+4)-2^2=8</span>.</span>
+It is the only one.</li>
+<li>For a fixed number
+<span class="tex">k</span>
+of heads the sum of the places is largest if the heads lie at the right
+end. Then
+<span class="keep"><span class="tex">2P=k(21-k)</span>,</span>
+for
+<span class="tex">k</span>
+places from
+<span class="tex">10</span>
+downwards have the middle
+<span class="keep"><span class="tex">\frac{21-k}2</span>.</span>
+The clock shows
+<span class="keep"><span class="tex">k(21-k)-k^2=k(21-2k)</span>.</span>
+For
+<span class="tex">k=5</span>
+this is
+<span class="keep"><span class="tex">5\cdot11=55</span>.</span>
+Four heads give
+<span class="keep"><span class="tex">52</span>,</span>
+six heads give
+<span class="keep"><span class="tex">54</span>,</span>
+and all other numbers of heads give less. So the longest time is
+<span class="tex">55</span>
+minutes, with five tails first and then five heads.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The Bank of Bath.</strong> The coins of our tale were a
+problem of the International Mathematical Olympiad of 2019, which was
+held in Bath in England. There they belong to the Bank of Bath, each has
+an H on one side and a T on the other, and a certain Harry turns them
+over by Corbren’s rule. In part (a) one had to show that Harry stops
+from every start. In part (b) the average number of moves over all
+<span class="tex">2^n</span>
+starts was asked. The paper gives one example with three coins, and it
+is in our river too: THT, HHT, HTT, TTT.</p>
+<div class="source">
+<p>Source: International Mathematical Olympiad, paper of the second day,
+17 July 2019, Problem 5, imo-official.org.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/D11/03-04/">← 3.4 The Bag That Gets Fuller</a><a href="/tales/read/D11/">The tales of D11</a><a rel="next" href="/tales/read/D11/03-06/">3.6 Gold, Silver, Gold, Silver →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.13.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>
