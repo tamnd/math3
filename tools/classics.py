@@ -77,7 +77,7 @@ VOID = {"br", "hr"}
 DROPPED = {"colgroup", "col"}       # they only set widths, and the CSP and the check of the site take no style attribute
 KEPT = {"class", "id", "aria-hidden", "colspan", "rowspan", "start", "lang", "dir", "title", "role", "aria-label"}
 DRAWN = {"viewbox", "width", "height", "x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "r", "rx", "ry", "d", "points", "fill", "stroke", "stroke-width",
-         "stroke-dasharray", "font-size", "text-anchor"}
+         "stroke-dasharray", "font-size", "font-style", "text-anchor"}
 CASE = {"viewbox": "viewBox"}       # HTMLParser makes the names of the attributes small
 
 
