@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Count the Letters That Are Left: Math 3.0 Tales</title>
+<meta name="description" content="Count the Letters That Are Left, a tale of Math 3.0. The Kingdom of Chance, chapter 4: What Is a Fair Price?.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/P1/04-08/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/P1/04-08/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/P1/04-08/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/P1/04-08/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/P1/04-08/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/P1/">P1 · The Kingdom of Chance</a> · Chapter 4. What Is a Fair Price?</p>
+<h1>Count the Letters That Are Left</h1>
+</header>
+<div class="motto">
+<p>A letter that stays in the bag for five mornings is five letters, if
+you have to carry it.</p>
+<p>The postman, to Mr Edmund</p>
+</div>
+<p>The bag of the postman was large, and most of what lay in it had been
+there yesterday. Some letters are for people who have gone on a journey,
+some have an address that nobody can read, and one was for “the lady
+with the hat”. For each letter and each morning in the bag the post pays
+1 penny to the man who carries it. Mr Edmund wanted to know how much
+this is for one letter on average.</p>
+<p>He had written down 100 letters and how many mornings each of them
+was carried:</p>
+<table>
+<thead>
+<tr>
+<th>Mornings in the bag</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Letters</td>
+<td>30</td>
+<td>30</td>
+<td>20</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Mornings times letters</td>
+<td>30</td>
+<td>60</td>
+<td>60</td>
+<td>40</td>
+<td>50</td>
+</tr>
+</tbody>
+</table>
+<p>The last line adds up to 240 pennies, so the mean is
+<span class="tex">2.4</span>
+mornings. This is correct: it is the rod of 4.1 with five hooks. It had
+taken him an hour, because he had gone through it letter by letter, and
+twice.</p>
+<p>The postman had taken three minutes. On the first morning, he said,
+all 100 letters are in the bag. On the second morning 30 are gone, and
+he carries 70. Then 40, then 20, then 10, and then the bag is empty. He
+added up:
+<span class="keep"><span class="tex">100+70+40+20+10=240</span>.</span></p>
+<p>“That is a coincidence,” said Mr Edmund.</p>
+<h2 id="the-same-boxes">The same boxes</h2>
+<p>It was not. Let Alice draw it. For each letter she puts one small box
+for each morning that it is carried, all in one row from the left. A
+letter that is carried 3 mornings has 3 boxes. She draws the long rows
+at the bottom and the short ones at the top, and there stands a
+staircase. A hundred rows need much paper, so in Figure 1 each row
+stands for ten letters that are carried equally long.</p>
+<figure>
+<img alt="Figure 1. The boxes of the hundred letters. One box in the picture is ten letters on one morning, that is, 10 pennies. On the left the boxes are counted by rows, on the right by columns." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo equal staircases of boxes. The rows have the lengths 1, 1, 1, 2, 2, 2, 3, 3, 4, 5, the columns the heights 10, 7, 4, 2, 1%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Ctext x='180' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eby rows%3C/text%3E%3Crect x='105' y='44' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='70' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='96' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='122' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='122' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='148' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='148' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='174' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='174' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='200' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='200' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='157' y='200' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='226' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='226' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='157' y='226' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='252' width='26' height='26' rx='0' fill='%238a6bb0' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='252' width='26' height='26' rx='0' fill='%238a6bb0' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='157' y='252' width='26' height='26' rx='0' fill='%238a6bb0' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='183' y='252' width='26' height='26' rx='0' fill='%238a6bb0' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='105' y='278' width='26' height='26' rx='0' fill='%23b8860b' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='131' y='278' width='26' height='26' rx='0' fill='%23b8860b' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='157' y='278' width='26' height='26' rx='0' fill='%23b8860b' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='183' y='278' width='26' height='26' rx='0' fill='%23b8860b' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='209' y='278' width='26' height='26' rx='0' fill='%23b8860b' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Ctext x='118' y='324' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='144' y='324' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='170' y='324' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Ctext x='196' y='324' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='222' y='324' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Ctext x='93' y='88' fill='%232f6f8f' text-anchor='end' font-size='16' font-weight='600'%3E30%3C/text%3E%3Ctext x='93' y='166' fill='%23c2410c' text-anchor='end' font-size='16' font-weight='600'%3E60%3C/text%3E%3Ctext x='93' y='231' fill='%234d7c5a' text-anchor='end' font-size='16' font-weight='600'%3E60%3C/text%3E%3Ctext x='93' y='270' fill='%238a6bb0' text-anchor='end' font-size='16' font-weight='600'%3E40%3C/text%3E%3Ctext x='93' y='296' fill='%23b8860b' text-anchor='end' font-size='16' font-weight='600'%3E50%3C/text%3E%3Ctext x='180' y='356' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E30 + 60 + 60 + 40 + 50 = 240%3C/text%3E%3Ctext x='93' y='34' fill='%238a8a8a' text-anchor='end' font-size='14'%3Epennies%3C/text%3E%3Ctext x='520' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eby columns%3C/text%3E%3Crect x='445' y='44' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='70' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='96' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='122' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='122' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='148' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='148' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='174' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='174' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='200' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='200' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='497' y='200' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='226' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='226' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='497' y='226' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='252' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='252' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='497' y='252' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='523' y='252' width='26' height='26' rx='0' fill='%238a6bb0' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='445' y='278' width='26' height='26' rx='0' fill='%232f6f8f' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='471' y='278' width='26' height='26' rx='0' fill='%23c2410c' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='497' y='278' width='26' height='26' rx='0' fill='%234d7c5a' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='523' y='278' width='26' height='26' rx='0' fill='%238a6bb0' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Crect x='549' y='278' width='26' height='26' rx='0' fill='%23b8860b' fill-opacity='0.75' stroke='%23ffffff' stroke-width='1.5'/%3E%3Ctext x='458' y='324' fill='%232f6f8f' text-anchor='middle' font-size='14' font-weight='600'%3E100%3C/text%3E%3Ctext x='484' y='324' fill='%23c2410c' text-anchor='middle' font-size='14' font-weight='600'%3E70%3C/text%3E%3Ctext x='510' y='324' fill='%234d7c5a' text-anchor='middle' font-size='14' font-weight='600'%3E40%3C/text%3E%3Ctext x='536' y='324' fill='%238a6bb0' text-anchor='middle' font-size='14' font-weight='600'%3E20%3C/text%3E%3Ctext x='562' y='324' fill='%23b8860b' text-anchor='middle' font-size='14' font-weight='600'%3E10%3C/text%3E%3Ctext x='520' y='356' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E100 + 70 + 40 + 20 + 10 = 240%3C/text%3E%3Ctext x='433' y='324' fill='%238a8a8a' text-anchor='end' font-size='14'%3Epennies%3C/text%3E%3Ctext x='93' y='324' fill='%238a8a8a' text-anchor='end' font-size='14'%3Emorning%3C/text%3E%3Ctext x='265' y='140' fill='%238a8a8a' text-anchor='start' font-size='14'%3Eone box = 10 letters%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The boxes of the hundred
+letters. One box in the picture is ten letters on one morning, that is,
+10 pennies. On the left the boxes are counted by rows, on the right by
+columns.</figcaption>
+</figure>
+<p>Mr Edmund counts along the <strong>rows</strong>: how long is each
+letter in the bag? The postman counts down the <strong>columns</strong>:
+how many letters are there this morning? In the first column stands
+every letter, in the second every letter that is carried on at least 2
+mornings, and so on. Each penny is one box, and both count the same
+boxes. It is the turned napkin from 4.4 once more.</p>
+<p>Now divide by 100, and the letters become chances. Let
+<span class="tex">N</span>
+be the number of mornings of a letter. In the column
+<span class="tex">n</span>
+are the letters with
+<span class="keep"><span class="tex">N\ge n</span>.</span>
+So we have</p>
+<div class="tex-d">\mathbb{E}[N]=\mathbb{P}(N\ge1)+\mathbb{P}(N\ge2)+\mathbb{P}(N\ge3)+\cdots</div>
+<p>For the letters this is
+<span class="keep"><span class="tex">1+0.7+0.4+0.2+0.1=2.4</span>.</span>
+The mean of a waiting time is the sum of the chances that one is
+<strong>still waiting</strong>.</p>
+<p>Nothing has to be multiplied any more. If there is no last column,
+because a letter may be carried for any number of mornings, the rule
+stays true. All boxes are counted with a plus, and we saw in 4.1 that
+only gains and losses together make trouble when one changes the order.
+If the columns add up to more than every number, so do the rows, and
+then the mean is infinite both ways.</p>
+<h2 id="do-not-count-the-evening-before">Do not count the evening
+before</h2>
+<p>Oliver wanted to be careful. He also added the day 0, because at
+least 0 mornings is certainly true for each letter. He got</p>
+<div class="tex-d">1+1+0.7+0.4+0.2+0.1=3.4</div>
+<p>This is exactly 1 too much. A letter that is carried on 3 mornings
+has the boxes 1, 2 and 3, and no box 0. <strong>The sum begins with
+<span class="keep"><span class="tex">n=1</span>.</span></strong>
+If you forget it, take a letter that is carried on exactly one morning.
+The mean must be 1, and
+<span class="tex">\mathbb{P}(N\ge1)=1</span>
+is already all of it.</p>
+<div class="verse">
+<p><strong>Still in the Bag</strong></p>
+<div class="line-block">One hundred, then seventy, forty, a score,<br>
+And ten on the last day, and then there’s no more.<br>
+The postman counts letters, and adds as he goes:<br>
+The sum is the same that the clerk’s paper shows.<br>
+<br>
+The clerk takes a letter and asks for its days,<br>
+The postman takes mornings and counts what still stays.<br>
+The boxes they count are the same for the two,<br>
+And rows give the number that columns give too.</div>
+</div>
+<h2 id="the-gentleman-at-breakfast">The gentleman at breakfast</h2>
+<p>You remember the gentleman in 4.1 who throws a coin at breakfast
+until the first head appears. The rod went through the wall of the
+accountant, and we needed a small trick with the missing gap to find the
+mean 2. How is it now?</p>
+<p>When is he still throwing at the throw
+<span class="keep"><span class="tex">n</span>?</span>
+When the first
+<span class="tex">n-1</span>
+throws were all tails, and the chance of that is
+<span class="tex">\frac12</span>
+taken
+<span class="tex">n-1</span>
+times. So the columns are</p>
+<div class="tex-d">1+\tfrac12+\tfrac14+\tfrac18+\cdots=2</div>
+<p>After the first column 1 is missing to 2, and each new column adds
+half of what is missing. So the sum comes as near to 2 as we like, and
+it is 2.</p>
+<p>With a die he would throw until the first six. Then the chance to be
+still throwing becomes
+<span class="tex">\frac56</span>
+as large with each throw, and the columns are
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="keep"><span class="tex">\frac56</span>,</span>
+<span class="tex">\frac{25}{36}</span>
+and so on. Compare the sum with 6. After the first column 5 is missing.
+The second column adds
+<span class="keep"><span class="tex">\frac56</span>,</span>
+one sixth of that. Now
+<span class="tex">\frac{25}6</span>
+is missing, and the third column adds
+<span class="keep"><span class="tex">\frac{25}{36}</span>,</span>
+again one sixth. So the missing part becomes
+<span class="tex">\frac56</span>
+as large each time. It shrinks to nothing, and the mean is 6 throws. In
+the same way, if each throw succeeds with the chance
+<span class="keep"><span class="tex">q</span>,</span>
+then each column adds the part
+<span class="tex">q</span>
+of what is missing to
+<span class="keep"><span class="tex">\frac1q</span>,</span>
+and the mean number of throws is
+<span class="keep"><span class="tex">\frac1q</span>.</span>
+A thing with a chance of one in fifty lets you wait 50 throws on
+average.</p>
+<figure>
+<img alt="Figure 2. The chance that one is still throwing, for the coin and for the die. The columns of the coin have the area 2, and those of the die, without end, the area 6." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EColumns 1, 1/2, 1/4 and so on for the coin, and slowly falling columns for the die%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='50' y='65' width='28' height='150' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='64' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Crect x='78' y='140' width='28' height='75' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='92' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Crect x='106' y='177.5' width='28' height='37.5' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='120' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Crect x='134' y='196.25' width='28' height='18.75' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='148' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Crect x='162' y='205.62' width='28' height='9.38' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='176' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Crect x='190' y='210.31' width='28' height='4.69' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='204' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Crect x='218' y='212.66' width='28' height='2.34' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='232' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Crect x='246' y='213.83' width='28' height='1.17' rx='0' fill='%232a6fbb' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='260' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Cline x1='42' y1='215' x2='290' y2='215' stroke='%232b2b2b' stroke-width='1.8' stroke-linecap='round'/%3E%3Ctext x='38' y='71' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='190' y='30' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ea coin until the first head%3C/text%3E%3Ctext x='220' y='92' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3Earea 2%3C/text%3E%3Ctext x='180' y='259' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Ethrow%3C/text%3E%3Crect x='370' y='65' width='26' height='150' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='383' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Crect x='396' y='90' width='26' height='125' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='409' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Crect x='422' y='110.83' width='26' height='104.17' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='435' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Crect x='448' y='128.19' width='26' height='86.81' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='461' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Crect x='474' y='142.66' width='26' height='72.34' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='487' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Crect x='500' y='154.72' width='26' height='60.28' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='513' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Crect x='526' y='164.77' width='26' height='50.23' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='539' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Crect x='552' y='173.14' width='26' height='41.86' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='565' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Crect x='578' y='180.11' width='26' height='34.89' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='591' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E9%3C/text%3E%3Crect x='604' y='185.93' width='26' height='29.07' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='617' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Crect x='630' y='190.77' width='26' height='24.23' rx='0' fill='%23d9730d' fill-opacity='0.8' stroke='%23ffffff' stroke-width='1.2'/%3E%3Ctext x='643' y='235' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E11%3C/text%3E%3Cline x1='362' y1='215' x2='672' y2='215' stroke='%232b2b2b' stroke-width='1.8' stroke-linecap='round'/%3E%3Ctext x='358' y='71' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='510' y='30' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ea die until the first six%3C/text%3E%3Ctext x='585' y='92' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Earea 6%3C/text%3E%3Ctext x='500' y='259' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Ethrow%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The chance that one is still
+throwing, for the coin and for the die. The columns of the coin have the
+area 2, and those of the die, without end, the area 6.</figcaption>
+</figure>
+<h2 id="a-rod-without-gaps-once-more">A rod without gaps, once more</h2>
+<p>For the ferry there are no columns, since its delay may be any number
+between 0 and 60 minutes. But one can stand at the quay and look at the
+clock. At each moment
+<span class="tex">x</span>
+there is a chance that the ferry is still missing. The board of 4.2 is a
+triangle with the length 60 and the area 1. To the right of the moment
+<span class="tex">x</span>
+lies a smaller triangle of the same shape, with the length
+<span class="keep"><span class="tex">60-x</span>.</span>
+At
+<span class="tex">x=30</span>
+it is half as long and half as high, so its area is
+<span class="keep"><span class="tex">\frac14</span>.</span>
+For any
+<span class="tex">x</span>
+the length and the height are both multiplied by
+<span class="keep"><span class="tex">\frac{60-x}{60}=1-\frac x{60}</span>,</span>
+and so the chance is</p>
+<div class="tex-d">\mathbb{P}(X&gt;x)=\Bigl(1-\frac x{60}\Bigr)^2</div>
+<p>It begins with 1 and goes down to 0 at 60 minutes. Now make the
+columns as narrow as you like. The staircase becomes a curve, and the
+sum becomes the area below it. This area is the mean. We take it on
+trust here that nothing is lost on the way, and that a curve of this
+shape has one third of the rectangle around it below it. N1, the volume
+on calculus, proves both.</p>
+<div class="tex-d">\int_0^{60}\Bigl(1-\frac x{60}\Bigr)^2dx=\frac{60}3=20</div>
+<p>There are the 20 minutes again. The rule asks only for the chance
+that one is still waiting. Here we got it from the board, but it would
+also do to stand at the quay for many days and count.</p>
+<figure>
+<img alt="Figure 3. The chance that the ferry is still missing after x minutes. The area under the curve is the mean, 20 minutes, as large as the grey rectangle." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA curve that falls from 1 to 0 in 60 minutes, and a rectangle of the width 20 with the same area%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Crect x='80' y='70' width='180' height='190' rx='0' fill='%238a8a8a' fill-opacity='0.2' stroke='%238a8a8a' stroke-width='1.4'/%3E%3Cpolygon points='80,260 80,70 89,76.28 98,82.46 107,88.53 116,94.49 125,100.35 134,106.1 143,111.75 152,117.29 161,122.73 170,128.06 179,133.28 188,138.4 197,143.41 206,148.32 215,153.12 224,157.82 233,162.41 242,166.9 251,171.28 260,175.56 269,179.72 278,183.79 287,187.75 296,191.6 305,195.35 314,198.99 323,202.52 332,205.96 341,209.28 350,212.5 359,215.61 368,218.62 377,221.53 386,224.32 395,227.01 404,229.6 413,232.08 422,234.46 431,236.72 440,238.89 449,240.95 458,242.9 467,244.75 476,246.49 485,248.12 494,249.66 503,251.08 512,252.4 521,253.61 530,254.72 539,255.72 548,256.62 557,257.41 566,258.1 575,258.68 584,259.16 593,259.52 602,259.79 611,259.95 620,260' fill='%23d9730d' fill-opacity='0.22'/%3E%3Cpolyline points='80,70 89,76.28 98,82.46 107,88.53 116,94.49 125,100.35 134,106.1 143,111.75 152,117.29 161,122.73 170,128.06 179,133.28 188,138.4 197,143.41 206,148.32 215,153.12 224,157.82 233,162.41 242,166.9 251,171.28 260,175.56 269,179.72 278,183.79 287,187.75 296,191.6 305,195.35 314,198.99 323,202.52 332,205.96 341,209.28 350,212.5 359,215.61 368,218.62 377,221.53 386,224.32 395,227.01 404,229.6 413,232.08 422,234.46 431,236.72 440,238.89 449,240.95 458,242.9 467,244.75 476,246.49 485,248.12 494,249.66 503,251.08 512,252.4 521,253.61 530,254.72 539,255.72 548,256.62 557,257.41 566,258.1 575,258.68 584,259.16 593,259.52 602,259.79 611,259.95 620,260' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='72' y1='260' x2='647' y2='260' stroke='%232b2b2b' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='80' y1='268' x2='80' y2='50' stroke='%232b2b2b' stroke-width='1.8' stroke-linecap='round'/%3E%3Cline x1='80' y1='256' x2='80' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='80' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='170' y1='256' x2='170' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='170' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E10%3C/text%3E%3Cline x1='260' y1='256' x2='260' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='260' y='284' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3E20%3C/text%3E%3Cline x1='350' y1='256' x2='350' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='350' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E30%3C/text%3E%3Cline x1='440' y1='256' x2='440' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='440' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E40%3C/text%3E%3Cline x1='530' y1='256' x2='530' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='530' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E50%3C/text%3E%3Cline x1='620' y1='256' x2='620' y2='264' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='620' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E60%3C/text%3E%3Ctext x='68' y='75' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Ctext x='350' y='308' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Eminutes%3C/text%3E%3Ctext x='296' y='108' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Ethe chance that the ferry is still missing%3C/text%3E%3Ctext x='296' y='78' fill='%238a8a8a' text-anchor='start' font-size='15' font-weight='600'%3Emean 20%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The chance that the ferry is
+still missing after x minutes. The area under the curve is the mean, 20
+minutes, as large as the grey rectangle.</figcaption>
+</figure>
+<h2 id="a-game-that-nobody-can-price">A game that nobody can price</h2>
+<p>On the last evening a stranger came into the office. He did not want
+to insure anything. He had a game, and asked for its fair price. A coin
+is thrown until the first head. If the head comes at the first throw,
+the player gets 2 pennies, at the second 4, at the third 8, and with
+each further throw the amount doubles.</p>
+<p>Mr Edmund took a new sheet.</p>
+<table>
+
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>First head at throw</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The player gets</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>16</td>
+<td>32</td>
+</tr>
+<tr>
+<td>Chance</td>
+<td><span class="tex">\frac12</span></td>
+<td><span class="tex">\frac14</span></td>
+<td><span class="tex">\frac18</span></td>
+<td><span class="tex">\frac1{16}</span></td>
+<td><span class="tex">\frac1{32}</span></td>
+</tr>
+<tr>
+<td>Amount times chance</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Every hook adds 1 penny, and there is no last hook. The mean is
+infinite, as with the hiccups in 4.1. Whatever the player pays, by this
+table the game is worth more, and so there is no fair price. But would
+you pay 100 pennies for it? Would you pay 20? In 15 cases of 16 you get
+at most 16 pennies back.</p>
+<figure>
+<img alt="Figure 4. In the doubling game each hook pulls with the same strength, 1 penny, and there are hooks without end." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 220' width='700' height='220' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA rod with hooks at 2, 4, 8, 16, 32, each weight half as large as the one before%3C/title%3E%3Crect width='700' height='220' fill='%23fff'/%3E%3Crect x='30' y='75' width='493' height='8' rx='0' fill='%23c9a24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='68' y1='75' x2='68' y2='83' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='68' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Cline x1='68' y1='83' x2='68' y2='104' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M57.9 104h20.2l3.8 36.1h-27.9z' fill='%238d99a6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2' /%3E%3Ctext x='68' y='164' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1/2%3C/text%3E%3Cline x1='96' y1='75' x2='96' y2='83' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='96' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Cline x1='96' y1='83' x2='96' y2='104' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M88.9 104h14.3l2.7 25.5h-19.7z' fill='%238d99a6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2' /%3E%3Ctext x='96' y='164' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1/4%3C/text%3E%3Cline x1='152' y1='75' x2='152' y2='83' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='152' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Cline x1='152' y1='83' x2='152' y2='104' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M147.0 104h10.1l1.9 18.0h-13.9z' fill='%238d99a6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2' /%3E%3Ctext x='152' y='164' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1/8%3C/text%3E%3Cline x1='264' y1='75' x2='264' y2='83' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='264' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16%3C/text%3E%3Cline x1='264' y1='83' x2='264' y2='104' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M260.4 104h7.1l1.4 12.8h-9.9z' fill='%238d99a6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2' /%3E%3Ctext x='264' y='164' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1/16%3C/text%3E%3Cline x1='488' y1='75' x2='488' y2='83' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='488' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E32%3C/text%3E%3Cline x1='488' y1='83' x2='488' y2='104' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M485.5 104h5.0l1.0 9.0h-7.0z' fill='%238d99a6' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2' /%3E%3Ctext x='488' y='164' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1/32%3C/text%3E%3Ctext x='535' y='84' fill='%238a8a8a' text-anchor='start' font-size='15'%3Eand so on%3C/text%3E%3Ctext x='278' y='202' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Eeach pull: 1 penny%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. In the doubling game each hook
+pulls with the same strength, 1 penny, and there are hooks without
+end.</figcaption>
+</figure>
+<p>Mr Edmund asked about the chest of the stranger. “How much is in it?”
+The stranger opened it, and there were 1024 pennies. So he can pay for
+ten throws, because
+<span class="keep"><span class="tex">2^{10}=1024</span>,</span>
+and nobody gets more, however long the coin shows tails. The first ten
+hooks give 1 penny each. One case is left: all ten throws are tails. It
+has the chance
+<span class="keep"><span class="tex">\frac1{1024}</span>,</span>
+and then the stranger pays all that he has, 1024 pennies. That adds
+<span class="tex">1024\cdot\frac1{1024}=1</span>
+penny more. <strong>The fair price is 11 pennies.</strong> If the chest
+were a thousand times as large, with
+<span class="tex">2^{20}</span>
+pennies, the price would be 21.</p>
+<figure>
+<img alt="Figure 5. Chests with 32, 1024 and 1,048,576 pennies, not drawn to scale. Each doubling of the chest adds only 1 penny to the price." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree chests with 32, 1024 and 1,048,576 pennies and the prices 6, 11 and 21%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Cline x1='20' y1='196' x2='680' y2='196' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M75.0 169.1q0 -17.4 35.0 -17.4q35.0 0 35.0 17.4z' fill='%23d9b382' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Crect x='75' y='169.09' width='70' height='26.91' rx='0' fill='%23d9b382' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Crect x='104' y='164.09' width='12' height='14' rx='0' fill='%23c9a24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='110' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E32%3C/text%3E%3Ctext x='110' y='254' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Efair price 6%3C/text%3E%3Cpath d='M245.0 146.0q0 -32.2 65.0 -32.2q65.0 0 65.0 32.2z' fill='%23d9b382' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Crect x='245' y='146.03' width='130' height='49.97' rx='0' fill='%23d9b382' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Crect x='304' y='141.03' width='12' height='14' rx='0' fill='%23c9a24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='310' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1024%3C/text%3E%3Ctext x='310' y='254' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Efair price 11%3C/text%3E%3Cpath d='M435.0 107.6q0 -57.0 115.0 -57.0q115.0 0 115.0 57.0z' fill='%23d9b382' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6' /%3E%3Crect x='435' y='107.59' width='230' height='88.41' rx='0' fill='%23d9b382' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.6'/%3E%3Crect x='544' y='102.59' width='12' height='14' rx='0' fill='%23c9a24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='550' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1,048,576%3C/text%3E%3Ctext x='550' y='254' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Efair price 21%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Chests with 32, 1024 and
+1,048,576 pennies, not drawn to scale. Each doubling of the chest adds
+only 1 penny to the price.</figcaption>
+</figure>
+<p>The first table contained amounts that no chest can pay, and only for
+this reason its mean was infinite.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. The way from the postman’s bag to a chest with a bottom." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps from two ways of counting to the doubling game%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo ways to count%3C/text%3E%3Ctext x='115' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E240 both times%3C/text%3E%3Cline x1='222' y1='48' x2='233' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='243,48 232,52.95 232,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERows and columns%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe same boxes%3C/text%3E%3Cline x1='457' y1='48' x2='468' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='478,48 467,52.95 467,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EStill waiting%3C/text%3E%3Ctext x='585' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eadd these chances%3C/text%3E%3Cline x1='585' y1='86' x2='585' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='585,128 580.05,117 589.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBegin with 1%3C/text%3E%3Ctext x='585' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eor be 1 too large%3C/text%3E%3Cline x1='478' y1='166' x2='467' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='457,166 468,161.05 468,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EArea under a curve%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe ferry: 20 minutes%3C/text%3E%3Cline x1='243' y1='166' x2='232' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='222,166 233,161.05 233,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDoubling game%3C/text%3E%3Ctext x='115' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Einfinite, or 11 pennies%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The way from the postman’s bag
+to a chest with a bottom.</figcaption>
+</figure>
+<p>The stranger would not sell his game for 11 pennies. Mr Edmund packed
+his papers. His ferry was due at nine, so it would come at twenty past
+nine, on average.</p>
+<p>He left the brass rod to Alice and Oliver. The marks had been rubbed
+off by all the hooks, there was no table with it, and one end was
+heavier than the other. Oliver shut his eyes and laid it on two fingers,
+somewhere. Can your fingers find the balance point of such a rod,
+without looking and without calculating?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>The mean (the expected value) of a random variable that is never
+below 0 can be found from the chances of “still waiting”.</p>
+<p><strong>Whole numbers:</strong> if
+<span class="tex">N</span>
+has only the values
+<span class="keep"><span class="tex">0,1,2,\ldots</span>,</span>
+then</p>
+<div class="tex-d">\mathbb{E}[N]=\sum_{n=1}^\infty\mathbb{P}(N\ge n)</div>
+<p><strong>Boards:</strong> if
+<span class="tex">X\ge0</span>
+has a thickness, then</p>
+<div class="tex-d">\mathbb{E}[X]=\int_0^\infty\mathbb{P}(X&gt;x)\,dx</div>
+<p><strong>Waiting for the first success:</strong> if each attempt
+succeeds with the chance
+<span class="keep"><span class="tex">q&gt;0</span>,</span>
+whatever the others did, the mean number of attempts is
+<span class="keep"><span class="tex">\dfrac1q</span>.</span></p>
+</blockquote>
+<p>The first line says: add the chances that
+<span class="tex">N</span>
+is at least 1, at least 2, and so on. Both sides may be infinite, and
+then they are so together. The second line is the area under the curve
+of “still waiting”. Neither rule allows values below 0.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rows and columns</td>
+<td>The boxes of the letters</td>
+<td>Count the same thing in another way</td>
+</tr>
+<tr>
+<td>Still waiting</td>
+<td>The bag on the morning
+<span class="tex">n</span></td>
+<td>Means without multiplying</td>
+</tr>
+<tr>
+<td>Begin with 1</td>
+<td>No box for the evening before</td>
+<td>Do not be 1 too large</td>
+</tr>
+<tr>
+<td><span class="tex">\frac1q</span>
+throws</td>
+<td>The gentleman at breakfast</td>
+<td>Waiting for the first success</td>
+</tr>
+<tr>
+<td>The area under the curve</td>
+<td>The quay and the clock</td>
+<td>The same rule without gaps</td>
+</tr>
+<tr>
+<td>An infinite mean</td>
+<td>A chest without a bottom</td>
+<td>Look at the table before the price</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Find the mean of a die from the chances of at least 1, at least 2,
+up to at least 6.</li>
+<li>Two dice are thrown, and
+<span class="tex">M</span>
+is the larger number. The chance that both are smaller than
+<span class="tex">n</span>
+is
+<span class="keep"><span class="tex">\frac{(n-1)^2}{36}</span>.</span>
+What is the mean of
+<span class="keep"><span class="tex">M</span>?</span></li>
+<li>In the doubling game the chest holds
+<span class="tex">2^m</span>
+pennies. What is the fair price?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The chances are
+<span class="keep"><span class="tex">\frac66,\frac56,\frac46,\frac36,\frac26,\frac16</span>.</span>
+Together they are
+<span class="keep"><span class="tex">\frac{21}6=3.5</span>.</span></li>
+<li><span class="keep"><span class="tex">\mathbb{P}(M\ge n)=1-\frac{(n-1)^2}{36}</span>.</span>
+Add this for
+<span class="tex">n=1</span>
+to
+<span class="tex">6</span>
+and get
+<span class="keep"><span class="tex">6-\frac{0+1+4+9+16+25}{36}=\frac{161}{36}\approx4.47</span>.</span></li>
+<li>The first
+<span class="tex">m</span>
+throws give 1 penny each. Then there remains the chance
+<span class="tex">\frac1{2^m}</span>
+of
+<span class="tex">2^m</span>
+pennies, that is 1 more. The price is
+<span class="tex">m+1</span>
+pennies.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The game of St Petersburg.</strong> Nicolaus Bernoulli put
+the doubling game into a letter to Montmort in 1713. Today it is called
+the St Petersburg paradox, after the place where Daniel Bernoulli
+published the best-known answer in 1738: the papers of the academy in St
+Petersburg. Daniel did not look at the chest but at the player. One more
+coin is worth much to a poor man and little to a rich one, he assumed,
+and so the worth of money grows along a curve that becomes flatter and
+flatter. With this curve, a hill, the mean worth of the game is finite.
+He used the idea for insurance too.</p>
+<div class="source">
+<p>Source: MacTutor, University of St Andrews: Daniel Bernoulli;
+Earliest Known Uses of Some of the Words of Mathematics, entries
+“St. Petersburg paradox” and “Moral expectation”.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/P1/04-07/">← 4.7 The Mean of the Squares</a><a href="/tales/read/P1/">The tales of P1</a><a rel="next" href="/tales/read/P1/04-09/">4.9 Two Fingers under a Rod →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

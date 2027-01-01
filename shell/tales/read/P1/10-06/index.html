@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Curve out of Coins: Math 3.0 Tales</title>
+<meta name="description" content="A Curve out of Coins, a tale of Math 3.0. The Kingdom of Chance, chapter 10: In the Long Run.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/P1/10-06/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/P1/10-06/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/P1/10-06/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/P1/10-06/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/P1/10-06/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/P1/">P1 · The Kingdom of Chance</a> · Chapter 10. In the Long Run</p>
+<h1>A Curve out of Coins</h1>
+</header>
+<div class="motto">
+<p>My coin has never seen the sea. That is why I trust its drawing: it
+cannot flatter.</p>
+<p>Arthur, to the harbour clerk</p>
+</div>
+<p>“With throws,” said the harbour clerk. She said it slowly, in the way
+in which one repeats an address that cannot be right.</p>
+<p>She had come aboard with the map of the bay under her arm, one sheet
+wide. She had measured the shore at five posts, from the left edge of
+the sheet to the right edge, and between the posts it runs straight. The
+place on the lower edge is a number
+<span class="tex">x</span>
+from
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">1</span>.</span>
+The height of the shore above it is
+<span class="keep"><span class="tex">f(x)</span>.</span></p>
+<figure>
+<img alt="Figure 1. The shore on the map, with its five posts. At one quarter of the way it has a sharp cape of height 0.8." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA map from 0 to 1: the shore runs straight between five posts, at the heights 0.2, 0.8, 0.3, 0.6 and 0.1%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='70' y1='268' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='273' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='218' x2='670' y2='218' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='223' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='70' y1='168' x2='670' y2='168' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='173' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='70' y1='118' x2='670' y2='118' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='123' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='70' y1='68' x2='670' y2='68' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='73' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.8%3C/text%3E%3Cline x1='70' y1='18' x2='670' y2='18' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='23' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='268' x2='70' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='268' x2='220' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='370' y1='268' x2='370' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='370' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='520' y1='268' x2='520' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='520' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='670' y1='268' x2='670' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='670' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='370' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eplace on the map%3C/text%3E%3Cpolygon points='70,268 70,218 220,68 370,193 520,118 670,243 670,268' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cpolygon points='70,18 70,218 220,68 370,193 520,118 670,243 670,18' fill='%23dcebf2' fill-opacity='1'/%3E%3Cpolyline points='70,218 220,68 370,193 520,118 670,243' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cline x1='70' y1='268' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ccircle cx='70' cy='218' r='6' fill='%23d9730d'/%3E%3Ccircle cx='220' cy='68' r='6' fill='%23d9730d'/%3E%3Ccircle cx='370' cy='193' r='6' fill='%23d9730d'/%3E%3Ccircle cx='520' cy='118' r='6' fill='%23d9730d'/%3E%3Ccircle cx='670' cy='243' r='6' fill='%23d9730d'/%3E%3Ctext x='234' y='58' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ecape%3C/text%3E%3Ctext x='418' y='68' fill='%232a6fbb' text-anchor='middle' font-size='16' font-style='italic'%3Esea%3C/text%3E%3Ctext x='220' y='205.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-style='italic'%3Eland%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The shore on the map, with its
+five posts. At one quarter of the way it has a sharp cape of height
+0.8.</figcaption>
+</figure>
+<p>“The other harbours have no copy of my map,” she said. “I can send
+them a letter, and in it a rule: numbers to be multiplied and added,
+nothing else.” So the whole line, with all its corners, had to become a
+sum of powers of
+<span class="tex">x</span>
+with numbers in front of them. For a wavy line one may hope for that.
+But a sum of powers has no corners. The steepness of
+<span class="keep"><span class="tex">x</span>,</span>
+<span class="keep"><span class="tex">x^2</span>,</span>
+<span class="tex">x^3</span>
+and so on changes only gradually, and so does that of a sum of them. At
+a corner it changes at once.</p>
+<h2 id="one-place-one-coin">One place, one coin</h2>
+<p>Arthur began with a single place,
+<span class="keep"><span class="tex">x=\frac14</span>.</span>
+For this place he needed a coin that falls heads with the chance
+<span class="keep"><span class="tex">\frac14</span>.</span>
+The rain had shown him how to get one. He held a ruler out into it, as
+long as the map is wide. The drops fall on all places of the ruler with
+equal chances. Each drop on the ruler counted as one throw: to the left
+of
+<span class="tex">x</span>
+it was heads, to the right tails. One quarter of the ruler lies to the
+left of
+<span class="keep"><span class="tex">\frac14</span>,</span>
+so heads has the chance
+<span class="keep"><span class="tex">\frac14</span>.</span></p>
+<p>He threw four times and had one head. The share of heads was
+<span class="keep"><span class="tex">\frac14</span>,</span>
+so he looked up the height at
+<span class="tex">\frac14</span>
+and wrote down
+<span class="keep"><span class="tex">0.8</span>.</span>
+He threw four times again and had two heads. The share was
+<span class="keep"><span class="tex">\frac24</span>,</span>
+so he looked up the height at
+<span class="tex">\frac12</span>
+and wrote down
+<span class="keep"><span class="tex">0.3</span>.</span>
+He went on like this and took the average of all that he had
+written.</p>
+<p>“You want to know the height at one quarter,” said Oliver, “and you
+look it up in the wrong places.”</p>
+<p>They were wrong, but most of them were near. The share of heads likes
+to be near the chance of heads. That is the law of this whole chapter.
+If one throws often enough, the share is almost certainly close to
+<span class="keep"><span class="tex">x</span>,</span>
+and if the line makes no jump, the height there is close to
+<span class="keep"><span class="tex">f(x)</span>.</span></p>
+<h2 id="nobody-has-to-throw">Nobody has to throw</h2>
+<p>Alice noticed that the average need not be waited for. It settles
+down at a mean, and a mean can be worked out. For four throws with the
+chance
+<span class="tex">\frac14</span>
+of heads these are the chances from Chapter 5, all with
+<span class="tex">256</span>
+below the line:</p>
+<table>
+<thead>
+<tr>
+<th>Heads</th>
+<th>Share</th>
+<th>Height there</th>
+<th>Chance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0.2</td>
+<td>81/256</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1/4</td>
+<td>0.8</td>
+<td>108/256</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1/2</td>
+<td>0.3</td>
+<td>54/256</td>
+</tr>
+<tr>
+<td>3</td>
+<td>3/4</td>
+<td>0.6</td>
+<td>12/256</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>0.1</td>
+<td>1/256</td>
+</tr>
+</tbody>
+</table>
+<p>Height times chance, added up, is
+<span class="keep"><span class="tex">\frac{126.1}{256}\approx0.493</span>.</span>
+The cape has the height
+<span class="keep"><span class="tex">0.8</span>.</span>
+With four throws the coin is a bad draughtsman.</p>
+<figure>
+<img alt="Figure 2. Four throws for the place one quarter. The dots are the five heights that can be looked up, and the larger a dot, the larger its chance. The cross marks the mean, 0.493." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe same shore with five dots of different size on the posts and a cross at one quarter, at the height 0.493, far below the cape%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='70' y1='268' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='273' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='218' x2='670' y2='218' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='223' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='70' y1='168' x2='670' y2='168' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='173' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='70' y1='118' x2='670' y2='118' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='123' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='70' y1='68' x2='670' y2='68' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='73' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.8%3C/text%3E%3Cline x1='70' y1='18' x2='670' y2='18' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='23' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='268' x2='70' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='268' x2='220' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='370' y1='268' x2='370' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='370' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='520' y1='268' x2='520' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='520' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='670' y1='268' x2='670' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='670' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='370' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eplace on the map%3C/text%3E%3Cpolyline points='70,218 220,68 370,193 520,118 670,243' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='220' y1='268' x2='220' y2='68' stroke='%232a6fbb' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Ccircle cx='70' cy='218' r='10.69' fill='%23d9730d'/%3E%3Ctext x='86' y='240' fill='%232b2b2b' text-anchor='start' font-size='15'%3E81/256%3C/text%3E%3Ccircle cx='220' cy='68' r='12.34' fill='%23d9730d'/%3E%3Ctext x='238' y='54' fill='%232b2b2b' text-anchor='start' font-size='15'%3E108/256%3C/text%3E%3Ccircle cx='370' cy='193' r='8.73' fill='%23d9730d'/%3E%3Ctext x='370' y='223' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E54/256%3C/text%3E%3Ccircle cx='520' cy='118' r='4.11' fill='%23d9730d'/%3E%3Ctext x='520' y='102' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E12/256%3C/text%3E%3Ccircle cx='670' cy='243' r='3' fill='%23d9730d'/%3E%3Ctext x='652' y='253' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1/256%3C/text%3E%3Cline x1='211' y1='135.86' x2='229' y2='153.86' stroke='%232a6fbb' stroke-width='3.4' stroke-linecap='round'/%3E%3Cline x1='211' y1='153.86' x2='229' y2='135.86' stroke='%232a6fbb' stroke-width='3.4' stroke-linecap='round'/%3E%3Ctext x='236' y='150.86' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3E0.493%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Four throws for the place one
+quarter. The dots are the five heights that can be looked up, and the
+larger a dot, the larger its chance. The cross marks the mean,
+0.493.</figcaption>
+</figure>
+<p>Now the same for every place
+<span class="keep"><span class="tex">x</span>.</span>
+A row of throws with
+<span class="tex">k</span>
+heads and
+<span class="tex">n-k</span>
+tails has the chance
+<span class="keep"><span class="tex">x^k(1-x)^{n-k}</span>,</span>
+and there are
+<span class="tex">\binom nk</span>
+such rows. So the mean height after
+<span class="tex">n</span>
+throws is a sum with one part for each number of heads:</p>
+<div class="tex-d">f\!\left(\tfrac kn\right)\binom nk\,x^k(1-x)^{n-k},\qquad k=0,1,\dots,n</div>
+<p>With
+<span class="keep"><span class="tex">n=4</span>,</span>
+<span class="tex">x=\frac14</span>
+and
+<span class="tex">k=1</span>
+the height is
+<span class="keep"><span class="tex">0.8</span>,</span>
+and the rest is
+<span class="keep"><span class="tex">4\cdot\frac14\cdot\left(\frac34\right)^3=\frac{108}{256}</span>.</span>
+This is the second row of the table.</p>
+<p>And there is the letter for the other harbours. The heights
+<span class="tex">f(\frac kn)</span>
+are fixed numbers from the map. Everything else is multiplying and
+adding, so the sum is a <strong>polynomial</strong> in
+<span class="keep"><span class="tex">x</span>.</span>
+For two throws and a line with the heights
+<span class="keep"><span class="tex">0.2</span>,</span>
+<span class="tex">0.8</span>
+and
+<span class="tex">0.4</span>
+at
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="tex">\frac12</span>
+and
+<span class="tex">1</span>
+it is</p>
+<div class="tex-d">0.2\,(1-x)^2+1.6\,x(1-x)+0.4\,x^2=0.2+1.2x-x^2</div>
+<p>No coin is left in it, only numbers and
+<span class="keep"><span class="tex">x</span>.</span></p>
+<div class="verse">
+<p><strong>The Draughtsman</strong></p>
+<div class="line-block">“A quarter’s where I want the height!”<br>
+    The coin came down: a half.<br>
+It looked up there, and wrote it right,<br>
+    And let the others laugh.<br>
+<br>
+It went on looking, east and west<br>
+    Of where it should have been,<br>
+And wrote it down, and gave, at best,<br>
+    A height that lay between.<br>
+<br>
+It cut the cape, it filled the bay,<br>
+    It had no edge to show.<br>
+“Now throw,” they heard the harbour say,<br>
+    “And nearer it will go.”</div>
+</div>
+<h2 id="more-throws-better-curve">More throws, better curve</h2>
+<p>The clerk drew the curves for more throws on her map, all from the
+same shore.</p>
+<figure>
+<img alt="Figure 3. The shore and three curves from coins, for 4, 20 and 100 throws. The more throws, the closer the curve." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe shore and three curves; the curve for 4 throws is flat, the one for 100 throws follows the corners closely%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='70' y1='268' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='273' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='218' x2='670' y2='218' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='223' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='70' y1='168' x2='670' y2='168' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='173' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='70' y1='118' x2='670' y2='118' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='123' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='70' y1='68' x2='670' y2='68' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='73' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.8%3C/text%3E%3Cline x1='70' y1='18' x2='670' y2='18' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='23' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='268' x2='70' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='268' x2='220' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='370' y1='268' x2='370' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='370' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='520' y1='268' x2='520' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='520' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='670' y1='268' x2='670' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='670' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='370' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eplace on the map%3C/text%3E%3Cpolyline points='70,218 220,68 370,193 520,118 670,243' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,218 73,215.04 76,212.16 79,209.36 82,206.64 85,204 88,201.43 91,198.94 94,196.52 97,194.17 100,191.89 103,189.68 106,187.54 109,185.47 112,183.45 115,181.51 118,179.62 121,177.8 124,176.04 127,174.33 130,172.69 133,171.1 136,169.56 139,168.08 142,166.66 145,165.28 148,163.96 151,162.69 154,161.46 157,160.29 160,159.16 163,158.07 166,157.03 169,156.03 172,155.08 175,154.17 178,153.3 181,152.47 184,151.67 187,150.92 190,150.2 193,149.52 196,148.87 199,148.26 202,147.68 205,147.13 208,146.62 211,146.13 214,145.68 217,145.25 220,144.86 223,144.49 226,144.14 229,143.83 232,143.54 235,143.27 238,143.03 241,142.81 244,142.61 247,142.44 250,142.29 253,142.16 256,142.04 259,141.95 262,141.88 265,141.82 268,141.78 271,141.76 274,141.76 277,141.77 280,141.79 283,141.83 286,141.89 289,141.96 292,142.04 295,142.14 298,142.25 301,142.37 304,142.5 307,142.65 310,142.8 313,142.97 316,143.14 319,143.33 322,143.52 325,143.72 328,143.94 331,144.16 334,144.39 337,144.62 340,144.87 343,145.12 346,145.38 349,145.65 352,145.92 355,146.2 358,146.48 361,146.78 364,147.07 367,147.38 370,147.69 373,148 376,148.32 379,148.65 382,148.98 385,149.32 388,149.66 391,150.01 394,150.36 397,150.72 400,151.08 403,151.45 406,151.82 409,152.2 412,152.58 415,152.97 418,153.37 421,153.77 424,154.17 427,154.58 430,155 433,155.42 436,155.85 439,156.29 442,156.73 445,157.18 448,157.63 451,158.1 454,158.57 457,159.04 460,159.53 463,160.02 466,160.53 469,161.04 472,161.56 475,162.09 478,162.63 481,163.18 484,163.74 487,164.31 490,164.89 493,165.48 496,166.09 499,166.7 502,167.34 505,167.98 508,168.64 511,169.31 514,170 517,170.7 520,171.42 523,172.15 526,172.9 529,173.67 532,174.46 535,175.27 538,176.09 541,176.94 544,177.8 547,178.69 550,179.6 553,180.53 556,181.49 559,182.46 562,183.47 565,184.5 568,185.55 571,186.63 574,187.74 577,188.88 580,190.04 583,191.24 586,192.47 589,193.72 592,195.01 595,196.34 598,197.7 601,199.09 604,200.52 607,201.98 610,203.49 613,205.03 616,206.61 619,208.23 622,209.9 625,211.6 628,213.35 631,215.15 634,216.99 637,218.87 640,220.81 643,222.79 646,224.82 649,226.9 652,229.04 655,231.23 658,233.47 661,235.76 664,238.12 667,240.53 670,243' fill='none' fill-opacity='1' stroke='%234f7d5a' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,218 73,215 76,212 79,209 82,206 85,203 88,200 91,197 94,194.01 97,191.01 100,188.02 103,185.03 106,182.05 109,179.08 112,176.12 115,173.18 118,170.25 121,167.34 124,164.46 127,161.6 130,158.78 133,155.99 136,153.24 139,150.54 142,147.89 145,145.3 148,142.76 151,140.29 154,137.89 157,135.57 160,133.32 163,131.16 166,129.08 169,127.09 172,125.2 175,123.41 178,121.72 181,120.13 184,118.65 187,117.27 190,116.01 193,114.85 196,113.81 199,112.88 202,112.07 205,111.37 208,110.78 211,110.3 214,109.93 217,109.68 220,109.53 223,109.48 226,109.55 229,109.71 232,109.97 235,110.32 238,110.77 241,111.31 244,111.93 247,112.63 250,113.41 253,114.27 256,115.19 259,116.18 262,117.22 265,118.33 268,119.48 271,120.68 274,121.92 277,123.2 280,124.51 283,125.85 286,127.21 289,128.59 292,129.98 295,131.39 298,132.79 301,134.2 304,135.61 307,137 310,138.38 313,139.75 316,141.1 319,142.42 322,143.71 325,144.98 328,146.21 331,147.4 334,148.55 337,149.66 340,150.73 343,151.75 346,152.71 349,153.63 352,154.49 355,155.3 358,156.05 361,156.74 364,157.37 367,157.95 370,158.47 373,158.92 376,159.32 379,159.65 382,159.93 385,160.15 388,160.31 391,160.41 394,160.45 397,160.45 400,160.38 403,160.27 406,160.11 409,159.9 412,159.65 415,159.35 418,159.01 421,158.64 424,158.23 427,157.79 430,157.32 433,156.83 436,156.32 439,155.78 442,155.24 445,154.68 448,154.11 451,153.55 454,152.98 457,152.41 460,151.86 463,151.31 466,150.78 469,150.28 472,149.79 475,149.33 478,148.91 481,148.51 484,148.16 487,147.85 490,147.59 493,147.37 496,147.21 499,147.1 502,147.05 505,147.06 508,147.14 511,147.29 514,147.5 517,147.79 520,148.15 523,148.58 526,149.09 529,149.69 532,150.36 535,151.11 538,151.94 541,152.85 544,153.85 547,154.93 550,156.09 553,157.33 556,158.65 559,160.04 562,161.52 565,163.07 568,164.69 571,166.39 574,168.15 577,169.98 580,171.87 583,173.82 586,175.83 589,177.9 592,180.01 595,182.17 598,184.38 601,186.62 604,188.9 607,191.22 610,193.56 613,195.94 616,198.33 619,200.75 622,203.18 625,205.63 628,208.09 631,210.56 634,213.04 637,215.52 640,218.01 643,220.51 646,223 649,225.5 652,228 655,230.5 658,233 661,235.5 664,238 667,240.5 670,243' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,218 73,215 76,212 79,209 82,206 85,203 88,200 91,197 94,194 97,191 100,188 103,185 106,182 109,179 112,176 115,173 118,170 121,167 124,164 127,161 130,158 133,155 136,152 139,149 142,146 145,143 148,140.01 151,137.01 154,134.02 157,131.04 160,128.06 163,125.1 166,122.15 169,119.23 172,116.34 175,113.5 178,110.71 181,107.99 184,105.36 187,102.83 190,100.43 193,98.16 196,96.06 199,94.14 202,92.41 205,90.9 208,89.62 211,88.57 214,87.77 217,87.23 220,86.93 223,86.89 226,87.1 229,87.55 232,88.22 235,89.12 238,90.21 241,91.49 244,92.94 247,94.55 250,96.29 253,98.16 256,100.13 259,102.2 262,104.34 265,106.55 268,108.81 271,111.13 274,113.48 277,115.86 280,118.27 283,120.69 286,123.13 289,125.58 292,128.03 295,130.49 298,132.95 301,135.4 304,137.85 307,140.28 310,142.7 313,145.1 316,147.47 319,149.81 322,152.11 325,154.37 328,156.58 331,158.73 334,160.8 337,162.8 340,164.72 343,166.53 346,168.24 349,169.83 352,171.3 355,172.63 358,173.83 361,174.87 364,175.76 367,176.5 370,177.08 373,177.5 376,177.76 379,177.87 382,177.83 385,177.63 388,177.3 391,176.83 394,176.24 397,175.53 400,174.72 403,173.8 406,172.8 409,171.73 412,170.58 415,169.37 418,168.11 421,166.81 424,165.47 427,164.09 430,162.69 433,161.28 436,159.84 439,158.39 442,156.94 445,155.48 448,154.01 451,152.55 454,151.09 457,149.63 460,148.19 463,146.76 466,145.35 469,143.96 472,142.59 475,141.26 478,139.97 481,138.73 484,137.55 487,136.43 490,135.4 493,134.45 496,133.6 499,132.86 502,132.24 505,131.77 508,131.44 511,131.26 514,131.26 517,131.42 520,131.77 523,132.3 526,133.02 529,133.91 532,134.99 535,136.25 538,137.66 541,139.24 544,140.95 547,142.8 550,144.77 553,146.83 556,148.99 559,151.22 562,153.52 565,155.86 568,158.25 571,160.67 574,163.11 577,165.57 580,168.04 583,170.53 586,173.02 589,175.51 592,178 595,180.5 598,183 601,185.5 604,188 607,190.5 610,193 613,195.5 616,198 619,200.5 622,203 625,205.5 628,208 631,210.5 634,213 637,215.5 640,218 643,220.5 646,223 649,225.5 652,228 655,230.5 658,233 661,235.5 664,238 667,240.5 670,243' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cline x1='478' y1='30' x2='508' y2='30' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='518' y='35' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eshore%3C/text%3E%3Cline x1='478' y1='54' x2='508' y2='54' stroke='%234f7d5a' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='518' y='59' fill='%232b2b2b' text-anchor='start' font-size='15'%3E4 throws%3C/text%3E%3Cline x1='478' y1='78' x2='508' y2='78' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='518' y='83' fill='%232b2b2b' text-anchor='start' font-size='15'%3E20 throws%3C/text%3E%3Cline x1='478' y1='102' x2='508' y2='102' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='518' y='107' fill='%232b2b2b' text-anchor='start' font-size='15'%3E100 throws%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The shore and three curves from
+coins, for 4, 20 and 100 throws. The more throws, the closer the
+curve.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Throws</th>
+<th>Height at the cape</th>
+<th>Largest gap on the whole map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>0.493</td>
+<td>0.307</td>
+</tr>
+<tr>
+<td>20</td>
+<td>0.634</td>
+<td>0.166</td>
+</tr>
+<tr>
+<td>100</td>
+<td>0.724</td>
+<td>0.076</td>
+</tr>
+<tr>
+<td>1000</td>
+<td>0.776</td>
+<td>0.024</td>
+</tr>
+</tbody>
+</table>
+<p>The worst place is the cape each time. A smooth curve can come as
+near to a corner as one likes, but it has to go round it.</p>
+<h2 id="why-it-is-near-everywhere">Why it is near everywhere</h2>
+<p>It is not enough to be near at one place. The clerk wanted one number
+<span class="tex">n</span>
+that serves the whole map. Alice divided the throws into two kinds.</p>
+<p><strong>The share is near.</strong> Choose a small distance
+<span class="keep"><span class="tex">d</span>.</span>
+If the share of heads is less than
+<span class="tex">d</span>
+away from
+<span class="keep"><span class="tex">x</span>,</span>
+one looks up the height at a place less than
+<span class="tex">d</span>
+away. This shore is nowhere steeper than
+<span class="keep"><span class="tex">2.4</span>,</span>
+so the height is wrong by less than
+<span class="keep"><span class="tex">2.4\,d</span>.</span></p>
+<p><strong>The share is far.</strong> Then the height can be quite
+wrong, but never by more than
+<span class="keep"><span class="tex">1</span>,</span>
+since all heights lie between
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+And this happens seldom. By the weak law the chance is at most
+<span class="keep"><span class="tex">\frac1{4n\,d^2}</span>,</span>
+whatever
+<span class="tex">x</span>
+is.</p>
+<p>Together the curve is off from the shore by at most</p>
+<div class="tex-d">2.4\,d+\frac1{4n\,d^2}</div>
+<p>There is no
+<span class="tex">x</span>
+in it, so it holds for the whole map at once. First choose
+<span class="tex">d</span>
+to make the first part small, for example
+<span class="keep"><span class="tex">d=0.01</span>.</span>
+Then choose
+<span class="tex">n</span>
+to make the second part small. For
+<span class="tex">100\,000</span>
+throws the sum is
+<span class="keep"><span class="tex">0.024+0.025=0.049</span>.</span>
+This is a very careful promise. By the table the largest gap is
+<span class="tex">0.024</span>
+already after 1000 throws.</p>
+<figure>
+<img alt="Figure 4. The chances of the share of heads for the place one quarter, with 20 and with 100 throws. The orange bars are 0.1 or more away from it. Their sum is 0.44 above and 0.03 below." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 370' width='700' height='370' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars around one quarter: with 20 throws many orange bars lie far away, with 100 throws nearly none%3C/title%3E%3Crect width='700' height='370' fill='%23fff'/%3E%3Cline x1='160' y1='20' x2='160' y2='150' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='280' y1='20' x2='280' y2='150' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='220' y1='20' x2='220' y2='150' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Crect x='56.5' y='148.22' width='27' height='1.78' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='86.5' y='138.16' width='27' height='11.84' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='116.5' y='112.51' width='27' height='37.49' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='146.5' y='75.02' width='27' height='74.98' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='176.5' y='43.78' width='27' height='106.22' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='206.5' y='36.69' width='27' height='113.31' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='236.5' y='55.58' width='27' height='94.42' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='266.5' y='87.05' width='27' height='62.95' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='296.5' y='115.9' width='27' height='34.1' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='326.5' y='134.85' width='27' height='15.15' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='356.5' y='144.44' width='27' height='5.56' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='386.5' y='148.32' width='27' height='1.68' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='416.5' y='149.58' width='27' height='0.42' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='56.5' y1='150' x2='670' y2='150' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='670' y='90' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E20 throws%3C/text%3E%3Cline x1='160' y1='180' x2='160' y2='310' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='280' y1='180' x2='280' y2='310' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='220' y1='180' x2='220' y2='310' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Crect x='140.5' y='309.21' width='3' height='0.79' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='146.5' y='308.23' width='3' height='1.77' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='152.5' y='306.33' width='3' height='3.67' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='158.5' y='302.98' width='3' height='7.02' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='164.5' y='297.57' width='3' height='12.43' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='170.5' y='289.52' width='3' height='20.48' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='176.5' y='278.52' width='3' height='31.48' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='182.5' y='264.72' width='3' height='45.28' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='188.5' y='248.87' width='3' height='61.13' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='194.5' y='232.37' width='3' height='77.63' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='200.5' y='217.08' width='3' height='92.92' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='206.5' y='204.96' width='3' height='105.04' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='212.5' y='197.67' width='3' height='112.33' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='218.5' y='196.17' width='3' height='113.83' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='224.5' y='200.55' width='3' height='109.45' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='230.5' y='210.01' width='3' height='99.99' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='236.5' y='223.1' width='3' height='86.9' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='242.5' y='238.08' width='3' height='71.92' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='248.5' y='253.27' width='3' height='56.73' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='254.5' y='267.3' width='3' height='42.7' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='260.5' y='279.31' width='3' height='30.69' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='266.5' y='288.92' width='3' height='21.08' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='272.5' y='296.15' width='3' height='13.85' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='278.5' y='301.3' width='3' height='8.7' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='284.5' y='304.76' width='3' height='5.24' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='290.5' y='306.98' width='3' height='3.02' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='296.5' y='308.33' width='3' height='1.67' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='302.5' y='309.12' width='3' height='0.88' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='308.5' y='309.55' width='3' height='0.45' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='68.5' y1='310' x2='670' y2='310' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='670' y='250' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E100 throws%3C/text%3E%3Cline x1='70' y1='310' x2='70' y2='316' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='334' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='310' x2='220' y2='316' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='334' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='370' y1='310' x2='370' y2='316' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='370' y='334' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='520' y1='310' x2='520' y2='316' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='520' y='334' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='670' y1='310' x2='670' y2='316' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='670' y='334' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='370' y='360' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eshare of heads%3C/text%3E%3Crect x='410' y='24' width='14' height='14' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='432' y='36' fill='%232b2b2b' text-anchor='start' font-size='15'%3Enear%3C/text%3E%3Crect x='410' y='50' width='14' height='14' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='432' y='62' fill='%232b2b2b' text-anchor='start' font-size='15'%3E0.1 or more away%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The chances of the share of
+heads for the place one quarter, with 20 and with 100 throws. The orange
+bars are 0.1 or more away from it. Their sum is 0.44 above and 0.03
+below.</figcaption>
+</figure>
+<p>The steepness helped, but it is not needed. For each line without a
+jump on the whole stretch from
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">1</span>,</span>
+ends included, and for each error that one allows, there is a distance
+<span class="tex">d</span>
+that serves all places at once. This has to be said, for the line
+<span class="tex">\frac1x</span>
+has no such distance: near
+<span class="tex">0</span>
+it becomes steeper without end. But it has no height at
+<span class="keep"><span class="tex">0</span>,</span>
+so it is not one of our lines. We take the general statement on trust;
+it belongs to the volume on analysis. So for each such line there are
+sums of powers that come as near to it as one likes, everywhere at the
+same time. This theorem was found by Weierstrass. The proof with the
+coin is Bernstein’s, and the curves are called <strong>Bernstein
+polynomials</strong>.</p>
+<h2 id="what-the-coin-cannot-do">What the coin cannot do</h2>
+<p>The curve starts exactly at the first post, since a coin with the
+chance
+<span class="tex">0</span>
+never falls heads. In the same way it ends exactly at the last post. But
+as a rule it does not go through the posts between them.</p>
+<p>It is also slow. For ten times the throws the gap at the cape becomes
+only about three times smaller. Whoever wants a good curve quickly takes
+other methods. This one shows that it can be done at all, and for which
+lines.</p>
+<p>And the line must not jump. The clerk had a second sheet with a quay
+on it, a wall of stone that rises straight up from
+<span class="tex">0.2</span>
+to
+<span class="keep"><span class="tex">0.8</span>.</span>
+Just at the wall the coin looks up the low side about half of the time
+and the high side the other half. The curve passes through the middle,
+<span class="keep"><span class="tex">0.5</span>,</span>
+and more throws do not change that. This is exact for an odd number of
+throws. For an even number the share can also fall just on the wall, and
+then the curve is a little off
+<span class="tex">0.5</span>
+there, less and less with more throws.</p>
+<figure>
+<img alt="Figure 5. A quay with a jump. The curves for 5, 21 and 101 throws become steeper, but at the wall they all have the height 0.5." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA step from 0.2 to 0.8 and three curves that all cross the wall at the height 0.5%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='70' y1='268' x2='670' y2='268' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='273' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='218' x2='670' y2='218' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='223' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='70' y1='168' x2='670' y2='168' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='173' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='70' y1='118' x2='670' y2='118' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='123' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='70' y1='68' x2='670' y2='68' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='73' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.8%3C/text%3E%3Cline x1='70' y1='18' x2='670' y2='18' stroke='%23e6e6e6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ctext x='56' y='23' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='70' y1='268' x2='70' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='220' y1='268' x2='220' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='220' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.25%3C/text%3E%3Cline x1='370' y1='268' x2='370' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='370' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='520' y1='268' x2='520' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='520' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.75%3C/text%3E%3Cline x1='670' y1='268' x2='670' y2='274' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='670' y='292' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='370' y='318' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eplace on the map%3C/text%3E%3Cline x1='70' y1='218' x2='370' y2='218' stroke='%232b2b2b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cline x1='370' y1='68' x2='670' y2='68' stroke='%232b2b2b' stroke-width='2.6' stroke-linecap='round'/%3E%3Cline x1='370' y1='218' x2='370' y2='68' stroke='%232b2b2b' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Cpolyline points='70,218 73,218 76,218 79,218 82,217.99 85,217.98 88,217.96 91,217.94 94,217.91 97,217.87 100,217.83 103,217.77 106,217.7 109,217.63 112,217.54 115,217.44 118,217.32 121,217.19 124,217.05 127,216.89 130,216.72 133,216.53 136,216.32 139,216.09 142,215.85 145,215.59 148,215.31 151,215.02 154,214.7 157,214.36 160,214.01 163,213.63 166,213.24 169,212.82 172,212.38 175,211.92 178,211.44 181,210.94 184,210.42 187,209.88 190,209.31 193,208.73 196,208.12 199,207.49 202,206.83 205,206.16 208,205.47 211,204.75 214,204.01 217,203.25 220,202.47 223,201.67 226,200.85 229,200.01 232,199.14 235,198.26 238,197.35 241,196.43 244,195.48 247,194.52 250,193.54 253,192.54 256,191.52 259,190.48 262,189.42 265,188.35 268,187.26 271,186.15 274,185.02 277,183.88 280,182.72 283,181.55 286,180.37 289,179.16 292,177.95 295,176.72 298,175.48 301,174.22 304,172.95 307,171.67 310,170.38 313,169.08 316,167.77 319,166.45 322,165.12 325,163.78 328,162.43 331,161.08 334,159.71 337,158.34 340,156.97 343,155.59 346,154.2 349,152.81 352,151.42 355,150.02 358,148.62 361,147.22 364,145.81 367,144.41 370,143 373,141.59 376,140.19 379,138.78 382,137.38 385,135.98 388,134.58 391,133.19 394,131.8 397,130.41 400,129.03 403,127.66 406,126.29 409,124.92 412,123.57 415,122.22 418,120.88 421,119.55 424,118.23 427,116.92 430,115.62 433,114.33 436,113.05 439,111.78 442,110.52 445,109.28 448,108.05 451,106.84 454,105.63 457,104.45 460,103.28 463,102.12 466,100.98 469,99.85 472,98.74 475,97.65 478,96.58 481,95.52 484,94.48 487,93.46 490,92.46 493,91.48 496,90.52 499,89.57 502,88.65 505,87.74 508,86.86 511,85.99 514,85.15 517,84.33 520,83.53 523,82.75 526,81.99 529,81.25 532,80.53 535,79.84 538,79.17 541,78.51 544,77.88 547,77.27 550,76.69 553,76.12 556,75.58 559,75.06 562,74.56 565,74.08 568,73.62 571,73.18 574,72.76 577,72.37 580,71.99 583,71.64 586,71.3 589,70.98 592,70.69 595,70.41 598,70.15 601,69.91 604,69.68 607,69.47 610,69.28 613,69.11 616,68.95 619,68.81 622,68.68 625,68.56 628,68.46 631,68.37 634,68.3 637,68.23 640,68.17 643,68.13 646,68.09 649,68.06 652,68.04 655,68.02 658,68.01 661,68 664,68 667,68 670,68' fill='none' fill-opacity='1' stroke='%234f7d5a' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,218 73,218 76,218 79,218 82,218 85,218 88,218 91,218 94,218 97,218 100,218 103,218 106,218 109,218 112,218 115,218 118,218 121,218 124,218 127,218 130,218 133,218 136,218 139,218 142,218 145,218 148,218 151,218 154,217.99 157,217.99 160,217.99 163,217.99 166,217.98 169,217.97 172,217.97 175,217.96 178,217.94 181,217.93 184,217.91 187,217.88 190,217.85 193,217.82 196,217.78 199,217.73 202,217.67 205,217.6 208,217.52 211,217.42 214,217.31 217,217.18 220,217.04 223,216.87 226,216.68 229,216.46 232,216.22 235,215.95 238,215.64 241,215.3 244,214.92 247,214.5 250,214.04 253,213.53 256,212.97 259,212.36 262,211.7 265,210.98 268,210.2 271,209.35 274,208.44 277,207.47 280,206.42 283,205.31 286,204.12 289,202.85 292,201.51 295,200.1 298,198.6 301,197.03 304,195.38 307,193.65 310,191.84 313,189.96 316,188 319,185.97 322,183.86 325,181.69 328,179.44 331,177.13 334,174.76 337,172.33 340,169.85 343,167.32 346,164.74 349,162.11 352,159.45 355,156.76 358,154.04 361,151.3 364,148.54 367,145.77 370,143 373,140.23 376,137.46 379,134.7 382,131.96 385,129.24 388,126.55 391,123.89 394,121.26 397,118.68 400,116.15 403,113.67 406,111.24 409,108.87 412,106.56 415,104.31 418,102.14 421,100.03 424,98 427,96.04 430,94.16 433,92.35 436,90.62 439,88.97 442,87.4 445,85.9 448,84.49 451,83.15 454,81.88 457,80.69 460,79.58 463,78.53 466,77.56 469,76.65 472,75.8 475,75.02 478,74.3 481,73.64 484,73.03 487,72.47 490,71.96 493,71.5 496,71.08 499,70.7 502,70.36 505,70.05 508,69.78 511,69.54 514,69.32 517,69.13 520,68.96 523,68.82 526,68.69 529,68.58 532,68.48 535,68.4 538,68.33 541,68.27 544,68.22 547,68.18 550,68.15 553,68.12 556,68.09 559,68.07 562,68.06 565,68.04 568,68.03 571,68.03 574,68.02 577,68.01 580,68.01 583,68.01 586,68.01 589,68 592,68 595,68 598,68 601,68 604,68 607,68 610,68 613,68 616,68 619,68 622,68 625,68 628,68 631,68 634,68 637,68 640,68 643,68 646,68 649,68 652,68 655,68 658,68 661,68 664,68 667,68 670,68' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolyline points='70,218 73,218 76,218 79,218 82,218 85,218 88,218 91,218 94,218 97,218 100,218 103,218 106,218 109,218 112,218 115,218 118,218 121,218 124,218 127,218 130,218 133,218 136,218 139,218 142,218 145,218 148,218 151,218 154,218 157,218 160,218 163,218 166,218 169,218 172,218 175,218 178,218 181,218 184,218 187,218 190,218 193,218 196,218 199,218 202,218 205,218 208,218 211,218 214,218 217,218 220,218 223,218 226,218 229,218 232,218 235,218 238,218 241,218 244,218 247,218 250,218 253,218 256,217.99 259,217.99 262,217.99 265,217.98 268,217.97 271,217.95 274,217.93 277,217.9 280,217.85 283,217.79 286,217.7 289,217.58 292,217.42 295,217.21 298,216.94 301,216.59 304,216.14 307,215.57 310,214.87 313,214 316,212.94 319,211.66 322,210.15 325,208.36 328,206.27 331,203.87 334,201.13 337,198.03 340,194.56 343,190.73 346,186.54 349,181.99 352,177.11 355,171.93 358,166.49 361,160.82 364,154.98 367,149.02 370,143 373,136.98 376,131.02 379,125.18 382,119.51 385,114.07 388,108.89 391,104.01 394,99.46 397,95.27 400,91.44 403,87.97 406,84.87 409,82.13 412,79.73 415,77.64 418,75.85 421,74.34 424,73.06 427,72 430,71.13 433,70.43 436,69.86 439,69.41 442,69.06 445,68.79 448,68.58 451,68.42 454,68.3 457,68.21 460,68.15 463,68.1 466,68.07 469,68.05 472,68.03 475,68.02 478,68.01 481,68.01 484,68.01 487,68 490,68 493,68 496,68 499,68 502,68 505,68 508,68 511,68 514,68 517,68 520,68 523,68 526,68 529,68 532,68 535,68 538,68 541,68 544,68 547,68 550,68 553,68 556,68 559,68 562,68 565,68 568,68 571,68 574,68 577,68 580,68 583,68 586,68 589,68 592,68 595,68 598,68 601,68 604,68 607,68 610,68 613,68 616,68 619,68 622,68 625,68 628,68 631,68 634,68 637,68 640,68 643,68 646,68 649,68 652,68 655,68 658,68 661,68 664,68 667,68 670,68' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='370' cy='143' r='5' fill='%232b2b2b'/%3E%3Ctext x='386' y='157' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E0.5%3C/text%3E%3Cline x1='88' y1='36' x2='118' y2='36' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='128' y='41' fill='%232b2b2b' text-anchor='start' font-size='15'%3Equay%3C/text%3E%3Cline x1='88' y1='60' x2='118' y2='60' stroke='%234f7d5a' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='128' y='65' fill='%232b2b2b' text-anchor='start' font-size='15'%3E5 throws%3C/text%3E%3Cline x1='88' y1='84' x2='118' y2='84' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='128' y='89' fill='%232b2b2b' text-anchor='start' font-size='15'%3E21 throws%3C/text%3E%3Cline x1='88' y1='108' x2='118' y2='108' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='128' y='113' fill='%232b2b2b' text-anchor='start' font-size='15'%3E101 throws%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. A quay with a jump. The curves
+for 5, 21 and 101 throws become steeper, but at the wall they all have
+the height 0.5.</figcaption>
+</figure>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From a place on the map to one polynomial for the whole shore. Each of the two conditions stands beside the step that needs it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBoxes from a place to a polynomial; the condition of no jump stands beside the fourth box%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='12' y='30' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA place%3C/text%3E%3Ctext x='110' y='81' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea number x%3C/text%3E%3Cline x1='212' y1='64' x2='238' y2='64' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,64 237,68.95 237,59.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='30' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA coin%3C/text%3E%3Ctext x='350' y='81' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eheads with chance x%3C/text%3E%3Cline x1='452' y1='64' x2='478' y2='64' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,64 477,68.95 477,59.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='30' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThrows%3C/text%3E%3Ctext x='590' y='81' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea share of heads%3C/text%3E%3Cline x1='590' y1='102' x2='590' y2='134' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,144 585.05,133 594.95,133' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='148' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='177' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHeight there%3C/text%3E%3Ctext x='590' y='199' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enear f(x)%3C/text%3E%3Cline x1='488' y1='182' x2='462' y2='182' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,182 463,177.05 463,186.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='148' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='177' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe mean%3C/text%3E%3Ctext x='350' y='199' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea sum of powers%3C/text%3E%3Cline x1='248' y1='182' x2='222' y2='182' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,182 223,177.05 223,186.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='148' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='177' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne curve%3C/text%3E%3Ctext x='110' y='199' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efor all places%3C/text%3E%3Ctext x='120' y='18' fill='%232b2b2b' text-anchor='middle' font-size='15' font-style='italic'%3Ex from 0 to 1%3C/text%3E%3Ctext x='580' y='252' fill='%232b2b2b' text-anchor='middle' font-size='15' font-style='italic'%3Eno jump%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From a place on the map to one
+polynomial for the whole shore. Each of the two conditions stands beside
+the step that needs it.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>A Letter to the Harbours</strong></p>
+<div class="line-block">Take any line that does not leap.<br>
+Its hills may be both sharp and steep.<br>
+For every place there is a coin<br>
+That finds you heights for you to join:<br>
+A few from left, a few from right,<br>
+And, after many throws, not quite<br>
+The height itself. But weigh them all,<br>
+And see the error growing small.<br>
+Then send the numbers, row by row,<br>
+And in each port the shore will grow.</div>
+</div>
+<p>The clerk folded the letter and stamped it. Then she took Arthur’s
+coin and stamped that too, on both sides, so that nobody could say it
+was not registered.</p>
+<p>In the morning Alice went ashore with a coin of her own in her
+pocket, on her way home to a kitchen with a table, a bag of rice and a
+round plate. What of all this can one try there with one’s own
+hands?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Bernstein polynomials.</strong> For a function
+<span class="tex">f</span>
+on
+<span class="tex">[0,1]</span>
+and
+<span class="tex">n\ge1</span>
+let</p>
+<div class="tex-d">B_nf(x)=\sum_{k=0}^n f\!\left(\frac kn\right)\binom nk x^k(1-x)^{n-k} .</div>
+<p>If
+<span class="tex">S_n</span>
+is the number of heads in
+<span class="tex">n</span>
+independent throws with the chance
+<span class="tex">x</span>
+of heads, then
+<span class="keep"><span class="tex">B_nf(x)=\mathbb E\bigl[f(S_n/n)\bigr]</span>.</span></p>
+<p><strong>Theorem.</strong> If
+<span class="tex">f</span>
+is continuous on
+<span class="keep"><span class="tex">[0,1]</span>,</span>
+then</p>
+<div class="tex-d">\max_{0\le x\le1}|B_nf(x)-f(x)|\longrightarrow0 .</div>
+<p><strong>Bound.</strong> If
+<span class="tex">|f|\le M</span>
+and
+<span class="tex">|f(s)-f(t)|\le\varepsilon</span>
+whenever
+<span class="keep"><span class="tex">|s-t|&lt;\delta</span>,</span>
+then for all
+<span class="tex">x</span></p>
+<div class="tex-d">|B_nf(x)-f(x)|\le\varepsilon+\frac{M}{2n\delta^2} .</div>
+</blockquote>
+<p>How to read the signs:
+<span class="keep"><span class="tex">\binom nk</span>,</span>
+“n choose k”, is the number of ways to have
+<span class="tex">k</span>
+heads in
+<span class="tex">n</span>
+throws.
+<span class="tex">B_nf</span>
+is the curve that the coin makes of
+<span class="tex">f</span>
+with
+<span class="tex">n</span>
+throws. The Greek letters are
+<span class="keep"><span class="tex">\delta</span>,</span>
+delta, for what counts as near (our
+<span class="keep"><span class="tex">d</span>),</span>
+and
+<span class="keep"><span class="tex">\varepsilon</span>,</span>
+epsilon, for the error of the near throws (for our shore
+<span class="keep"><span class="tex">2.4\,d</span>).</span></p>
+<p>Where does
+<span class="tex">\frac M{2n\delta^2}</span>
+come from? The share of heads has the variance
+<span class="keep"><span class="tex">\frac{x(1-x)}n\le\frac1{4n}</span>.</span>
+By Chebyshev it is far away with a chance of at most
+<span class="keep"><span class="tex">\frac1{4n\delta^2}</span>,</span>
+and then two heights between
+<span class="tex">-M</span>
+and
+<span class="tex">M</span>
+differ by at most
+<span class="keep"><span class="tex">2M</span>.</span>
+On the map all heights lie between
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Two of them differ by at most
+<span class="keep"><span class="tex">1</span>,</span>
+so there we wrote
+<span class="tex">1</span>
+where the general bound has
+<span class="keep"><span class="tex">2M</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A coin for each place</td>
+<td>A ruler in the rain</td>
+<td>Turn a place into a chance</td>
+</tr>
+<tr>
+<td>Look up at the share</td>
+<td>The right map, nearly the right place</td>
+<td>Read
+<span class="tex">f(x)</span>
+with the help of throws</td>
+</tr>
+<tr>
+<td>Take the mean</td>
+<td>Five dots and a cross</td>
+<td>Throws become a polynomial</td>
+</tr>
+<tr>
+<td>Near and far</td>
+<td>Blue bars and orange bars</td>
+<td>One proof for all places at once</td>
+</tr>
+<tr>
+<td>No jump</td>
+<td>The quay at the height 0.5</td>
+<td>Know which lines can be written this way</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Let the shore be the straight line
+<span class="keep"><span class="tex">f(x)=x</span>.</span>
+What does the coin make of it? (What is the mean of the share of
+heads?)</li>
+<li>A shore has all heights between
+<span class="tex">0.4</span>
+and
+<span class="keep"><span class="tex">0.6</span>.</span>
+Can a curve of the coin reach the height
+<span class="tex">0.7</span>
+somewhere?</li>
+<li>For
+<span class="tex">f(x)=x^2</span>
+the curve is
+<span class="keep"><span class="tex">x^2+\frac{x(1-x)}n</span>.</span>
+How far is it from
+<span class="tex">f</span>
+at most, for
+<span class="keep"><span class="tex">n=10</span>?</span>
+How many throws make this ten times smaller?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Exactly the same line, for each
+<span class="keep"><span class="tex">n</span>,</span>
+since the mean of the share of heads is
+<span class="keep"><span class="tex">x</span>.</span></li>
+<li>No. The curve is a mean of heights, and a mean lies between the
+smallest and the largest of them.</li>
+<li>The product
+<span class="tex">x(1-x)</span>
+is at most
+<span class="keep"><span class="tex">\frac14</span>,</span>
+so the gap is at most
+<span class="keep"><span class="tex">\frac1{40}</span>,</span>
+at
+<span class="keep"><span class="tex">x=\frac12</span>.</span>
+A hundred throws make it ten times smaller. For this smooth line that is
+a better price than at the cape.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Weierstrass and the coin.</strong> Karl Weierstrass published
+in 1885 the theorem that every continuous line over a closed stretch can
+be approached by polynomials as closely as one likes. In 1912 Sergei
+Bernstein gave a proof with the methods of probability that fills only
+two pages. It also shows the polynomials themselves. Each one can be
+written down at once, with nothing but some heights of the line.</p>
+<div class="source">
+<p>Source: Encyclopedia of Mathematics, “Weierstrass theorem” and
+“Bernstein polynomials”; T. Cui and F. Pillichshammer, “Bernstein
+approximation and beyond: proofs by means of elementary probability
+theory”, arXiv 2307.11533.</p>
+</div>
+<p><strong>The same curves in letters and cars.</strong> For a long time
+Bernstein’s polynomials were thought too slow to be useful. About 1960
+two engineers of French car makers used them to draw. Paul de Casteljau
+worked at Citroën from 1959 on, and Pierre Bézier published his curves
+in 1962 for Renault. They did not take many throws but few posts, three
+or four for each piece, and joined many pieces together. That the curve
+does not pass through the middle posts is no fault there. One pulls at a
+post, and the curve follows gently. The letters on this page are
+probably drawn with such pieces.</p>
+<div class="source">
+<p>Source: M. Kamermans, “A Primer on Bézier Curves”,
+pomax.github.io/bezierinfo.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/P1/10-05/">← 10.5 The Lake Measured with Rain</a><a href="/tales/read/P1/">The tales of P1</a><a rel="next" href="/tales/read/P1/10-07/">10.7 A Ferry on the Kitchen Table →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

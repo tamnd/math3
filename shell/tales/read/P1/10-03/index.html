@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Many Crossings Are Enough?: Math 3.0 Tales</title>
+<meta name="description" content="How Many Crossings Are Enough?, a tale of Math 3.0. The Kingdom of Chance, chapter 10: In the Long Run.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/P1/10-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/P1/10-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/P1/10-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/P1/10-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/P1/10-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/P1/">P1 · The Kingdom of Chance</a> · Chapter 10. In the Long Run</p>
+<h1>How Many Crossings Are Enough?</h1>
+</header>
+<div class="motto">
+<p>I do not need the truth. I need a number, how wrong it may be, and
+how often.</p>
+<p>The harbour clerk, uncapping the red pen</p>
+</div>
+<p>The harbour clerk owned three pens, and two of them were red. Next
+evening she came on board with Arthur’s paper, sat down in the cabin as
+if it were her office, and opened a register that was as thick as a
+loaf.</p>
+<p>“A coin that steers a ferry has to be entered,” she said, “with its
+chance of heads.”</p>
+<p>“One half,” said Arthur.</p>
+<p>“Says who?” asked the clerk. The old logbook she would not accept,
+because it had been in the water twice. The coin had to be thrown again,
+and the number of throws had to be fixed before the first one. How near?
+The entry may be wrong by less than one hundredth. How certain? An entry
+that is worse than this may happen at most once in twenty such counts.
+How late? There she had left a gap, and she laid the pen beside it.</p>
+<figure>
+<img alt="Figure 1. The three red questions. Two of them have an answer already." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA page of the register with three questions: within one hundredth, one in twenty, and an empty gap for the number of throws%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='6' y='6' width='688' height='202' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='122' y='40' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EHow near?%3C/text%3E%3Ctext x='122' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ewrong by less than 1/100%3C/text%3E%3Ctext x='350' y='40' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EHow certain?%3C/text%3E%3Ctext x='350' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eexcept 1 count in 20%3C/text%3E%3Cline x1='236' y1='22' x2='236' y2='192' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='578' y='40' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EHow late?%3C/text%3E%3Ctext x='578' y='66' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eafter so many throws:%3C/text%3E%3Cline x1='464' y1='22' x2='464' y2='192' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='30' y1='136' x2='214' y2='136' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='82' y='122' width='80' height='28' rx='0' fill='%23d9730d' fill-opacity='0.45'/%3E%3Ccircle cx='122' cy='136' r='5' fill='%232b2b2b'/%3E%3Cline x1='82' y1='172' x2='122' y2='172' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='82' y1='166' x2='82' y2='178' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='122' y1='166' x2='122' y2='178' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='102' y='198' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1/100%3C/text%3E%3Crect x='272' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='288' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='304' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='320' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='336' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='352' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='368' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='384' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='400' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='416' y='110' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='272' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='288' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='304' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='320' y='140' width='11' height='20' rx='2' fill='%23b3312c' fill-opacity='1'/%3E%3Crect x='336' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='352' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='368' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='384' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='400' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='416' y='140' width='11' height='20' rx='2' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='500' y='104' width='156' height='58' rx='4' fill='%23fff' fill-opacity='1' stroke='%23b3312c' stroke-width='2'/%3E%3Cline x1='518' y1='146' x2='638' y2='146' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The three red questions. Two of
+them have an answer already.</figcaption>
+</figure>
+<h2 id="five-thousand-nights">Five thousand nights</h2>
+<p>Nobody knows the chance of heads of this coin, so Alice called it
+<span class="keep"><span class="tex">p</span>.</span>
+They will throw
+<span class="tex">n</span>
+times and write down the share of heads. The promise of tale 10.2 holds
+for every coin: the share is at least
+<span class="tex">d</span>
+away from
+<span class="tex">p</span>
+with a chance of at most</p>
+<div class="tex-d">\frac1{4n\,d^2}</div>
+<p>For
+<span class="tex">d=\frac1{100}</span>
+that is
+<span class="keep"><span class="tex">\frac{2500}n</span>.</span>
+It has to be at most
+<span class="keep"><span class="tex">\frac1{20}</span>,</span>
+so
+<span class="tex">n</span>
+has to be at least
+<span class="keep"><span class="tex">50\,000</span>.</span>
+Arthur makes ten crossings a night. That is 5000 nights, or more than
+thirteen years.</p>
+<p>Arthur had no other plans. The clerk had: in thirteen years she would
+no longer work there.</p>
+<h2 id="what-the-old-promise-does-not-see">What the old promise does not
+see</h2>
+<p>A promise may be true and still far too careful. Alice tested it with
+a fair coin, where all chances can be counted exactly. She chose a
+larger distance, one tenth. For 100 throws this means at least 60 heads
+or at most 40.</p>
+<figure>
+<img alt="Figure 2. The exact chances of the number of heads in 100 throws of a fair coin. The orange bars, 40 or less and 60 or more, have the sum 0.057. The old promise says only: at most 0.25." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars for the number of heads in 100 throws; the bars up to 40 and from 60 on are orange%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Crect x='60' y='231.95' width='11.5' height='0.05' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='74.5' y='231.88' width='11.5' height='0.12' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='89' y='231.73' width='11.5' height='0.27' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='103.5' y='231.45' width='11.5' height='0.55' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='118' y='230.92' width='11.5' height='1.08' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='132.5' y='229.97' width='11.5' height='2.03' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='147' y='228.33' width='11.5' height='3.67' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='161.5' y='225.66' width='11.5' height='6.34' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='176' y='221.49' width='11.5' height='10.51' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='190.5' y='215.29' width='11.5' height='16.71' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='205' y='206.52' width='11.5' height='25.48' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='219.5' y='194.71' width='11.5' height='37.29' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='234' y='179.61' width='11.5' height='52.39' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='248.5' y='161.34' width='11.5' height='70.66' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='263' y='140.46' width='11.5' height='91.54' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='277.5' y='118.09' width='11.5' height='113.91' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='292' y='95.8' width='11.5' height='136.2' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='306.5' y='75.51' width='11.5' height='156.49' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='321' y='59.21' width='11.5' height='172.79' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='335.5' y='48.63' width='11.5' height='183.37' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='350' y='44.97' width='11.5' height='187.03' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='364.5' y='48.63' width='11.5' height='183.37' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='379' y='59.21' width='11.5' height='172.79' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='393.5' y='75.51' width='11.5' height='156.49' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='408' y='95.8' width='11.5' height='136.2' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='422.5' y='118.09' width='11.5' height='113.91' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='437' y='140.46' width='11.5' height='91.54' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='451.5' y='161.34' width='11.5' height='70.66' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='466' y='179.61' width='11.5' height='52.39' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='480.5' y='194.71' width='11.5' height='37.29' rx='0' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='495' y='206.52' width='11.5' height='25.48' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='509.5' y='215.29' width='11.5' height='16.71' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='524' y='221.49' width='11.5' height='10.51' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='538.5' y='225.66' width='11.5' height='6.34' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='553' y='228.33' width='11.5' height='3.67' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='567.5' y='229.97' width='11.5' height='2.03' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='582' y='230.92' width='11.5' height='1.08' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='596.5' y='231.45' width='11.5' height='0.55' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='611' y='231.73' width='11.5' height='0.27' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='625.5' y='231.88' width='11.5' height='0.12' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='640' y='231.95' width='11.5' height='0.05' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='50' y1='232' x2='660.5' y2='232' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='66' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Ctext x='138.5' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E35%3C/text%3E%3Ctext x='211' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Ctext x='283.5' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E45%3C/text%3E%3Ctext x='356' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E50%3C/text%3E%3Ctext x='428.5' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E55%3C/text%3E%3Ctext x='501' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Ctext x='573.5' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E65%3C/text%3E%3Ctext x='646' y='252' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E70%3C/text%3E%3Ctext x='357.25' y='278' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eheads in 100 throws%3C/text%3E%3Cline x1='46' y1='185' x2='52' y2='185' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='42' y='190' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.02%3C/text%3E%3Cline x1='46' y1='138' x2='52' y2='138' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='42' y='143' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.04%3C/text%3E%3Cline x1='46' y1='91' x2='52' y2='91' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='42' y='96' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.06%3C/text%3E%3Cline x1='46' y1='44' x2='52' y2='44' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='42' y='49' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.08%3C/text%3E%3Ctext x='8' y='22' fill='%232b2b2b' text-anchor='start' font-size='15'%3Echance%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The exact chances of the number
+of heads in 100 throws of a fair coin. The orange bars, 40 or less and
+60 or more, have the sum 0.057. The old promise says only: at most
+0.25.</figcaption>
+</figure>
+<p>For 1000 throws the promise is ten times smaller,
+<span class="keep"><span class="tex">0.025</span>.</span>
+The exact chance is about 3 in 10 billion. The promise walks down a
+staircase, and the truth has fallen off a cliff.</p>
+<p>The reason is what the promise is made of. It uses only the variance,
+the mean square of a distance. It does not know that a thousand throws
+are ten independent hundreds. For a share of
+<span class="tex">0.6</span>
+in all of them together it is not enough that one hundred goes wrong.
+Many of the ten have to lean the same way, and the chances of
+independent things are multiplied. So Alice looked for something that
+multiplies.</p>
+<h2 id="the-slate">The slate</h2>
+<p>The clerk lent them the slate on which she counts boats. They wrote a
+<span class="tex">1</span>
+on it. For each head the number on the slate is multiplied by
+<span class="keep"><span class="tex">1.5</span>.</span>
+For each tail it stays as it is.</p>
+<div class="verse">
+<p><strong>The Slate</strong></p>
+<div class="line-block">“A head?” The slate grew half again.<br>
+    “A tail?” It stayed the same.<br>
+Her chalk went squeaking now and then,<br>
+    And Arthur called the game.<br>
+<br>
+“If sixty heads come up,” she said,<br>
+    “This slate must hold a tower.”<br>
+And Alice slowly shook her head<br>
+    And wrote it as a power.<br>
+<br>
+“The mean is small, the tower tall.<br>
+    Divide, and you will know<br>
+How seldom, if it comes at all,<br>
+    A tower like that will grow.”</div>
+</div>
+<figure>
+<img alt="Figure 3. The slate during three throws. After three throws of a fair coin the mean of the slate is 1.25 × 1.25 × 1.25, about 1.95." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA tree of three throws: the slate shows 1, 1.5, 2.25 or 3.375, with the chances 1, 3, 3 and 1 of 8%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='134' y1='270' x2='204' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='214,270 203,274.95 203,265.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='134' y1='262' x2='205.33' y2='220.98' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='214,216 206.93,225.77 202,217.19' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='304' y1='270' x2='374' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='384,270 373,274.95 373,265.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='304' y1='262' x2='375.33' y2='220.98' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='384,216 376.93,225.77 372,217.19' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='304' y1='208' x2='374' y2='208' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='384,208 373,212.95 373,203.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='304' y1='200' x2='375.33' y2='158.98' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='384,154 376.93,163.77 372,155.19' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='474' y1='270' x2='544' y2='270' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='554,270 543,274.95 543,265.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='474' y1='262' x2='545.33' y2='220.98' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='554,216 546.93,225.77 542,217.19' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='474' y1='208' x2='544' y2='208' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='554,208 543,212.95 543,203.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='474' y1='200' x2='545.33' y2='158.98' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='554,154 546.93,163.77 542,155.19' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='474' y1='146' x2='544' y2='146' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='554,146 543,150.95 543,141.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='474' y1='138' x2='545.33' y2='96.98' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='554,92 546.93,101.77 542,93.19' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='50' y='253' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='90' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.000%3C/text%3E%3Ctext x='90' y='316' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe start%3C/text%3E%3Crect x='220' y='253' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='260' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.000%3C/text%3E%3Crect x='220' y='191' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='260' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.500%3C/text%3E%3Ctext x='260' y='316' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1 throw%3C/text%3E%3Crect x='390' y='253' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='430' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.000%3C/text%3E%3Crect x='390' y='191' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='430' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.500%3C/text%3E%3Crect x='390' y='129' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='430' y='152' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2.250%3C/text%3E%3Ctext x='430' y='316' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2 throws%3C/text%3E%3Crect x='560' y='253' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='600' y='276' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.000%3C/text%3E%3Ctext x='648' y='276' fill='%232b2b2b' text-anchor='start' font-size='15'%3E1/8%3C/text%3E%3Crect x='560' y='191' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='600' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1.500%3C/text%3E%3Ctext x='648' y='214' fill='%232b2b2b' text-anchor='start' font-size='15'%3E3/8%3C/text%3E%3Crect x='560' y='129' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='600' y='152' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2.250%3C/text%3E%3Ctext x='648' y='152' fill='%232b2b2b' text-anchor='start' font-size='15'%3E3/8%3C/text%3E%3Crect x='560' y='67' width='80' height='34' rx='4' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='600' y='90' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3.375%3C/text%3E%3Ctext x='648' y='90' fill='%232b2b2b' text-anchor='start' font-size='15'%3E1/8%3C/text%3E%3Ctext x='600' y='316' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3 throws%3C/text%3E%3Cline x1='24' y1='30' x2='58' y2='30' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='66' y='35' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheads: times 1.5%3C/text%3E%3Cline x1='24' y1='58' x2='58' y2='58' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='66' y='63' fill='%232b2b2b' text-anchor='start' font-size='15'%3Etails: as it is%3C/text%3E%3Ctext x='690' y='50' fill='%232b2b2b' text-anchor='end' font-size='15'%3Echance%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The slate during three throws.
+After three throws of a fair coin the mean of the slate is 1.25 × 1.25 ×
+1.25, about 1.95.</figcaption>
+</figure>
+<p>The mean of one factor is
+<span class="keep"><span class="tex">\frac{1+1.5}2=1.25</span>.</span>
+The throws are independent, and then the mean of a product is the
+product of the means, as in Chapter 4. After 100 throws the mean of the
+slate is
+<span class="keep"><span class="tex">1.25^{100}</span>.</span>
+But with at least 60 heads the slate shows at least
+<span class="keep"><span class="tex">1.5^{60}</span>.</span></p>
+<p>Now the plainest promise of Chapter 4 does the work: a number that is
+never negative is at least
+<span class="tex">a</span>
+with a chance of at most its mean divided by
+<span class="keep"><span class="tex">a</span>.</span>
+So for at least 60 heads in 100 throws the chance is at most</p>
+<div class="tex-d">\frac{1.25^{100}}{1.5^{60}}\approx0.134</div>
+<p>For at least 600 heads in 1000 throws both exponents are ten times as
+large. The promise is the tenth power of the first one:
+<span class="tex">0.134</span>
+multiplied by itself until it stands there ten times, about 2 in 1
+billion. With ten times the throws the old promise is only divided by
+ten.</p>
+<p>Too many tails are exactly as likely as too many heads. For both
+sides together we double the promise of the slate:</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Throws</th>
+<th>Share off by 0.1 or more: exact</th>
+<th>Old promise</th>
+<th>Slate, both sides</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>0.057</td>
+<td>0.25</td>
+<td>0.27</td>
+</tr>
+<tr>
+<td>1000</td>
+<td>3 in 10 billion</td>
+<td>0.025</td>
+<td>4 in 1 billion</td>
+</tr>
+</tbody>
+</table>
+<p>For 100 throws the slate is no better. For 1000 it is far better.</p>
+<h2 id="which-factor">Which factor?</h2>
+<p>Why
+<span class="keep"><span class="tex">1.5</span>?</span>
+Any factor larger than
+<span class="tex">1</span>
+gives a true promise. They tried four of them for 60 heads in 100
+throws:</p>
+<table>
+<thead>
+<tr>
+<th>For each head times</th>
+<th>Mean of the slate divided by the
+tower</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.2</td>
+<td>0.24</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>0.13</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.35</td>
+</tr>
+<tr>
+<td>3</td>
+<td>30</td>
+</tr>
+</tbody>
+</table>
+<p>That a chance is at most
+<span class="tex">30</span>
+is true, and it helps nobody. One may choose the factor freely, so one
+takes the one that gives the smallest promise. For this distance it is
+<span class="keep"><span class="tex">1.5</span>.</span></p>
+<figure>
+<img alt="Figure 4. The promise for at least 60 heads in 100 throws, for each factor. The lowest point is at 1.5." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA curve that falls to its lowest point at the factor 1.5 and climbs steeply after 2%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Cline x1='80' y1='246' x2='640' y2='246' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='251' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='193.5' x2='640' y2='193.5' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='198.5' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.25%3C/text%3E%3Cline x1='80' y1='141' x2='640' y2='141' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='146' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.5%3C/text%3E%3Cline x1='80' y1='88.5' x2='640' y2='88.5' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='93.5' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.75%3C/text%3E%3Cline x1='80' y1='36' x2='640' y2='36' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='41' fill='%232b2b2b' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cpolyline points='80,36 82.24,46.15 84.48,55.65 86.72,64.55 88.96,72.88 91.2,80.69 93.44,88.02 95.68,94.91 97.92,101.38 100.16,107.46 102.4,113.18 104.64,118.57 106.88,123.65 109.12,128.44 111.36,132.96 113.6,137.23 115.84,141.26 118.08,145.07 120.32,148.67 122.56,152.08 124.8,155.3 127.04,158.36 129.28,161.26 131.52,164.01 133.76,166.62 136,169.09 138.24,171.45 140.48,173.68 142.72,175.81 144.96,177.83 147.2,179.75 149.44,181.58 151.68,183.32 153.92,184.98 156.16,186.57 158.4,188.07 160.64,189.51 162.88,190.89 165.12,192.2 167.36,193.45 169.6,194.64 171.84,195.78 174.08,196.87 176.32,197.91 178.56,198.91 180.8,199.86 183.04,200.77 185.28,201.64 187.52,202.48 189.76,203.27 192,204.04 194.24,204.77 196.48,205.46 198.72,206.13 200.96,206.77 203.2,207.39 205.44,207.97 207.68,208.53 209.92,209.07 212.16,209.58 214.4,210.07 216.64,210.54 218.88,210.99 221.12,211.42 223.36,211.83 225.6,212.23 227.84,212.6 230.08,212.96 232.32,213.3 234.56,213.63 236.8,213.94 239.04,214.23 241.28,214.52 243.52,214.78 245.76,215.04 248,215.28 250.24,215.51 252.48,215.73 254.72,215.93 256.96,216.12 259.2,216.31 261.44,216.48 263.68,216.64 265.92,216.79 268.16,216.93 270.4,217.06 272.64,217.18 274.88,217.29 277.12,217.39 279.36,217.49 281.6,217.57 283.84,217.65 286.08,217.71 288.32,217.77 290.56,217.82 292.8,217.87 295.04,217.9 297.28,217.93 299.52,217.95 301.76,217.96 304,217.96 306.24,217.96 308.48,217.95 310.72,217.93 312.96,217.9 315.2,217.87 317.44,217.83 319.68,217.78 321.92,217.73 324.16,217.67 326.4,217.6 328.64,217.52 330.88,217.44 333.12,217.35 335.36,217.26 337.6,217.15 339.84,217.04 342.08,216.93 344.32,216.8 346.56,216.67 348.8,216.53 351.04,216.39 353.28,216.23 355.52,216.07 357.76,215.91 360,215.73 362.24,215.55 364.48,215.37 366.72,215.17 368.96,214.97 371.2,214.76 373.44,214.54 375.68,214.31 377.92,214.08 380.16,213.84 382.4,213.59 384.64,213.33 386.88,213.07 389.12,212.79 391.36,212.51 393.6,212.22 395.84,211.92 398.08,211.61 400.32,211.3 402.56,210.97 404.8,210.64 407.04,210.3 409.28,209.94 411.52,209.58 413.76,209.21 416,208.83 418.24,208.44 420.48,208.04 422.72,207.62 424.96,207.2 427.2,206.77 429.44,206.33 431.68,205.87 433.92,205.41 436.16,204.93 438.4,204.44 440.64,203.94 442.88,203.43 445.12,202.9 447.36,202.36 449.6,201.81 451.84,201.25 454.08,200.67 456.32,200.08 458.56,199.48 460.8,198.86 463.04,198.23 465.28,197.58 467.52,196.91 469.76,196.24 472,195.54 474.24,194.83 476.48,194.11 478.72,193.36 480.96,192.6 483.2,191.82 485.44,191.03 487.68,190.22 489.92,189.38 492.16,188.53 494.4,187.66 496.64,186.77 498.88,185.86 501.12,184.93 503.36,183.97 505.6,183 507.84,182 510.08,180.98 512.32,179.94 514.56,178.87 516.8,177.78 519.04,176.67 521.28,175.53 523.52,174.36 525.76,173.17 528,171.95 530.24,170.7 532.48,169.42 534.72,168.12 536.96,166.78 539.2,165.41 541.44,164.02 543.68,162.59 545.92,161.13 548.16,159.63 550.4,158.1 552.64,156.54 554.88,154.94 557.12,153.3 559.36,151.63 561.6,149.92 563.84,148.17 566.08,146.37 568.32,144.54 570.56,142.67 572.8,140.75 575.04,138.79 577.28,136.78 579.52,134.72 581.76,132.62 584,130.47 586.24,128.27 588.48,126.02 590.72,123.72 592.96,121.36 595.2,118.95 597.44,116.49 599.68,113.96 601.92,111.38 604.16,108.73 606.4,106.03 608.64,103.26' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cline x1='304' y1='217.96' x2='304' y2='246' stroke='%232b2b2b' stroke-width='1.3' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='169.6' cy='194.64' r='5' fill='%232b2b2b'/%3E%3Ctext x='169.6' y='180.64' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E0.24%3C/text%3E%3Ccircle cx='304' cy='217.96' r='5' fill='%232b2b2b'/%3E%3Ctext x='304' y='203.96' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E0.13%3C/text%3E%3Ccircle cx='528' cy='171.95' r='5' fill='%232b2b2b'/%3E%3Ctext x='528' y='193.95' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E0.35%3C/text%3E%3Cline x1='80' y1='246' x2='80' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='80' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='192' y1='246' x2='192' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='192' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1.25%3C/text%3E%3Cline x1='304' y1='246' x2='304' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='304' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1.5%3C/text%3E%3Cline x1='416' y1='246' x2='416' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='416' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1.75%3C/text%3E%3Cline x1='528' y1='246' x2='528' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='528' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='640' y1='246' x2='640' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='640' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2.25%3C/text%3E%3Ctext x='360' y='302' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Efactor for each head%3C/text%3E%3Ctext x='8' y='18' fill='%232b2b2b' text-anchor='start' font-size='15'%3Epromise%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The promise for at least 60
+heads in 100 throws, for each factor. The lowest point is at
+1.5.</figcaption>
+</figure>
+<h2 id="one-promise-for-all-coins">One promise for all coins</h2>
+<p>Arthur’s coin may be unfair, and then the best factor is a different
+one. Wassily Hoeffding found a single promise that covers all of them.
+It needs only this: the numbers are independent, they have the same mean
+<span class="keep"><span class="tex">m</span>,</span>
+and each of them lies between
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Then the chance that the average of
+<span class="tex">n</span>
+numbers is at least
+<span class="tex">d</span>
+away from
+<span class="tex">m</span>
+is at most</p>
+<div class="tex-d">2\,e^{-2\,n\,d^2}</div>
+<p>Here
+<span class="tex">e</span>
+is
+<span class="keep"><span class="tex">2.718\ldots</span>.</span>
+In words: take
+<span class="tex">2</span>
+times
+<span class="tex">n</span>
+times the square of
+<span class="keep"><span class="tex">d</span>,</span>
+and raise
+<span class="tex">e</span>
+to minus this number. The
+<span class="tex">2</span>
+in front stands for the two sides. Try it on 60 heads in 100 throws.
+There
+<span class="tex">2\cdot100\cdot0.1^2</span>
+is
+<span class="keep"><span class="tex">2</span>,</span>
+and for one side we get
+<span class="keep"><span class="tex">e^{-2}\approx0.135</span>.</span>
+The slate with its best factor gave
+<span class="keep"><span class="tex">0.134</span>.</span></p>
+<p>We take this promise on trust; section 10.3 of the Math3 Handbook has
+the proof. It uses a slate too. A number between
+<span class="tex">0</span>
+and
+<span class="tex">1</span>
+strays most when it is always at one of the two ends, as a throw is. So
+the mean of its slate cannot grow faster than for a throw.</p>
+<p>For the clerk the numbers are
+<span class="tex">1</span>
+for heads and
+<span class="tex">0</span>
+for tails, and their mean is
+<span class="keep"><span class="tex">p</span>.</span>
+With
+<span class="tex">d=\frac1{100}</span>
+the promise is
+<span class="keep"><span class="tex">2\,e^{-n/5000}</span>.</span>
+It is at most
+<span class="tex">\frac1{20}</span>
+when
+<span class="tex">e^{n/5000}</span>
+is at least
+<span class="keep"><span class="tex">40</span>.</span>
+Now
+<span class="tex">e^3</span>
+is about
+<span class="tex">20</span>
+and
+<span class="tex">e^4</span>
+about
+<span class="keep"><span class="tex">55</span>,</span>
+so the exponent has to lie between
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">4</span>.</span>
+The exponent that gives exactly
+<span class="tex">40</span>
+is called the <strong>natural logarithm</strong> of
+<span class="keep"><span class="tex">40</span>,</span>
+and it is about
+<span class="keep"><span class="tex">3.6889</span>.</span>
+So
+<span class="tex">\frac n{5000}</span>
+has to be at least
+<span class="keep"><span class="tex">3.6889</span>,</span>
+and
+<span class="tex">n</span>
+at least
+<span class="keep"><span class="tex">18\,445</span>.</span>
+The clerk wrote this number into the gap.</p>
+<figure>
+<img alt="Figure 5. The nights that the two promises ask for, with ten crossings a night." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 150' width='700' height='150' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo bars: 5000 nights for the old promise and 1845 nights for the promise of Hoeffding%3C/title%3E%3Crect width='700' height='150' fill='%23fff'/%3E%3Ctext x='130' y='42' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eold promise%3C/text%3E%3Cpath d='M144 14h437q3 0 3 3v38q0 3 -3 3h-437z' fill='%238a8a8a' fill-opacity='0.85' /%3E%3Ctext x='594' y='42' fill='%232b2b2b' text-anchor='start' font-size='16'%3E5000 nights%3C/text%3E%3Ctext x='130' y='108' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3EHoeffding%3C/text%3E%3Cpath d='M144 80h159.36q3 0 3 3v38q0 3 -3 3h-159.36z' fill='%23d9730d' fill-opacity='0.85' /%3E%3Ctext x='316.36' y='108' fill='%232b2b2b' text-anchor='start' font-size='16'%3E1845 nights%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The nights that the two
+promises ask for, with ten crossings a night.</figcaption>
+</figure>
+<p>That is 1845 nights, a little more than five years. The better
+promise saves more than eight.</p>
+<h2 id="sure-is-cheap-near-is-dear">Sure is cheap, near is dear</h2>
+<p>The clerk now wanted to know what other entries would cost.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Wrong by less than</th>
+<th>Except at most</th>
+<th>Old promise</th>
+<th>Hoeffding’s promise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.03</td>
+<td>1 in 20</td>
+<td>5556</td>
+<td>2050</td>
+</tr>
+<tr>
+<td>0.01</td>
+<td>1 in 20</td>
+<td>50,000</td>
+<td>18,445</td>
+</tr>
+<tr>
+<td>0.01</td>
+<td>1 in 1000</td>
+<td>2,500,000</td>
+<td>38,005</td>
+</tr>
+<tr>
+<td>0.001</td>
+<td>1 in 20</td>
+<td>5,000,000</td>
+<td>1,844,440</td>
+</tr>
+</tbody>
+</table>
+<p>Compare the second row with the third one. To be wrong fifty times
+less often costs fifty times the throws with the old promise. With the
+new one it costs about twice the throws. Now compare the second row with
+the last one. To be ten times nearer costs a hundred times the throws in
+both columns. No clever promise has changed that.</p>
+<p>One can also read the promise backwards. Fix the number of throws and
+ask how near the share will be. For 10,000 throws and one failure in
+twenty the answer is
+<span class="keep"><span class="tex">0.0136</span>.</span>
+The old logbook had the share
+<span class="keep"><span class="tex">0.5043</span>.</span>
+If it had stayed dry, the clerk could have entered: between
+<span class="tex">0.4907</span>
+and
+<span class="keep"><span class="tex">0.5179</span>,</span>
+by a method that fails at most once in twenty counts.</p>
+<p>The coin’s number is fixed, and chance moves the strip. If forty
+helpers each throw the same coin 1000 times, they get forty strips. On
+average at most two of them miss the coin’s number. In a single evening
+it may be more.</p>
+<figure>
+<img alt="Figure 6. Forty helpers with 1000 throws each, from a computer with a fixed start. Each strip reaches 0.043 to both sides of a share. The red strip ends at 0.49995 and just misses the true number one half." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EForty horizontal strips around the line one half; one of them does not reach the line%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='110' y1='14' x2='110' y2='346' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='110' y='368' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.42%3C/text%3E%3Cline x1='230' y1='14' x2='230' y2='346' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='230' y='368' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.46%3C/text%3E%3Cline x1='350' y1='14' x2='350' y2='346' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Ctext x='350' y='368' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.5%3C/text%3E%3Cline x1='470' y1='14' x2='470' y2='346' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='470' y='368' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.54%3C/text%3E%3Cline x1='590' y1='14' x2='590' y2='346' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='590' y='368' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.58%3C/text%3E%3Cline x1='227.16' y1='22' x2='484.84' y2='22' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='356' cy='22' r='3' fill='%232a6fbb'/%3E%3Cline x1='230.16' y1='30.2' x2='487.84' y2='30.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='359' cy='30.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='248.16' y1='38.4' x2='505.84' y2='38.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='377' cy='38.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='236.16' y1='46.6' x2='493.84' y2='46.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='365' cy='46.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='221.16' y1='54.8' x2='478.84' y2='54.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='54.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='227.16' y1='63' x2='484.84' y2='63' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='356' cy='63' r='3' fill='%232a6fbb'/%3E%3Cline x1='206.16' y1='71.2' x2='463.84' y2='71.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='335' cy='71.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='302.16' y1='79.4' x2='559.84' y2='79.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='431' cy='79.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='299.16' y1='87.6' x2='556.84' y2='87.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='428' cy='87.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='143.16' y1='95.8' x2='400.84' y2='95.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='272' cy='95.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='293.16' y1='104' x2='550.84' y2='104' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='422' cy='104' r='3' fill='%232a6fbb'/%3E%3Cline x1='281.16' y1='112.2' x2='538.84' y2='112.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='410' cy='112.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='254.16' y1='120.4' x2='511.84' y2='120.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='383' cy='120.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='293.16' y1='128.6' x2='550.84' y2='128.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='422' cy='128.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='233.16' y1='136.8' x2='490.84' y2='136.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='362' cy='136.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='257.16' y1='145' x2='514.84' y2='145' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='386' cy='145' r='3' fill='%232a6fbb'/%3E%3Cline x1='215.16' y1='153.2' x2='472.84' y2='153.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='344' cy='153.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='263.16' y1='161.4' x2='520.84' y2='161.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='392' cy='161.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='164.16' y1='169.6' x2='421.84' y2='169.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='293' cy='169.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='245.16' y1='177.8' x2='502.84' y2='177.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='374' cy='177.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='191.16' y1='186' x2='448.84' y2='186' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='320' cy='186' r='3' fill='%232a6fbb'/%3E%3Cline x1='215.16' y1='194.2' x2='472.84' y2='194.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='344' cy='194.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='218.16' y1='202.4' x2='475.84' y2='202.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='347' cy='202.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='206.16' y1='210.6' x2='463.84' y2='210.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='335' cy='210.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='188.16' y1='218.8' x2='445.84' y2='218.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='317' cy='218.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='230.16' y1='227' x2='487.84' y2='227' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='359' cy='227' r='3' fill='%232a6fbb'/%3E%3Cline x1='92.16' y1='235.2' x2='349.84' y2='235.2' stroke='%23b3312c' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='221' cy='235.2' r='3' fill='%23b3312c'/%3E%3Cline x1='122.16' y1='243.4' x2='379.84' y2='243.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='251' cy='243.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='191.16' y1='251.6' x2='448.84' y2='251.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='320' cy='251.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='239.16' y1='259.8' x2='496.84' y2='259.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='368' cy='259.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='221.16' y1='268' x2='478.84' y2='268' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='268' r='3' fill='%232a6fbb'/%3E%3Cline x1='290.16' y1='276.2' x2='547.84' y2='276.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='419' cy='276.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='245.16' y1='284.4' x2='502.84' y2='284.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='374' cy='284.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='302.16' y1='292.6' x2='559.84' y2='292.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='431' cy='292.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='200.16' y1='300.8' x2='457.84' y2='300.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='329' cy='300.8' r='3' fill='%232a6fbb'/%3E%3Cline x1='251.16' y1='309' x2='508.84' y2='309' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='380' cy='309' r='3' fill='%232a6fbb'/%3E%3Cline x1='284.16' y1='317.2' x2='541.84' y2='317.2' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='413' cy='317.2' r='3' fill='%232a6fbb'/%3E%3Cline x1='206.16' y1='325.4' x2='463.84' y2='325.4' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='335' cy='325.4' r='3' fill='%232a6fbb'/%3E%3Cline x1='251.16' y1='333.6' x2='508.84' y2='333.6' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='380' cy='333.6' r='3' fill='%232a6fbb'/%3E%3Cline x1='278.16' y1='341.8' x2='535.84' y2='341.8' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='407' cy='341.8' r='3' fill='%232a6fbb'/%3E%3Ctext x='350' y='392' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eshare of heads%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Forty helpers with 1000 throws
+each, from a computer with a fixed start. Each strip reaches 0.043 to
+both sides of a share. The red strip ends at 0.49995 and just misses the
+true number one half.</figcaption>
+</figure>
+<h2 id="the-patient-cheat">The patient cheat</h2>
+<p>Oliver would have liked the coin to be crooked. A crooked coin is a
+better story. He had a plan, and he saw nothing wrong with it. He would
+work out the strip each morning. As soon as it did not contain one half,
+he would stop the count and run to the harbour office.</p>
+<p>Take a fair coin and 1000 nights. Whoever looks only once, after the
+last night, finds one half outside the strip with a chance of
+<span class="keep"><span class="tex">0.0067</span>.</span>
+Whoever looks each morning and may stop finds it outside on some morning
+with a chance of
+<span class="keep"><span class="tex">0.117</span>.</span>
+That is nearly one in eight. He has a thousand chances to be fooled.</p>
+<figure>
+<img alt="Figure 7. The chance that a fair coin has been called crooked, if one looks each morning. It passes the clerk’s one in twenty in the fortieth morning." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA curve that climbs with the mornings from nearly 0 to 0.117 and crosses the line 0.05 in morning 40%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Cline x1='70' y1='246' x2='660' y2='246' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='60' y='251' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='163.5' x2='660' y2='163.5' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='60' y='168.5' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.05%3C/text%3E%3Cline x1='70' y1='81' x2='660' y2='81' stroke='%23e6e6e6' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='60' y='86' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0.1%3C/text%3E%3Cline x1='70' y1='163.5' x2='660' y2='163.5' stroke='%23b3312c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Ctext x='660' y='183.5' fill='%232b2b2b' text-anchor='end' font-size='15'%3E1 in 20%3C/text%3E%3Cpolyline points='70.59,242.78 71.18,239.08 71.77,232.41 72.36,226.05 72.95,220.89 73.54,216.91 74.13,213.93 74.72,211.69 75.31,206.48 75.9,203.92 76.49,202.2 77.08,198.42 77.67,196.63 78.26,195.44 78.85,192.87 79.44,191.67 80.03,189.24 80.62,188.14 81.21,185.96 81.8,184.98 82.39,183.07 82.98,182.21 83.57,180.55 84.16,179.81 84.75,178.37 85.34,176.48 85.93,175.71 86.52,174.26 87.11,173.63 87.7,172.42 88.29,170.88 88.88,170.25 89.47,169.07 90.06,168.56 90.65,167.6 91.24,166.37 91.83,165.87 92.42,164.94 93.01,163.77 93.6,163.3 94.19,162.44 94.78,161.35 95.37,160.92 95.96,160.13 96.55,159.13 97.14,158.74 97.73,158.01 98.32,157.11 98.91,156.75 99.5,156.09 100.09,155.26 100.68,154.32 101.27,153.95 101.86,153.29 102.45,152.48 103.04,152.16 103.63,151.58 104.22,150.86 104.81,150.04 105.4,149.72 105.99,149.15 109.53,146.1 113.07,143.09 116.61,140.45 120.15,137.96 123.69,135.48 127.23,133.56 130.77,131.43 134.31,129.46 137.85,127.79 141.39,126.1 144.93,124.47 148.47,122.8 152.01,121.27 155.55,119.75 159.09,118.35 162.63,116.98 166.17,115.66 169.71,114.39 173.25,113.18 176.79,112.02 180.33,110.91 183.87,109.85 187.41,108.79 190.95,107.8 194.49,106.8 198.03,105.81 201.57,104.82 205.11,103.81 208.65,102.95 212.19,102.11 215.73,101.28 219.27,100.48 222.81,99.61 226.35,98.76 229.89,98.04 233.43,97.31 236.97,96.55 240.51,95.82 244.05,95.08 247.59,94.43 251.13,93.77 254.67,92.99 258.21,92.38 261.75,91.76 265.29,91.13 268.83,90.45 272.37,89.88 275.91,89.3 279.45,88.63 282.99,88.11 286.53,87.55 290.07,86.9 293.61,86.41 297.15,85.88 300.69,85.27 304.23,84.8 307.77,84.3 311.31,83.72 314.85,83.26 318.39,82.76 321.93,82.24 325.47,81.79 329.01,81.23 332.55,80.81 336.09,80.37 339.63,79.86 343.17,79.46 346.71,78.99 350.25,78.55 353.79,78.11 357.33,77.65 360.87,77.25 364.41,76.77 367.95,76.41 371.49,75.97 375.03,75.57 378.57,75.19 382.11,74.76 385.65,74.4 389.19,73.96 392.73,73.62 396.27,73.18 399.81,72.85 403.35,72.46 406.89,72.1 410.43,71.74 413.97,71.37 417.51,71.03 421.05,70.65 424.59,70.33 428.13,69.95 431.67,69.64 435.21,69.26 438.75,68.97 442.29,68.59 445.83,68.3 449.37,67.93 452.91,67.64 456.45,67.28 459.99,67 463.53,66.64 467.07,66.37 470.61,66.02 474.15,65.75 477.69,65.41 481.23,65.15 484.77,64.81 488.31,64.55 491.85,64.23 495.39,63.96 498.93,63.65 502.47,63.39 506.01,63.08 509.55,62.82 513.09,62.53 516.63,62.27 520.17,61.98 523.71,61.71 527.25,61.45 530.79,61.16 534.33,60.92 537.87,60.61 541.41,60.39 544.95,60.1 548.49,59.88 552.03,59.6 555.57,59.36 559.11,59.09 562.65,58.85 566.19,58.6 569.73,58.31 573.27,58.11 576.81,57.83 580.35,57.63 583.89,57.36 587.43,57.14 590.97,56.9 594.51,56.65 598.05,56.43 601.59,56.17 605.13,55.97 608.67,55.72 612.21,55.51 615.75,55.27 619.29,55.04 622.83,54.83 626.37,54.58 629.91,54.39 633.45,54.16 636.99,53.94 640.53,53.73 644.07,53.48 647.61,53.31 651.15,53.07 654.69,52.87 658.23,52.66 660,52.54' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ctext x='660' y='40.54' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E0.117%3C/text%3E%3Ccircle cx='660' cy='234.94' r='6' fill='%232a6fbb'/%3E%3Ctext x='648' y='226.94' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eone look after 1000 nights: 0.0067%3C/text%3E%3Cline x1='70' y1='246' x2='70' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='70' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='188' y1='246' x2='188' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='188' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E200%3C/text%3E%3Cline x1='306' y1='246' x2='306' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='306' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E400%3C/text%3E%3Cline x1='424' y1='246' x2='424' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='424' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E600%3C/text%3E%3Cline x1='542' y1='246' x2='542' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='542' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E800%3C/text%3E%3Cline x1='660' y1='246' x2='660' y2='251' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='660' y='268' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1000%3C/text%3E%3Ctext x='8' y='24' fill='%232b2b2b' text-anchor='start' font-size='15'%3Echance%3C/text%3E%3Ctext x='365' y='302' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Emornings%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The chance that a fair coin has
+been called crooked, if one looks each morning. It passes the clerk’s
+one in twenty in the fortieth morning.</figcaption>
+</figure>
+<p>The promise was made for one number of throws, named in advance.
+“First the number in the gap,” said the clerk, “then the first throw.
+That is why there is a gap.”</p>
+<p>There are two more things that she had to ask. Are the cases
+independent? A promise that multiplies chances is worth nothing without
+it. And are there bounds that one knows before the count? For heads and
+tails they are
+<span class="tex">0</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+For parcels between
+<span class="tex">0</span>
+and
+<span class="tex">20</span>
+kilograms one takes
+<span class="tex">20</span>
+kilograms as the unit. A distance of
+<span class="tex">1</span>
+kilogram is then
+<span class="keep"><span class="tex">d=\frac1{20}</span>.</span>
+For the lantern of tale 10.2, whose light can fall as far away as it
+likes, there is no promise of this kind.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 8. From the slate to the number in the gap. The condition stands above the step that needs it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 246' width='700' height='246' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBoxes from the slate to the number in the gap, with the condition above the step of the product%3C/title%3E%3Crect width='700' height='246' fill='%23fff'/%3E%3Crect x='12' y='30' width='190' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='107' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHeads%3C/text%3E%3Ctext x='107' y='81' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea sum%3C/text%3E%3Cline x1='206' y1='64' x2='241' y2='64' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='251,64 240,68.95 240,59.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='255' y='30' width='190' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESlate%3C/text%3E%3Ctext x='350' y='81' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea product%3C/text%3E%3Cline x1='449' y1='64' x2='484' y2='64' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='494,64 483,68.95 483,59.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='498' y='30' width='190' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='593' y='59' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMean%3C/text%3E%3Ctext x='593' y='81' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ealso a product%3C/text%3E%3Cline x1='593' y1='102' x2='593' y2='134' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='593,144 588.05,133 597.95,133' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='498' y='148' width='190' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='593' y='177' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMean / tower%3C/text%3E%3Ctext x='593' y='199' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea promise%3C/text%3E%3Cline x1='494' y1='182' x2='459' y2='182' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='449,182 460,177.05 460,186.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='255' y='148' width='190' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='177' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHoeffding%3C/text%3E%3Ctext x='350' y='199' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone for all coins%3C/text%3E%3Cline x1='251' y1='182' x2='216' y2='182' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='206,182 217,177.05 217,186.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='148' width='190' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='107' y='177' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe gap%3C/text%3E%3Ctext x='107' y='199' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E18,445 throws%3C/text%3E%3Ctext x='590' y='20' fill='%232b2b2b' text-anchor='middle' font-size='14' font-style='italic'%3Eneeds independence%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 8. From the slate to the number in
+the gap. The condition stands above the step that needs it.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Three Questions in Red</strong></p>
+<div class="line-block">How near? How sure? You have to say<br>
+Before you throw, and not halfway.<br>
+To be more sure costs little ink,<br>
+And fewer throws than you would think.<br>
+To be more near costs, every time,<br>
+A longer, steeper hill to climb:<br>
+One decimal more, and you must do<br>
+A hundred throws for one you threw.<br>
+But if you stop where it looks best,<br>
+The promise will not stand the test.</div>
+</div>
+<p>The clerk stamped the page. She was already on the gangway when
+Arthur called after her. “In five years, then, the share is almost
+certainly near. That is one evening. What about the evening after it,
+and all the others, on a night that never ends? Will it stay?”</p>
+<p>The clerk looked at her pens. She had no colour for that.</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>The slate (Chernoff’s bound).</strong> For a random variable
+<span class="tex">X</span>
+and each
+<span class="keep"><span class="tex">t\ge0</span>:</span></p>
+<div class="tex-d">\mathbb P(X\ge a)\le e^{-ta}\,\mathbb E\bigl[e^{tX}\bigr] .</div>
+<p><strong>Hoeffding’s inequality.</strong> Let
+<span class="tex">X_1,\dots,X_n</span>
+be independent with values in
+<span class="tex">[a,b]</span>
+and the same mean
+<span class="keep"><span class="tex">\mu</span>,</span>
+and let
+<span class="tex">\overline X_n</span>
+be their average. For each
+<span class="keep"><span class="tex">\varepsilon&gt;0</span>:</span></p>
+<div class="tex-d">\mathbb P\bigl(|\overline X_n-\mu|\ge\varepsilon\bigr)\le2\exp\!\left(-\frac{2n\varepsilon^2}{(b-a)^2}\right) .</div>
+<p><strong>How many?</strong> The right side is at most
+<span class="tex">\delta</span>
+when</p>
+<div class="tex-d">n\ge\frac{(b-a)^2}{2\varepsilon^2}\,\ln\frac2\delta .</div>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\exp(x)</span>
+is another way to write
+<span class="keep"><span class="tex">e^x</span>.</span>
+The factor of the slate is
+<span class="keep"><span class="tex">e^t</span>;</span>
+for our slate
+<span class="keep"><span class="tex">e^t=1.5</span>,</span>
+and
+<span class="tex">X</span>
+is the number of heads. The Greek letters are
+<span class="keep"><span class="tex">\varepsilon</span>,</span>
+epsilon, for how near (our
+<span class="keep"><span class="tex">d</span>),</span>
+<span class="keep"><span class="tex">\delta</span>,</span>
+delta, for how seldom it may fail, and
+<span class="keep"><span class="tex">\mu</span>,</span>
+mu, for the mean (our
+<span class="keep"><span class="tex">m</span>).</span>
+<span class="tex">[a,b]</span>
+are the known bounds, and
+<span class="tex">\ln</span>
+is the natural logarithm.</p>
+<p>The first line is the promise “mean divided by
+<span class="keep"><span class="tex">a</span>”</span>
+for the slate
+<span class="keep"><span class="tex">e^{tX}</span>:</span>
+if
+<span class="keep"><span class="tex">X\ge a</span>,</span>
+the slate is at least
+<span class="keep"><span class="tex">e^{ta}</span>.</span>
+In the last line
+<span class="tex">\delta</span>
+stands inside a logarithm and
+<span class="tex">\varepsilon</span>
+stands as a square. That is why sure is cheap and near is dear.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three questions before the count</td>
+<td>The gap in the register</td>
+<td>Know how many cases to collect</td>
+</tr>
+<tr>
+<td>Divide or raise to a power</td>
+<td>A staircase and a cliff</td>
+<td>See why the old promise is too careful</td>
+</tr>
+<tr>
+<td>The slate</td>
+<td>Times 1.5 for each head</td>
+<td>Turn a sum of cases into a product</td>
+</tr>
+<tr>
+<td>Free choice of the factor</td>
+<td>The lowest point of a curve</td>
+<td>Take the best of many true promises</td>
+</tr>
+<tr>
+<td>Sure is cheap, near is dear</td>
+<td>Twice the throws, a hundred times the throws</td>
+<td>Plan a count</td>
+</tr>
+<tr>
+<td>One look, fixed in advance</td>
+<td>Oliver running to the harbour office</td>
+<td>Do not stop when the result looks nice</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>In the table, a share may be wrong by less than
+<span class="keep"><span class="tex">0.03</span>,</span>
+except once in twenty, and Hoeffding asks for 2050 cases. About how many
+does he ask for if it may be wrong by less than
+<span class="keep"><span class="tex">0.015</span>?</span></li>
+<li>For 100 throws and the distance
+<span class="tex">0.1</span>
+Hoeffding’s formula gives
+<span class="keep"><span class="tex">2\,e^{-2}\approx0.27</span>.</span>
+The old promise gives
+<span class="keep"><span class="tex">0.25</span>.</span>
+Can both be true? Which one do you use?</li>
+<li>A tea house asks 2050 guests if they like the new cake. All of them
+came with the same excursion boat of the bakers’ club. What does the
+promise say about all guests of the year?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Twice as near costs four times the cases, about 8200.</li>
+<li>Both are true, since the exact chance is
+<span class="keep"><span class="tex">0.057</span>.</span>
+One uses the smaller promise, here the old one.</li>
+<li>Nothing. The guests were not chosen independently from all guests of
+the year, and the promise needs that. A large number does not repair
+it.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Tossing before theory.</strong> Wassily Hoeffding, born in
+1914, began to study economics in Berlin in 1933, and he soon found it
+too vague for him. Chance caught his interest. “I performed series of
+random tossings and recorded their outcomes before I knew much about
+probability theory”, he remembered later. In 1934 he changed to
+mathematics. After the war he went to the United States and worked at
+the University of North Carolina in Chapel Hill. His paper with the
+inequality of this tale appeared in 1963. Hoeffding wrote there about
+sums of independent random variables with known bounds.</p>
+<div class="source">
+<p>Source: MacTutor History of Mathematics, “Wassily Hoeffding”; W.
+Hoeffding, “Probability inequalities for sums of bounded random
+variables”, Journal of the American Statistical Association 58
+(1963).</p>
+</div>
+<p><strong>Bernoulli’s own order.</strong> Jacob Bernoulli also asked
+how many cases are enough, and he put in numbers. Take a thing that
+happens in 3 of 5 cases. The share may be wrong by one fiftieth, and it
+may fail once in 1001 counts. His own estimate was much larger than
+necessary, because his proof had to be careful at each step. With a
+computer one can now work out the exact chances. They do not fall evenly
+from one number to the next: 6491 cases will do, and 6519 will not. From
+6520 on every number is enough. Hoeffding’s formula, which does not know
+that the chance is 3 in 5, asks for 9503.</p>
+<div class="source">
+<p>Source: E. Seneta, “A Tricentenary history of the Law of Large
+Numbers”, Bernoulli 19 (2013), arXiv 1309.6488, section 9. The numbers
+from 6491 on are computed for this book.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/P1/10-02/">← 10.2 The Mean Gets Quiet</a><a href="/tales/read/P1/">The tales of P1</a><a rel="next" href="/tales/read/P1/10-04/">10.4 Once and for All →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

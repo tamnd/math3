@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Mean for Each Soil: Math 3.0 Tales</title>
+<meta name="description" content="One Mean for Each Soil, a tale of Math 3.0. The Kingdom of Chance, chapter 8: The Best Guess.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/P1/08-01/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/P1/08-01/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/P1/08-01/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/P1/08-01/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/P1/08-01/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/P1/">P1 · The Kingdom of Chance</a> · Chapter 8. The Best Guess</p>
+<h1>One Mean for Each Soil</h1>
+</header>
+<div class="motto">
+<p>I gave four baskets last autumn, and people still walk past and say:
+ah, sand, two.</p>
+<p>The apple tree beside the well</p>
+</div>
+<p>Anybody who sleeps in the hotel during the week of the blossom may
+win a tree. In the orchard behind the house stand twenty apple trees,
+and in the gardener’s straw hat lie twenty wooden tags with their
+numbers. He draws one tag for each guest. What that tree bears in autumn
+belongs to the guest. The gardener looks at the tag and puts it in his
+pocket, and there it stays until the harvest. Two years ago he still
+told people their number. Then a lady from the second floor sang to her
+tree every night, and her neighbours asked for their money back.</p>
+<p>Oliver’s tag went into the pocket like all the others. But at the
+gate stood the basket weaver, who needs the whole summer for her work
+and wanted to know at once how many baskets he would have to order.
+Oliver put on such a sad face that the gardener let him have one word.
+The word was “loam”. How many baskets should Oliver order?</p>
+<figure>
+<img alt="Figure 1. The orchard with last autumn’s baskets. Three soils, twenty trees, and one tree beside the well that does as it likes." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EAn orchard with ten trees on sand, five on clay and five on loam. Each crown has its number of baskets. One tree on the sand, beside the well, has 4%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='14' y='24' width='330' height='232' rx='8' fill='%23ecd9a0' fill-opacity='1'/%3E%3Ctext x='179' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esand%3C/text%3E%3Crect x='53' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='56' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='56' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Crect x='133' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='136' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='136' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E1%3C/text%3E%3Crect x='213' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='216' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='216' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='293' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='296' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='296' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='53' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='56' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='56' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='133' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='136' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='136' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='213' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='216' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='216' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='293' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='296' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='296' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='53' y='226' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='56' cy='210.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='56' y='216' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E2%3C/text%3E%3Crect x='133' y='226' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='136' cy='210.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='136' y='216' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Crect x='352' y='24' width='164' height='232' rx='8' fill='%23d9a587' fill-opacity='1'/%3E%3Ctext x='434' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eclay%3C/text%3E%3Crect x='395' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='398' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='398' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Crect x='467' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='470' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='470' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Crect x='395' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='398' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='398' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E5%3C/text%3E%3Crect x='467' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='470' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='470' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E6%3C/text%3E%3Crect x='395' y='226' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='398' cy='210.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='398' y='216' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E6%3C/text%3E%3Crect x='524' y='24' width='162' height='232' rx='8' fill='%23b79b7c' fill-opacity='1'/%3E%3Ctext x='605' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eloam%3C/text%3E%3Crect x='567' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='570' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='570' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E5%3C/text%3E%3Crect x='639' y='102' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='642' cy='86.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='642' y='92' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E6%3C/text%3E%3Crect x='567' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='570' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='570' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E7%3C/text%3E%3Crect x='639' y='164' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='642' cy='148.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='642' y='154' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E8%3C/text%3E%3Crect x='567' y='226' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='570' cy='210.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='570' y='216' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E9%3C/text%3E%3Cellipse cx='238' cy='240' rx='22' ry='7' fill='%239cc3d8' stroke='%232b2b2b'/%3E%3Cpath d='M216 240v12a22 7 0 0 0 44 0v-12' fill='%23cfc9bb' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.3' /%3E%3Ctext x='272' y='248' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ethe well%3C/text%3E%3Cg transform='translate(640 325) scale(-0.52 0.52)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%2355753a' stroke='%2355753a' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='26.7' y2='-50.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='26.7' y2='-50.9' stroke='%2355753a' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-50.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%238d8a86'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%238d8a86'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(40 322) scale(0.55 0.55)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Cellipse cx='640' cy='261' rx='17' ry='4' fill='%23d9b65a' stroke='%233b3a36'/%3E%3Cpath d='M631 260q1 -10 9 -10t9 10z' fill='%23d9b65a' stroke='%233b3a36'/%3E%3Cline x1='14' y1='326' x2='686' y2='326' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The orchard with last autumn’s
+baskets. Three soils, twenty trees, and one tree beside the well that
+does as it likes.</figcaption>
+</figure>
+<h2 id="four-is-a-good-answer-to-another-question">Four is a good answer
+to another question</h2>
+<p>The gardener keeps a book. Last autumn the twenty trees gave
+<span class="tex">80</span>
+baskets together. That makes
+<span class="tex">80/20=4</span>
+for a tree, and Oliver was on his way to the gate to order four.</p>
+<p>Two things have to be believed before one can count on the book. The
+hand in the hat prefers no tag, so each tree has the chance
+<span class="keep"><span class="tex">1/20</span>.</span>
+And this autumn each tree will give what it gave last time. The gardener
+believes the second one because he has nothing better. We believe it
+with him, and we remember that it is a belief.</p>
+<p>Alice asked to see the book, and sorted the trees by their soil.</p>
+<table>
+<thead>
+<tr>
+<th>Soil</th>
+<th>Baskets of its trees</th>
+<th>Trees</th>
+<th>Sum</th>
+<th>Mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sand</td>
+<td>1, 1, 2, 2, 2, 2, 2, 2, 2, 4</td>
+<td>10</td>
+<td>20</td>
+<td>2</td>
+</tr>
+<tr>
+<td>clay</td>
+<td>4, 4, 5, 6, 6</td>
+<td>5</td>
+<td>25</td>
+<td>5</td>
+</tr>
+<tr>
+<td>loam</td>
+<td>5, 6, 7, 8, 9</td>
+<td>5</td>
+<td>35</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<p>On the loam, the good dark soil along the wall, not a single tree has
+as few as four baskets. The number
+<span class="tex">4</span>
+is right for a tree of which one knows nothing. Oliver knows something.
+He can cross out the fifteen trees that do not stand on loam, and of the
+other five he takes the mean. That is
+<span class="keep"><span class="tex">35/5=7</span>,</span>
+and he ordered seven baskets.</p>
+<figure>
+<img alt="Figure 2. Each dot is a tree. Every soil has its own balance point, and all twenty trees together have a fourth one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 420' width='700' height='420' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe trees as dots over their numbers of baskets, one line for each soil. The lines balance at 2, 5 and 7, all twenty together at 4%3C/title%3E%3Crect width='700' height='420' fill='%23fff'/%3E%3Cline x1='148.4' y1='110' x2='623.6' y2='110' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='170' cy='102' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='170' cy='89' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='102' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='89' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='76' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='63' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='50' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='37' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='224' cy='24' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='332' cy='102' r='5.5' fill='%23d9730d'/%3E%3Ctext x='130' y='112' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Esand%3C/text%3E%3Cpolygon points='224,112 213,130 235,130' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='242' y='129' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emean 2%3C/text%3E%3Cline x1='148.4' y1='190' x2='623.6' y2='190' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='332' cy='182' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='332' cy='169' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='386' cy='182' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='440' cy='182' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='440' cy='169' r='5.5' fill='%23d9730d'/%3E%3Ctext x='130' y='192' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eclay%3C/text%3E%3Cpolygon points='386,192 375,210 397,210' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='404' y='209' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emean 5%3C/text%3E%3Cline x1='148.4' y1='270' x2='623.6' y2='270' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='386' cy='262' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='440' cy='262' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='494' cy='262' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='548' cy='262' r='5.5' fill='%23d9730d'/%3E%3Ccircle cx='602' cy='262' r='5.5' fill='%23d9730d'/%3E%3Ctext x='130' y='272' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eloam%3C/text%3E%3Cpolygon points='494,272 483,290 505,290' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='512' y='289' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emean 7%3C/text%3E%3Cline x1='148.4' y1='372' x2='623.6' y2='372' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='170' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='170' cy='351' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='351' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='338' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='325' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='312' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='299' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='224' cy='286' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='332' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='332' cy='351' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='332' cy='338' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='386' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='440' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='440' cy='351' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='386' cy='351' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='440' cy='338' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='494' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='548' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ccircle cx='602' cy='364' r='5.5' fill='%232a6fbb'/%3E%3Ctext x='130' y='374' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eall 20%3C/text%3E%3Cpolygon points='332,374 321,392 343,392' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='350' y='391' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emean 4%3C/text%3E%3Ctext x='170' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='224' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='278' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='332' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Ctext x='386' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Ctext x='440' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Ctext x='494' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E7%3C/text%3E%3Ctext x='548' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E8%3C/text%3E%3Ctext x='602' y='408' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E9%3C/text%3E%3Ctext x='690' y='408' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%3C/text%3E%3Ctext x='623.6' y='22' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ebaskets from one tree%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Each dot is a tree. Every soil
+has its own balance point, and all twenty trees together have a fourth
+one.</figcaption>
+</figure>
+<p>The mean that is taken only over the cases that are still possible
+has a long name, the <strong>conditional expectation</strong>. The
+condition is what one has heard, here the word “loam”. (The mean and the
+expectation are the same number, as in Chapter 4.) Write
+<span class="tex">X</span>
+for the soil of the drawn tree and
+<span class="tex">Y</span>
+for its baskets. Then</p>
+<div class="tex-d">E[Y\mid X=\text{loam}]=7</div>
+<p>and the upright line is read “if we know that”. For sand the number
+is
+<span class="tex">2</span>
+and for clay it is
+<span class="keep"><span class="tex">5</span>.</span>
+Oliver may still get five baskets, or nine. Seven is his best guess, and
+in what sense it is better than all other guesses we shall only see when
+somebody makes him pay for his mistakes. That is in the fifth tale.</p>
+<h2 id="a-row-becomes-a-chance">A row becomes a chance</h2>
+<p>The same thing can be read from a table with a cell for each pair, as
+in Chapter 7. The rows are the soils and the columns the baskets. A cell
+counts the trees that have both, and this count divided by
+<span class="tex">20</span>
+is the chance of the cell.</p>
+<figure>
+<img alt="Figure 3. The whole orchard in one table. The empty cells are pairs that no tree has." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 262' width='700' height='262' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table with three rows for the soils and nine columns for the baskets. The cells count trees, and the rows have the sums 10, 5 and 5%3C/title%3E%3Crect width='700' height='262' fill='%23fff'/%3E%3Ctext x='356.5' y='24' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebaskets from one tree%3C/text%3E%3Ctext x='633' y='50' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Etrees%3C/text%3E%3Ctext x='142' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='195' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='248' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ctext x='301' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='354' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='407' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Ctext x='460' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E7%3C/text%3E%3Ctext x='513' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Ctext x='566' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E9%3C/text%3E%3Ctext x='106' y='88' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Esand%3C/text%3E%3Crect x='118' y='62' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='142' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='171' y='62' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='195' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E7%3C/text%3E%3Crect x='224' y='62' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='248' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='277' y='62' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='301' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='330' y='62' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='354' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='383' y='62' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='407' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='436' y='62' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='460' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='489' y='62' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='513' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='542' y='62' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='566' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Ctext x='633' y='88' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10%3C/text%3E%3Ctext x='106' y='133' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eclay%3C/text%3E%3Crect x='118' y='107' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='142' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='171' y='107' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='195' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='224' y='107' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='248' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='277' y='107' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='301' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='330' y='107' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='354' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='383' y='107' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='407' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='436' y='107' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='460' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='489' y='107' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='513' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='542' y='107' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='566' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Ctext x='633' y='133' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='106' y='178' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eloam%3C/text%3E%3Crect x='118' y='152' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='142' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='171' y='152' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='195' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='224' y='152' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='248' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='277' y='152' width='48' height='40' rx='4' fill='%23f5f1e8' fill-opacity='0.7'/%3E%3Ctext x='301' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='330' y='152' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='354' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='383' y='152' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='407' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='436' y='152' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='460' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='489' y='152' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='513' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='542' y='152' width='48' height='40' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='566' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='633' y='178' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Cline x1='118' y1='203' x2='655' y2='203' stroke='%232b2b2b' stroke-width='1.6' stroke-linecap='round'/%3E%3Ctext x='142' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Ctext x='195' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E7%3C/text%3E%3Ctext x='248' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='301' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Ctext x='354' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Ctext x='407' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Ctext x='460' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='513' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='566' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='633' y='229' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E20%3C/text%3E%3Ctext x='106' y='229' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Etrees%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The whole orchard in one table.
+The empty cells are pairs that no tree has.</figcaption>
+</figure>
+<p>Whoever hears “loam” keeps one row and throws the rest away. The five
+trees of this row had the chance
+<span class="tex">1/20</span>
+each, together
+<span class="keep"><span class="tex">5/20=1/4</span>.</span>
+Now they are everything that can happen, and together they must have the
+chance
+<span class="keep"><span class="tex">1</span>.</span>
+So the row is divided by its own sum. Each loam tree gets
+<span class="keep"><span class="tex">\tfrac1{20}:\tfrac14=\tfrac15</span>,</span>
+and in the row of the sand, whose sum is
+<span class="keep"><span class="tex">1/2</span>,</span>
+each tree gets
+<span class="keep"><span class="tex">1/10</span>.</span></p>
+<figure>
+<img alt="Figure 4. The row of the loam before and after. The bars keep their places and only grow until they add up to one." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe row of the loam: a low bar of one twentieth each at 5, 6, 7, 8 and 9 baskets. Divided by one quarter, each bar becomes one fifth%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='60' y='38' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe row of the loam in the large table%3C/text%3E%3Cline x1='56' y1='120' x2='640' y2='120' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='89' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='153' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='217' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='281' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Crect x='322' y='99' width='46' height='21' rx='0' fill='%23d9730d' fill-opacity='0.5'/%3E%3Ctext x='345' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/20%3C/text%3E%3Ctext x='345' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Crect x='386' y='99' width='46' height='21' rx='0' fill='%23d9730d' fill-opacity='0.5'/%3E%3Ctext x='409' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/20%3C/text%3E%3Ctext x='409' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Crect x='450' y='99' width='46' height='21' rx='0' fill='%23d9730d' fill-opacity='0.5'/%3E%3Ctext x='473' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/20%3C/text%3E%3Ctext x='473' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E7%3C/text%3E%3Crect x='514' y='99' width='46' height='21' rx='0' fill='%23d9730d' fill-opacity='0.5'/%3E%3Ctext x='537' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/20%3C/text%3E%3Ctext x='537' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E8%3C/text%3E%3Crect x='578' y='99' width='46' height='21' rx='0' fill='%23d9730d' fill-opacity='0.5'/%3E%3Ctext x='601' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/20%3C/text%3E%3Ctext x='601' y='140' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E9%3C/text%3E%3Ctext x='60' y='176' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Edivided by the sum of the row, 1/4%3C/text%3E%3Cline x1='56' y1='292' x2='640' y2='292' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='89' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='153' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='217' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='281' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Crect x='322' y='208' width='46' height='84' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='345' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/5%3C/text%3E%3Ctext x='345' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Crect x='386' y='208' width='46' height='84' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='409' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/5%3C/text%3E%3Ctext x='409' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Crect x='450' y='208' width='46' height='84' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='473' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/5%3C/text%3E%3Ctext x='473' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E7%3C/text%3E%3Crect x='514' y='208' width='46' height='84' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='537' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/5%3C/text%3E%3Ctext x='537' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E8%3C/text%3E%3Crect x='578' y='208' width='46' height='84' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Ctext x='601' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1/5%3C/text%3E%3Ctext x='601' y='312' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E9%3C/text%3E%3Cline x1='610' y1='146' x2='610' y2='186' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='610,196 605.05,185 614.95,185' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='626' y='176' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E: 1/4%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The row of the loam before and
+after. The bars keep their places and only grow until they add up to
+one.</figcaption>
+</figure>
+<p>These new chances are the <strong>conditional distribution</strong>
+of
+<span class="keep"><span class="tex">Y</span>,</span>
+and with them the mean is worked out as always, value times chance:
+<span class="keep"><span class="tex">5\cdot\tfrac15+6\cdot\tfrac15+7\cdot\tfrac15+8\cdot\tfrac15+9\cdot\tfrac15=7</span>.</span>
+For the sand it is
+<span class="keep"><span class="tex">1\cdot\tfrac2{10}+2\cdot\tfrac7{10}+4\cdot\tfrac1{10}=2</span>.</span></p>
+<p>Two mistakes are easy here, the wrong divisor and the wrong
+direction. Oliver took the
+<span class="tex">1</span>
+in the cell of the loam at five baskets, divided it by
+<span class="tex">20</span>
+and got
+<span class="keep"><span class="tex">1/20</span>.</span>
+That is the chance to draw a loam tree with five baskets, before anybody
+has said a word. The other mistake is to read the column instead of the
+row. Suppose a note says only “four baskets”. Then the possible trees
+are the three in the column of the four: one stands on sand, two on
+clay. The chance of sand is now
+<span class="keep"><span class="tex">1/3</span>.</span>
+But if the word was “sand”, the chance of four baskets is
+<span class="keep"><span class="tex">1/10</span>.</span>
+The tree beside the well is counted both times, once among three trees
+and once among ten.</p>
+<table>
+<thead>
+<tr>
+<th>What has been said</th>
+<th>Trees still possible</th>
+<th>What is asked</th>
+<th>Chance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nothing</td>
+<td>20</td>
+<td>loam and five baskets</td>
+<td>1/20</td>
+</tr>
+<tr>
+<td>“loam”</td>
+<td>5</td>
+<td>five baskets</td>
+<td>1/5</td>
+</tr>
+<tr>
+<td>“sand”</td>
+<td>10</td>
+<td>four baskets</td>
+<td>1/10</td>
+</tr>
+<tr>
+<td>“four baskets”</td>
+<td>3</td>
+<td>sand</td>
+<td>1/3</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 5. Somebody has seen four baskets and asks for the soil. Now the column is everything that is left." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe column of four baskets: one tree on the sand and two on the clay%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Ctext x='350' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4 baskets seen: which soil?%3C/text%3E%3Crect x='30' y='48' width='200' height='130' rx='8' fill='%23ecd9a0' fill-opacity='1'/%3E%3Ctext x='130' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esand%3C/text%3E%3Crect x='127' y='144' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='130.0' cy='128.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='130' y='134' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Ctext x='130' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E1 of 3%3C/text%3E%3Crect x='250' y='48' width='200' height='130' rx='8' fill='%23d9a587' fill-opacity='1'/%3E%3Ctext x='350' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eclay%3C/text%3E%3Crect x='312' y='144' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='315.0' cy='128.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='315' y='134' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Crect x='382' y='144' width='6' height='18' rx='0' fill='%237a4a2b' fill-opacity='1'/%3E%3Ccircle cx='385.0' cy='128.0' r='20.0' fill='%235b8a3c' stroke='%232b2b2b' stroke-width='1.3'/%3E%3Ctext x='385' y='134' fill='%23fff' text-anchor='middle' font-size='17' font-weight='600'%3E4%3C/text%3E%3Ctext x='350' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E2 of 3%3C/text%3E%3Crect x='470' y='48' width='200' height='130' rx='8' fill='%23b79b7c' fill-opacity='1'/%3E%3Ctext x='570' y='72' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eloam%3C/text%3E%3Ctext x='570' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0 of 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Somebody has seen four baskets
+and asks for the soil. Now the column is everything that is
+left.</figcaption>
+</figure>
+<p>There are rows that cannot be divided. The gardener has a corner with
+peat, and no tree stands on it. Its row has the sum
+<span class="keep"><span class="tex">0</span>,</span>
+and a guess for “a tree on the peat” does not exist. Nobody can draw
+such a tag.</p>
+<p>It can also happen that a word helps nothing. If the gardener says in
+which pocket the tag lies, the left or the right one, then all twenty
+trees are as likely as before, and so is each number of baskets. The
+best guess stays at
+<span class="keep"><span class="tex">4</span>.</span>
+In Chapter 2 we called two such things <strong>independent</strong>.</p>
+<h2 id="from-three-means-back-to-one">From three means back to one</h2>
+<p>Oliver now had three means and wanted to save work next year. Instead
+of adding up twenty trees he would take the mean of the three means,
+<span class="keep"><span class="tex">(2+5+7)/3</span>.</span>
+He got about
+<span class="keep"><span class="tex">4.67</span>.</span>
+The book says
+<span class="keep"><span class="tex">4</span>.</span>
+Where does the rest come from?</p>
+<p>It comes from giving the five trees of the loam as much to say as the
+ten trees of the sand. Half of the tags in the hat lead to the sand. So
+the
+<span class="tex">2</span>
+must weigh one half, and the other two numbers one quarter each:</p>
+<div class="tex-d">\tfrac12\cdot2+\tfrac14\cdot5+\tfrac14\cdot7=1+1.25+1.75=4</div>
+<figure>
+<img alt="Figure 6. Above, half of the weight lies at the 2 and the rod balances at 4. Below, the three weights are equal, and it balances too far to the right." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo rods with weights at 2, 5 and 7. With half of the weight at 2 the rod balances at 4, with equal weights at 4.67%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='90' y1='118' x2='618' y2='118' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round'/%3E%3Crect x='200' y='70' width='44' height='44' rx='3' fill='%23ecd9a0' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='222' y='62' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esand%3C/text%3E%3Crect x='404' y='82' width='32' height='32' rx='3' fill='%23d9a587' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='420' y='74' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eclay%3C/text%3E%3Crect x='536' y='82' width='32' height='32' rx='3' fill='%23b79b7c' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='552' y='74' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eloam%3C/text%3E%3Cline x1='90' y1='122' x2='90' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='90' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='156' y1='122' x2='156' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='156' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='222' y1='122' x2='222' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='222' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='288' y1='122' x2='288' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='288' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='354' y1='122' x2='354' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='420' y1='122' x2='420' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='420' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='486' y1='122' x2='486' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='486' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cline x1='552' y1='122' x2='552' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='552' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Cline x1='618' y1='122' x2='618' y2='127' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='618' y='144' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Cpolygon points='354,122 341,144 367,144' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='354' y='164' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='690' y='48' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Eweights 1/2, 1/4, 1/4%3C/text%3E%3Cline x1='90' y1='278' x2='618' y2='278' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round'/%3E%3Crect x='204' y='238' width='36' height='36' rx='3' fill='%23ecd9a0' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='222' y='230' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esand%3C/text%3E%3Crect x='402' y='238' width='36' height='36' rx='3' fill='%23d9a587' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='420' y='230' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eclay%3C/text%3E%3Crect x='534' y='238' width='36' height='36' rx='3' fill='%23b79b7c' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='552' y='230' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eloam%3C/text%3E%3Cline x1='90' y1='282' x2='90' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='90' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='156' y1='282' x2='156' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='156' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='222' y1='282' x2='222' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='222' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='288' y1='282' x2='288' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='288' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='354' y1='282' x2='354' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='354' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='420' y1='282' x2='420' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='486' y1='282' x2='486' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='486' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cline x1='552' y1='282' x2='552' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='552' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Cline x1='618' y1='282' x2='618' y2='287' stroke='%232b2b2b' stroke-width='1.2' stroke-linecap='round'/%3E%3Ctext x='618' y='304' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Cpolygon points='398,282 385,304 411,304' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='398' y='324' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4.67%3C/text%3E%3Ctext x='690' y='208' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3Ethree equal weights%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Above, half of the weight lies
+at the 2 and the rod balances at 4. Below, the three weights are equal,
+and it balances too far to the right.</figcaption>
+</figure>
+<p>This is always right, and one can see why without a new idea. The
+mean of a soil times the number of its trees gives back the baskets of
+that soil:
+<span class="keep"><span class="tex">10\cdot2</span>,</span>
+<span class="tex">5\cdot5</span>
+and
+<span class="tex">5\cdot7</span>
+are
+<span class="keep"><span class="tex">20</span>,</span>
+<span class="tex">25</span>
+and
+<span class="keep"><span class="tex">35</span>.</span>
+Added up they are all
+<span class="tex">80</span>
+baskets, and divided by
+<span class="tex">20</span>
+they are the mean of all.</p>
+<p>News of this kind is in the paper every week. Suppose the gardener
+plants ten more trees on the sand, and each of them gives two baskets.
+The mean of all falls from
+<span class="tex">4</span>
+to
+<span class="keep"><span class="tex">100/30</span>,</span>
+about
+<span class="keep"><span class="tex">3.33</span>.</span>
+Is the orchard getting worse? No tree gives less, and sand, clay and
+loam still have the means
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">5</span>
+and
+<span class="keep"><span class="tex">7</span>.</span>
+Only the weights are different. It is the same with the mean wage of a
+country when many young people begin to work. It can fall in a year in
+which nobody earns less than before. So with a mean one should ask for
+two things, the mean in each group and the size of the groups.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From one word to a number for each soil, and back to the mean of all." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road of the tale in six steps, from one word of the gardener to the mean of all%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne word%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe soil of the tree%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETake the row%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe others go away%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDivide%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eby the sum of the row%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EBalance%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone mean for each soil%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EWeigh the means%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emore trees, more weight%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMean of all%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efour baskets%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From one word to a number for
+each soil, and back to the mean of all.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>One Word</strong></p>
+<div class="line-block">The hat was full of twenty trees,<br>
+And four was fair for all of these.<br>
+One whispered word, and out they went,<br>
+The fifteen that it had not meant.<br>
+<br>
+The five that stayed stood in a line,<br>
+From five the smallest up to nine.<br>
+He found the place where they agree,<br>
+And ordered seven for his tree.<br>
+<br>
+But if you mix the means again,<br>
+Remember that the sand has ten.<br>
+A little soil with trees so few<br>
+May weigh no more than is its due.</div>
+</div>
+<p>The weaver wrote “seven” in her order book. Then she took a cluster
+of apple blossom from the grass and put it on her little scale. It
+weighed exactly
+<span class="tex">3.2</span>
+grams, and the tea house wanted to know how much of that was dew. The
+gardener opened another book, in which he had weighed four hundred
+clusters, wet and dry. Not one of them had weighed exactly
+<span class="tex">3.2</span>
+grams. So the row was empty. Was there no best guess?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Conditional distribution.</strong> Let
+<span class="tex">X</span>
+and
+<span class="tex">Y</span>
+be random variables with a joint table
+<span class="keep"><span class="tex">p(x,y)=P(X=x,\,Y=y)</span>,</span>
+and let
+<span class="tex">p_X(x)=P(X=x)</span>
+be the sum of the row of
+<span class="keep"><span class="tex">x</span>.</span>
+If
+<span class="keep"><span class="tex">p_X(x)&gt;0</span>,</span>
+then
+</p>
+<div class="tex-d">p(y\mid x)=\frac{p(x,y)}{p_X(x)}</div>
+<p>
+is the chance of
+<span class="tex">Y=y</span>
+if
+<span class="tex">X=x</span>
+is known. For a fixed
+<span class="tex">x</span>
+these numbers add up to
+<span class="keep"><span class="tex">1</span>.</span></p>
+<p><strong>Conditional expectation.</strong> If
+<span class="keep"><span class="tex">E|Y|&lt;\infty</span>,</span>
+then
+</p>
+<div class="tex-d">g(x)=E[Y\mid X=x]=\sum_y y\,p(y\mid x)</div>
+<p><strong>The mean of the means.</strong> With each mean weighted by
+the chance of its group,
+</p>
+<div class="tex-d">E[Y]=\sum_x E[Y\mid X=x]\,p_X(x)</div>
+<p>
+The sum goes over all
+<span class="tex">x</span>
+with
+<span class="keep"><span class="tex">p_X(x)&gt;0</span>.</span></p>
+</blockquote>
+<p>In the orchard
+<span class="tex">p(\text{loam},5)=1/20</span>
+and
+<span class="keep"><span class="tex">p_X(\text{loam})=1/4</span>,</span>
+so
+<span class="keep"><span class="tex">p(5\mid\text{loam})=1/5</span>.</span>
+The letter
+<span class="tex">g</span>
+is a rule: one gives it a soil, and it gives back a number of baskets.
+The soil itself is a word, so
+<span class="tex">X</span>
+need not be a number here. Only
+<span class="tex">Y</span>
+must be one, because a mean is taken of it. The condition
+<span class="tex">E|Y|&lt;\infty</span>
+says that the mean of the sizes is finite. With twenty trees that holds
+by itself. In an endless list the sum can grow without end, and then
+there is no mean.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A condition</td>
+<td>One word from the gardener</td>
+<td>It crosses out the cases that are no longer possible</td>
+</tr>
+<tr>
+<td>Conditional distribution</td>
+<td>One row, made larger until it adds up to one</td>
+<td>The chances after the word</td>
+</tr>
+<tr>
+<td>Conditional expectation</td>
+<td>The balance point of one soil</td>
+<td>The best guess after the word</td>
+</tr>
+<tr>
+<td>Row and column</td>
+<td>Four baskets on sand, sand among the fours</td>
+<td>Two questions that sound alike</td>
+</tr>
+<tr>
+<td>Independent</td>
+<td>The left or the right pocket</td>
+<td>A word that changes no guess</td>
+</tr>
+<tr>
+<td>The mean of the means</td>
+<td>The rod with unequal weights</td>
+<td>Back to the mean of all</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>In a school,
+<span class="tex">12</span>
+children in the first class have on average
+<span class="tex">3</span>
+pencils each, and
+<span class="tex">4</span>
+children in the second class have on average
+<span class="keep"><span class="tex">7</span>.</span>
+What is the mean number of pencils of all children? What would Oliver
+say?</li>
+<li>Another guest hears the word “clay”. What are the chances of
+<span class="keep"><span class="tex">4</span>,</span>
+<span class="tex">5</span>
+and
+<span class="tex">6</span>
+baskets? Work out the best guess from these chances.</li>
+<li>Three trees gave six baskets, two on clay and one on loam. The
+gardener says “six” and nothing else. What is the chance that the tree
+stands on loam?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>There are
+<span class="tex">12\cdot3+4\cdot7=64</span>
+pencils and
+<span class="tex">16</span>
+children, so the mean is
+<span class="keep"><span class="tex">4</span>.</span>
+Oliver would take
+<span class="tex">(3+7)/2=5</span>
+and give the small class too much weight.</li>
+<li>Two trees of five have
+<span class="tex">4</span>
+baskets, one has
+<span class="tex">5</span>
+and two have
+<span class="keep"><span class="tex">6</span>.</span>
+The chances are
+<span class="keep"><span class="tex">2/5</span>,</span>
+<span class="tex">1/5</span>
+and
+<span class="keep"><span class="tex">2/5</span>,</span>
+and the mean is
+<span class="keep"><span class="tex">4\cdot\tfrac25+5\cdot\tfrac15+6\cdot\tfrac25=5</span>.</span></li>
+<li>The column of the six has three trees, and one of them stands on
+loam. The chance is
+<span class="keep"><span class="tex">1/3</span>,</span>
+while the chance of six baskets for a loam tree is
+<span class="keep"><span class="tex">1/5</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A field with a long memory.</strong> In autumn 1843 John
+Lawes and Joseph Gilbert began an experiment with winter wheat on the
+field Broadbalk at Rothamsted in England. The field is divided into
+strips. Each strip gets its own mixture of manure or mineral fertilizer,
+and one strip has had none since 1843. The first crop was harvested in
+summer 1844, and wheat still grows there every year. The question of the
+experiment is the question of this tale: how much wheat may a farmer
+expect if he knows how the strip was fed? One mean for the whole field
+would not tell him that.</p>
+<div class="source">
+<p>Source: Rothamsted Research, e-RA, “Broadbalk”, experiment
+R/BK/1.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/P1/07-08/">← 7.8 Three Logs for the Stove</a><a href="/tales/read/P1/">The tales of P1</a><a rel="next" href="/tales/read/P1/08-02/">8.2 A Slice through the Cloud →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

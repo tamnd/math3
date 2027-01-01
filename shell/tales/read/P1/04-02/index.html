@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="/katex/katex.css">
 <link rel="stylesheet" href="/css/math3.css">
 <link rel="stylesheet" href="/css/tales.css">
-<script src="/tales/js/tales.js" defer></script>
-<script src="/tales/js/P1/04-02.js" defer></script>
+
 </head>
 <body class="tale-page">
 <a class="skip" href="#main">Skip to the content</a>
@@ -39,363 +38,520 @@
 <p class="kicker"><a href="/tales/read/P1/">P1 · The Kingdom of Chance</a> · Chapter 4. What Is a Fair Price?</p>
 <h1>A Rod without Gaps</h1>
 </header>
-<div class="sofar">
-<p><strong>The story so far.</strong> Edmund of the Branch for Perhaps
-insures everything that may happen. His prices come from experience, and
-that is why they are wrong. A lady with a string bag comes at noon and
-buys the one line that is too cheap. Yesterday Alice hung eight windy
-days as rings on the curtain rod. It balanced at three, and three is the
-fair price. Now the whole board is to be weighed. The next line is the
-brass band of the fire brigade. It begins at six and stops when it
-likes.</p>
+<div class="motto">
+<p>I ordered a board that balances. They sent me a board and a bill, and
+only the bill came out even.</p>
+<p>Mr Edmund, in a letter to the carpenter</p>
 </div>
-<p>The night had been windy. The umbrella of the lady with the string
-bag had come home without a scratch, and so she had paid two coins for
-nothing. The postman had seen her at the window, and he said that she
-looked content.</p>
-<p>“Then she was wrong!” said Edmund.</p>
-<p>“No,” said Alice. “She was right and it didn’t rain on her. Those are
-two things.”</p>
-<p>Edmund wrote it down, to think about it later. Then he pushed the
-grey book across the counter. He had listened to the brass band on
-thirty-six evenings, at the open window, with a watch in his hand. One
-could see it in his face.</p>
-<p>“It never plays past nine,” he said. “The gong is louder. So it’s
-between nothing and three hours. I take the middle, one and a half.” He
-looked at the children. “I know. How often. But here it doesn’t work.
-Look at it.”</p>
-<h2 id="thirty-six-rings">Thirty-six rings</h2>
-<p>The first evening the band had stopped at 8.17. The second at 7.41.
-Then came 8.52, 6.38, 8.36. Oliver hung the rings on the rod, and he had
-made marks from six o’clock to nine. After the tenth ring he needed
-marks between the marks. After the twentieth there was no gap left
-between the rings, and they stood on each other’s feet.</p>
-<p>“There’s a ring everywhere,” he said.</p>
-<p>“And nowhere two,” said Alice. “Each one counts one thirty-sixth. But
-if he listens for another year, each one counts almost nothing.”</p>
-<p>“Then the whole rod counts nothing?”</p>
-<p>“No. The whole rod counts one.”</p>
-<p>They both knew this from the mail boat. A single moment has no chance
-at all, only a stretch has one. So Alice stopped looking at the rings
-one by one. She pushed them together in heaps, one heap for each half
-hour. In the first there was one ring. In the second there were three,
-then five, seven, nine and eleven.</p>
-<p>“They like the music better the longer it goes on,” she said.</p>
-<p>“I don’t,” said Edmund.</p>
-<p>Oliver took a step back. The heaps went up from left to right, quite
-evenly, like a slope. And he had a feeling that he had seen this slope
-today already. He had stumbled over it.</p>
-<p>“Mr Edmund,” he said, “may I have your door?”</p>
-<p>“The door?”</p>
-<p>“Only the thing that’s under it.”</p>
-<h2 id="the-wedge">The wedge</h2>
-<p>Since Monday the new door had not closed properly, and since Monday a
-wedge of beech wood lay under it. On one side it was as thin as paper,
-and on the other as thick as a fist, and in between it grew evenly. It
-was three hands long.</p>
-<p>Oliver put it on the counter, beside the heaps. “One hand is one
-hour,” he said. “Here at the thin end it’s six o’clock, and there’s
-hardly any wood, because the band hardly ever stops then. At the thick
-end it’s nine. Whether I saw it into heaps or not, it’s the same slope.
-But this one has no gaps!”</p>
-<p>“And it has a weight,” said Alice.</p>
-<p>“And I’ve got a finger.”</p>
-<p>Now it is your turn, too. The wedge is three hands long, and it gets
-thicker evenly. Does the finger belong under the middle, at one and a
-half? Or further to the thick end, and how far?</p>
-<p>Edmund wanted to see the one and a half. The wedge fell on his thumb,
-with the thick end first. Oliver moved his finger to the right, past one
-and three quarters. At exactly two hands the wedge lay still. He took
-his other hand away.</p>
-<p>“Eight o’clock,” he said. “Two hours. Two coins!”</p>
+<p>The ferry company had a simple wish. It wanted 1 penny for each
+minute by which the ferry is late, paid after the crossing, and it
+wanted to know the price before the crossing. So Mr Edmund had to put a
+delay on his brass rod, and here the trouble began. He took the hook for
+10 minutes. But the ferry had never been late by 10 minutes. It had been
+late by 9 minutes and a bit, or by 10 minutes and a bit, and each time
+the bit was a different one.</p>
+<p>A delay can be any number between 0 and 60, and no single number of
+them has a weight. The chance that the ferry is late by exactly 10
+minutes, to the last hair of a second, is 0. If you hang up such weights
+one by one, the rod stays empty for ever.</p>
+<h2 id="a-wedge-of-wood">A wedge of wood</h2>
+<p>What Mr Edmund did have was the log of 36 crossings, in pieces of ten
+minutes:</p>
+<table>
+
+
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Delay in minutes</th>
+<th>0 to 10</th>
+<th>10 to 20</th>
+<th>20 to 30</th>
+<th>30 to 40</th>
+<th>40 to 50</th>
+<th>50 to 60</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crossings</td>
+<td>11</td>
+<td>9</td>
+<td>7</td>
+<td>5</td>
+<td>3</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Each number is smaller by 2 than the one before, and so we choose a
+simple model. The chance has a <strong>thickness</strong> which is
+greatest at 0 and falls in a straight line to nothing at 60. A thickness
+is not a chance. A chance is an area, and the whole area must be 1. A
+triangle with the length
+<span class="tex">60</span>
+has the area 1 if its height is
+<span class="keep"><span class="tex">\frac1{30}</span>,</span>
+because half of
+<span class="tex">60\cdot\frac1{30}</span>
+is 1. So the thickness is
+<span class="tex">\frac1{30}</span>
+at 0, half of that at 30, and at
+<span class="tex">x</span>
+minutes it is
+<span class="keep"><span class="tex">\frac{60-x}{60}\cdot\frac1{30}=\frac{60-x}{1800}</span>.</span>
+The area of the first piece, from 0 to 10, is then
+<span class="keep"><span class="tex">\frac{11}{36}</span>,</span>
+just as in the log.</p>
+<p>The carpenter made a model of it from wood, as long as an arm, thick
+at one end and running out to a sharp edge at the other. Such a thing is
+called a wedge. Now nothing hangs on hooks. The wood itself is the
+weight, and there is a little of it everywhere.</p>
 <figure>
-<img alt="Figure 1. Thirty-six evenings, in heaps of half an hour, and the wedge that has the same slope. Both balance at eight o’clock." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 470' width='720' height='470' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EAbove, thirty-six rings stand in heaps of 1, 3, 5, 7, 9 and 11 on a rod from six to nine and balance at eight o clock; below, a wooden wedge of the same slope, three hands long, balances at two hands%3C/title%3E%3Crect width='720' height='470' fill='%23fffdf7'/%3E%3Crect width='720' height='470' fill='%23e3dfe6'/%3E%3Crect y='430' width='720' height='40' fill='%23b8a98f'/%3E%3Cline x1='170.0' y1='208.0' x2='570.0' y2='208.0' stroke='%233b3a36' stroke-width='10' stroke-linecap='round' /%3E%3Cline x1='170.0' y1='208.0' x2='570.0' y2='208.0' stroke='%23b08a5b' stroke-width='6.4' stroke-linecap='round' /%3E%3Ccircle cx='220.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='220.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ctext x='220.0' y='174.0' font-size='18' fill='%231d4ed8' text-anchor='middle'  font-weight='700'%3E1%3C/text%3E%3Ccircle cx='264.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='264.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='296.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='296.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='280.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='280.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ctext x='280.0' y='151.0' font-size='18' fill='%231d4ed8' text-anchor='middle'  font-weight='700'%3E3%3C/text%3E%3Ccircle cx='324.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='324.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='356.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='356.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='324.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='324.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='356.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='356.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='340.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='340.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ctext x='340.0' y='128.0' font-size='18' fill='%231d4ed8' text-anchor='middle'  font-weight='700'%3E5%3C/text%3E%3Ccircle cx='384.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='384.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='416.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='416.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='384.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='384.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='416.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='416.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='384.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='384.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='416.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='416.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='400.0' cy='126' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='400.0' cy='126' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ctext x='400.0' y='105.0' font-size='18' fill='%231d4ed8' text-anchor='middle'  font-weight='700'%3E7%3C/text%3E%3Ccircle cx='444.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='444.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='476.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='476.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='444.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='444.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='476.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='476.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='444.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='444.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='476.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='476.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='444.0' cy='126' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='444.0' cy='126' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='476.0' cy='126' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='476.0' cy='126' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='460.0' cy='103' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='460.0' cy='103' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ctext x='460.0' y='82.0' font-size='18' fill='%231d4ed8' text-anchor='middle'  font-weight='700'%3E9%3C/text%3E%3Ccircle cx='504.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='504.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='536.0' cy='195' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='536.0' cy='195' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='504.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='504.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='536.0' cy='172' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='536.0' cy='172' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='504.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='504.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='536.0' cy='149' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='536.0' cy='149' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='504.0' cy='126' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='504.0' cy='126' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='536.0' cy='126' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='536.0' cy='126' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='504.0' cy='103' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='504.0' cy='103' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='536.0' cy='103' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='536.0' cy='103' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ccircle cx='520.0' cy='80' r='8.4' fill='none' stroke='%233b3a36' stroke-width='6.4'/%3E%3Ccircle cx='520.0' cy='80' r='8.4' fill='none' stroke='%23c79a2b' stroke-width='3.6'/%3E%3Ctext x='520.0' y='59.0' font-size='18' fill='%231d4ed8' text-anchor='middle'  font-weight='700'%3E11%3C/text%3E%3Cline x1='190.0' y1='203.0' x2='190.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='250.0' y1='203.0' x2='250.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='310.0' y1='203.0' x2='310.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='370.0' y1='203.0' x2='370.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='430.0' y1='203.0' x2='430.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='490.0' y1='203.0' x2='490.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='550.0' y1='203.0' x2='550.0' y2='213.0' stroke='%23fffdf7' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='190.0' y='236.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E6.00%3C/text%3E%3Ctext x='310.0' y='236.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E7.00%3C/text%3E%3Ctext x='550.0' y='236.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E9.00%3C/text%3E%3Cg transform='translate(430 215) scale(0.9)'%3E%3Cpath d='M-6 8 C-6 -3 6 -3 6 8 V30 H-6 Z' fill='%23f0cba8' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M-13 30 H13 V46 H-13 Z' fill='%23d8d2c2' stroke='%233b3a36' stroke-width='1.8'/%3E%3C/g%3E%3Ctext x='468.0' y='248.0' font-size='20' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E8.00%3C/text%3E%3Cpath d='M190 372 L550 372 V288 Z' fill='%23b08a5b' stroke='%233b3a36' stroke-width='2.8' stroke-linejoin='round'/%3E%3Cpath d='M334.0 343.4 L548 314' stroke='%238d6a40' stroke-width='1.4'/%3E%3Cpath d='M406.0 338.6 L548 326' stroke='%238d6a40' stroke-width='1.4'/%3E%3Cg transform='translate(430 375) scale(0.9)'%3E%3Cpath d='M-6 8 C-6 -3 6 -3 6 8 V30 H-6 Z' fill='%23f0cba8' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M-13 30 H13 V46 H-13 Z' fill='%23d8d2c2' stroke='%233b3a36' stroke-width='1.8'/%3E%3C/g%3E%3Cline x1='190.0' y1='372.0' x2='190.0' y2='380.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='310.0' y1='372.0' x2='310.0' y2='380.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='430.0' y1='372.0' x2='430.0' y2='380.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Cline x1='550.0' y1='372.0' x2='550.0' y2='380.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='190.0' y='400.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E0%3C/text%3E%3Ctext x='310.0' y='400.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='550.0' y='400.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E3%3C/text%3E%3Ctext x='460.0' y='408.0' font-size='24' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E2%3C/text%3E%3Cg transform='translate(76 432) scale(1.2 1.2)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%238b8f98' stroke='%238b8f98' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='48.1' y2='-96.7' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='48.1' y2='-96.7' stroke='%238b8f98' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.1' cy='-96.7' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%237b4b2a'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%237b4b2a'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(76 432) scale(1.2 1.2)'%3E%3Cpath d='M0 -82 L12 -82 L15 -19.2 L-4 -19.2 Z' fill='%238b8f98'/%3E%3Cpath d='M4 -92 V-20' stroke='%233b3a36' stroke-width='1.4'/%3E%3Ccircle cx='8' cy='-82' r='1.8' fill='%23fffdf7'/%3E%3Ccircle cx='8' cy='-66' r='1.8' fill='%23fffdf7'/%3E%3Ccircle cx='8' cy='-50' r='1.8' fill='%23fffdf7'/%3E%3C/g%3E%3Cg transform='translate(640 432) scale(-1.15 1.15)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='33.0' y2='-83.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='33.0' y2='-83.9' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='33.0' cy='-83.9' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(690 434) scale(-1.1 1.1)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(130 432) scale(0.7 0.7)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 1. Thirty-six evenings, in heaps
-of half an hour, and the wedge that has the same slope. Both balance at
-eight o’clock.</figcaption>
+<img alt="Figure 1. The bars of the log and the wedge that replaces them. The area over each piece is the chance of a delay in this piece." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix bars that become lower, and a slanted line over them from one thirtieth down to nothing at sixty%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='80' y1='280' x2='657' y2='280' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='664,280 656,283.6 656,276.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cpolygon points='80,280 80,46.67 638,280' fill='%23d9b382' fill-opacity='0.3' stroke='%238a5a2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='80' y='66.11' width='93' height='213.89' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='126' y='268' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E11 of 36%3C/text%3E%3Crect x='173' y='105' width='93' height='175' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='219' y='268' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E9 of 36%3C/text%3E%3Crect x='266' y='143.89' width='93' height='136.11' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='312' y='268' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E7 of 36%3C/text%3E%3Crect x='359' y='182.78' width='93' height='97.22' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='405' y='268' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5 of 36%3C/text%3E%3Crect x='452' y='221.67' width='93' height='58.33' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='498' y='268' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3 of 36%3C/text%3E%3Crect x='545' y='260.56' width='93' height='19.44' rx='0' fill='%232a6fbb' fill-opacity='0.18' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='591' y='236' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1 of 36%3C/text%3E%3Ctext x='80' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='173' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Ctext x='266' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Ctext x='359' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Ctext x='452' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Ctext x='545' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E50%3C/text%3E%3Ctext x='638' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Cline x1='74' y1='46.67' x2='80' y2='46.67' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='70' y='51.67' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1/30%3C/text%3E%3Cline x1='80' y1='280' x2='80' y2='27' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='80,20 83.6,28 76.4,28' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='92' y='30' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethickness for each minute%3C/text%3E%3Ctext x='638' y='322' fill='%232b2b2b' text-anchor='end' font-size='15'%3Edelay in minutes%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The bars of the log and the
+wedge that replaces them. The area over each piece is the chance of a
+delay in this piece.</figcaption>
 </figure>
-<p>“Two thirds of the way,” said the professor. He had a slice of cheese
-in front of him that had also been cut as a wedge, and he had checked it
-on his fork. “It’s the same for every wedge.”</p>
-<p>Edmund wiped out the one and a half and wrote a two. The clock in the
-city struck, and the bell over the door rang. The lady in the green hat
-said good day and read the board from top to bottom. At the brass band
-she stopped for a moment. She looked at the new two, and then at the
-wedge on the counter. She nodded to it, as one nods to a neighbour.</p>
-<p>“The turning lamp,” she said. She put five coins on the counter.</p>
-<p>“But that’s the dearest line that I have!” said Edmund when she was
-gone.</p>
-<p>Nobody said anything. The door slammed, because nothing was lying
-under it.</p>
-<h2 id="the-lamp-that-turned-too-far">The lamp that turned too far</h2>
-<p>Down at the harbour, opposite the long mole, stood a lamp on a post.
-It turned round and round all day, and it threw one spot of light on the
-wall of the mole. The wall was exactly one rope away from the lamp. At
-eight in the evening a clockwork let go, and the lamp stopped, wherever
-it happened to be. The rules of the harbour said that at night the
-watchman had to stand in the light. So each evening he walked from the
-middle of the wall to the spot. For each rope that he had to walk, the
-paper paid one coin.</p>
-<p>“What did he have to walk so far?” asked Alice.</p>
-<p>“One rope. Half a rope. Three. Nothing, almost. One rope,” read
-Edmund. “Five is a lot!”</p>
-<p>“And how long is the wall?”</p>
-<p>Edmund looked at her. “It’s the long mole,” he said. “It goes into
-the fog on both sides. Nobody has ever gone to the end.”</p>
-<p>Professor Abel put his lantern on the counter, one step away from the
-wall of the office, with a tin around it that had a slit. He turned it
-slowly. At first the spot moved over the wall like a snail. When the
-slit stood at half a right angle, the spot was one step from the middle.
-Then it became quicker. It ran over the price board, it ran over the
-window, it flew through the open door, and after that they saw it for an
-instant far away on the roof of the hotel.</p>
-<p>“It’s got faster,” said Oliver.</p>
-<p>“You didn’t turn any faster,” said Alice to the professor.</p>
-<p>“I turned like a hand of a clock,” said the professor.</p>
-<p>“But at least it likes both sides the same,” said Alice. She was
-already holding her finger up. “Left and right look alike. So it
-balances in the middle. For <em>where he stands</em> it’s nought, and
-for <em>how far</em> we only take one half.”</p>
-<p>“Then do the one half,” said Oliver.</p>
-<p>She began. In order to get further than ten ropes, the lamp had to
-stop almost beside the wall, in a narrow gap. That happened on one
-evening in sixteen. In order to get further than a hundred ropes the gap
-had to be ten times narrower. One evening in a hundred and fifty-seven.
-She put down the chalk. “That’s hardly ever. We can leave it out.”</p>
-<p>“The wedding cake was hardly ever, too,” said Edmund. He said it
-quite low.</p>
-<p>So they didn’t leave it out. Oliver wrote it in a row. “From ten to a
-hundred ropes. Rare, but far. That makes nearly one and a half coins.
-From a hundred to a thousand. Ten times as rare.” He calculated. He
-frowned and calculated again. “One and a half again. It’s ten times as
-rare, but it’s ten times as <em>far</em>. It cancels.”</p>
-<p>“And from a thousand to ten thousand?”</p>
-<p>“One and a half.” Now he wrote more quickly. “Always one and a half.
-Every stretch pulls just as much as the one before. And the wall doesn’t
-stop.”</p>
+<p>Where must the finger stand? Oliver said 30, because the wedge goes
+from 0 to 60. It fell towards the thick end at once, for three quarters
+of the wood lie to the left of 30. Then he did something cleverer. He
+looked for the mark that has just half of the wood on each side, at
+about
+<span class="tex">17.6</span>
+minutes, and put his finger there. The wedge fell again, this time
+towards the thin end.</p>
+<p>That surprised everybody. Two halves of the same weight, and yet no
+balance! But the halves do not lie at the same distance. The left half
+is short and lies close to the finger. The right half is long, and its
+last bits lie far away. What the finger feels is how much wood there is,
+times how far away it lies.</p>
 <figure>
-<img alt="Figure 2. Each stretch of the wall is ten times longer than the last one, and the spot stands in it ten times less often. So they all pull the same." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 360' width='720' height='360' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EFour boxes for the stretches from 1 to 10 ropes, 10 to 100, 100 to 1000 and 1000 to 10000; the dots for the evenings become ten times fewer from box to box, but the boxes stay equally high at about one and a half coins%3C/title%3E%3Crect width='720' height='360' fill='%23fffdf7'/%3E%3Crect width='720' height='380' fill='%23faf8f3'/%3E%3Cline x1='30.0' y1='262.0' x2='690.0' y2='262.0' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Crect x='40' y='114.7' width='146' height='147.3' fill='%23f3dfa0' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='113.0' y='102.7' font-size='24' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E1%C2%BC%3C/text%3E%3Ccircle cx='52.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='233.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='224.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='215.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='206.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='196.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='187.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='178.4' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='169.2' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='160.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='117.8' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='127.2' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='136.6' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='146.0' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='155.4' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='164.8' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='174.2' cy='150.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='52.0' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='61.4' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='70.8' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='80.2' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='89.6' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='99.0' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='108.4' cy='141.6' r='2.8' fill='%233b3a36'/%3E%3Cline x1='40.0' y1='262.0' x2='40.0' y2='270.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='40.0' y='292.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E1%3C/text%3E%3Ctext x='113.0' y='330.0' font-size='19' fill='%231d4ed8' text-anchor='middle' %3E1 : 2%3C/text%3E%3Crect x='200' y='89.4' width='146' height='172.6' fill='%23f3dfa0' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='273.0' y='77.4' font-size='24' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E1%C2%BD%3C/text%3E%3Ccircle cx='212.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='221.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='230.8' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='240.2' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='249.6' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='259.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='268.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='277.8' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='287.2' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='296.6' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='306.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='315.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='324.8' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='334.2' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='212.0' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='221.4' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='230.8' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='240.2' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='249.6' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='259.0' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='268.4' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='277.8' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='287.2' cy='242.8' r='2.8' fill='%233b3a36'/%3E%3Cline x1='200.0' y1='262.0' x2='200.0' y2='270.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='200.0' y='292.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E10%3C/text%3E%3Ctext x='273.0' y='330.0' font-size='19' fill='%231d4ed8' text-anchor='middle' %3E1 : 18%3C/text%3E%3Crect x='360' y='89.0' width='146' height='173.0' fill='%23f3dfa0' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='433.0' y='77.0' font-size='24' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E1%C2%BD%3C/text%3E%3Ccircle cx='372.0' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Ccircle cx='381.4' cy='252.0' r='2.8' fill='%233b3a36'/%3E%3Cline x1='360.0' y1='262.0' x2='360.0' y2='270.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='360.0' y='292.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E100%3C/text%3E%3Ctext x='433.0' y='330.0' font-size='19' fill='%231d4ed8' text-anchor='middle' %3E1 : 175%3C/text%3E%3Crect x='520' y='89.0' width='146' height='173.0' fill='%23f3dfa0' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='593.0' y='77.0' font-size='24' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E1%C2%BD%3C/text%3E%3Cline x1='520.0' y1='262.0' x2='520.0' y2='270.0' stroke='%233b3a36' stroke-width='2' stroke-linecap='round' /%3E%3Ctext x='520.0' y='292.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E1000%3C/text%3E%3Ctext x='680.0' y='292.0' font-size='17' fill='%233b3a36' text-anchor='middle' %3E10000%3C/text%3E%3Ctext x='593.0' y='330.0' font-size='19' fill='%231d4ed8' text-anchor='middle' %3E1 : 1745%3C/text%3E%3Ctext x='690.0' y='210.0' font-size='30' fill='%233b3a36' text-anchor='end' %3E...%3C/text%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 2. Each stretch of the wall is ten
-times longer than the last one, and the spot stands in it ten times less
-often. So they all pull the same.</figcaption>
+<img alt="Figure 2. Three places for the finger. Only at 20 is the wedge level." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree wedges on a finger. At 30 it falls to the left, at 17.6 to the right, at 20 it is level%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Cpolygon points='20.56,154.5 6.62,94.08 215.44,109.5' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='20.56' y1='154.5' x2='19.44' y2='149.62' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='53.04' y1='147' x2='51.92' y2='142.12' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='85.52' y1='139.5' x2='84.4' y2='134.63' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='118' y1='132' x2='116.88' y2='127.13' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='150.48' y1='124.5' x2='149.35' y2='119.63' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='182.96' y1='117' x2='181.83' y2='112.13' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='215.44' y1='109.5' x2='214.31' y2='104.63' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M111.0 172v-32q0 -8 7 -8q7 0 7 8v32z' fill='%23f0c9a4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M114.5 144q0 -7 3.5 -7q3.5 0 3.5 7z' fill='%23fbe6d3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' /%3E%3Ctext x='118' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efinger at 30%3C/text%3E%3Ctext x='118' y='200' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe middle of the length%3C/text%3E%3Cpolygon points='248.72,112.84 258.42,51.6 446.26,144.12' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='248.72' y1='112.84' x2='249.5' y2='107.9' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='281.64' y1='118.05' x2='282.43' y2='113.11' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='314.57' y1='123.27' x2='315.35' y2='118.33' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='347.49' y1='128.48' x2='348.27' y2='123.54' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='380.41' y1='133.69' x2='381.2' y2='128.76' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='413.34' y1='138.91' x2='414.12' y2='133.97' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='446.26' y1='144.12' x2='447.04' y2='139.18' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M299.5786437626905 162v-32q0 -8 7 -8q7 0 7 8v32z' fill='%23f0c9a4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M303.0786437626905 134q0 -7 3.5 -7q3.5 0 3.5 7z' fill='%23fbe6d3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' /%3E%3Ctext x='348' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efinger at 17.6%3C/text%3E%3Ctext x='348' y='200' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ehalf of the wood on each side%3C/text%3E%3Cpolygon points='478,132 478,70 678,132' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='478' y1='132' x2='478' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='511.33' y1='132' x2='511.33' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='544.67' y1='132' x2='544.67' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='578' y1='132' x2='578' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='611.33' y1='132' x2='611.33' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='644.67' y1='132' x2='644.67' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='678' y1='132' x2='678' y2='127' stroke='%238a5a2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M537.6666666666666 172v-32q0 -8 7 -8q7 0 7 8v32z' fill='%23f0c9a4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M541.1666666666666 144q0 -7 3.5 -7q3.5 0 3.5 7z' fill='%23fbe6d3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' /%3E%3Ctext x='578' y='26' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Efinger at 20%3C/text%3E%3Ctext x='578' y='200' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe pulls agree%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Three places for the finger.
+Only at 20 is the wedge level.</figcaption>
 </figure>
-<p>Alice looked at her finger. She still held it up in the middle. “On
-the left it pulls without end,” she said slowly. “And on the right it
-pulls without end. I thought, then nobody wins.”</p>
-<p>“Move over by one rope,” said the professor.</p>
-<p>She moved it. “On the left there’s still no end. And on the right
-there isn’t one either.”</p>
-<p>“And by a hundred ropes?”</p>
-<p>“The same.” She let the finger sink. “If each place is the middle,
-then none of them is.”</p>
-<p>Edmund had gone quite grey, and with his coat one hardly noticed it.
-“So what does it cost?” he asked.</p>
-<p>“Nothing,” said Oliver. “I mean, not nothing. It has no price. For
-each price there’s a wall that’s long enough to make it too cheap.”</p>
-<h2 id="eight-oclock">Eight o’clock</h2>
-<p>In the evening they all stood on the mole. The fog was as thick as
-felt. The lamp went round, and the spot came out of the grey on the
-left, crept past them, and flew into the grey on the right. The watchman
-had good boots on.</p>
-<p>The lady with the green hat sat on a bollard, and the string bag lay
-in her lap.</p>
-<p>At eight there was a click. The spot stood still, two ropes from the
-middle. The watchman walked over to it, in less than a minute, and put
-down his stool.</p>
-<p>“Two coins,” said Edmund. He gave them to her. He had taken five from
-her, so he had earned three. He was so pale that Oliver took his
-arm.</p>
+<h2 id="saw-it-into-strips">Saw it into strips</h2>
+<p>In 4.1 we knew what to do: value times weight, and add up, with every
+pull measured from 0. So Alice sawed. She cut the wedge at every ten
+minutes and got six pieces, with the weights
+<span class="keep"><span class="tex">\frac{11}{36},\frac9{36},\frac7{36},\frac5{36},\frac3{36},\frac1{36}</span>.</span>
+Then she hung each piece from a hook at its left edge, at 0, 10, 20 and
+so on. This means that she rounds each delay down to full tens. Now the
+rod had hooks, and she could calculate as before:</p>
+<div class="tex-d">\frac{0\cdot11+10\cdot9+20\cdot7+30\cdot5+40\cdot3+50\cdot1}{36}=\frac{550}{36}\approx15.28</div>
+<p>This price is too low, because she had shortened every delay. But she
+had shortened none by more than 10 minutes, so the true price is at most
+10 pennies higher. The remedy is a finer saw. The table shows what came
+out for thinner strips. The sums were done in the same way, by a machine
+that does not get tired.</p>
+<table>
+<thead>
+<tr>
+<th>Width of a strip</th>
+<th>Price if rounded down</th>
+<th>It is too low by at most</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 minutes</td>
+<td>15.28</td>
+<td>10</td>
+</tr>
+<tr>
+<td>5 minutes</td>
+<td>17.57</td>
+<td>5</td>
+</tr>
+<tr>
+<td>1 minute</td>
+<td>19.50</td>
+<td>1</td>
+</tr>
+<tr>
+<td>6 seconds</td>
+<td>19.95</td>
+<td>0.1</td>
+</tr>
+</tbody>
+</table>
 <figure>
-<img alt="Figure 3. Tuesday, eight o’clock. The spot has stopped two ropes from the middle." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 420' width='720' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EEvening fog; a lamp on a post throws its spot on the long wall two ropes from the middle, the watchman stands in the light, and the lady with the green hat sits on a bollard while Edmund, Alice, Oliver and the professor look on%3C/title%3E%3Crect width='720' height='420' fill='%23fffdf7'/%3E%3Crect width='720' height='420' fill='%235c6a78'/%3E%3Crect y='330' width='720' height='90' fill='%2346545f'/%3E%3Crect x='0' y='130' width='720' height='150' fill='%238c8f93' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='0.0' y1='168.0' x2='720.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='206.0' x2='720.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='244.0' x2='720.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='20.0' y1='130.0' x2='20.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='82.0' y1='130.0' x2='82.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='144.0' y1='130.0' x2='144.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='206.0' y1='130.0' x2='206.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='268.0' y1='130.0' x2='268.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='330.0' y1='130.0' x2='330.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='392.0' y1='130.0' x2='392.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='454.0' y1='130.0' x2='454.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='516.0' y1='130.0' x2='516.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='578.0' y1='130.0' x2='578.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='640.0' y1='130.0' x2='640.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='702.0' y1='130.0' x2='702.0' y2='168.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='50.0' y1='168.0' x2='50.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='112.0' y1='168.0' x2='112.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='168.0' x2='174.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='236.0' y1='168.0' x2='236.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='298.0' y1='168.0' x2='298.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='360.0' y1='168.0' x2='360.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='422.0' y1='168.0' x2='422.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='484.0' y1='168.0' x2='484.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='546.0' y1='168.0' x2='546.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='608.0' y1='168.0' x2='608.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='670.0' y1='168.0' x2='670.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='732.0' y1='168.0' x2='732.0' y2='206.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='20.0' y1='206.0' x2='20.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='82.0' y1='206.0' x2='82.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='144.0' y1='206.0' x2='144.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='206.0' y1='206.0' x2='206.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='268.0' y1='206.0' x2='268.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='330.0' y1='206.0' x2='330.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='392.0' y1='206.0' x2='392.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='454.0' y1='206.0' x2='454.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='516.0' y1='206.0' x2='516.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='578.0' y1='206.0' x2='578.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='640.0' y1='206.0' x2='640.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='702.0' y1='206.0' x2='702.0' y2='244.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='50.0' y1='244.0' x2='50.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='112.0' y1='244.0' x2='112.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='174.0' y1='244.0' x2='174.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='236.0' y1='244.0' x2='236.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='298.0' y1='244.0' x2='298.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='360.0' y1='244.0' x2='360.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='422.0' y1='244.0' x2='422.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='484.0' y1='244.0' x2='484.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='546.0' y1='244.0' x2='546.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='608.0' y1='244.0' x2='608.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='670.0' y1='244.0' x2='670.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cline x1='732.0' y1='244.0' x2='732.0' y2='280.0' stroke='%23777b80' stroke-width='1.5' stroke-linecap='round' /%3E%3Cpath d='M0 280 H720 V332 H0 Z' fill='%23a29a8c' stroke='%233b3a36' stroke-width='2'/%3E%3Cellipse cx='540' cy='200' rx='48' ry='40' fill='%23f5cf5b' opacity='.5'/%3E%3Cellipse cx='540' cy='200' rx='32' ry='28' fill='%23fff3b8'/%3E%3Cpath d='M302 356 L510 178 L562 226 Z' fill='%23f5cf5b' opacity='.28'/%3E%3Cpath d='M300 420 V368' stroke='%233b3a36' stroke-width='8'/%3E%3Ccircle cx='300' cy='356' r='15' fill='%23fff3b8' stroke='%233b3a36' stroke-width='3'/%3E%3Cpath d='M285 344 L300 330 L315 344 Z' fill='%233b3a36'/%3E%3Cpath d='M300 330 V286' stroke='%23fffdf7' stroke-width='2' stroke-dasharray='6 5'/%3E%3Cline x1='300.0' y1='118.0' x2='300.0' y2='130.0' stroke='%23fffdf7' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='420.0' y1='118.0' x2='420.0' y2='130.0' stroke='%23fffdf7' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='540.0' y1='118.0' x2='540.0' y2='130.0' stroke='%23fffdf7' stroke-width='3' stroke-linecap='round' /%3E%3Cline x1='180.0' y1='118.0' x2='180.0' y2='130.0' stroke='%23fffdf7' stroke-width='3' stroke-linecap='round' /%3E%3Ctext x='180.0' y='108.0' font-size='19' fill='%23fffdf7' text-anchor='middle'  font-weight='700'%3E1%3C/text%3E%3Ctext x='300.0' y='108.0' font-size='19' fill='%23fffdf7' text-anchor='middle'  font-weight='700'%3E0%3C/text%3E%3Ctext x='420.0' y='108.0' font-size='19' fill='%23fffdf7' text-anchor='middle'  font-weight='700'%3E1%3C/text%3E%3Ctext x='540.0' y='108.0' font-size='19' fill='%23fffdf7' text-anchor='middle'  font-weight='700'%3E2%3C/text%3E%3Cg transform='translate(540 324) scale(-0.86 0.86)'%3E%3Cpath d='M-6 -23.6 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -23.6 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -104.0 L11 -104.0 L15 -19.6 L-15 -19.6 Z' fill='%233d4a5c' stroke='%233d4a5c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-98.0' x2='26.7' y2='-60.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-98.0' x2='26.7' y2='-60.9' stroke='%233d4a5c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-60.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-123.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-15 -121.0 C-20 -141.0 10 -147.0 15 -129.0 C4 -131.0 -6 -132.0 -15 -121.0 Z' fill='%2326211f'/%3E%3Cpath d='M-24 -102.0 L24 -102.0 L18 -56.0 L-18 -56.0 Z' fill='%233d4a5c' stroke='%233d4a5c' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M-18 -27.6 H18' stroke='%233b3a36' stroke-width='5'/%3E%3Cline x1='9' y1='-98.0' x2='26.7' y2='-60.9' stroke='%23fffdf7' stroke-width='15' stroke-linecap='round'/%3E%3Cline x1='9' y1='-98.0' x2='26.7' y2='-60.9' stroke='%233d4a5c' stroke-width='12' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-60.9' r='6.4' fill='%23f0cba8'/%3E%3Cpath d='M-13 -122.0 C-13 -103.0 0 -96.0 8 -99.0 C17 -104.0 16 -114.0 14 -119.0 C7 -116.0 -4 -116.0 -13 -122.0 Z' fill='%2326211f'/%3E%3Ccircle cx='4' cy='-124.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-124.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cpath d='M566 324 V302 H590 V324 M562 302 H594' fill='none' stroke='%23b08a5b' stroke-width='4'/%3E%3Cg transform='translate(120 330) scale(0.92 0.92)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%238b8f98' stroke='%238b8f98' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='48.4' y2='-80.7' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='48.4' y2='-80.7' stroke='%238b8f98' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48.4' cy='-80.7' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%237b4b2a'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%237b4b2a'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3Cg transform='translate(120 330) scale(0.92 0.92)'%3E%3Cpath d='M0 -82 L12 -82 L15 -19.2 L-4 -19.2 Z' fill='%238b8f98'/%3E%3Cpath d='M4 -92 V-20' stroke='%233b3a36' stroke-width='1.4'/%3E%3Ccircle cx='8' cy='-82' r='1.8' fill='%23fffdf7'/%3E%3Ccircle cx='8' cy='-66' r='1.8' fill='%23fffdf7'/%3E%3Ccircle cx='8' cy='-50' r='1.8' fill='%23fffdf7'/%3E%3C/g%3E%3Cg transform='translate(156 330) scale(0.9 0.9)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(200 330) scale(0.9 0.9)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='36.4' y2='-79.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='36.4' y2='-79.0' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='36.4' cy='-79.0' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(78 330) scale(0.9 0.9)'%3E%3Cpath d='M-6 -24.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -24.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -110.0 L11 -110.0 L15 -20.4 L-15 -20.4 Z' fill='%236b5b8c' stroke='%236b5b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='3' y1='-110.0' x2='4' y2='-20.4' stroke='%23fff' stroke-width='1.5' opacity='.6'/%3E%3Cline x1='7' y1='-104.0' x2='26.7' y2='-66.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-104.0' x2='26.7' y2='-66.9' stroke='%236b5b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-66.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-129.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-15 -123.0 C-26 -127.0 -24 -141.0 -15 -141.0 C-10 -151.0 4 -149.0 6 -143.0 C0 -139.0 -8 -137.0 -15 -123.0 Z' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Cpath d='M2 -122.0 q6 -4 12 1 q-6 3 -12 -1' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Ccircle cx='4' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Cg fill='none' stroke='%233b3a36' stroke-width='1.2'%3E%3Ccircle cx='3.4' cy='-130.0' r='4'/%3E%3Ccircle cx='11.6' cy='-130.0' r='4'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M352 330 V312 C350 302 390 302 388 312 V330 Z' fill='%234a4a55' stroke='%233b3a36' stroke-width='2'/%3E%3Cg transform='translate(370 318) scale(0.84 0.84)'%3E%3Cpath d='M-6 -19.7 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -19.7 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -76.0 L11 -76.0 L15 -15.7 L-15 -15.7 Z' fill='%233f6b57' stroke='%233f6b57' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-70.0' x2='34.0' y2='-37.8' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-70.0' x2='34.0' y2='-37.8' stroke='%233f6b57' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='34.0' cy='-37.8' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-95.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -62.0 L12 -62.0 L15 -16.7 L-5 -16.7 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-113.0' r='8' fill='%23e9e6de'/%3E%3Cpath d='M-15.5 -90.0 C-20 -113.0 12 -119.0 15 -100.0 C6 -102.0 -5 -103.0 -15.5 -90.0 Z' fill='%23e9e6de'/%3E%3Ccircle cx='4' cy='-96.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-96.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -89.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(370 318) scale(0.84 0.84)'%3E%3Cpath d='M0 -62 L12 -62 L15 -16.7 L-5 -16.7 Z' fill='%233f6b57'/%3E%3Cpath d='M-15 -103 C-16 -122 13 -123 14 -103 Z' fill='%232f5a3a' stroke='%233b3a36' stroke-width='1.4'/%3E%3Cpath d='M-22 -102 H21' stroke='%233b3a36' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M-4 -118 q-12 -10 -14 -2 q4 6 14 4' fill='%23c2410c'/%3E%3C/g%3E%3Cg transform='translate(394 266) scale(0.8)'%3E%3Cpath d='M0 0 C-4 10 -12 12 -12 24 C-12 44 12 44 12 24 C12 12 4 10 0 0' fill='%23fffdf7' stroke='%23b08a5b' stroke-width='2'/%3E%3Cpath d='M-11 20 L-3 38 M11 20 L3 38' stroke='%23b08a5b' stroke-width='1.2'/%3E%3Cpath d='M-4 20 L4 38 M4 20 L-4 38' stroke='%23b08a5b' stroke-width='1.2'/%3E%3C/g%3E%3Cellipse cx='-28.8' cy='180.0' rx='52.0' ry='76.8' fill='%23a7afb6' opacity='0.42'/%3E%3Cellipse cx='33.6' cy='136.8' rx='62.4' ry='76.8' fill='%23a7afb6' opacity='0.42'/%3E%3Cellipse cx='101.2' cy='204.0' rx='72.8' ry='76.8' fill='%23a7afb6' opacity='0.42'/%3E%3Cellipse cx='168.8' cy='156.0' rx='52.0' ry='76.8' fill='%23a7afb6' opacity='0.42'/%3E%3Cellipse cx='18.0' cy='240.0' rx='78.0' ry='76.8' fill='%23a7afb6' opacity='0.42'/%3E%3Cellipse cx='135.0' cy='252.0' rx='78.0' ry='76.8' fill='%23a7afb6' opacity='0.42'/%3E%3Cellipse cx='591.2' cy='190.0' rx='52.0' ry='76.8' fill='%23a7afb6' opacity='0.5'/%3E%3Cellipse cx='653.6' cy='146.8' rx='62.4' ry='76.8' fill='%23a7afb6' opacity='0.5'/%3E%3Cellipse cx='721.2' cy='214.0' rx='72.8' ry='76.8' fill='%23a7afb6' opacity='0.5'/%3E%3Cellipse cx='788.8' cy='166.0' rx='52.0' ry='76.8' fill='%23a7afb6' opacity='0.5'/%3E%3Cellipse cx='638.0' cy='250.0' rx='78.0' ry='76.8' fill='%23a7afb6' opacity='0.5'/%3E%3Cellipse cx='755.0' cy='262.0' rx='78.0' ry='76.8' fill='%23a7afb6' opacity='0.5'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 3. Tuesday, eight o’clock. The
-spot has stopped two ropes from the middle.</figcaption>
+<img alt="Figure 3. Strips of ten and of five minutes. Each strip hangs from its left edge, so the rod with thinner strips is a better copy of the wedge." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 372' width='700' height='372' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo rods with strips of the wedge under their hooks, six strips above and twelve strips below%3C/title%3E%3Crect width='700' height='372' fill='%23fff'/%3E%3Ctext x='70' y='28' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Estrips of 10 minutes%3C/text%3E%3Ctext x='640' y='28' fill='%23d9730d' text-anchor='end' font-size='16' font-weight='600'%3Eprice 15.28%3C/text%3E%3Crect x='60' y='57' width='580' height='8' rx='0' fill='%23c9a24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='70' y1='62' x2='70' y2='80' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='70,80 70,162 150,148.33 150,80' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='156' y1='62' x2='156' y2='80' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='156,80 156,148.33 236,134.67 236,80' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='242' y1='62' x2='242' y2='80' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='242,80 242,134.67 322,121 322,80' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='328' y1='62' x2='328' y2='80' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='328,80 328,121 408,107.33 408,80' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='414' y1='62' x2='414' y2='80' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='414,80 414,107.33 494,93.67 494,80' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='500' y1='62' x2='500' y2='80' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='500,80 500,93.67 580,80 580,80' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='70' y1='57' x2='70' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='70' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='156' y1='57' x2='156' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='156' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='242' y1='57' x2='242' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='242' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='328' y1='57' x2='328' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='328' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Cline x1='414' y1='57' x2='414' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='414' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Cline x1='500' y1='57' x2='500' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='500' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E50%3C/text%3E%3Cline x1='586' y1='57' x2='586' y2='65' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='586' y='51' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Ctext x='70' y='214' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Estrips of 5 minutes%3C/text%3E%3Ctext x='640' y='214' fill='%23d9730d' text-anchor='end' font-size='16' font-weight='600'%3Eprice 17.57%3C/text%3E%3Crect x='60' y='243' width='580' height='8' rx='0' fill='%23c9a24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='70' y1='248' x2='70' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='70,266 70,348 107,341.17 107,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='113' y1='248' x2='113' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='113,266 113,341.17 150,334.33 150,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='156' y1='248' x2='156' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='156,266 156,334.33 193,327.5 193,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='199' y1='248' x2='199' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='199,266 199,327.5 236,320.67 236,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='242' y1='248' x2='242' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='242,266 242,320.67 279,313.83 279,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='285' y1='248' x2='285' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='285,266 285,313.83 322,307 322,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='328' y1='248' x2='328' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='328,266 328,307 365,300.17 365,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='371' y1='248' x2='371' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='371,266 371,300.17 408,293.33 408,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='414' y1='248' x2='414' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='414,266 414,293.33 451,286.5 451,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='457' y1='248' x2='457' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='457,266 457,286.5 494,279.67 494,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='500' y1='248' x2='500' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='500,266 500,279.67 537,272.83 537,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='543' y1='248' x2='543' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='543,266 543,272.83 580,266 580,266' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='70' y1='243' x2='70' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='70' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='156' y1='243' x2='156' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='156' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='242' y1='243' x2='242' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='242' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Cline x1='328' y1='243' x2='328' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='328' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E30%3C/text%3E%3Cline x1='414' y1='243' x2='414' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='414' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Cline x1='500' y1='243' x2='500' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='500' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E50%3C/text%3E%3Cline x1='586' y1='243' x2='586' y2='251' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='586' y='237' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Strips of ten and of five
+minutes. Each strip hangs from its left edge, so the rod with thinner
+strips is a better copy of the wedge.</figcaption>
 </figure>
-<p>The lady put the two coins into the bag. “It was worth it,” she said.
-It was the first thing that she had ever said to them that was not on
-the board. Then she went home.</p>
-<p>Edmund walked up the hill to his office with the lantern. He took a
-brush and painted over the line with the lamp, twice.</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
+<p>The prices climb, and the true price is caught in a gap that shrinks
+to nothing. But which number is it? For strips of
+<span class="tex">h</span>
+minutes the price is always
+<span class="keep"><span class="tex">20-\frac h2+\frac{h^2}{360}</span>.</span>
+(We take this formula on trust, but you can test it: for
+<span class="tex">h=10</span>
+it gives
+<span class="keep"><span class="tex">20-5+0.28=15.28</span>.)</span>
+When
+<span class="tex">h</span>
+shrinks to nothing, only 20 is left. This is a third of the way from the
+thick end to the thin one, and a wedge-shaped piece of cheese will
+confirm it. (That
+<span class="tex">17.57</span>
+lies so near to the half point
+<span class="tex">17.6</span>
+is an accident.)</p>
+<p>Now look at one thin strip at the mark
+<span class="keep"><span class="tex">x</span>.</span>
+Its weight is thickness times width. Its pull is
+<span class="tex">x</span>
+times thickness times width. The whole is the sum of all these pulls,
+for strips that become thinner and thinner. A sum of this sort is called
+an <strong>integral</strong>. It is an area made of thin boards, and N1,
+the volume on calculus, tells how to find it without sawing. If
+<span class="tex">f(x)</span>
+is the thickness at
+<span class="keep"><span class="tex">x</span>,</span>
+one writes</p>
+<div class="tex-d">\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx</div>
+<p>The sign
+<span class="tex">\int</span>
+is a stretched S, for “sum”. The
+<span class="tex">dx</span>
+is the width of a strip. The two ends say that we go over the whole
+line, and where there is no wood,
+<span class="tex">f</span>
+is 0 and nothing is added. For the wedge we have just found
+<span class="keep"><span class="tex">\int_0^{60}x\cdot\frac{60-x}{1800}\,dx=20</span>.</span>
+The company pays 20 pennies, and the rule from the rod is still in
+force: value times weight, all added up.</p>
 <div class="verse">
-<div class="line-block">Ten times as far, ten times as rare,<br>
-so each piece pulls the same.<br>
-There is no end, there is no mean,<br>
-and nobody to blame.</div>
-<p><em>Edmund said this on Tuesday night while he painted over the line,
-and he said it twice.</em></p>
+<p><strong>The Wedge</strong></p>
+<div class="line-block">The wood is thick where delays are small<br>
+And runs to an edge that is nothing at all.<br>
+I put my one finger halfway and stood:<br>
+It fell on the side with the most of the wood.<br>
+<br>
+I moved to the mark where the halves weigh the same.<br>
+It fell on the thin side, and I got the blame.<br>
+For wood pulls the harder the farther away,<br>
+And level it lies at a third of the way.</div>
 </div>
-<p>Let
+<h2 id="three-places-that-are-not-the-same">Three places that are not
+the same</h2>
+<p>So a board has three interesting places: where it is thickest, where
+half of the wood is on each side, and where it balances. People mix them
+up when they say “usually”. For the wedge they are 0,
+<span class="tex">17.6</span>
+and 20.</p>
+<figure>
+<img alt="Figure 4. A flat board, the wedge, and a board with a long tail. The finger marks the mean, and the dashed line cuts the wood into two equal halves." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 262' width='700' height='262' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree boards with a finger under each. Flat board: mean 30 and half 30. Wedge: mean 20 and half 17.6. Long tail: mean 10 and half 6.9%3C/title%3E%3Crect width='700' height='262' fill='%23fff'/%3E%3Crect x='22' y='105' width='192' height='45' rx='0' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='2'/%3E%3Cline x1='118' y1='150' x2='118' y2='44' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpath d='M111.0 191v-32q0 -8 7 -8q7 0 7 8v32z' fill='%23f0c9a4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M114.5 163q0 -7 3.5 -7q3.5 0 3.5 7z' fill='%23fbe6d3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' /%3E%3Ctext x='118' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eflat, 0 to 60%3C/text%3E%3Ctext x='118' y='218' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Emean 30 minutes%3C/text%3E%3Ctext x='118' y='244' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ecut in half at 30 minutes%3C/text%3E%3Cpolygon points='254,150 254,60 446,150' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='310.24' y1='150' x2='310.24' y2='44' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpath d='M311.0 191v-32q0 -8 7 -8q7 0 7 8v32z' fill='%23f0c9a4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M314.5 163q0 -7 3.5 -7q3.5 0 3.5 7z' fill='%23fbe6d3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' /%3E%3Ctext x='350' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ewedge, 0 to 60%3C/text%3E%3Ctext x='350' y='218' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Emean 20 minutes%3C/text%3E%3Ctext x='350' y='244' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ecut in half at 17.6 minutes%3C/text%3E%3Cpolygon points='486,150 486,60 487.2,62.22 488.4,64.39 489.6,66.5 490.8,68.56 492,70.58 493.2,72.54 494.4,74.45 495.6,76.31 496.8,78.13 498,79.91 499.2,81.64 500.4,83.33 501.6,84.97 502.8,86.58 504,88.14 505.2,89.67 506.4,91.16 507.6,92.61 508.8,94.03 510,95.41 511.2,96.76 512.4,98.07 513.6,99.36 514.8,100.61 516,101.83 517.2,103.02 518.4,104.18 519.6,105.31 520.8,106.41 522,107.49 523.2,108.54 524.4,109.56 525.6,110.56 526.8,111.53 528,112.48 529.2,113.41 530.4,114.31 531.6,115.19 532.8,116.05 534,116.89 535.2,117.71 536.4,118.51 537.6,119.28 538.8,120.04 540,120.78 541.2,121.5 542.4,122.21 543.6,122.89 544.8,123.56 546,124.21 547.2,124.85 548.4,125.47 549.6,126.08 550.8,126.67 552,127.24 553.2,127.81 554.4,128.35 555.6,128.89 556.8,129.41 558,129.92 559.2,130.41 560.4,130.9 561.6,131.37 562.8,131.83 564,132.28 565.2,132.72 566.4,133.14 567.6,133.56 568.8,133.96 570,134.36 571.2,134.75 572.4,135.12 573.6,135.49 574.8,135.85 576,136.2 577.2,136.54 578.4,136.87 579.6,137.2 580.8,137.51 582,137.82 583.2,138.12 584.4,138.41 585.6,138.7 586.8,138.98 588,139.25 589.2,139.52 590.4,139.78 591.6,140.03 592.8,140.27 594,140.51 595.2,140.75 596.4,140.98 597.6,141.2 598.8,141.42 600,141.63 601.2,141.84 602.4,142.04 603.6,142.23 604.8,142.43 606,142.61 607.2,142.79 608.4,142.97 609.6,143.15 610.8,143.32 612,143.48 613.2,143.64 614.4,143.8 615.6,143.95 616.8,144.1 618,144.25 619.2,144.39 620.4,144.53 621.6,144.66 622.8,144.79 624,144.92 625.2,145.05 626.4,145.17 627.6,145.29 628.8,145.41 630,145.52 631.2,145.63 632.4,145.74 633.6,145.84 634.8,145.95 636,146.05 637.2,146.14 638.4,146.24 639.6,146.33 640.8,146.42 642,146.51 643.2,146.6 644.4,146.68 645.6,146.76 646.8,146.84 648,146.92 649.2,147 650.4,147.07 651.6,147.14 652.8,147.21 654,147.28 655.2,147.35 656.4,147.41 657.6,147.48 658.8,147.54 660,147.6 661.2,147.66 662.4,147.72 663.6,147.77 664.8,147.83 666,147.88 667.2,147.94 668.4,147.99 669.6,148.04 670.8,148.08 672,148.13 673.2,148.18 674.4,148.22 675.6,148.27 676.8,148.31 678,148.35 678,150' fill='%23d9b382' fill-opacity='1' stroke='%238a5a2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='681' y1='149' x2='692' y2='149' stroke='%238a5a2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='2 5'/%3E%3Cline x1='519.27' y1='150' x2='519.27' y2='44' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cpath d='M527.0 191v-32q0 -8 7 -8q7 0 7 8v32z' fill='%23f0c9a4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3Cpath d='M530.5 163q0 -7 3.5 -7q3.5 0 3.5 7z' fill='%23fbe6d3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' /%3E%3Ctext x='582' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Elong tail, the post%3C/text%3E%3Ctext x='582' y='218' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Emean 10 days%3C/text%3E%3Ctext x='582' y='244' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ecut in half at 6.9 days%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. A flat board, the wedge, and a
+board with a long tail. The finger marks the mean, and the dashed line
+cuts the wood into two equal halves.</figcaption>
+</figure>
+<p>If a board is equally thick everywhere from 0 to 60, the half and the
+balance are both in the middle, at 30. The third board belongs to the
+post. A letter needs any number of days, and the thickness falls to half
+of its size in every
+<span class="tex">6.9</span>
+days, without ever reaching 0. Half of the letters are there after
+<span class="tex">6.9</span>
+days. But the mean is 10 days, because some letters need two or three
+weeks, or more. (This board is called <strong>exponential</strong>. We
+take its two numbers on trust here, because the integral needs a tool
+from N1.) If the postmaster says “half of our letters need less than a
+week”, and Mr Edmund says “I wait ten days on average”, then both of
+them are right.</p>
+<h2 id="the-lamp-and-the-long-wall">The lamp and the long wall</h2>
+<p>The last customer of the day was the harbour master. On the quay
+stands a lamp that turns, and opposite is a straight wall, which runs
+along the coast in both directions for longer than anyone has walked.
+The lamp is a hundred paces from the wall. In the evening somebody gives
+it a push. It stops in any direction, all directions towards the wall
+alike, and throws a spot of light on the wall. The harbour master wanted
+a policy on the spot: 1 penny from the office for each hundred paces to
+the right of the middle, and 1 penny to the office for each hundred
+paces to the left.</p>
+<p>“That is free,” said Oliver. “Left is like right. It must balance at
+0.”</p>
+<p>It sounded sensible. The carpenter began to make the board, thick in
+the middle and thinner on both sides. But a lamp that points almost
+along the wall throws its spot very far away, and so the board had no
+end on either side. He stopped when it stood out of both windows.</p>
+<figure>
+<img alt="Figure 5. The lamp and the wall, seen from above. Equal steps of the angle make longer and longer steps on the wall." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA lamp below a long wall. Rays at equal angles hit the wall at places that are farther and farther apart%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Crect x='14' y='44' width='672' height='15' rx='0' fill='%23cfc6b4' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='350' y1='240' x2='34.62' y2='150.03' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='25,147.28 36.94,145.54 34.22,155.06' fill='%23e0b84a' fill-opacity='1'/%3E%3Cline x1='350' y1='240' x2='55.55' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='55.55' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='180' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='180' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='251.85' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='251.85' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='304.45' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='304.45' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='350' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='395.55' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='395.55' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='448.15' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='448.15' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='520' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='520' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='644.45' y2='59' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='644.45' cy='59' r='5' fill='%23d9730d'/%3E%3Cline x1='350' y1='240' x2='665.38' y2='150.03' stroke='%23e0b84a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='675,147.28 665.78,155.06 663.06,145.54' fill='%23e0b84a' fill-opacity='1'/%3E%3Ccircle cx='350' cy='240' r='15' fill='%23f6d860'/%3E%3Cellipse cx='350' cy='240' rx='15' ry='15' fill='none' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='376' y='262' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Elamp%3C/text%3E%3Ctext x='180' y='34' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E2%88%921%3C/text%3E%3Cline x1='180' y1='44' x2='180' y2='59' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='34' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='350' y1='44' x2='350' y2='59' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='520' y='34' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='520' y1='44' x2='520' y2='59' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='20' y='34' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe wall%3C/text%3E%3Ctext x='680' y='34' fill='%232b2b2b' text-anchor='end' font-size='14'%3Ehundreds of paces%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The lamp and the wall, seen
+from above. Equal steps of the angle make longer and longer steps on the
+wall.</figcaption>
+</figure>
+<p>Meanwhile Alice asked for the pull of the right half alone. We
+measure in hundreds of paces. The thickness at
+<span class="tex">x</span>
+is then
+<span class="keep"><span class="tex">\frac1{\pi(1+x^2)}</span>,</span>
+which is a result about angles that we take on trust. With it a machine
+can add up the strips from 0 to some mark:</p>
+<table>
+<thead>
+<tr>
+<th>Right half up to the mark</th>
+<th>10</th>
+<th>100</th>
+<th>1000</th>
+<th>10,000</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pull</td>
+<td>0.73</td>
+<td>1.47</td>
+<td>2.20</td>
+<td>2.93</td>
+</tr>
+</tbody>
+</table>
+<p>Each new stretch is ten times as long as the last and adds the same
+amount again, about
+<span class="keep"><span class="tex">0.73</span>.</span>
+The reason is in the thickness. Ten times farther out, the wood is about
+a hundred times thinner. But the stretch is ten times as wide, and the
+wood on it is ten times as far from the middle, and that makes up for
+it. There are endlessly many such stretches, so the pull of the right
+half grows past every number. The left half does the same.</p>
+<p>And now Oliver’s 0 does not hold. Let us saw the endless board off on
+both sides and add up the pulls that are left, to the right with a plus
+and to the left with a minus. On the right we can saw at the same
+distance as on the left, or farther out:</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Sawn off on the left at</th>
+<th>On the right at the same distance</th>
+<th>At twice the distance</th>
+<th>At ten times the distance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>0</td>
+<td>0.22</td>
+<td>0.73</td>
+</tr>
+<tr>
+<td>1000</td>
+<td>0</td>
+<td>0.22</td>
+<td>0.73</td>
+</tr>
+</tbody>
+</table>
+<p>You can check the last column with the table before: up to 1000 on
+the right the pull is
+<span class="keep"><span class="tex">2.20</span>,</span>
+up to 100 on the left it is
+<span class="keep"><span class="tex">1.47</span>,</span>
+and the difference is
+<span class="keep"><span class="tex">0.73</span>.</span>
+More wood does not help, for the three columns stay apart. A number that
+depends on where somebody saws is not a property of the lamp. So this
+board has <strong>no mean</strong>, although its two sides look the
+same.</p>
+<figure>
+<img alt="Figure 6. A machine drew 10,000 delays and 10,000 angles at random and took the average after each draw. From one mark to the next there are ten times as many draws. The average delay settles near 20. The average place of the spot jumps whenever a spot falls far out. It ends near 0 here, but the next far spot can carry it away again. This is an illustration and proves nothing." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo graphs of averages. The first settles near 20, the second jumps again and again%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cline x1='46' y1='240' x2='316' y2='240' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='38' y='245' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='46' y1='195' x2='316' y2='195' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='38' y='200' fill='%238a8a8a' text-anchor='end' font-size='14'%3E10%3C/text%3E%3Cline x1='46' y1='150' x2='316' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='38' y='155' fill='%238a8a8a' text-anchor='end' font-size='14'%3E20%3C/text%3E%3Cline x1='46' y1='105' x2='316' y2='105' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='38' y='110' fill='%238a8a8a' text-anchor='end' font-size='14'%3E30%3C/text%3E%3Cline x1='46' y1='60' x2='316' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='38' y='65' fill='%238a8a8a' text-anchor='end' font-size='14'%3E40%3C/text%3E%3Cline x1='46' y1='240' x2='46' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='46' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='113.5' y1='240' x2='113.5' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='113.5' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='181' y1='240' x2='181' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='181' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E100%3C/text%3E%3Cline x1='248.5' y1='240' x2='248.5' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='248.5' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1000%3C/text%3E%3Cline x1='316' y1='240' x2='316' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='316' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10,000%3C/text%3E%3Cpolyline points='46,192.02 66.32,205.41 78.21,180.11 86.64,192.6 93.18,184.86 98.53,184.89 103.04,191.63 106.96,187.61 110.41,192.87 113.5,190.9 116.29,194.49 118.84,197.24 121.19,195.51 123.36,187.43 125.39,189.78 127.28,190.92 129.06,187.62 130.73,178.96 132.32,177.2 133.82,177.33 135.25,169.44 136.61,172.35 137.92,167.97 139.16,169.21 140.36,171.23 141.51,173.24 142.62,174.03 143.68,170.88 144.71,172.38 145.71,171.46 146.67,170.19 147.6,170.62 148.5,170.04 149.37,171.85 150.22,173.56 151.05,174.59 151.85,173.18 152.64,173.21 153.4,173.74 154.14,172.99 154.86,172.91 155.57,173.46 156.26,171.57 156.93,170.36 157.59,171.12 158.24,170.58 158.87,170.27 159.48,168.08 160.09,166.91 160.68,167.53 161.26,164.4 161.83,165.54 162.39,165.73 162.94,164.57 163.47,165.55 164,165.51 164.52,166.72 165.03,166.01 165.53,164.91 166.03,164.6 166.51,162.97 166.99,163.47 167.46,162.76 167.92,162.44 168.37,162.17 168.82,162.28 169.26,161.02 169.69,159.14 170.12,159.24 170.54,158.77 170.96,159.8 171.37,159.21 172.17,156.57 172.57,155.6 172.95,156.16 173.34,156.49 173.72,156.09 174.09,157.12 174.82,157.98 175.18,158.78 175.54,159.67 175.89,158.96 176.58,160.21 176.92,160.45 177.25,159.39 177.91,160.28 178.24,160.18 178.87,158.32 179.19,157.37 179.5,157.81 180.11,158.3 180.41,157.32 181,156.61 181.58,157.68 181.87,158.15 182.43,158.06 182.71,158.47 183.26,159.38 183.79,159.5 184.06,158.32 184.58,157.98 185.1,157.5 185.6,157.27 185.85,156.76 186.34,155.45 186.83,155.86 187.31,156.24 187.78,157.42 188.24,158.3 188.69,159.11 189.14,160.18 189.58,160.86 190.01,160.71 190.44,160.97 190.86,161.47 191.28,162.07 191.89,160.33 192.29,160.82 192.69,161.45 193.08,161.18 193.66,161.18 194.04,161.52 194.41,161.94 194.96,160.38 195.32,160.38 195.86,160.49 196.38,160.26 196.73,160.12 197.24,158.31 197.57,157.6 198.07,158.05 198.55,159.13 199.03,158.43 199.51,157.01 199.97,156.75 200.28,157.3 200.73,156.94 201.32,156.11 201.76,155.81 202.19,155.32 202.61,155.48 203.03,154.62 203.44,153.97 203.98,154.4 204.38,154.07 204.9,153.45 205.29,153.51 205.8,153.02 206.17,152.59 206.66,153.17 207.15,153.33 207.51,153.49 207.98,152.79 208.44,153.22 208.9,153.79 209.35,153.8 209.79,153.85 210.23,153.98 210.65,153.42 211.18,153.35 211.6,153.03 212.01,152.37 212.51,152.18 212.91,152.94 213.4,152.43 213.88,152.02 214.26,151.25 214.73,151.45 215.19,151.91 215.64,152.32 216.09,151.74 216.53,152.33 216.96,152.24 217.47,152.18 217.89,151.91 218.39,152.05 218.79,152.08 219.27,153.09 219.67,153.37 220.14,153.92 220.59,153.86 221.05,153.31 221.49,153.23 221.93,153.95 222.43,154 222.86,153.7 223.28,153.87 223.76,154.44 224.23,155.22 224.63,154.81 225.09,154.56 225.54,154.22 225.99,153.39 226.43,153.88 226.92,153.71 227.35,154.08 227.83,153.76 228.24,153.86 228.7,154.16 229.16,154.08 229.61,153.88 230.05,153.63 230.49,153.65 230.97,153.96 231.4,153.68 231.87,153.75 232.28,153.5 232.73,152.99 233.18,153.17 233.67,153.31 234.11,153.17 234.53,153.35 235,153.4 235.46,153.51 235.92,152.87 236.36,152.79 236.8,152.92 237.24,153.38 237.71,153.16 238.17,153.27 238.58,153.21 239.03,153.15 239.51,152.74 239.95,153.07 240.42,153 240.84,153.15 241.29,152.94 241.74,152.65 242.21,152.4 242.65,152.4 243.11,152.51 243.56,152.69 244.01,152.25 244.45,152 244.89,152.49 245.35,152.91 245.8,152.75 246.25,152.78 246.69,152.62 247.15,152.44 247.61,152.57 248.06,152.74 248.5,153.17 248.94,152.43 249.39,152.69 249.85,152.27 250.29,152.04 250.76,152.59 251.19,152.73 251.64,152.87 252.11,152.79 252.55,152.88 253,152.64 253.45,152.47 253.89,152.29 254.35,152.69 254.81,152.64 255.25,152.72 255.69,152.65 256.15,152.66 256.59,152.69 257.06,152.8 257.49,152.63 257.94,152.47 258.41,152.55 258.84,152.36 259.29,152.58 259.75,152.5 260.21,152.46 260.66,152.22 261.1,152.09 261.55,151.97 262,152.06 262.44,152.13 262.89,152.1 263.36,151.99 263.8,151.67 264.24,151.45 264.7,151.62 265.16,151.53 265.6,151.19 266.05,151.32 266.5,151.56 266.94,151.48 267.39,151.55 267.85,151.65 268.3,151.78 268.75,151.51 269.2,151.55 269.64,151.72 270.1,151.58 270.56,151.43 270.99,151.21 271.45,151.12 271.91,151.29 272.35,151.17 272.8,151.39 273.25,151.63 273.7,151.79 274.15,151.71 274.6,151.76 275.05,152.02 275.5,151.96 275.95,151.76 276.4,152.04 276.85,151.85 277.3,151.93 277.75,151.99 278.2,152.08 278.65,152.06 279.1,152.09 279.55,152.06 280,151.98 280.45,152.1 280.9,151.92 281.35,151.91 281.8,152.07 282.25,152.06 282.7,152.05 283.15,152.06 283.6,152.01 284.05,152.2 284.5,152.07 284.95,151.73 285.4,151.66 285.85,151.46 286.3,151.5 286.75,151.27 287.2,151.38 287.65,151.27 288.1,151.34 288.55,151.35 289,151.11 289.45,151.11 289.9,151.37 290.35,151.43 290.8,151.38 291.25,151.37 291.7,151.46 292.15,151.63 292.6,151.64 293.05,151.5 293.5,151.27 293.95,151.31 294.4,151.33 294.85,151.27 295.3,151 295.75,150.93 296.2,150.75 296.65,151.01 297.1,150.94 297.55,150.95 298,151.03 298.45,151.07 298.9,150.96 299.35,151.12 299.8,151.27 300.25,151.21 300.7,151.14 301.15,151 301.6,150.92 302.05,150.83 302.5,150.85 302.95,150.98 303.4,150.83 303.85,150.78 304.3,150.91 304.75,150.95 305.2,150.89 305.65,150.75 306.1,150.75 306.55,150.75 307,150.77 307.45,150.81 307.9,150.82 308.35,150.84 308.8,150.72 309.25,150.8 309.7,150.76 310.15,150.85 310.6,150.72 311.05,150.73 311.5,150.73 311.95,150.68 312.4,150.58 312.85,150.59 313.3,150.31 313.75,150.41 314.2,150.33 314.65,150.29 315.1,150.36 315.55,150.33 316,150.27' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2.2' stroke-linejoin='round'/%3E%3Ctext x='181' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Edelay of the ferry%3C/text%3E%3Ctext x='181' y='48' fill='%232a6fbb' text-anchor='middle' font-size='15'%3Emean 20%3C/text%3E%3Ctext x='316' y='286' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enumber of draws%3C/text%3E%3Ctext x='46' y='286' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eaverage so far%3C/text%3E%3Cline x1='391' y1='240' x2='661' y2='240' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='383' y='245' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%9212%3C/text%3E%3Cline x1='391' y1='195' x2='661' y2='195' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='383' y='200' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%926%3C/text%3E%3Cline x1='391' y1='150' x2='661' y2='150' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='383' y='155' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='391' y1='105' x2='661' y2='105' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='383' y='110' fill='%238a8a8a' text-anchor='end' font-size='14'%3E6%3C/text%3E%3Cline x1='391' y1='60' x2='661' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='383' y='65' fill='%238a8a8a' text-anchor='end' font-size='14'%3E12%3C/text%3E%3Cline x1='391' y1='240' x2='391' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='391' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='458.5' y1='240' x2='458.5' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='458.5' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10%3C/text%3E%3Cline x1='526' y1='240' x2='526' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='526' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E100%3C/text%3E%3Cline x1='593.5' y1='240' x2='593.5' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='593.5' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1000%3C/text%3E%3Cline x1='661' y1='240' x2='661' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='661' y='260' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E10,000%3C/text%3E%3Cpolyline points='391,154.63 411.32,159.63 423.21,155.14 431.64,161.95 438.18,159.39 443.53,158.39 448.04,163 451.96,161.36 455.41,167.14 458.5,165.58 461.29,167.22 463.84,167.92 466.19,166.68 468.36,164.6 470.39,164.85 472.28,164.48 474.06,163.44 475.73,160.18 477.32,159.54 478.82,159.19 480.25,153.98 481.61,156.11 482.92,155.16 484.16,155.19 485.36,155.6 486.51,156.12 487.62,156.09 488.68,155.46 489.71,155.68 490.71,155.42 491.67,155.13 492.6,155.07 493.5,154.89 494.37,155.85 495.22,156.81 496.05,156.9 496.85,156.58 497.64,156.45 498.4,156.41 499.14,156.2 499.86,156.08 500.57,156.06 501.26,155.69 501.93,155.44 502.59,155.49 503.24,155.33 503.87,155.21 504.48,154.72 505.09,154.49 505.68,154.52 506.26,152.07 506.83,152.4 507.39,152.39 507.94,152.2 508.47,152.43 509,152.39 509.52,153.41 510.03,153.28 510.53,153.08 511.03,153 511.51,152.65 511.99,152.69 512.46,152.56 512.92,152.49 513.37,152.42 513.82,152.4 514.26,152.16 514.69,151.5 515.12,151.49 515.54,151.41 515.96,151.93 516.37,151.83 517.17,147.06 517.57,146.94 517.95,147.06 518.34,147.13 518.72,147.11 519.09,148.49 519.82,148.69 520.18,148.95 520.54,149.44 520.89,149.35 521.58,149.65 521.92,149.69 522.25,149.49 522.91,149.84 523.24,149.83 523.87,149.5 524.19,149.33 524.5,149.4 525.11,149.47 525.41,149.27 526,148.87 526.58,149.1 526.87,149.19 527.43,149.18 527.71,149.26 527.98,154.71 528.26,154.69 528.79,154.62 529.06,154.12 529.58,154 530.1,153.87 530.6,153.98 530.85,153.87 531.34,153.57 531.83,153.55 532.31,153.65 532.78,154.17 533.24,154.28 533.69,154.59 533.92,232.68 534.14,232.16 534.58,231.13 535.01,230.49 535.44,229.41 535.86,228.36 536.28,227.41 536.69,223.83 536.89,223.33 537.29,222.52 537.69,221.72 538.08,220.73 538.66,219.8 539.04,219 539.41,218.67 539.96,216.6 540.32,215.79 540.86,214.65 541.38,213.47 541.73,212.72 542.24,210.58 542.57,209.78 543.07,208.85 543.55,208.83 544.03,207.59 544.51,205.42 544.97,204.34 545.28,203.87 545.73,202.97 546.32,201.77 546.76,200.99 547.19,200.17 547.61,199.48 548.03,198.35 548.44,197.45 548.98,196.68 549.38,196.01 549.9,194.66 550.29,194.52 550.8,193.59 551.17,192.95 551.66,192.31 552.15,191.62 552.51,191.13 552.98,190.27 553.44,190.14 553.9,191.92 554.35,191.27 554.79,190.69 555.23,190.1 555.65,189.39 556.18,188.66 556.6,187.98 557.01,187.25 557.51,186.54 557.91,186.3 558.4,185.6 558.88,184.79 559.26,183.43 559.73,182.92 560.19,182.81 560.64,182.72 561.09,181.64 561.53,181.41 561.96,180.91 562.47,180.45 562.89,179.97 563.39,179.57 563.79,179.13 564.27,178.94 564.67,178.6 565.14,178.91 565.59,178.43 566.05,177.6 566.49,177.16 566.93,177.02 567.43,176.59 567.86,175.9 568.28,180.69 568.76,181.36 569.23,181.32 569.63,180.82 570.09,180.1 570.54,179.58 570.99,178.99 571.43,178.8 571.92,179.76 572.35,179.47 572.83,178.79 573.24,178.45 573.7,178.44 574.16,177.82 574.61,177.46 575.05,176.92 575.49,177.86 575.92,179.98 575.97,179.91 576.4,179.4 576.45,175.81 576.87,175.58 577.28,175.08 577.73,174.62 578.18,174.31 578.67,173.8 579.11,172.37 579.53,172.08 580,171.69 580.46,171.55 580.69,192.02 580.92,191.47 581.36,190.82 581.8,190.29 582.24,190.12 582.71,189.46 583.17,188.91 583.58,188.27 584.03,187.61 584.51,185.6 584.95,186.28 585.42,185.63 585.84,185.37 586.29,184.71 586.74,184.9 587.21,184.27 587.65,183.54 588.11,183.07 588.56,182.58 589.01,181.44 589.45,180.82 589.89,180.67 590.35,180.31 590.8,179.45 591.25,179.16 591.69,178.58 592.15,178.07 592.61,177.75 593.06,177.44 593.5,177.2 593.94,175.94 594.39,175.61 594.85,174.84 595.29,174.12 595.76,176.03 596.19,175.66 596.64,175.66 597.11,175.57 597.55,175.24 598,174.86 598.45,174.44 598.89,174.14 599.35,173.98 599.81,173.62 600.25,175.06 600.69,174.74 601.15,174.36 601.59,173.83 602.06,173.51 602.49,173.13 602.94,172.72 603.41,172.39 603.84,171.98 604.29,172.27 604.75,172.13 605.21,171.79 605.66,171.62 606.1,171.21 606.55,171.13 607,170.89 607.44,170.99 607.89,170.94 608.36,170.56 608.8,170.99 609.24,170.62 609.7,169.85 610.16,169.51 610.6,168.94 611.05,168.77 611.5,168.5 611.94,168.12 612.39,167.95 612.85,168 613.3,167.83 613.75,167.46 614.2,167.18 614.64,166.95 615.1,166.92 615.56,166.58 615.99,165.44 616.45,165.16 616.91,164.71 617.35,164.39 617.8,164.21 618.25,164.04 618.7,163.93 619.15,164.75 619.6,164.52 620.05,164.43 620.5,164.2 620.95,164.2 621.4,164.08 621.85,163.78 622.3,163.71 622.75,163.56 623.2,163.41 623.65,163.17 624.1,163.05 624.55,162.79 625,162.37 625.45,162.17 625.9,162.32 626.35,162.13 626.8,161.78 627.25,161.65 627.7,161.15 628.15,161 628.6,160.65 629.05,160.59 629.5,160.16 629.95,160.09 630.4,161.76 630.85,161.51 631.3,161.3 631.75,161.05 632.2,160.96 632.65,160.67 633.1,160.61 633.55,160.83 634,160.59 634.45,160.44 634.9,160.41 635.35,160.3 635.55,162.43 635.8,162.33 636.25,162.17 636.7,162.28 637.15,162.15 637.6,161.88 638.05,161.68 638.45,148.49 638.5,148.48 638.95,148.38 639.4,148.48 639.85,148.58 640.3,148.21 640.75,148.19 641.2,148.31 641.65,148.48 642.1,148.54 642.55,148.61 643,148.73 643.45,148.78 643.9,148.94 644.35,148.98 644.8,149.1 645.25,148.84 645.7,149.81 646.15,149.54 646.6,149.94 647.05,149.84 647.5,149.84 647.95,150.59 648.4,150.46 648.85,150.43 649.3,150.55 649.75,150.54 650.2,150.52 650.65,150.2 651.1,150.02 651.55,150.7 652,150.62 652.45,150.65 652.9,150.65 653.35,150.84 653.8,150.72 654.25,150.71 654.7,150.73 655.15,150.79 655.6,150.77 656.05,150.71 656.5,150.68 656.95,151.83 657.4,151.67 657.85,151.76 658.3,152.1 658.75,152.21 659.2,152.12 659.65,151.78 660.1,151.89 660.55,152.09 661,151.98' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2.2' stroke-linejoin='round'/%3E%3Ctext x='526' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eplace of the spot%3C/text%3E%3Ctext x='526' y='48' fill='%23d9730d' text-anchor='middle' font-size='15'%3Eno mean%3C/text%3E%3Ctext x='661' y='286' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enumber of draws%3C/text%3E%3Ctext x='391' y='286' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eaverage so far%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. A machine drew 10,000 delays
+and 10,000 angles at random and took the average after each draw. From
+one mark to the next there are ten times as many draws. The average
+delay settles near 20. The average place of the spot jumps whenever a
+spot falls far out. It ends near 0 here, but the next far spot can carry
+it away again. This is an illustration and proves nothing.</figcaption>
+</figure>
+<p>This is why the condition from 4.1 returns. Make all pulls positive
+and add them up over the whole line. Only if this is finite does the
+board have a mean. The harbour master did not get a policy. He got a cup
+of tea.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The way from the log to the price." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps from the log to the test of the two sides%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA log%3C/text%3E%3Ctext x='115' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E36 crossings%3C/text%3E%3Cline x1='222' y1='48' x2='233' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='243,48 232,52.95 232,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA thickness%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea chance is an area%3C/text%3E%3Cline x1='457' y1='48' x2='468' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='478,48 467,52.95 467,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThin strips%3C/text%3E%3Ctext x='585' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eround each value down%3C/text%3E%3Cline x1='585' y1='86' x2='585' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='585,128 580.05,117 589.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAdd the pulls%3C/text%3E%3Ctext x='585' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Evalue times weight%3C/text%3E%3Cline x1='478' y1='166' x2='467' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='457,166 468,161.05 468,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe integral%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe strips become thin%3C/text%3E%3Cline x1='243' y1='166' x2='232' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='222,166 233,161.05 233,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETest each side%3C/text%3E%3Ctext x='115' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eis the pull finite?%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The way from the log to the
+price.</figcaption>
+</figure>
+<p>Thus Mr Edmund had two methods. For things that he can count he takes
+the rod with hooks, and for things that flow he takes the board, and he
+had them written on two cards.</p>
+<p>The next morning a lamp maker came in. “My lamps have oil for ten
+hours,” he said. “Some do not light at all. They last exactly 0 hours.
+Some go out at any moment you like. And some burn to the end, exactly 10
+hours. What is a lamp good for, on average?” Mr Edmund looked at the
+first card, and at the second card, and then at the back of both. What
+do you do with a number that is of both kinds?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let the random variable
 <span class="tex">X</span>
-have a density
+have the thickness (density)
 <span class="keep"><span class="tex">f</span>.</span>
-So the chance of a stretch is the area over it, and each single value
-has the chance nought. The <strong>expectation</strong> of
-<span class="tex">X</span>
-is</p>
-<div class="tex-d">E[X] = \int_{-\infty}^{\infty} x \, f(x)\, dx, \quad \text{if} \quad \int_{-\infty}^{\infty} |x|\, f(x)\, dx &lt; \infty.</div>
-<p>It is the sum of tale 4.1. Only the weight
-<span class="tex">p(x)</span>
-of a ring has become the weight
-<span class="tex">f(x)\,dx</span>
-of a thin slice.</p>
-<p><strong>The brass band.</strong> For the hours after six, the density
-is
-<span class="tex">f(t) = \frac{2t}{9}</span>
-from 0 to 3. So</p>
-<div class="tex-d">E[T] = \int_0^3 t \cdot \frac{2t}{9}\, dt = \left[ \frac{2t^3}{27} \right]_0^3 = 2.</div>
-<p>One can see where the integral comes from. Cut the three hours into
-slices and move each evening to the left end of its slice. With hours as
-slices this gives
-<span class="keep"><span class="tex">\frac{13}{9}</span>,</span>
-which is too little. With the right ends it gives
-<span class="keep"><span class="tex">\frac{22}{9}</span>,</span>
-which is too much. With 300 slices the two results are only
-<span class="tex">\frac{1}{100}</span>
-apart, and 2 lies between them.</p>
-<p><strong>Two boards to remember.</strong> If all values from
+This means that
+<span class="tex">\mathbb{P}(a\le X\le b)</span>
+is the area under
+<span class="tex">f</span>
+from
 <span class="tex">a</span>
 to
-<span class="tex">b</span>
-are alike, the board is flat, and it balances in the middle, at
-<span class="keep"><span class="tex">\frac{a+b}{2}</span>.</span>
-If something waits with the density
-<span class="keep"><span class="tex">\lambda e^{-\lambda x}</span>,</span>
+<span class="keep"><span class="tex">b</span>.</span></p>
+<p><strong>Mean:</strong> if
+<span class="tex">\displaystyle\int_{-\infty}^{\infty}\lvert x\rvert\,f(x)\,dx</span>
+is finite, then
+<span class="keep"><span class="tex">\displaystyle\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx</span>.</span>
+If it is not finite, there is no such number. For
+<span class="tex">X\ge0</span>
+one then writes
+<span class="tex">\mathbb{E}[X]=\infty</span>
+and says that the mean is infinite. If both sides of 0 alone have an
+endless pull,
+<span class="tex">X</span>
+has no mean at all, not even an infinite one.</p>
+<p><strong>Flat board from
+<span class="tex">a</span>
+to
+<span class="keep"><span class="tex">b</span>:</span></strong>
+the thickness is
+<span class="keep"><span class="tex">\dfrac1{b-a}</span>,</span>
+and the mean is
+<span class="keep"><span class="tex">\dfrac{a+b}2</span>.</span></p>
+<p><strong>Exponential board,
+<span class="keep"><span class="tex">\lambda&gt;0</span>:</span></strong>
+the thickness is
+<span class="tex">\lambda e^{-\lambda x}</span>
 for
-<span class="keep"><span class="tex">x \ge 0</span>,</span>
-the board becomes thinner and thinner, but it balances, at
-<span class="keep"><span class="tex">\frac{1}{\lambda}</span>.</span></p>
-<p><strong>The turning lamp.</strong> The angle is spread evenly, and
-the spot is at
-<span class="keep"><span class="tex">x = \tan(\text{angle})</span>.</span>
-By tale 3.6 this gives the <strong>Cauchy distribution</strong>, with
-the density</p>
-<div class="tex-d">f(x) = \frac{1}{\pi(1 + x^2)}.</div>
-<p>For large
-<span class="tex">x</span>
-this is about
-<span class="keep"><span class="tex">\frac{1}{\pi x^2}</span>.</span>
-So
-<span class="tex">x f(x)</span>
-is about
-<span class="keep"><span class="tex">\frac{1}{\pi x}</span>,</span>
-and that is too thick:</p>
-<div class="tex-d">\int_0^b \frac{x}{\pi(1+x^2)}\, dx = \frac{1}{2\pi} \ln(1 + b^2) \longrightarrow \infty.</div>
-<p>Such a random variable has no expectation. The density looks the same
-on both sides, and still nought is not its mean. <strong>If the mean
-exists, then a symmetric density has it in the middle. But first one has
-to check that it exists.</strong></p>
-<h2 id="try-it-at-home-a-triangle-on-a-pencil">Try it at home: a
-triangle on a pencil</h2>
-<p>Cut a long triangle with a right angle out of cardboard, 30
-centimetres long and 10 centimetres high at one end. Lay a round pencil
-under it, across, and roll it to and fro until the triangle tips to
-neither side. Mark the place and measure. It is 20 centimetres from the
-point.</p>
-<p>Then cut any other shape, the outline of a mountain or of a cat, and
-guess first. What you find is the mean of the density that has this
-shape.</p>
-<div id="long-wall" class="play">
-<p><img alt="On the left a wooden wedge tips on a finger, on the right a lamp throws its light far along a wall" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 270' width='640' height='270' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EOn the left a wooden wedge tips on a finger, on the right a lamp throws its light far along a wall%3C/title%3E%3Crect width='640' height='270' fill='%23fffdf7'/%3E%3Crect width='640' height='270' fill='%23faf8f3'/%3E%3Cpath d='M50 150 H270 V84 Z' fill='%23b08a5b' stroke='%233b3a36' stroke-width='2.6' stroke-linejoin='round' transform='rotate(5 160 150)'/%3E%3Cg transform='translate(160 156) scale(0.9)'%3E%3Cpath d='M-6 8 C-6 -3 6 -3 6 8 V30 H-6 Z' fill='%23f0cba8' stroke='%233b3a36' stroke-width='1.8'/%3E%3Cpath d='M-13 30 H13 V46 H-13 Z' fill='%23d8d2c2' stroke='%233b3a36' stroke-width='1.8'/%3E%3C/g%3E%3Ctext x='160.0' y='232.0' font-size='28' fill='%23c2410c' text-anchor='middle'  font-weight='700'%3E?%3C/text%3E%3Crect x='330' y='50' width='310' height='26' fill='%238c8f93' stroke='%233b3a36' stroke-width='2'/%3E%3Cpath d='M470 200 L560 76 L600 76 Z' fill='%23f5cf5b' opacity='.5'/%3E%3Cellipse cx='580' cy='64' rx='24' ry='13' fill='%23fff3b8' stroke='%233b3a36' stroke-width='1.4'/%3E%3Ccircle cx='470' cy='200' r='15' fill='%23fff3b8' stroke='%233b3a36' stroke-width='3'/%3E%3Cline x1='470.0' y1='184.0' x2='470.0' y2='80.0' stroke='%23d8d2c2' stroke-width='2' stroke-linecap='round'  stroke-dasharray='6 5'/%3E%3C/svg%3E"></p>
-<p><strong>Three boards and a wall.</strong> Put your finger under three
-boards, a flat one and two wedges. Then comes the lamp. You name a
-price, and a hundred evenings go by, and another hundred. Can you find a
-price that stays right? <em>On paper: for the lamp, turn a pencil on a
-dot that lies one centimetre from a long line, with closed eyes. Draw
-the direction, and measure how far from the middle it meets the
-line.</em></p>
-</div>
-<h2 id="puzzles">Puzzles</h2>
+<span class="keep"><span class="tex">x\ge0</span>,</span>
+and the mean is
+<span class="keep"><span class="tex">\dfrac1\lambda</span>.</span></p>
+<p><strong>The lamp (Cauchy):</strong> the thickness is
+<span class="keep"><span class="tex">\dfrac1{\pi(1+x^2)}</span>,</span>
+and there is no mean.</p>
+</blockquote>
+<p>The letter
+<span class="keep"><span class="tex">\lambda</span>,</span>
+read “lambda”, is called the rate. It is the thickness at 0, and the
+larger it is, the faster the board becomes thin. The letters of the post
+have
+<span class="keep"><span class="tex">\lambda=\frac1{10}</span>,</span>
+and so their mean is 10 days. The number
+<span class="tex">e\approx2.718</span>
+is the base of the natural logarithm, known from N1.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mean of a thickness</td>
+<td>A finger under a wedge</td>
+<td>Find a fair price for a time or a length</td>
+</tr>
+<tr>
+<td>Strips</td>
+<td>A saw that becomes finer</td>
+<td>See that the integral is the old sum</td>
+</tr>
+<tr>
+<td>Half point and balance point</td>
+<td>The wedge falls on the thin side</td>
+<td>Do not mix up “half of them” and “on average”</td>
+</tr>
+<tr>
+<td>No mean</td>
+<td>The board that stands out of both windows</td>
+<td>Test the pull of each side before you trust a symmetry</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
-<li>A cab comes at any moment between two and six minutes from now, all
-alike. What is the mean waiting time?</li>
-<li>Another band gets tired. It stops early more often than late, and
-its board is the same wedge, but with the thick end at six o’clock.
-Where does it balance?</li>
-<li>A wall is ten ropes long on each side, and if the spot misses it,
-nothing is paid. Then the fair price is about one and a half coins. What
-is it for a hundred ropes, and what for a thousand?</li>
+<li>Turn the wedge round, so that it is thin at 0 and thick at 60. Where
+does it balance, and why do you not have to calculate?</li>
+<li>Why does Alice hang each strip from its left edge? What would happen
+if she hung all of them from the right edge?</li>
+<li>A board begins at 1 and has the thickness
+<span class="tex">\frac1{x^2}</span>
+for all
+<span class="keep"><span class="tex">x\ge1</span>.</span>
+Its area is 1. Does it have a mean?</li>
 </ol>
 <div class="answers">
-<p><strong>1.</strong> Four minutes. The board is flat.
-<strong>2.</strong> At seven o’clock. The wedge has only been turned
-round, and now it is two hands from the thin end at nine.
-<strong>3.</strong> About 2.9 and 4.4 coins. Each time that the wall
-becomes ten times longer, about 1.47 coins are added, that is
-<span class="keep"><span class="tex">\frac{2}{\pi} \ln 10</span>.</span>
-The five coins that Edmund took would be right for a wall of about 2,600
-ropes on each side.</p>
+<p><strong>Answers</strong></p>
+<ol>
+<li>At 40. The wedge is the same, only seen in a mirror, so the finger
+is a third of the way from the thick end, 20 before 60.</li>
+<li>From the left edge every price is too low, and from the right edge
+every price is too high, by at most one width. The truth is between
+them. Both ways lead to 20.</li>
+<li>No finite one. The pull of a strip is
+<span class="tex">x\cdot\frac1{x^2}=\frac1x</span>
+times its width. From 1 to 10, from 10 to 100 and so on, each stretch
+adds the same amount, as with the lamp. Here all the wood lies on one
+side of 0, so one says that the mean is infinite. For the lamp one
+cannot say even that, because there both sides pull without end.</li>
+</ol>
 </div>
-<h2 id="where-the-story-is-not-quite-true">Where the story is not quite
-true</h2>
-<p>A real wall ends somewhere, and then there is a fair price again. But
-it depends on where the wall ends, and hardly on what one sees near the
-lamp. That is the trouble with this distribution also in practice:
-whoever looks at a hundred evenings has learned very little about the
-price.</p>
-<p>The brass band is also too well behaved. That exactly 1, 3, 5, 7, 9
-and 11 evenings come out of 36 is what one expects, not what one gets. A
-real heap would have a dent somewhere. And the thickness of the wedge
-has to grow evenly. Otherwise the two thirds are wrong.</p>
-<h2 id="on-the-landing">On the landing</h2>
-<p>“I’ve lost nothing,” said Edmund. He sat in front of the money box
-and did not open it. “I’ve earned three coins today. Why do I feel as if
-I’d fallen off the mole?”</p>
-<p>“Because you stood on it all day,” said Oliver.</p>
-<p>They went down to the hotel. The fog on the hill was grey, and in
-front of the door of the hotel it should have been yellow. It was not.
-Bodmur stood under the new lamp and knocked on it with one finger.</p>
-<p>“It’s gone out,” he said. “It went out when the gong sounded. Not a
-minute later. It got damp on the ship, says the man from the lamp
-office. One in four does that, and the rest go out during the night,
-whenever they feel like it.”</p>
-<p>Alice stopped on the steps. “One in four at the same moment,” she
-said. “And the rest anywhere.”</p>
-<p>“So a ring,” said Oliver, “<em>and</em> a board.”</p>
-<p>“Edmund has it on his list,” said Alice. “It costs three
-candles.”</p>
-<h2 id="a-card-from-the-professors-drawer">A card from the professor’s
-drawer</h2>
-<p><em>Everything on a card is true. Everything else is a tale.</em></p>
-<div class="card">
-<p><strong>Somebody was wrong · The witch who was a rope</strong></p>
-<p>The curve of the turning lamp has a strange name in English: the
-witch of Agnesi. Guido Grandi named it in 1718 after <em>versoria</em>,
-a rope that turns a sail, and in Italian it became <em>versiera</em>. In
-1748 Maria Gaetana Agnesi wrote about it in her great textbook of
-analysis. When John Colson translated the book into English, he read
-<em>la versiera</em> as <em>l’aversiera</em>, and that is a she-devil.
-So the rope became a witch, and she has kept the name. It was Poisson
-who noticed in 1824 what this curve does to means. But today the
-distribution has the name of Cauchy.</p>
-<p><em>Source: J. Miller, “Earliest Known Uses of Some of the Words of
-Mathematics”, entries “Witch of Agnesi” and “Cauchy distribution”;
-“Maria Gaëtana Agnesi”, MacTutor, University of St Andrews.</em></p>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A curve with a wrong name.</strong> The outline of the lamp’s
+board is old. Guido Grandi gave a construction for the curve in 1703 and
+later called it <em>versiera</em>, from a Latin word for a rope that
+turns a sail. Maria Gaetana Agnesi used this name in her Italian
+textbook of 1748. Her English translator, John Colson, took it for
+<em>l’aversiera</em>, “the witch” or “the she-devil”, and in English the
+curve has been the “witch of Agnesi” since then. In 1824 Poisson used it
+for chances, and in 1853 Cauchy came back to it. Today the lamp’s
+distribution, the one without a mean, carries Cauchy’s name.</p>
+<div class="source">
+<p>Source: MacTutor, University of St Andrews: “Maria Gaëtana Agnesi”;
+Earliest Known Uses of Some of the Words of Mathematics, entries “Witch
+of Agnesi” and “Cauchy distribution”.</p>
 </div>
-<div class="links">
-<p><strong>Next tale:</strong> 4.3, <em>One Definition for Both</em>,
-where a lamp hangs and lies on the rod at the same time.</p>
-<p><strong>Look back:</strong> 3.5, <em>Not a Chance but a
-Thickness</em>. There a moment had no chance, and the mail boat had a
-thickness.</p>
-<p><strong>A postcard from the station P3</strong> (Probability Theory):
-<em>“Dear Alice, we took the mean of a hundred evenings with your lamp,
-and then of a million. It was no quieter. Usually many evenings calm
-each other down. These ones do not.”</em></p>
-<p><strong>In the Math3 Handbook:</strong> P1, section 4.2, definition
-<code>def:expectation-density</code>, the examples
-<code>ex:exp-density-examples</code>, <code>ex:exp-cauchy</code> and
-<code>ex:exp-density-worked</code>, and the pitfall
-<code>pit:exp-symmetric-mean</code>.</p>
-</div>
+</section>
 </article>
-<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/P1/04-01/">← 4.1 The Point Where It Balances</a><a href="/tales/read/P1/">The tales of P1</a><a rel="next" href="/tales/read/P1/05-01/">5.1 How Often in Thirty Mornings? →</a></nav>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/P1/04-01/">← 4.1 The Point Where It Balances</a><a href="/tales/read/P1/">The tales of P1</a><a rel="next" href="/tales/read/P1/04-03/">4.3 One Definition for Both →</a></nav>
 </main>
 
 <footer class="colophon">
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.1, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.9.2, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>
