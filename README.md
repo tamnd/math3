@@ -1,6 +1,6 @@
 # math3
 
-This repository holds the website of Math 3.0 at https://math3.tamnd.com.
+This repository holds the website of Math 3.0 at https://math3.tamnd.com. The volumes of each shelf have their own address, for example https://math3-a.tamnd.com for the shelf Algebra.
 
 Math 3.0 is a handbook of all of mathematics, from counting to current research, by Duc-Tam Nguyen. Each volume has the text with complete proofs, the figures, exercises with solutions, and a Lean proof for each formal statement. The text lives in [math3-handbook](https://github.com/tamnd/math3-handbook), the Lean source in [math3-lean](https://github.com/tamnd/math3-lean), and the tools that check and build the books in [math3-agent](https://github.com/tamnd/math3-agent). This repository holds the static sources of the site; math3-agent builds the pages of the volumes from the books and deploys the site.
 
@@ -62,6 +62,15 @@ The script reads the archive as data: it keeps only the tags and attributes that
 ## Deploy
 
 The site is served at https://math3.tamnd.com by the Cloudflare Worker `math3`, which serves the files of `public/` as static assets. The settings, with the custom domain, are in `wrangler.jsonc`.
+
+Cloudflare takes at most 20,000 files for one site, so the pages of the volumes live on one site per shelf:
+
+| Site | Contents |
+| --- | --- |
+| https://math3.tamnd.com | The home page, the map, the page about the handbook, the reading index and the tales, in both languages. |
+| `math3-s`, `math3-f`, `math3-a`, `math3-n`, `math3-g`, `math3-p`, `math3-d`, `math3-c`, `math3-t`, each at `.tamnd.com` | The pages of the volumes of that shelf, in both languages. |
+
+An old address such as https://math3.tamnd.com/read/a1/ redirects to the site of its shelf. The split is made while the site is built, with `MHB_SHELVES=1`; math3-agent makes the settings of each shelf site from `wrangler.jsonc`, with the letter of the shelf added to the name and the address.
 
 ```sh
 mhb site deploy
