@@ -1,0 +1,59 @@
+# Take each new release of tamnd/math3-classics into shell/classics/ and shell/vi/classics/ (tools/classics.py). The pages go to main only when the
+# checksum, the attestation and the checks of the site are good, so that a release cannot stop the build of the site.
+name: classics
+
+on:
+  schedule:
+    - cron: "53 */3 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: classics
+  cancel-in-progress: false
+
+jobs:
+  take:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # pushes the new pages to main
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Take the latest release
+        id: take
+        run: |
+          mkdir "$RUNNER_TEMP/classics"
+          gh release download --repo tamnd/math3-classics --pattern math3-classics-web.zip --pattern SHA256SUMS --dir "$RUNNER_TEMP/classics"
+          gh attestation verify "$RUNNER_TEMP/classics/math3-classics-web.zip" --repo tamnd/math3-classics
+          python3 -I tools/classics.py --folder "$RUNNER_TEMP/classics"
+          if [[ -n "$(git status --porcelain shell)" ]]; then echo "new=1" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: steps.take.outputs.new
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - if: steps.take.outputs.new
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+      - if: steps.take.outputs.new
+        name: Build and check the site
+        run: |
+          uv tool install --python 3.14 --from git+https://github.com/tamnd/math3-agent@main mhb
+          tools/stand-ins.sh
+          mhb site build --check --site .
+      - if: steps.take.outputs.new
+        name: Commit the pages
+        run: |
+          version="$(python3 -I -c 'import json; print(json.load(open("shell/classics/release.json"))["version"])')"
+          git add shell/classics shell/vi/classics
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "The texts of math3-classics $version"
+          git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:main
+        env:
+          GH_TOKEN: ${{ github.token }}

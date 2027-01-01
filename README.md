@@ -8,13 +8,16 @@ Math 3.0 is a handbook of all of mathematics, from counting to current research,
 
 | Path | Contents |
 | --- | --- |
-| `shell/` | The hand-written part of the site: `index.html` (the home page, a shelf of the books), `map/index.html` (the shelves, the levels and the reading paths), `about/index.html` (who the handbook is for, how a volume works, the author), `vi/` (the same pages in Vietnamese), `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `css/tales.css` (the tales), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
+| `shell/` | The hand-written part of the site: `index.html` (the home page, a shelf of the books), `map/index.html` (the shelves, the levels and the reading paths), `about/index.html` (who the handbook is for, how a volume works, the author), `vi/` (the same pages in Vietnamese), `404.html`, `css/math3.css`, `css/read.css` (the pages of the volumes), `css/tales.css` (the tales), `css/classics.css` (the classics), `js/theme.js` (the light and dark switch), `js/figures.js` (the two moving figures), the fonts, the favicon, `robots.txt`, `sitemap.xml` and `_headers`. |
 | `shell/tales/`, `shell/vi/tales/` | The tales: the shelf of the volumes, the covers, the plays, a page for each volume with the list of its tales, and a page for each tale. `tools/tales.py` writes them from a release of [math3-tales](https://github.com/tamnd/math3-tales). Do not edit them by hand. |
-| `shell/layout/` | `page.html`, the template of the generated pages of the volumes, and `tale.html`, the template of the tales. The build does not copy them to the site. |
+| `shell/classics/`, `shell/vi/classics/` | The classics: the list of the works, a page for each work, and the pages with the texts. `tools/classics.py` writes them from a release of [math3-classics](https://github.com/tamnd/math3-classics). Do not edit them by hand. |
+| `shell/layout/` | `page.html`, the template of the generated pages of the volumes, and `tale.html`, the template of the tales and of the classics. The build does not copy them to the site. |
 | `tools/tales.py` | Takes the tales of the latest release of math3-tales. |
+| `tools/classics.py` | Takes the texts of the latest release of math3-classics. |
 | `wrangler.jsonc` | The Worker `math3`: the folder of static assets and the domain math3.tamnd.com. |
 | `.github/workflows/check.yml` | Installs math3-agent and runs the build with its checks. |
 | `.github/workflows/tales.yml` | Looks for a new release of math3-tales, runs `tools/tales.py` and the checks, and commits the new pages to `main`. |
+| `.github/workflows/classics.yml` | The same for a new release of math3-classics, with `tools/classics.py`. |
 
 This repository holds only the static sources. The tools that build, check and deploy the site are in [math3-agent](https://github.com/tamnd/math3-agent), in its `site/` folder, and run as `mhb site`. They write two folders here that git ignores: `site/`, the generated pages of the volumes, and `public/`, the assembled site.
 
@@ -59,6 +62,19 @@ python3 -I tools/tales.py --force   # write the pages again, for example after a
 
 The script reads the archive as data: it keeps only the tags and attributes that it knows, and the figures become `data:` URLs in the pages. A tale is at most three files, the two pages and the script of its play. Cloudflare takes at most 20,000 files, and the volumes of the handbook need most of them.
 
+## The classics
+
+The tab Classics has the page [/classics/](https://math3.tamnd.com/classics/), and `/vi/classics/` in Vietnamese: the old texts of [math3-classics](https://github.com/tamnd/math3-classics). Each work has a page with its versions, the PDF and EPUB files of the latest release, and the source. The reader can read the original, the English translation and the Vietnamese translation online. A label on each text says how it was checked.
+
+The workflow `classics.yml` runs every three hours and works in the same way as the workflow of the tales. It makes the same checks, and it commits only when all of them pass.
+
+```sh
+python3 -I tools/classics.py           # take the latest release, if it is new
+python3 -I tools/classics.py --force   # write the pages again, for example after a change of shell/layout/tale.html
+```
+
+The template and the list of the tabs are the same for the tales and the classics. The tabs are in `WORDS` in `tools/tales.py`. After a change of the tabs, run the two scripts with `--force`.
+
 ## Deploy
 
 The site is served at https://math3.tamnd.com by the Cloudflare Worker `math3`, which serves the files of `public/` as static assets. The settings, with the custom domain, are in `wrangler.jsonc`.
@@ -67,7 +83,7 @@ Cloudflare takes at most 20,000 files for one site, so the pages of the volumes 
 
 | Site | Contents |
 | --- | --- |
-| https://math3.tamnd.com | The home page, the map, the page about the handbook, the reading index and the tales, in both languages. |
+| https://math3.tamnd.com | The home page, the map, the page about the handbook, the reading index, the tales and the classics, in both languages. |
 | `math3-s`, `math3-f`, `math3-a`, `math3-n`, `math3-g`, `math3-p`, `math3-d`, `math3-c`, `math3-t`, each at `.tamnd.com` | The pages of the volumes of that shelf, in both languages. |
 
 An old address such as https://math3.tamnd.com/read/a1/ redirects to the site of its shelf. The split is made while the site is built, with `MHB_SHELVES=1`; math3-agent makes the settings of each shelf site from `wrangler.jsonc`, with the letter of the shelf added to the name and the address.

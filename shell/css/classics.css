@@ -1,0 +1,99 @@
+/* Math 3.0: the classics, the pages under /classics/ and /vi/classics/.
+   tools/classics.py makes the pages from a release of tamnd/math3-classics. This sheet comes after math3.css. */
+
+.site-nav a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+
+/* ------------------------------------------------------------ the list of the works */
+
+.classics-index .opening { padding-block: clamp(1.5rem, 3.5vw, 3rem) clamp(1.5rem, 2.5vw, 2.25rem); }
+.classics-index .opening h1 { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.3rem); max-width: none; margin-bottom: .9rem; }
+.classics-index .opening .lede { font-size: 1.2em; max-width: 42em; }
+.classic-note { margin: .5rem 0 0; color: var(--ink-3); font-size: .95em; max-width: 46em; }
+.works { list-style: none; margin: 0; padding: 0 0 3rem; }
+.work { display: grid; grid-template-columns: 9rem minmax(0, var(--measure)); gap: .3rem clamp(1rem, 3vw, 3rem); padding-block: 1.6rem; border-top: 1px solid var(--rule); scroll-margin-top: 2rem; }
+.work p { margin: 0 0 .5rem; }
+.work h2 { font-size: 1.5rem; font-weight: 400; line-height: 1.2; margin: 0 0 .2rem; }
+.work h2 a { color: var(--ink); text-decoration: none; }
+.work h2 a:hover { text-decoration: underline; }
+.work .work-date { font-size: 1.25rem; line-height: 1.45; color: var(--ink-3); font-variant-numeric: lining-nums; }
+.work-orig { font-style: italic; color: var(--ink-2); }
+.work-orig [dir] { unicode-bidi: isolate; }
+.work-orig :lang(ar), .work-orig :lang(sa), .work-orig :lang(lzh), .work-orig :lang(zh) { font-style: normal; }
+.work-by { color: var(--ink-3); }
+.work-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.2rem; }
+
+/* ------------------------------------------------------------ the page of a work */
+
+.classic-work { padding-block: clamp(1.5rem, 4vw, 3rem); }
+.classic-work > * { max-width: 44em; }
+.classic-work .kicker { font-size: .95rem; margin: 0; }
+.kicker a { color: inherit; text-decoration: none; }
+.kicker a:hover { text-decoration: underline; }
+.classic-work h1 { font-size: clamp(2rem, 1.5rem + 1.8vw, 2.9rem); line-height: 1.12; margin: .4rem 0 .6rem; text-wrap: balance; }
+.classic-work h2 { font-size: 1.2rem; font-weight: 700; margin: 2rem 0 .5rem; }
+.classic-work p { margin: 0 0 .6rem; }
+.classic-work .lede { font-size: 1.15em; margin-top: 1rem; }
+.versions { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 1.8rem 0; padding: 0; }
+.versions li { display: flex; flex-direction: column; margin: 0; padding: .9rem 1.1rem; border: 1px solid var(--rule); border-radius: 4px; }
+.versions h2 { margin: 0 0 .4rem; }
+.versions h2 a { color: var(--ink); text-decoration: none; }
+.versions p { font-size: .95em; color: var(--ink-2); }
+.versions .work-links { margin: auto 0 0; }
+.classic-start { padding: .25rem .9rem; border: 1px solid var(--accent); border-radius: 3px; text-decoration: none; }
+.classic-start:hover { background: var(--accent-soft); }
+.classic-about { margin: .8rem 0; font-size: .95em; overflow-wrap: anywhere; }
+.classic-back { margin-top: 2rem; }
+
+/* ------------------------------------------------------------ a text */
+
+.classic, .classic-way { max-width: 38em; margin-inline: auto; padding-inline: var(--gutter); }
+.classic { padding-block: clamp(1.5rem, 4vw, 3rem) 1rem; line-height: 1.6; }
+.classic .kicker { color: var(--ink-3); font-size: .95rem; margin: 0; }
+.classic h1 { font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.6rem); line-height: 1.15; margin: .4rem 0 1.2rem; text-wrap: balance; }
+.versions-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
+.versions-nav a { color: var(--ink-2); text-decoration: none; border-bottom: 2px solid transparent; }
+.versions-nav a:hover { color: var(--ink); border-bottom-color: var(--rule); }
+.versions-nav [aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
+.classic-label { margin: 1rem 0 2rem; padding: .6rem .9rem; border: 1px solid var(--rule); border-radius: 4px; font-size: .92em; color: var(--ink-2); }
+.classic-text h2, .classic-text h3, .classic-text h4 { font-size: 1.25em; font-weight: 400; line-height: 1.25; text-align: center; margin: 2.2rem 0 .8rem; }
+.classic-text h3, .classic-text h4 { font-size: 1.1em; }
+.classic-text p { margin: 0 0 .9rem; }
+.classic-text .tex-d, .classic-about .tex-d { display: block; margin: 1rem 0; overflow-x: auto; overflow-y: hidden; }
+.classic-text .pb { font-size: .7em; line-height: 1; color: var(--ink-3); vertical-align: super; margin-inline: .25em; font-variant-numeric: lining-nums; }
+.classic-text .sc { font-variant: small-caps; }
+.classic-text .doubt { border-bottom: 1px dotted currentColor; }
+.classic-text .supplied::before { content: "\27E8"; }
+.classic-text .supplied::after { content: "\27E9"; }
+.classic-text .comm { margin: 1rem 0 1rem 1.5rem; font-size: .94em; }
+.classic-text .centered { text-align: center; }
+.classic-text .line-block { margin: 1rem 0 1rem 1.3rem; }
+.classic-text .note { font-size: .75em; line-height: 0; vertical-align: super; }
+.classic-text .note a { text-decoration: none; padding: .3em .15em; }
+.classic-text .notes { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .92em; }
+.classic-text .notes h2 { font-size: 1.1rem; font-weight: 700; text-align: start; margin: 0 0 .6rem; }
+.classic-text .notes ol { padding-inline-start: 1.8rem; }
+.classic-text .notes li { margin: .5rem 0; }
+.classic-text :target { background: var(--accent-soft); }
+.classic-text table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.4rem auto; font-variant-numeric: lining-nums tabular-nums; }
+.classic-text th, .classic-text td { padding: .3rem .8rem; border-bottom: 1px solid var(--rule); text-align: start; }
+.classic-text figure { margin: 1.6rem 0; text-align: center; }
+.classic-text svg.figure { max-width: 100%; height: auto; }
+.classic-text :lang(ar) { font-family: Amiri, "Scheherazade New", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", serif; }
+.classic-text :lang(sa) { font-family: Shobhika, "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", serif; }
+.classic-text :lang(lzh), .classic-text :lang(zh) { font-family: "Noto Serif CJK TC", "Noto Serif TC", "Songti TC", PMingLiU, serif; }
+.classic-text .arab { font-size: 1.15em; line-height: 1.9; }
+.classic-text .arab .arab { font-size: 1em; }
+
+.classic-way { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; padding-block: 1.5rem 3rem; font-size: 1rem; line-height: 1.35; }
+.classic-way a { color: var(--ink-2); text-decoration: none; }
+.classic-way a:hover { color: var(--ink); text-decoration: underline; }
+.classic-way > :last-child { text-align: right; }
+
+@media (max-width: 40rem) {
+  .work { grid-template-columns: minmax(0, 1fr); }
+  .classic-way { grid-template-columns: 1fr 1fr; }
+  .classic-way > :nth-child(2) { grid-row: 2; grid-column: 1 / -1; text-align: center; }
+}
+@media print {
+  .classic-way, .versions-nav { display: none; }
+}

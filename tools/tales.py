@@ -38,7 +38,7 @@ UNPACKED = 1_000_000_000     # bytes of all its files: v0.12.1 has 215 million w
 WORDS = {
     "en": dict(
         home="/", home_label="Math 3.0, home", skip="Skip to the content", sections="Sections", languages="Languages", dark="Dark",
-        tabs=[("/", "Books"), ("/map/", "Map"), ("/tales/", "Tales"), ("/about/", "About")], font="libertinus-serif-regular",
+        tabs=[("/", "Books"), ("/map/", "Map"), ("/tales/", "Tales"), ("/classics/", "Classics"), ("/about/", "About")], font="libertinus-serif-regular",
         title="Math 3.0 Tales", heading="The same mathematics, told as tales.",
         lede="Alice, Oliver, Professor Abel and a cat walk through the sections of the books. Read a volume here, with plays that you "
              "move with your finger, or take the PDF or the EPUB.",
@@ -54,7 +54,7 @@ WORDS = {
              "loads nothing from other sites.", around="Tales before and after", at="{title}, a tale of Math 3.0. {volume}, chapter {c}: {chapter}."),
     "vi": dict(
         home="/vi/", home_label="Math 3.0, trang chủ", skip="Chuyển đến nội dung", sections="Các phần", languages="Ngôn ngữ", dark="Tối",
-        tabs=[("/vi/", "Sách"), ("/vi/tales/", "Truyện"), ("/vi/about/", "Giới thiệu")], font="libertinus-serif-vi-regular",
+        tabs=[("/vi/", "Sách"), ("/vi/tales/", "Truyện"), ("/vi/classics/", "Kinh điển"), ("/vi/about/", "Giới thiệu")], font="libertinus-serif-vi-regular",
         title="Truyện Xứ Toán", heading="Vẫn là toán học ấy, kể bằng truyện.",
         lede="Alice, Oliver, giáo sư Abel và một con mèo đi qua từng mục của bộ sách. Đọc ngay tại đây, với những trò chơi để bạn "
              "tự tay thử, hoặc tải bản PDF hay EPUB.",
@@ -219,7 +219,7 @@ def fill(template, lang, at, version, **fields):
     tabs = "".join(f'<li><a href="{u}"' + (' aria-current="page"' if u == here else ' aria-current="true"' if u == base(lang) else "") + f">{t}</a></li>"
                    for u, t in w["tabs"])
     values = {k: v for k, v in w.items() if isinstance(v, str)} | {
-        "lang": lang, "tabs": tabs, "canonical": SITE + here, "other": other, "other_name": NAME[other], "other_page": base(other) + at,
+        "lang": lang, "tabs": tabs, "sheet": "tales", "canonical": SITE + here, "other": other, "other_name": NAME[other], "other_page": base(other) + at,
         "alternates": "\n".join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{base(j)}{at}">' for k, j in (("en", "en"), ("vi", "vi"), ("x-default", "en"))),
         "fine": w["fine"].format(version=html.escape(version))} | fields
     return re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], re.sub(r"<!--.*?-->\n", "", template, count=1, flags=re.DOTALL))
