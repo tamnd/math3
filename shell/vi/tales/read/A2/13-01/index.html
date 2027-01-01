@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cú đẩy tệ nhất: Truyện Xứ Toán</title>
+<meta name="description" content="Cú đẩy tệ nhất, một truyện trong bộ Truyện Xứ Toán. Những chiều không gian vô hình, chương 13: Căn phòng dội tiếng.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/vi/tales/read/A2/13-01/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/13-01/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/13-01/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/13-01/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/">Sách</a></li><li><a href="/vi/tales/" aria-current="true">Truyện</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
+    <nav class="langs" aria-label="Ngôn ngữ"><a href="/tales/read/A2/13-01/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/vi/tales/read/A2/">A2 · Những chiều không gian vô hình</a> · Chương 13. Căn phòng dội tiếng</p>
+<h1>Cú đẩy tệ nhất</h1>
+</header>
+<div class="motto">
+<p>Tôi đã đo tiếng ồn ba lần, và lần nào tôi cũng đúng.</p>
+<p>Tờ thông báo thứ ba trên cửa</p>
+</div>
+<p>Trên cửa căn phòng có tiếng vọng, người ta dán ba tờ thông báo chồng
+từ trên xuống, và chẳng tờ nào đồng ý với tờ nào. Tờ thứ nhất viết rằng
+trong phòng không có tiếng gì to quá
+<span class="keep"><span class="tex">7</span>.</span>
+Tờ thứ hai viết là
+<span class="keep"><span class="tex">9</span>.</span>
+Tờ thứ ba, chữ nhỏ và nắn nót, ghi
+<span class="keep"><span class="tex">\text{6,71}</span>,</span>
+lại còn gạch chân hai chữ số sau dấu phẩy.</p>
+<p>Căn phòng ấy thuộc Xưởng Tối, nằm sâu dưới Thung lũng Cỗ Máy, nơi
+người ta chỉ thấy mặt trời trên bưu thiếp. Hôm nay có khách. Cô bé
+Alice, gặp gì cũng hỏi tại sao, và Oliver, việc gì cũng muốn mình là
+người đầu tiên, theo giáo sư Abel đi thang máy xuống thăm phòng. Đốc
+công của xưởng là bà Dunmirra đã đứng chờ ở cửa. Nghe máy chạy, bà luôn
+nhắm mắt, thành ra chỉ hôm nào buồn chán lắm bà mới nhìn đến mấy tờ giấy
+trên cửa.</p>
+<p>Bà kể rằng có ba người cùng đo một cỗ máy, người nào cũng đo rất cẩn
+thận. Bà chưa gỡ tờ nào xuống, vì chưa bắt được ai đo sai. Một cỗ máy
+thì làm sao có tới ba tiếng to nhất?</p>
+<h2 id="tấm-biển-trên-tường">Tấm biển trên tường</h2>
+<p>Cỗ máy là một tấm biển đồng khắc bốn con số. Bên cạnh là hai mặt tròn
+có kim quay, giống mặt đồng hồ, gọi là hai mặt số. Ở Xưởng Tối, một
+<strong>cú đẩy</strong> là một cặp số, mỗi mặt số chỉ một số, nên cú đẩy
+chính là một vector. Tấm biển nhận một cú đẩy và trả lại một cú đẩy
+khác. Tấm biển là một ma trận, và mỗi lần dùng tấm biển gọi là một
+nhịp.</p>
+<div class="tex-d">A=\begin{pmatrix}3&amp;0\\4&amp;5\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}3x\\4x+5y\end{pmatrix}</div>
+<p>Đẩy
+<span class="tex">(1;0)</span>
+thì nhận về cột thứ nhất là
+<span class="keep"><span class="tex">(3;4)</span>.</span>
+Đẩy
+<span class="tex">(0;1)</span>
+thì nhận về cột thứ hai là
+<span class="keep"><span class="tex">(0;5)</span>.</span>
+Mọi cú đẩy khác đều pha từ hai cú này, và câu trả lời cũng được pha theo
+đúng như thế.</p>
+<figure>
+<img alt="Hình 1. Hai cú đẩy và hai câu trả lời. Câu trả lời thứ nhất là cột thứ nhất của tấm biển, câu trả lời thứ hai là cột thứ hai." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EHai m%E1%BA%B7t ph%E1%BA%B3ng. C%C3%BA %C4%91%E1%BA%A9y (1; 0) cho (3; 4), c%C3%BA %C4%91%E1%BA%A9y (0; 1) cho (0; 5)%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='144' y1='290' x2='144' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='144' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='188' y1='290' x2='188' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='188' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='232' y1='290' x2='232' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='232' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='276' y1='290' x2='276' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='276' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='100' y1='246' x2='276' y2='246' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='90' y='251' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='100' y1='202' x2='276' y2='202' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='90' y='207' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='100' y1='158' x2='276' y2='158' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='90' y='163' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='100' y1='114' x2='276' y2='114' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='90' y='119' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='100' y1='70' x2='276' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='90' y='75' fill='%238a8a8a' text-anchor='end' font-size='14'%3E5%3C/text%3E%3Cline x1='100' y1='290' x2='287' y2='290' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='294,290 286,293.6 286,286.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='100' y1='290' x2='100' y2='59' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='100,52 103.6,60 96.4,60' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='90' y='310' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='100' y1='290' x2='223.6' y2='125.2' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='232,114 228.4,130.05 217.6,121.95' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='100' y1='290' x2='131' y2='290' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Cpolygon points='144,290 130,296.3 130,283.7' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='246' y='118' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(3; 4)%3C/text%3E%3Ctext x='246' y='138' fill='%23d9730d' text-anchor='start' font-size='15'%3Ec%C3%A2u tr%E1%BA%A3 l%E1%BB%9Di%3C/text%3E%3Ctext x='152.8' y='274.6' fill='%232a6fbb' text-anchor='start' font-size='15'%3Ec%C3%BA %C4%91%E1%BA%A9y (1; 0)%3C/text%3E%3Cline x1='484' y1='290' x2='484' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='484' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='528' y1='290' x2='528' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='528' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='572' y1='290' x2='572' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='572' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='616' y1='290' x2='616' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='616' y='310' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='440' y1='246' x2='616' y2='246' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='430' y='251' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='440' y1='202' x2='616' y2='202' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='430' y='207' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='440' y1='158' x2='616' y2='158' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='430' y='163' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='440' y1='114' x2='616' y2='114' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='430' y='119' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='440' y1='70' x2='616' y2='70' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='430' y='75' fill='%238a8a8a' text-anchor='end' font-size='14'%3E5%3C/text%3E%3Cline x1='440' y1='290' x2='627' y2='290' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='634,290 626,293.6 626,286.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='440' y1='290' x2='440' y2='59' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='440,52 443.6,60 436.4,60' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='430' y='310' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='440' y1='290' x2='440' y2='84' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='440,70 446.75,85 433.25,85' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='440' y1='290' x2='440' y2='259' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Cpolygon points='440,246 446.3,260 433.7,260' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='454' y='74' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(0; 5)%3C/text%3E%3Ctext x='454' y='94' fill='%23d9730d' text-anchor='start' font-size='15'%3Ec%C3%A2u tr%E1%BA%A3 l%E1%BB%9Di%3C/text%3E%3Ctext x='451' y='250.4' fill='%232a6fbb' text-anchor='start' font-size='15'%3Ec%C3%BA %C4%91%E1%BA%A9y (0; 1)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Hai cú đẩy và hai câu trả lời.
+Câu trả lời thứ nhất là cột thứ nhất của tấm biển, câu trả lời thứ hai
+là cột thứ hai.</figcaption>
+</figure>
+<p>Đẩy càng mạnh thì tấm biển trả lời càng to, muốn to bao nhiêu cũng
+được. Vì vậy, trước khi bất hòa, ba người đã thống nhất với nhau một
+điều: chỉ dùng những cú đẩy cỡ
+<span class="keep"><span class="tex">1</span>,</span>
+rồi ghi lại cỡ của câu trả lời lớn nhất. Họ không để ý rằng trong câu ấy
+có một chữ mà mỗi người hiểu một cách. Đó là chữ “cỡ”.</p>
+<h2 id="ba-cây-thước">Ba cây thước</h2>
+<p>Câu trả lời
+<span class="tex">(3;4)</span>
+lớn cỡ nào? Người thứ nhất cộng hai số lại, được
+<span class="keep"><span class="tex">7</span>.</span>
+Người thứ hai nhìn số lớn nhất và nói
+<span class="keep"><span class="tex">4</span>.</span>
+Người thứ ba vẽ mũi tên ra, nhờ Pythagoras tính hộ, được
+<span class="keep"><span class="tex">\sqrt{3^2+4^2}=5</span>.</span></p>
+<table>
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Cây thước</th>
+<th>Đo
+<span class="tex">(x;y)</span>
+thế nào</th>
+<th>Ký hiệu</th>
+<th>Cỡ của
+<span class="tex">(3;4)</span></th>
+<th>Của tờ nào</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tổng</td>
+<td><span class="tex">\lvert x\rvert+\lvert y\rvert</span></td>
+<td><span class="tex">\lVert\mathbf x\rVert_1</span></td>
+<td>7</td>
+<td>tờ thứ nhất</td>
+</tr>
+<tr>
+<td>Độ dài</td>
+<td><span class="tex">\sqrt{x^2+y^2}</span></td>
+<td><span class="tex">\lVert\mathbf x\rVert_2</span></td>
+<td>5</td>
+<td>tờ thứ ba</td>
+</tr>
+<tr>
+<td>Số lớn nhất</td>
+<td>số lớn hơn trong
+<span class="keep"><span class="tex">\lvert x\rvert</span>,</span>
+<span class="tex">\lvert y\rvert</span></td>
+<td><span class="tex">\lVert\mathbf x\rVert_\infty</span></td>
+<td>4</td>
+<td>tờ thứ hai</td>
+</tr>
+</tbody>
+</table>
+<p>Hai vạch đứng quanh một số có nghĩa là bỏ dấu trừ đi, nên
+<span class="tex">-3</span>
+và
+<span class="tex">3</span>
+lớn bằng nhau. Cặp vạch kép đọc là “cỡ của”, còn ký hiệu nhỏ bên cạnh
+cho biết đang dùng cây thước nào.</p>
+<p>Không phải cách đo nào cũng được gọi là thước. Giáo sư Abel đòi ba
+nết tốt. Chỉ riêng cú đẩy chẳng đẩy gì mới có cỡ
+<span class="keep"><span class="tex">0</span>,</span>
+mọi cú khác đều có cỡ lớn hơn
+<span class="keep"><span class="tex">0</span>.</span>
+Cú đẩy mạnh gấp ba, dù cùng chiều hay ngược chiều, thì cỡ cũng gấp ba.
+Và hai cú đẩy gộp lại có cỡ không vượt quá tổng hai cỡ. Cách đo nào có
+đủ ba nết ấy thì gọi là một <strong>chuẩn</strong>. Cả ba cây thước đều
+đủ.</p>
+<p>Rồi mỗi người lấy phấn vẽ xuống sàn tất cả những cú đẩy mà thước của
+mình cho là cỡ
+<span class="keep"><span class="tex">1</span>.</span>
+Theo độ dài, đó là một đường tròn. Theo tổng, đó là một hình thoi: có
+<span class="keep"><span class="tex">(1;0)</span>,</span>
+có
+<span class="keep"><span class="tex">(\frac12;\frac12)</span>,</span>
+có
+<span class="keep"><span class="tex">(0;1)</span>,</span>
+nối với nhau bằng những đoạn thẳng. Theo số lớn nhất, đó là một hình
+vuông, và ngay cả góc
+<span class="tex">(1;1)</span>
+cũng chỉ có cỡ
+<span class="keep"><span class="tex">1</span>.</span></p>
+<figure>
+<img alt="Hình 2. Mọi cú đẩy cỡ 1 theo từng cây thước. Hình thoi nằm trong đường tròn, đường tròn nằm trong hình vuông." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EH%C3%ACnh thoi n%E1%BA%B1m trong %C4%91%C6%B0%E1%BB%9Dng tr%C3%B2n, %C4%91%C6%B0%E1%BB%9Dng tr%C3%B2n n%E1%BA%B1m trong h%C3%ACnh vu%C3%B4ng. C%E1%BA%A3 ba %C4%91i qua (1; 0) v%C3%A0 (0; 1)%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Cline x1='112' y1='298' x2='112' y2='62' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='348' y1='298' x2='348' y2='62' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='112' y1='298' x2='348' y2='298' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='112' y1='62' x2='348' y2='62' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='112' y1='180' x2='359' y2='180' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='366,180 358,183.6 358,176.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='230' y1='298' x2='230' y2='51' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='230,44 233.6,52 226.4,52' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='360' y='202' fill='%238a8a8a' text-anchor='start' font-size='14'%3E1%3C/text%3E%3Ctext x='102' y='185' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%921%3C/text%3E%3Ctext x='220' y='54' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Ctext x='220' y='318' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%921%3C/text%3E%3Cpolygon points='348,62 112,62 112,298 348,298' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolygon points='348,180 347.84,173.82 347.35,167.67 346.55,161.54 345.42,155.47 343.98,149.46 342.22,143.54 340.16,137.71 337.8,132.01 335.14,126.43 332.19,121 328.96,115.73 325.46,110.64 321.7,105.74 317.69,101.04 313.44,96.56 308.96,92.31 304.26,88.3 299.36,84.54 294.27,81.04 289,77.81 283.57,74.86 277.99,72.2 272.29,69.84 266.46,67.78 260.54,66.02 254.53,64.58 248.46,63.45 242.33,62.65 236.18,62.16 230,62 223.82,62.16 217.67,62.65 211.54,63.45 205.47,64.58 199.46,66.02 193.54,67.78 187.71,69.84 182.01,72.2 176.43,74.86 171,77.81 165.73,81.04 160.64,84.54 155.74,88.3 151.04,92.31 146.56,96.56 142.31,101.04 138.3,105.74 134.54,110.64 131.04,115.73 127.81,121 124.86,126.43 122.2,132.01 119.84,137.71 117.78,143.54 116.02,149.46 114.58,155.47 113.45,161.54 112.65,167.67 112.16,173.82 112,180 112.16,186.18 112.65,192.33 113.45,198.46 114.58,204.53 116.02,210.54 117.78,216.46 119.84,222.29 122.2,227.99 124.86,233.57 127.81,239 131.04,244.27 134.54,249.36 138.3,254.26 142.31,258.96 146.56,263.44 151.04,267.69 155.74,271.7 160.64,275.46 165.73,278.96 171,282.19 176.43,285.14 182.01,287.8 187.71,290.16 193.54,292.22 199.46,293.98 205.47,295.42 211.54,296.55 217.67,297.35 223.82,297.84 230,298 236.18,297.84 242.33,297.35 248.46,296.55 254.53,295.42 260.54,293.98 266.46,292.22 272.29,290.16 277.99,287.8 283.57,285.14 289,282.19 294.27,278.96 299.36,275.46 304.26,271.7 308.96,267.69 313.44,263.44 317.69,258.96 321.7,254.26 325.46,249.36 328.96,244.27 332.19,239 335.14,233.57 337.8,227.99 340.16,222.29 342.22,216.46 343.98,210.54 345.42,204.53 346.55,198.46 347.35,192.33 347.84,186.18' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolygon points='348,180 230,62 112,180 230,298' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='348' cy='180' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='230' cy='62' r='5' fill='%232b2b2b'/%3E%3Cline x1='430' y1='92' x2='466' y2='92' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='480' y='97' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Et%E1%BB%95ng%3C/text%3E%3Ctext x='480' y='119' fill='%232b2b2b' text-anchor='start' font-size='15'%3E(%C2%BD; %C2%BD): c%E1%BB%A1 1%3C/text%3E%3Cline x1='430' y1='162' x2='466' y2='162' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='480' y='167' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E%C4%91%E1%BB%99 d%C3%A0i%3C/text%3E%3Ctext x='480' y='189' fill='%232b2b2b' text-anchor='start' font-size='15'%3E(0,71; 0,71): c%E1%BB%A1 1%3C/text%3E%3Cline x1='430' y1='232' x2='466' y2='232' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='480' y='237' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Es%E1%BB%91 l%E1%BB%9Bn nh%E1%BA%A5t%3C/text%3E%3Ctext x='480' y='259' fill='%232b2b2b' text-anchor='start' font-size='15'%3E(1; 1): c%E1%BB%A1 1%3C/text%3E%3Ccircle cx='289' cy='121' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='313.44' cy='96.56' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='348' cy='62' r='5' fill='%232b2b2b'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Mọi cú đẩy cỡ 1 theo từng cây
+thước. Hình thoi nằm trong đường tròn, đường tròn nằm trong hình
+vuông.</figcaption>
+</figure>
+<h2 id="oliver-đặt-cược-vào-số-năm">Oliver đặt cược vào số năm</h2>
+<p>Oliver nhìn bốn con số và thấy ngay đoạn kết. Số lớn nhất trên tấm
+biển là
+<span class="keep"><span class="tex">5</span>,</span>
+vậy một cú đẩy cỡ
+<span class="tex">1</span>
+quay về với cỡ
+<span class="tex">5</span>
+là cùng, đo bằng thước nào cũng thế. Cậu sẵn sàng cược cả cái mũ.</p>
+<p>Alice thử một cú đẩy dùng cả hai mặt số, mỗi bên một ít, và đo bằng
+độ dài, cây thước mà Oliver tin nhất. Cú đẩy
+<span class="tex">(\text{0,6};\ \text{0,8})</span>
+dài
+<span class="keep"><span class="tex">1</span>,</span>
+vì
+<span class="keep"><span class="tex">\text{0,36}+\text{0,64}=1</span>.</span>
+Câu trả lời là
+<span class="keep"><span class="tex">(\text{1,8};\ \text{6,4})</span>,</span>
+dài
+<span class="keep"><span class="tex">\sqrt{\text{44,2}}</span>,</span>
+khoảng
+<span class="keep"><span class="tex">\text{6,65}</span>.</span>
+Cái mũ đổi chủ.</p>
+<p>Số lớn nhất trên tấm biển chỉ cho biết một mặt số tác động đến một
+mặt số mạnh nhất là bao nhiêu. Nhưng câu trả lời gom từ mọi mặt số cùng
+một lúc, và ở đây số
+<span class="tex">4</span>
+với số
+<span class="tex">5</span>
+tiếp sức cho nhau. Vì thế phải đi tìm <strong>cú đẩy tệ nhất</strong>:
+trong tất cả các cú đẩy cỡ
+<span class="keep"><span class="tex">1</span>,</span>
+đó là cú có câu trả lời lớn nhất. Cỡ của câu trả lời ấy gọi là
+<strong>chuẩn toán tử</strong> của tấm biển:</p>
+<div class="tex-d">\lVert A\rVert=\text{giá trị lớn nhất của }\lVert A\mathbf x\rVert\text{ khi }\lVert\mathbf x\rVert=1</div>
+<h2 id="cú-đẩy-tệ-nhất-của-từng-cây-thước">Cú đẩy tệ nhất của từng cây
+thước</h2>
+<p><strong>Tổng.</strong> Một cú đẩy trên hình thoi được pha từ
+<span class="tex">(1;0)</span>
+và
+<span class="keep"><span class="tex">(0;1)</span>,</span>
+có thể kèm dấu trừ, và hai phần pha cộng lại bằng
+<span class="keep"><span class="tex">1</span>.</span>
+Vậy câu trả lời cũng pha từ hai cột theo đúng hai phần ấy. Hai cột có
+tổng là
+<span class="tex">7</span>
+và
+<span class="keep"><span class="tex">5</span>,</span>
+mà pha số bảy với số năm thì không bao giờ được quá bảy. Cú đẩy tệ nhất
+là
+<span class="keep"><span class="tex">(1;0)</span>,</span>
+dồn hết sức vào cột thứ nhất. Đó là số
+<span class="tex">7</span>
+của tờ thứ nhất: tổng cột lớn nhất.</p>
+<p><strong>Số lớn nhất.</strong> Trên hình vuông, cả hai mặt số đều được
+đẩy hết sức là
+<span class="keep"><span class="tex">1</span>.</span>
+Số thứ nhất của câu trả lời,
+<span class="keep"><span class="tex">3x</span>,</span>
+lớn nhất là
+<span class="keep"><span class="tex">3</span>.</span>
+Số thứ hai,
+<span class="keep"><span class="tex">4x+5y</span>,</span>
+lớn nhất là
+<span class="keep"><span class="tex">4+5=9</span>,</span>
+và cú đẩy
+<span class="tex">(1;1)</span>
+đạt được số ấy. Đó là số
+<span class="tex">9</span>
+của tờ thứ hai: tổng hàng lớn nhất. Nếu hàng có dấu trừ, chẳng hạn
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">-3</span>,</span>
+ta đẩy mặt số thứ hai theo chiều ngược lại thì hai phần lại tiếp sức cho
+nhau:
+<span class="tex">(1;-1)</span>
+cho
+<span class="keep"><span class="tex">2+3=5</span>.</span></p>
+<p><strong>Độ dài.</strong> Ở đây không có góc nào để tìm tới, vì đường
+tròn chỗ nào cũng tròn như chỗ nào. Hãy lấy bình phương độ dài của câu
+trả lời:</p>
+<div class="tex-d">(3x)^2+(4x+5y)^2=25x^2+40xy+25y^2</div>
+<p>Trên đường tròn thì
+<span class="keep"><span class="tex">x^2+y^2=1</span>,</span>
+nên biểu thức này bằng
+<span class="keep"><span class="tex">25+40xy</span>,</span>
+chỉ còn phải làm cho
+<span class="tex">xy</span>
+thật lớn. Mà
+<span class="tex">(x-y)^2</span>
+không bao giờ âm, tức là
+<span class="keep"><span class="tex">2xy\le x^2+y^2=1</span>.</span>
+Vậy bình phương lớn nhất là
+<span class="keep"><span class="tex">25+20=45</span>,</span>
+đạt được khi
+<span class="keep"><span class="tex">x=y</span>,</span>
+với cú đẩy có cả hai số bằng
+<span class="keep"><span class="tex">\frac1{\sqrt2}\approx\text{0,71}</span>.</span>
+Câu trả lời to nhất dài</p>
+<div class="tex-d">\sqrt{45}=3\sqrt5\approx\text{6,71}</div>
+<p>và tờ thông báo thứ ba cũng đúng, đúng đến hàng phần trăm.</p>
+<figure>
+<img alt="Hình 3. Độ dài của câu trả lời khi cú đẩy đi một vòng quanh đường tròn. Hướng 45° và hướng ngược lại 225° chạm trần 6,71." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EM%E1%BB%99t %C4%91%C6%B0%E1%BB%9Dng s%C3%B3ng d%C6%B0%E1%BB%9Bi c%C3%A1i tr%E1%BA%A7n 6,71, ch%E1%BA%A1m tr%E1%BA%A7n %E1%BB%9F 45 %C4%91%E1%BB%99 v%C3%A0 225 %C4%91%E1%BB%99%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Cline x1='80' y1='260' x2='638' y2='260' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='265' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='204' x2='638' y2='204' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='209' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='80' y1='148' x2='638' y2='148' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='153' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='80' y1='92' x2='638' y2='92' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='97' fill='%238a8a8a' text-anchor='end' font-size='14'%3E6%3C/text%3E%3Cline x1='80' y1='36' x2='638' y2='36' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='70' y='41' fill='%238a8a8a' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='80' y1='260' x2='80' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='80' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='149.75' y1='260' x2='149.75' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='149.75' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E45%3C/text%3E%3Cline x1='219.5' y1='260' x2='219.5' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='219.5' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E90%3C/text%3E%3Cline x1='289.25' y1='260' x2='289.25' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='289.25' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E135%3C/text%3E%3Cline x1='359' y1='260' x2='359' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='359' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E180%3C/text%3E%3Cline x1='428.75' y1='260' x2='428.75' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='428.75' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E225%3C/text%3E%3Cline x1='498.5' y1='260' x2='498.5' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='498.5' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E270%3C/text%3E%3Cline x1='568.25' y1='260' x2='568.25' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='568.25' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E315%3C/text%3E%3Cline x1='638' y1='260' x2='638' y2='266' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='638' y='283' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E360%3C/text%3E%3Cline x1='80' y1='260' x2='638' y2='260' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='80' y1='72.17' x2='638' y2='72.17' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Cpolyline points='80,120 81.55,118.06 83.1,116.15 84.65,114.26 86.2,112.41 87.75,110.59 89.3,108.8 90.85,107.05 92.4,105.33 93.95,103.65 95.5,102 97.05,100.39 98.6,98.82 100.15,97.29 101.7,95.8 103.25,94.35 104.8,92.94 106.35,91.57 107.9,90.25 109.45,88.96 111,87.72 112.55,86.53 114.1,85.38 115.65,84.28 117.2,83.22 118.75,82.2 120.3,81.24 121.85,80.32 123.4,79.45 124.95,78.62 126.5,77.85 128.05,77.12 129.6,76.44 131.15,75.81 132.7,75.23 134.25,74.7 135.8,74.22 137.35,73.79 138.9,73.41 140.45,73.08 142,72.81 143.55,72.58 145.1,72.4 146.65,72.27 148.2,72.2 149.75,72.17 151.3,72.2 152.85,72.27 154.4,72.4 155.95,72.58 157.5,72.81 159.05,73.08 160.6,73.41 162.15,73.79 163.7,74.22 165.25,74.7 166.8,75.23 168.35,75.81 169.9,76.44 171.45,77.12 173,77.85 174.55,78.62 176.1,79.45 177.65,80.32 179.2,81.24 180.75,82.2 182.3,83.22 183.85,84.28 185.4,85.38 186.95,86.53 188.5,87.72 190.05,88.96 191.6,90.25 193.15,91.57 194.7,92.94 196.25,94.35 197.8,95.8 199.35,97.29 200.9,98.82 202.45,100.39 204,102 205.55,103.65 207.1,105.33 208.65,107.05 210.2,108.8 211.75,110.59 213.3,112.41 214.85,114.26 216.4,116.15 217.95,118.06 219.5,120 221.05,121.97 222.6,123.96 224.15,125.98 225.7,128.02 227.25,130.09 228.8,132.17 230.35,134.28 231.9,136.4 233.45,138.53 235,140.68 236.55,142.84 238.1,145.01 239.65,147.19 241.2,149.37 242.75,151.56 244.3,153.74 245.85,155.92 247.4,158.1 248.95,160.27 250.5,162.42 252.05,164.56 253.6,166.68 255.15,168.78 256.7,170.85 258.25,172.89 259.8,174.89 261.35,176.85 262.9,178.76 264.45,180.61 266,182.41 267.55,184.14 269.1,185.79 270.65,187.37 272.2,188.85 273.75,190.25 275.3,191.54 276.85,192.71 278.4,193.77 279.95,194.71 281.5,195.52 283.05,196.18 284.6,196.71 286.15,197.09 287.7,197.31 289.25,197.39 290.8,197.31 292.35,197.09 293.9,196.71 295.45,196.18 297,195.52 298.55,194.71 300.1,193.77 301.65,192.71 303.2,191.54 304.75,190.25 306.3,188.85 307.85,187.37 309.4,185.79 310.95,184.14 312.5,182.41 314.05,180.61 315.6,178.76 317.15,176.85 318.7,174.89 320.25,172.89 321.8,170.85 323.35,168.78 324.9,166.68 326.45,164.56 328,162.42 329.55,160.27 331.1,158.1 332.65,155.92 334.2,153.74 335.75,151.56 337.3,149.37 338.85,147.19 340.4,145.01 341.95,142.84 343.5,140.68 345.05,138.53 346.6,136.4 348.15,134.28 349.7,132.17 351.25,130.09 352.8,128.02 354.35,125.98 355.9,123.96 357.45,121.97 359,120 360.55,118.06 362.1,116.15 363.65,114.26 365.2,112.41 366.75,110.59 368.3,108.8 369.85,107.05 371.4,105.33 372.95,103.65 374.5,102 376.05,100.39 377.6,98.82 379.15,97.29 380.7,95.8 382.25,94.35 383.8,92.94 385.35,91.57 386.9,90.25 388.45,88.96 390,87.72 391.55,86.53 393.1,85.38 394.65,84.28 396.2,83.22 397.75,82.2 399.3,81.24 400.85,80.32 402.4,79.45 403.95,78.62 405.5,77.85 407.05,77.12 408.6,76.44 410.15,75.81 411.7,75.23 413.25,74.7 414.8,74.22 416.35,73.79 417.9,73.41 419.45,73.08 421,72.81 422.55,72.58 424.1,72.4 425.65,72.27 427.2,72.2 428.75,72.17 430.3,72.2 431.85,72.27 433.4,72.4 434.95,72.58 436.5,72.81 438.05,73.08 439.6,73.41 441.15,73.79 442.7,74.22 444.25,74.7 445.8,75.23 447.35,75.81 448.9,76.44 450.45,77.12 452,77.85 453.55,78.62 455.1,79.45 456.65,80.32 458.2,81.24 459.75,82.2 461.3,83.22 462.85,84.28 464.4,85.38 465.95,86.53 467.5,87.72 469.05,88.96 470.6,90.25 472.15,91.57 473.7,92.94 475.25,94.35 476.8,95.8 478.35,97.29 479.9,98.82 481.45,100.39 483,102 484.55,103.65 486.1,105.33 487.65,107.05 489.2,108.8 490.75,110.59 492.3,112.41 493.85,114.26 495.4,116.15 496.95,118.06 498.5,120 500.05,121.97 501.6,123.96 503.15,125.98 504.7,128.02 506.25,130.09 507.8,132.17 509.35,134.28 510.9,136.4 512.45,138.53 514,140.68 515.55,142.84 517.1,145.01 518.65,147.19 520.2,149.37 521.75,151.56 523.3,153.74 524.85,155.92 526.4,158.1 527.95,160.27 529.5,162.42 531.05,164.56 532.6,166.68 534.15,168.78 535.7,170.85 537.25,172.89 538.8,174.89 540.35,176.85 541.9,178.76 543.45,180.61 545,182.41 546.55,184.14 548.1,185.79 549.65,187.37 551.2,188.85 552.75,190.25 554.3,191.54 555.85,192.71 557.4,193.77 558.95,194.71 560.5,195.52 562.05,196.18 563.6,196.71 565.15,197.09 566.7,197.31 568.25,197.39 569.8,197.31 571.35,197.09 572.9,196.71 574.45,196.18 576,195.52 577.55,194.71 579.1,193.77 580.65,192.71 582.2,191.54 583.75,190.25 585.3,188.85 586.85,187.37 588.4,185.79 589.95,184.14 591.5,182.41 593.05,180.61 594.6,178.76 596.15,176.85 597.7,174.89 599.25,172.89 600.8,170.85 602.35,168.78 603.9,166.68 605.45,164.56 607,162.42 608.55,160.27 610.1,158.1 611.65,155.92 613.2,153.74 614.75,151.56 616.3,149.37 617.85,147.19 619.4,145.01 620.95,142.84 622.5,140.68 624.05,138.53 625.6,136.4 627.15,134.28 628.7,132.17 630.25,130.09 631.8,128.02 633.35,125.98 634.9,123.96 636.45,121.97 638,120' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='149.75' cy='72.17' r='7' fill='%23d9730d'/%3E%3Ccircle cx='428.75' cy='72.17' r='7' fill='%23d9730d'/%3E%3Ctext x='289.25' y='62.17' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etr%E1%BA%A7n 6,71%3C/text%3E%3Ctext x='34' y='22' fill='%232b2b2b' text-anchor='start' font-size='15'%3E%C4%91%E1%BB%99 d%C3%A0i c%C3%A2u tr%E1%BA%A3 l%E1%BB%9Di%3C/text%3E%3Ctext x='359' y='308' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eh%C6%B0%E1%BB%9Bng c%E1%BB%A7a c%C3%BA %C4%91%E1%BA%A9y, t%C3%ADnh b%E1%BA%B1ng %C4%91%E1%BB%99%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Độ dài của câu trả lời khi cú đẩy
+đi một vòng quanh đường tròn. Hướng 45° và hướng ngược lại 225° chạm
+trần 6,71.</figcaption>
+</figure>
+<figure>
+<img alt="Hình 4. Hình nhỏ ở giữa gồm các cú đẩy cỡ 1, hình xanh lớn gồm các câu trả lời. Mũi tên màu cam là câu trả lời lớn nhất theo mỗi cây thước." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBa h%C3%ACnh m%C3%A0 t%E1%BA%A5m bi%E1%BB%83n t%E1%BA%A1o ra t%E1%BB%AB h%C3%ACnh thoi, %C4%91%C6%B0%E1%BB%9Dng tr%C3%B2n v%C3%A0 h%C3%ACnh vu%C3%B4ng. M%C5%A9i t%C3%AAn cam ch%E1%BB%89 t%E1%BB%9Bi (3; 4), (2,12; 6,36) v%C3%A0 (3; 9)%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='50' y1='55.2' x2='50' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='50' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='84' y1='55.2' x2='84' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='84' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='118' y1='55.2' x2='118' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='152' y1='55.2' x2='152' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='152' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='186' y1='55.2' x2='186' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='186' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='39.8' y1='351' x2='196.2' y2='351' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='36.4' y='356' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%928%3C/text%3E%3Cline x1='39.8' y1='283' x2='196.2' y2='283' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='36.4' y='288' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='39.8' y1='215' x2='196.2' y2='215' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='39.8' y1='147' x2='196.2' y2='147' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='36.4' y='152' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='39.8' y1='79' x2='196.2' y2='79' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='36.4' y='84' fill='%238a8a8a' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='39.8' y1='215' x2='196.2' y2='215' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='118' y1='55.2' x2='118' y2='374.8' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='169,147 118,130 67,283 118,300' fill='%232a6fbb' fill-opacity='0.14' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpolygon points='135,215 118,198 101,215 118,232' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='118' y1='215' x2='161.2' y2='157.4' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='169,147 165.64,161.98 155.56,154.42' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='118' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Et%E1%BB%95ng%3C/text%3E%3Ctext x='118' y='45' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(3; 4)%3C/text%3E%3Cline x1='282' y1='55.2' x2='282' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='282' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='316' y1='55.2' x2='316' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='316' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='350' y1='55.2' x2='350' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='384' y1='55.2' x2='384' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='384' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='418' y1='55.2' x2='418' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='418' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='271.8' y1='351' x2='428.2' y2='351' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='268.4' y='356' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%928%3C/text%3E%3Cline x1='271.8' y1='283' x2='428.2' y2='283' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='268.4' y='288' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='271.8' y1='215' x2='428.2' y2='215' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='271.8' y1='147' x2='428.2' y2='147' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='268.4' y='152' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='271.8' y1='79' x2='428.2' y2='79' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='268.4' y='84' fill='%238a8a8a' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='271.8' y1='215' x2='428.2' y2='215' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='350' y1='55.2' x2='350' y2='374.8' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='401,147 400.93,142.64 400.72,138.49 400.37,134.54 399.89,130.81 399.26,127.32 398.5,124.06 397.61,121.06 396.59,118.31 395.44,115.82 394.17,113.61 392.77,111.68 391.26,110.03 389.63,108.66 387.9,107.59 386.06,106.81 384.13,106.33 382.1,106.15 379.98,106.26 377.78,106.68 375.5,107.39 373.15,108.39 370.74,109.69 368.28,111.28 365.76,113.15 363.2,115.3 360.6,117.72 357.98,120.41 355.33,123.36 352.67,126.56 350,130 347.33,133.68 344.67,137.57 342.02,141.68 339.4,146 336.8,150.5 334.24,155.17 331.72,160.01 329.26,165.01 326.85,170.14 324.5,175.39 322.22,180.75 320.02,186.2 317.9,191.74 315.87,197.33 313.94,202.98 312.1,208.66 310.37,214.35 308.74,220.05 307.23,225.74 305.83,231.39 304.56,237 303.41,242.55 302.39,248.02 301.5,253.41 300.74,258.68 300.11,263.84 299.63,268.87 299.28,273.74 299.07,278.46 299,283 299.07,287.36 299.28,291.51 299.63,295.46 300.11,299.19 300.74,302.68 301.5,305.94 302.39,308.94 303.41,311.69 304.56,314.18 305.83,316.39 307.23,318.32 308.74,319.97 310.37,321.34 312.1,322.41 313.94,323.19 315.87,323.67 317.9,323.85 320.02,323.74 322.22,323.32 324.5,322.61 326.85,321.61 329.26,320.31 331.72,318.72 334.24,316.85 336.8,314.7 339.4,312.28 342.02,309.59 344.67,306.64 347.33,303.44 350,300 352.67,296.32 355.33,292.43 357.98,288.32 360.6,284 363.2,279.5 365.76,274.83 368.28,269.99 370.74,264.99 373.15,259.86 375.5,254.61 377.78,249.25 379.98,243.8 382.1,238.26 384.13,232.67 386.06,227.02 387.9,221.34 389.63,215.65 391.26,209.95 392.77,204.26 394.17,198.61 395.44,193 396.59,187.45 397.61,181.98 398.5,176.59 399.26,171.32 399.89,166.16 400.37,161.13 400.72,156.26 400.93,151.54' fill='%232a6fbb' fill-opacity='0.14' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpolygon points='367,215 366.98,214.11 366.91,213.22 366.79,212.34 366.63,211.47 366.42,210.6 366.17,209.75 365.87,208.91 365.53,208.09 365.15,207.28 364.72,206.5 364.26,205.74 363.75,205.01 363.21,204.3 362.63,203.62 362.02,202.98 361.38,202.37 360.7,201.79 359.99,201.25 359.26,200.74 358.5,200.28 357.72,199.85 356.91,199.47 356.09,199.13 355.25,198.83 354.4,198.58 353.53,198.37 352.66,198.21 351.78,198.09 350.89,198.02 350,198 349.11,198.02 348.22,198.09 347.34,198.21 346.47,198.37 345.6,198.58 344.75,198.83 343.91,199.13 343.09,199.47 342.28,199.85 341.5,200.28 340.74,200.74 340.01,201.25 339.3,201.79 338.62,202.37 337.98,202.98 337.37,203.62 336.79,204.3 336.25,205.01 335.74,205.74 335.28,206.5 334.85,207.28 334.47,208.09 334.13,208.91 333.83,209.75 333.58,210.6 333.37,211.47 333.21,212.34 333.09,213.22 333.02,214.11 333,215 333.02,215.89 333.09,216.78 333.21,217.66 333.37,218.53 333.58,219.4 333.83,220.25 334.13,221.09 334.47,221.91 334.85,222.72 335.28,223.5 335.74,224.26 336.25,224.99 336.79,225.7 337.37,226.38 337.98,227.02 338.62,227.63 339.3,228.21 340.01,228.75 340.74,229.26 341.5,229.72 342.28,230.15 343.09,230.53 343.91,230.87 344.75,231.17 345.6,231.42 346.47,231.63 347.34,231.79 348.22,231.91 349.11,231.98 350,232 350.89,231.98 351.78,231.91 352.66,231.79 353.53,231.63 354.4,231.42 355.25,231.17 356.09,230.87 356.91,230.53 357.72,230.15 358.5,229.72 359.26,229.26 359.99,228.75 360.7,228.21 361.38,227.63 362.02,227.02 362.63,226.38 363.21,225.7 363.75,224.99 364.26,224.26 364.72,223.5 365.15,222.72 365.53,221.91 365.87,221.09 366.17,220.25 366.42,219.4 366.63,218.53 366.79,217.66 366.91,216.78 366.98,215.89' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='350' y1='215' x2='381.95' y2='119.15' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='386.06,106.81 387.61,122.09 375.66,118.1' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='350' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%91%E1%BB%99 d%C3%A0i%3C/text%3E%3Ctext x='350' y='45' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(2,12; 6,36)%3C/text%3E%3Cline x1='514' y1='55.2' x2='514' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='514' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='548' y1='55.2' x2='548' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='548' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='582' y1='55.2' x2='582' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='616' y1='55.2' x2='616' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='616' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='650' y1='55.2' x2='650' y2='374.8' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='650' y='390.8' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='503.8' y1='351' x2='660.2' y2='351' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='500.4' y='356' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%928%3C/text%3E%3Cline x1='503.8' y1='283' x2='660.2' y2='283' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='500.4' y='288' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='503.8' y1='215' x2='660.2' y2='215' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='503.8' y1='147' x2='660.2' y2='147' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='500.4' y='152' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='503.8' y1='79' x2='660.2' y2='79' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='500.4' y='84' fill='%238a8a8a' text-anchor='end' font-size='14'%3E8%3C/text%3E%3Cline x1='503.8' y1='215' x2='660.2' y2='215' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='582' y1='55.2' x2='582' y2='374.8' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='633,62 531,198 531,368 633,232' fill='%232a6fbb' fill-opacity='0.14' stroke='%232a6fbb' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpolygon points='599,198 565,198 565,232 599,232' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='582' y1='215' x2='628.89' y2='74.33' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='633,62 634.55,77.27 622.6,73.29' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='582' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Es%E1%BB%91 l%E1%BB%9Bn nh%E1%BA%A5t%3C/text%3E%3Ctext x='582' y='45' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(3; 9)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Hình nhỏ ở giữa gồm các cú đẩy cỡ
+1, hình xanh lớn gồm các câu trả lời. Mũi tên màu cam là câu trả lời lớn
+nhất theo mỗi cây thước.</figcaption>
+</figure>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Cây thước</th>
+<th>Cú đẩy tệ nhất</th>
+<th>Câu trả lời</th>
+<th>Cỡ của câu trả lời</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tổng</td>
+<td><span class="tex">(1;0)</span></td>
+<td><span class="tex">(3;4)</span></td>
+<td>7</td>
+</tr>
+<tr>
+<td>Độ dài</td>
+<td>khoảng
+<span class="tex">(\text{0,71};\ \text{0,71})</span></td>
+<td>khoảng
+<span class="tex">(\text{2,12};\ \text{6,36})</span></td>
+<td>khoảng 6,71</td>
+</tr>
+<tr>
+<td>Số lớn nhất</td>
+<td><span class="tex">(1;1)</span></td>
+<td><span class="tex">(3;9)</span></td>
+<td>9</td>
+</tr>
+</tbody>
+</table>
+<p>Hóa ra ba người chưa hề cãi nhau về cỗ máy. Họ đẩy những cú khác nhau
+rồi đặt những cây thước khác nhau lên câu trả lời. Bà Dunmirra mở một
+mắt, lấy bút chì, viết dưới mỗi tờ thông báo tên cây thước đã dùng.</p>
+<p>Hai công thức đầu đúng cho mọi tấm biển, bao nhiêu mặt số cũng được,
+với cùng lý do như trên. Công thức thứ ba có cái tên dài hơn. Bình
+phương độ dài của
+<span class="tex">A\mathbf x</span>
+là
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}A^{\mathsf T}A\,\mathbf x</span>,</span>
+và giá trị lớn nhất của số này trên đường tròn là trị riêng lớn nhất của
+ma trận đối xứng
+<span class="keep"><span class="tex">A^{\mathsf T}A</span>.</span>
+Truyện 13.5 sẽ chỉ ra vì sao. Ở đây ma trận ấy có hai hàng
+<span class="keep"><span class="tex">25</span>,</span>
+<span class="tex">20</span>
+và
+<span class="keep"><span class="tex">20</span>,</span>
+<span class="keep"><span class="tex">25</span>,</span>
+và có hai trị riêng
+<span class="tex">45</span>
+và
+<span class="keep"><span class="tex">5</span>.</span>
+Căn bậc hai của trị riêng lớn nhất là giá trị kỳ dị lớn nhất
+<span class="tex">\sigma_1</span>
+của tấm biển. Ở phần giữa của Hình 4, các câu trả lời lấp đầy một hình
+elip, và
+<span class="tex">\sigma_1</span>
+là bán trục dài nhất của nó.</p>
+<figure>
+<img alt="Hình 5. Đọc hai cỡ đầu tiên ngay trên tấm biển: cộng dọc theo cột, hoặc cộng ngang theo hàng, bỏ hết dấu trừ, rồi lấy tổng lớn nhất." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ET%E1%BA%A5m bi%E1%BB%83n v%E1%BA%BD hai l%E1%BA%A7n. Hai c%E1%BB%99t c%C3%B3 t%E1%BB%95ng 7 v%C3%A0 5, hai h%C3%A0ng c%C3%B3 t%E1%BB%95ng 3 v%C3%A0 9%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='90' y='66' width='66' height='48' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='123' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='161' y='66' width='66' height='48' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='194' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='90' y='119' width='66' height='48' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='123' y='149' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='161' y='119' width='66' height='48' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='194' y='149' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Cpath d='M90 61H83V172H90' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M227 61H234V172H227' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='158.5' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ec%E1%BB%99ng d%E1%BB%8Dc theo c%E1%BB%99t%3C/text%3E%3Cline x1='123' y1='177' x2='123' y2='195' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='123,205 118.05,194 127.95,194' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='123' y='227' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E7%3C/text%3E%3Cline x1='194' y1='177' x2='194' y2='195' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='194,205 189.05,194 198.95,194' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='194' y='227' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E5%3C/text%3E%3Ctext x='158.5' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3El%E1%BB%9Bn nh%E1%BA%A5t: 7%3C/text%3E%3Crect x='420' y='66' width='66' height='48' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='453' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='491' y='66' width='66' height='48' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='524' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='420' y='119' width='66' height='48' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='453' y='149' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='491' y='119' width='66' height='48' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='524' y='149' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Cpath d='M420 61H413V172H420' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M557 61H564V172H557' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='488.5' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ec%E1%BB%99ng ngang theo h%C3%A0ng%3C/text%3E%3Cline x1='571' y1='90' x2='591' y2='90' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='601,90 590,94.95 590,85.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='619' y='96' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E3%3C/text%3E%3Cline x1='571' y1='143' x2='591' y2='143' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='601,143 590,147.95 590,138.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='619' y='149' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E9%3C/text%3E%3Ctext x='488.5' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3El%E1%BB%9Bn nh%E1%BA%A5t: 9%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 5. Đọc hai cỡ đầu tiên ngay trên tấm
+biển: cộng dọc theo cột, hoặc cộng ngang theo hàng, bỏ hết dấu trừ, rồi
+lấy tổng lớn nhất.</figcaption>
+</figure>
+<h2 id="biết-cú-đẩy-tệ-nhất-để-làm-gì">Biết cú đẩy tệ nhất để làm
+gì</h2>
+<p>Biết điều tệ nhất thì được gì? Được một lời hứa cho mọi điều còn lại.
+Trừ cú đẩy chẳng đẩy gì, có câu trả lời cỡ
+<span class="keep"><span class="tex">0</span>,</span>
+cú đẩy nào cũng là một cú đẩy cỡ
+<span class="tex">1</span>
+được kéo dài ra hay thu ngắn lại. Mà đẩy mạnh gấp ba thì tấm biển trả
+lời to gấp ba. Vậy khi đã chọn thước, với mọi cú đẩy ta có</p>
+<div class="tex-d">\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert</div>
+<p>Đo bằng số lớn nhất, cú đẩy
+<span class="tex">(2;-1)</span>
+có cỡ
+<span class="keep"><span class="tex">2</span>,</span>
+nên chẳng cần thử cũng biết câu trả lời có cỡ không quá
+<span class="keep"><span class="tex">9\cdot2=18</span>.</span>
+Thật ra câu trả lời là
+<span class="keep"><span class="tex">(6;3)</span>,</span>
+cỡ
+<span class="keep"><span class="tex">6</span>.</span>
+Vậy cái trần có thể cách xa sự thật, nhưng không bao giờ thấp hơn sự
+thật.</p>
+<p>Hai tấm biển nối nhau cũng có trần. Trong tích
+<span class="keep"><span class="tex">AB</span>,</span>
+tấm
+<span class="tex">B</span>
+tác động trước và làm cú đẩy lớn lên nhiều nhất
+<span class="tex">\lVert B\rVert</span>
+lần. Sau đó tấm
+<span class="tex">A</span>
+làm phần vừa ra lớn lên nhiều nhất
+<span class="tex">\lVert A\rVert</span>
+lần. Vậy</p>
+<div class="tex-d">\lVert AB\rVert\le\lVert A\rVert\,\lVert B\rVert</div>
+<p>Cho cú đẩy đi qua tấm biển của ta hai lượt, đo bằng tổng, thì trần là
+<span class="keep"><span class="tex">7\cdot7=49</span>.</span>
+Tấm biển của cả hai nhịp có hai hàng
+<span class="keep"><span class="tex">9</span>,</span>
+<span class="tex">0</span>
+và
+<span class="keep"><span class="tex">32</span>,</span>
+<span class="keep"><span class="tex">25</span>,</span>
+tổng cột lớn nhất là
+<span class="keep"><span class="tex">41</span>.</span>
+Cú đẩy tệ nhất của nhịp đầu cho câu trả lời
+<span class="keep"><span class="tex">(3;4)</span>,</span>
+mà
+<span class="tex">(3;4)</span>
+không phải là cú đẩy tệ nhất cho nhịp sau.</p>
+<p>Người kỹ sư đọc con số này như sau: một cái rung nhẹ ở lối vào thì
+đến lối ra, trong trường hợp xấu nhất, lớn bằng chừng nào. Nếu mỗi mặt
+số có thể sai
+<span class="tex">\text{0,01}</span>
+thì sau tấm biển này sai nhiều nhất
+<span class="keep"><span class="tex">\text{0,09}</span>.</span></p>
+<h2 id="một-cỡ-không-thuộc-cây-thước-nào">Một cỡ không thuộc cây thước
+nào</h2>
+<p>Cũng có thể đo tấm biển mà không cần đẩy. Bình phương mọi con số,
+cộng lại rồi lấy căn, coi cả tấm biển như một mũi tên dài. Ta được
+<span class="keep"><span class="tex">\sqrt{9+0+16+25}=\sqrt{50}\approx\text{7,07}</span>.</span>
+Số này gọi là <strong>chuẩn Frobenius</strong>, tính rất nhanh và có đủ
+ba nết tốt.</p>
+<p>Nhưng sau lưng con số ấy chẳng có cây thước nào cho cú đẩy, và có một
+cách để nhận ra. Tấm biển chẳng làm gì cả, với hai hàng
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">0</span>
+và
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">1</span>,</span>
+trả lại nguyên vẹn mọi cú đẩy. Vậy câu trả lời lớn nhất cho một cú đẩy
+cỡ
+<span class="tex">1</span>
+phải là
+<span class="keep"><span class="tex">1</span>,</span>
+dù đo bằng thước nào. Chuẩn Frobenius lại nói
+<span class="keep"><span class="tex">\sqrt2</span>.</span></p>
+<p>Với độ dài thì đây là một cái trần an toàn. Mỗi số của câu trả lời là
+tích vô hướng của một hàng với cú đẩy. Khi cú đẩy dài
+<span class="keep"><span class="tex">1</span>,</span>
+tích ấy không vượt quá độ dài của hàng. Vậy bình phương độ dài của câu
+trả lời nhiều nhất là
+<span class="keep"><span class="tex">9+41=50</span>,</span>
+tức là tổng bình phương của mọi số trên tấm biển.</p>
+<h2 id="ba-cây-thước-có-bao-giờ-trái-nhau">Ba cây thước có bao giờ trái
+nhau?</h2>
+<p>Chúng cho những con số khác nhau. Nhưng hãy nhìn lại Hình 2: hình
+thoi nằm trong đường tròn, đường tròn nằm trong hình vuông, và một hình
+thoi to gấp đôi thì chứa trọn hình vuông. Vậy khi bỏ hết dấu trừ, tổng
+của hai số ít nhất bằng số lớn nhất, và nhiều nhất bằng hai lần số lớn
+nhất. Có
+<span class="tex">n</span>
+mặt số thì nhiều nhất là
+<span class="tex">n</span>
+lần.</p>
+<div class="tex-d">\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert_2\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty</div>
+<p>Thế nên nếu một dãy cú đẩy tắt dần theo một cây thước thì cũng tắt
+dần theo cả ba, nghĩa là từng con số một đều tiến về
+<span class="keep"><span class="tex">0</span>.</span>
+Với hai chuẩn bất kỳ cũng vậy, miễn là chỉ có hữu hạn mặt số. Điều này
+ta tạm tin. Chứng minh cần một chút giải tích và nằm trong Math 3.0, bộ
+giáo trình làm nền cho các truyện này, ở mục 1.3 của tập về giải tích
+nhiều biến.Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất, nhưng
+phải ghi tên cây thước bên cạnh con số.</p>
+<section id="con-đường-đã-đi" class="part road">
+<h2>Con đường đã đi</h2>
+<figure>
+<img alt="Hình 6. Từ cây thước đo cú đẩy đến cỡ của tấm biển." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ES%C3%A1u b%C6%B0%E1%BB%9Bc: c%C3%A2y th%C6%B0%E1%BB%9Bc, c%C3%BA %C4%91%E1%BA%A9y c%E1%BB%A1 1, c%C3%BA %C4%91%E1%BA%A9y t%E1%BB%87 nh%E1%BA%A5t, c%E1%BB%99t ho%E1%BA%B7c h%C3%A0ng, c%C3%A1i tr%E1%BA%A7n, hai t%E1%BA%A5m n%E1%BB%91i nhau%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EM%E1%BB%99t c%C3%A2y th%C6%B0%E1%BB%9Bc%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ec%C3%B3 %C4%91%E1%BB%A7 ba n%E1%BA%BFt t%E1%BB%91t%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%C3%BA %C4%91%E1%BA%A9y c%E1%BB%A1 1%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethoi, tr%C3%B2n, vu%C3%B4ng%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%C3%BA %C4%91%E1%BA%A9y t%E1%BB%87 nh%E1%BA%A5t%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ec%C3%A2u tr%E1%BA%A3 l%E1%BB%9Di to nh%E1%BA%A5t%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%E1%BB%99ng, l%E1%BA%A5y s%E1%BB%91 to nh%E1%BA%A5t%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Etheo c%E1%BB%99t ho%E1%BA%B7c h%C3%A0ng%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EC%C3%A1i tr%E1%BA%A7n%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Echo m%E1%BB%8Di c%C3%BA %C4%91%E1%BA%A9y%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EHai t%E1%BA%A5m n%E1%BB%91i nhau%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enh%C3%A2n hai c%C3%A1i tr%E1%BA%A7n%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 6. Từ cây thước đo cú đẩy đến cỡ của
+tấm biển.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Ba tờ thông báo</strong></p>
+<div class="line-block">Người đầu cộng hết, ghi ngay:<br>
+    “Ồn không quá bảy, phòng này đã đo.”<br>
+Người hai tìm số thật to,<br>
+    Dán ngay số chín, dặn dò người ta.<br>
+Người ba đo độ dài ra<br>
+    Được hơn sáu rưỡi, thế là cãi nhau.<br>
+<br>
+Ba con số ấy, trước sau,<br>
+    Số nào cũng đúng, vì đâu cãi hoài?<br>
+Chẳng ai hỏi thước của ai,<br>
+    Giấu tên cây thước, cãi dài bao năm.</div>
+</div>
+<p>Trước khi mọi người rời cửa, bà Dunmirra đẩy tấm biển thêm một cái
+rồi nhắm mắt lại. Căn phòng này có tiếng vọng. Câu trả lời bay đến bức
+tường cuối phòng, bật về, và lại đi vào tấm biển như một cú đẩy mới.
+Alice nhìn số
+<span class="keep"><span class="tex">7</span>,</span>
+số
+<span class="tex">9</span>
+và số
+<span class="keep"><span class="tex">\text{6,71}</span>.</span>
+Con số nào cũng bảo rằng cú đẩy có thể lớn lên. Vậy nhịp nào cú đẩy cũng
+lớn lên sao?</p>
+</section>
+<section id="bí-mật-toán-học" class="part secret">
+<h2>Bí mật toán học</h2>
+<blockquote>
+<p><strong>Chuẩn.</strong> Quy tắc
+<span class="tex">\lVert\cdot\rVert</span>
+trên
+<span class="tex">\mathbb R^n</span>
+hoặc
+<span class="tex">\mathbb C^n</span>
+là một chuẩn nếu
+<span class="tex">\lVert\mathbf x\rVert&gt;0</span>
+khi
+<span class="keep"><span class="tex">\mathbf x\ne\mathbf 0</span>,</span>
+nếu
+<span class="keep"><span class="tex">\lVert c\mathbf x\rVert=\lvert c\rvert\,\lVert\mathbf x\rVert</span>,</span>
+và nếu
+<span class="keep"><span class="tex">\lVert\mathbf x+\mathbf y\rVert\le\lVert\mathbf x\rVert+\lVert\mathbf y\rVert</span>.</span></p>
+<p><strong>Chuẩn toán tử.</strong>
+<span class="keep"><span class="tex">\lVert A\rVert=\max\limits_{\lVert\mathbf x\rVert=1}\lVert A\mathbf x\rVert</span>.</span>
+Khi đó
+<span class="keep"><span class="tex">\lVert A\mathbf x\rVert\le\lVert A\rVert\lVert\mathbf x\rVert</span>,</span>
+<span class="tex">\ \lVert AB\rVert\le\lVert A\rVert\lVert B\rVert</span>
+và
+<span class="keep"><span class="tex">\lVert I\rVert=1</span>.</span></p>
+<p><strong>Ba công thức.</strong>
+</p>
+<div class="tex-d">\begin{gathered}\lVert A\rVert_1=\max_j\sum_i\lvert a_{ij}\rvert,\qquad\lVert A\rVert_\infty=\max_i\sum_j\lvert a_{ij}\rvert\\ \lVert A\rVert_2=\sigma_1=\sqrt{\lambda_{\max}(A^{\mathsf H}A)}\end{gathered}</div>
+<p><strong>Frobenius.</strong>
+<span class="keep"><span class="tex">\lVert A\rVert_F=\sqrt{\sum_{i,j}\lvert a_{ij}\rvert^2}</span>,</span>
+và
+<span class="keep"><span class="tex">\lVert A\rVert_2\le\lVert A\rVert_F</span>.</span></p>
+</blockquote>
+<p>Cách đọc các ký hiệu:
+<span class="tex">a_{ij}</span>
+là số ở hàng
+<span class="keep"><span class="tex">i</span>,</span>
+cột
+<span class="keep"><span class="tex">j</span>.</span>
+Ký hiệu
+<span class="tex">\max_j\sum_i</span>
+nghĩa là “cộng từng cột rồi lấy tổng lớn nhất”, còn
+<span class="tex">\max_i\sum_j</span>
+nghĩa là làm như thế với các hàng. Ký hiệu
+<span class="tex">\lambda_{\max}</span>
+là trị riêng lớn nhất.
+<span class="tex">A^{\mathsf H}</span>
+là tấm biển lật nghiêng, hàng thành cột, và mỗi số phức được thay bằng
+số phức liên hợp. Với số thực thì đó là ma trận chuyển vị
+<span class="keep"><span class="tex">A^{\mathsf T}</span>.</span></p>
+<p>Giá trị lớn nhất trong định nghĩa luôn đạt được. Khi số chiều hữu
+hạn, các cú đẩy cỡ
+<span class="tex">1</span>
+tạo thành một tập đóng và bị chặn, mà một hàm liên tục trên tập như thế
+thì có giá trị lớn nhất. Đó là một định lý của giải tích, và ta mượn
+nguyên từ đấy.</p>
+</section>
+<section id="sổ-tay-của-alice" class="part notebook">
+<h2>Sổ tay của Alice</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Ý tưởng</th>
+<th>Hình ảnh để nhớ</th>
+<th>Dùng để làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chuẩn</td>
+<td>Hình thoi, đường tròn, hình vuông</td>
+<td>Cho biết cú đẩy lớn cỡ nào</td>
+</tr>
+<tr>
+<td>Chuẩn toán tử</td>
+<td>Cú đẩy tệ nhất và câu trả lời</td>
+<td>Cái trần cho mọi cú đẩy</td>
+</tr>
+<tr>
+<td>Tổng cột, tổng hàng</td>
+<td>Mũi tên dọc, mũi tên ngang</td>
+<td>Tìm cái trần chỉ bằng phép cộng</td>
+</tr>
+<tr>
+<td>Hai tấm biển nối nhau</td>
+<td>Hai cái trần nhân với nhau</td>
+<td>Theo dõi một sai số qua nhiều nhịp</td>
+</tr>
+<tr>
+<td>Chuẩn Frobenius</td>
+<td>Tấm biển như một mũi tên dài</td>
+<td>Đo nhanh, nhưng không phải câu trả lời lớn nhất</td>
+</tr>
+<tr>
+<td>Các chuẩn chỉ hơn kém nhau một số lần</td>
+<td>Hình vuông nằm trong hình thoi to</td>
+<td>Được chọn cây thước dễ nhất</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="thử-nghĩ-xem" class="part think">
+<h2>Thử nghĩ xem</h2>
+<ol>
+<li>Một tấm biển có hai hàng
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">-2</span>
+và
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="keep"><span class="tex">4</span>.</span>
+Đo bằng tổng thì tấm biển có cỡ bao nhiêu, đo bằng số lớn nhất thì bao
+nhiêu? Hãy nêu một cú đẩy tệ nhất khi đo bằng số lớn nhất.</li>
+<li>Đo bằng độ dài, cú đẩy dài
+<span class="tex">1</span>
+nào nhận được câu trả lời nhỏ nhất từ tấm biển trong truyện? Câu trả lời
+ấy dài bao nhiêu?</li>
+<li>Oliver nghĩ ra một cách đo: cỡ của cú đẩy là cỡ của riêng số thứ
+nhất. Cách đo này thiếu nết nào?</li>
+</ol>
+<div class="answers">
+<p><strong>Lời giải</strong></p>
+<ol>
+<li>Hai cột có tổng
+<span class="tex">1</span>
+và
+<span class="keep"><span class="tex">2+4=6</span>,</span>
+nên đo bằng tổng được
+<span class="keep"><span class="tex">6</span>.</span>
+Hai hàng có tổng
+<span class="tex">1+2=3</span>
+và
+<span class="keep"><span class="tex">4</span>,</span>
+nên đo bằng số lớn nhất được
+<span class="keep"><span class="tex">4</span>.</span>
+Cú đẩy cỡ
+<span class="tex">1</span>
+nào đẩy hết sức vào mặt số thứ hai cũng là cú tệ nhất, chẳng hạn
+<span class="tex">(0;1)</span>
+cho
+<span class="keep"><span class="tex">(-2;4)</span>.</span></li>
+<li>Bình phương là
+<span class="keep"><span class="tex">25+40xy</span>,</span>
+nên
+<span class="tex">xy</span>
+phải nhỏ nhất, tức là
+<span class="keep"><span class="tex">-\frac12</span>,</span>
+khi
+<span class="keep"><span class="tex">y=-x</span>.</span>
+Lúc ấy bình phương là
+<span class="keep"><span class="tex">25-20=5</span>,</span>
+và độ dài là
+<span class="keep"><span class="tex">\sqrt5\approx\text{2,24}</span>.</span></li>
+<li>Thiếu nết thứ nhất. Cú đẩy
+<span class="tex">(0;1)</span>
+rõ là có đẩy, vậy mà cách đo này cho cỡ
+<span class="keep"><span class="tex">0</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="ghi-chú-lịch-sử" class="part history">
+<h2>Ghi chú lịch sử</h2>
+<p><strong>Một lý thuyết từ quán cà phê.</strong> Không gian định chuẩn,
+tức là không gian vector có một chuẩn, là nhân vật chính của cuốn
+“Théorie des opérations linéaires” do Stefan Banach viết, in năm 1932.
+Một không gian như thế mà không có lỗ hổng, tức là đầy đủ, ngày nay mang
+tên ông. Banach thích làm việc trong các quán cà phê ở Lwów, vì tiếng ồn
+và âm nhạc không làm ông rối trí. Stanisław Ulam nhớ lại những buổi ngồi
+ở quán Scotland: họ bàn những bài toán vừa có người nêu ra, và nhiều khi
+mấy tiếng sau vẫn chưa thấy lời giải. Hôm sau Banach thường hiện ra với
+vài tờ giấy nhỏ, trên đó là dàn ý của một chứng minh.</p>
+<div class="source">
+<p>Nguồn: J. J. O’Connor và E. F. Robertson, “Stefan Banach”, MacTutor
+History of Mathematics, Đại học St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A2/12-08/">← 12.8 Xưởng thực hành ở phòng bưu kiện</a><a href="/vi/tales/read/A2/">Các truyện của A2</a><a rel="next" href="/vi/tales/read/A2/13-02/">13.2 To hơn đã, rồi mới tắt →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.11.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+  </div>
+</footer>
+</body>
+</html>

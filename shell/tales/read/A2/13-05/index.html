@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Highest Point on the Rim: Math 3.0 Tales</title>
+<meta name="description" content="The Highest Point on the Rim, a tale of Math 3.0. The Invisible Dimensions, chapter 13: The Room with an Echo.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/13-05/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/13-05/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/13-05/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/13-05/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/13-05/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 13. The Room with an Echo</p>
+<h1>The Highest Point on the Rim</h1>
+</header>
+<div class="motto">
+<p>Please do not wake the instrument.</p>
+<p>A card, leaning against a cat</p>
+</div>
+<p>Nobody had asked the cat. Euclid is black, belongs to no department
+of the Dark Works, and had gone into the hall with the echo because
+there was an old drum in it, as wide as a small table and warm from the
+lamp.</p>
+<p>The drum has lost its skin. Only the rim is left, and it goes up and
+down like the edge of a hat on which somebody has sat. Old Professor
+Abel said that it was made so on purpose. For each direction from the
+middle, the rim has the height that a certain plate prescribes. Alice,
+who likes to know why, asked for the plate. Oliver, who likes to be
+first, asked for a tape.</p>
+<h2 id="a-height-for-each-direction">A height for each direction</h2>
+<p>A plate is a matrix. It takes a push, here a pair of numbers, and
+answers with another push:</p>
+<div class="tex-d">A=\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}</div>
+<p>Take a push of length
+<span class="keep"><span class="tex">1</span>,</span>
+so an arrow from the middle of the drum to the rim. Let the plate answer
+it, and ask how much of the answer goes along with the push. This is the
+dot product of the push and the answer: multiply the first numbers,
+multiply the second numbers, add. For the push
+<span class="tex">(0.6,\,0.8)</span>
+the answer is
+<span class="keep"><span class="tex">(2,\,2.2)</span>,</span>
+and
+<span class="keep"><span class="tex">0.6\cdot2+0.8\cdot2.2=2.96</span>.</span>
+So the rim has the height
+<span class="tex">2.96</span>
+there, in feet above the floor. For
+<span class="tex">\mathbf x=(x,y)</span>
+the height is</p>
+<div class="tex-d">\mathbf x^{\mathsf T}A\,\mathbf x=2x^2+2xy+2y^2</div>
+<p>Oliver measured at the four marks that a carpenter would choose:
+right, back, left and front. At
+<span class="tex">(1,0)</span>
+he read
+<span class="keep"><span class="tex">2</span>,</span>
+at
+<span class="tex">(0,1)</span>
+he read
+<span class="keep"><span class="tex">2</span>,</span>
+and on the other side
+<span class="tex">2</span>
+and
+<span class="tex">2</span>
+again. The rim is level, he said, and the height is the number on the
+diagonal. He wrote it on a card.</p>
+<p>Then Euclid jumped up and walked round. Between the first mark and
+the second he had to climb, and then to come down again. Between the
+second and the third he went down lower than any mark, and up again.
+When he had been all the way round, he went back to the place exactly
+half way between right and back. There he turned round three times, lay
+down and slept.</p>
+<figure>
+<img alt="Figure 1. The rim of the drum, seen from the side. At the four marks it has the height 2. The cat lies at the height 3." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 372' width='700' height='372' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA wavy rim over a circle on the floor, with the height 2 at four marks, 3 at 45 degrees and 1 at 135 degrees. A cat sleeps at the highest point%3C/title%3E%3Crect width='700' height='372' fill='%23fff'/%3E%3Cpolygon points='550,282 549.51,277.54 548.05,273.09 545.63,268.69 542.25,264.36 537.94,260.11 532.71,255.97 526.59,251.95 519.61,248.09 511.8,244.38 503.21,240.86 493.87,237.54 483.83,234.44 473.13,231.57 461.84,228.94 450,226.57 437.67,224.48 424.92,222.66 411.8,221.13 398.38,219.9 384.73,218.97 370.91,218.35 356.98,218.04 343.02,218.04 329.09,218.35 315.27,218.97 301.62,219.9 288.2,221.13 275.08,222.66 262.33,224.48 250,226.57 238.16,228.94 226.87,231.57 216.17,234.44 206.13,237.54 196.79,240.86 188.2,244.38 180.39,248.09 173.41,251.95 167.29,255.97 162.06,260.11 157.75,264.36 154.37,268.69 151.95,273.09 150.49,277.54 150,282 150.49,286.46 151.95,290.91 154.37,295.31 157.75,299.64 162.06,303.89 167.29,308.03 173.41,312.05 180.39,315.91 188.2,319.62 196.79,323.14 206.13,326.46 216.17,329.56 226.87,332.43 238.16,335.06 250,337.43 262.33,339.52 275.08,341.34 288.2,342.87 301.62,344.1 315.27,345.03 329.09,345.65 343.02,345.96 356.98,345.96 370.91,345.65 384.73,345.03 398.38,344.1 411.8,342.87 424.92,341.34 437.67,339.52 450,337.43 461.84,335.06 473.13,332.43 483.83,329.56 493.87,326.46 503.21,323.14 511.8,319.62 519.61,315.91 526.59,312.05 532.71,308.03 537.94,303.89 542.25,299.64 545.63,295.31 548.05,290.91 549.51,286.46' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ctext x='510' y='358' fill='%238a8a8a' text-anchor='start' font-size='15'%3Ethe floor%3C/text%3E%3Cline x1='550' y1='282' x2='550' y2='174' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='543.19' y1='265.44' x2='543.19' y2='130.44' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='523.21' y1='250' x2='523.21' y2='95.23' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='491.42' y1='236.75' x2='491.42' y2='74.75' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='450' y1='226.57' x2='450' y2='71.81' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='401.76' y1='220.18' x2='401.76' y2='85.18' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='350' y1='218' x2='350' y2='110' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='298.24' y1='220.18' x2='298.24' y2='139.18' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='250' y1='226.57' x2='250' y2='165.34' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='208.58' y1='236.75' x2='208.58' y2='182.75' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='176.79' y1='250' x2='176.79' y2='188.77' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='156.81' y1='265.44' x2='156.81' y2='184.44' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='150' y1='282' x2='150' y2='174' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='156.81' y1='298.56' x2='156.81' y2='163.56' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='176.79' y1='314' x2='176.79' y2='159.23' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='208.58' y1='327.25' x2='208.58' y2='165.25' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='250' y1='337.43' x2='250' y2='182.66' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='298.24' y1='343.82' x2='298.24' y2='208.82' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='350' y1='346' x2='350' y2='238' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='401.76' y1='343.82' x2='401.76' y2='262.82' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='450' y1='337.43' x2='450' y2='276.19' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='491.42' y1='327.25' x2='491.42' y2='273.25' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='523.21' y1='314' x2='523.21' y2='252.77' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='543.19' y1='298.56' x2='543.19' y2='217.56' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='550' y1='282' x2='550' y2='174' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='491.42' y1='236.75' x2='491.42' y2='74.75' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='350' y1='218' x2='350' y2='110' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='208.58' y1='236.75' x2='208.58' y2='182.75' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='150' y1='282' x2='150' y2='174' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='208.58' y1='327.25' x2='208.58' y2='165.25' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='350' y1='346' x2='350' y2='238' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='491.42' y1='327.25' x2='491.42' y2='273.25' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cpolyline points='550,174 549.97,171 549.88,168 549.73,165.01 549.51,162.02 549.24,159.05 548.9,156.08 548.51,153.14 548.05,150.21 547.54,147.3 546.96,144.42 546.33,141.56 545.63,138.73 544.87,135.93 544.06,133.17 543.19,130.44 542.25,127.74 541.26,125.09 540.21,122.48 539.1,119.92 537.94,117.4 536.72,114.93 535.44,112.51 534.1,110.15 532.71,107.84 531.26,105.59 529.76,103.39 528.2,101.26 526.59,99.19 524.92,97.18 523.21,95.23 521.43,93.36 519.61,91.55 517.73,89.81 515.81,88.14 513.83,86.55 511.8,85.02 509.73,83.58 507.6,82.2 505.43,80.9 503.21,79.68 500.94,78.54 498.63,77.47 496.27,76.48 493.87,75.57 491.42,74.75 488.93,74 486.4,73.32 483.83,72.73 481.21,72.22 478.56,71.79 475.86,71.44 473.13,71.17 470.36,70.98 467.56,70.87 464.72,70.83 461.84,70.87 458.93,70.99 455.98,71.19 453.01,71.46 450,71.81 446.96,72.23 443.89,72.72 440.8,73.29 437.67,73.92 434.52,74.63 431.35,75.4 428.15,76.24 424.92,77.15 421.67,78.12 418.4,79.15 415.11,80.24 411.8,81.39 408.47,82.6 405.13,83.86 401.76,85.18 398.38,86.55 394.99,87.97 391.58,89.43 388.16,90.95 384.73,92.5 381.29,94.1 377.83,95.74 374.37,97.41 370.91,99.12 367.43,100.87 363.95,102.64 360.47,104.44 356.98,106.27 353.49,108.13 350,110 346.51,111.89 343.02,113.81 339.53,115.73 336.05,117.67 332.57,119.62 329.09,121.58 325.63,123.54 322.17,125.51 318.71,127.47 315.27,129.44 311.84,131.4 308.42,133.36 305.01,135.31 301.62,137.25 298.24,139.18 294.87,141.09 291.53,142.99 288.2,144.87 284.89,146.73 281.6,148.57 278.33,150.38 275.08,152.17 271.85,153.93 268.65,155.66 265.48,157.36 262.33,159.03 259.2,160.66 256.11,162.26 253.04,163.82 250,165.34 246.99,166.82 244.02,168.26 241.07,169.66 238.16,171.01 235.28,172.32 232.44,173.58 229.64,174.8 226.87,175.96 224.14,177.08 221.44,178.15 218.79,179.17 216.17,180.14 213.6,181.06 211.07,181.93 208.58,182.75 206.13,183.51 203.73,184.22 201.37,184.88 199.06,185.49 196.79,186.04 194.57,186.54 192.4,186.99 190.27,187.39 188.2,187.74 186.17,188.03 184.19,188.28 182.27,188.47 180.39,188.62 178.57,188.72 176.79,188.77 175.08,188.77 173.41,188.72 171.8,188.63 170.24,188.5 168.74,188.32 167.29,188.1 165.9,187.84 164.56,187.54 163.28,187.2 162.06,186.82 160.9,186.41 159.79,185.96 158.74,185.48 157.75,184.97 156.81,184.44 155.94,183.87 155.13,183.28 154.37,182.66 153.67,182.02 153.04,181.36 152.46,180.68 151.95,179.98 151.49,179.26 151.1,178.54 150.76,177.8 150.49,177.05 150.27,176.3 150.12,175.53 150.03,174.77 150,174' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolyline points='150,174 150.03,173.23 150.12,172.47 150.27,171.7 150.49,170.95 150.76,170.2 151.1,169.46 151.49,168.74 151.95,168.02 152.46,167.32 153.04,166.64 153.67,165.98 154.37,165.34 155.13,164.72 155.94,164.13 156.81,163.56 157.75,163.03 158.74,162.52 159.79,162.04 160.9,161.59 162.06,161.18 163.28,160.8 164.56,160.46 165.9,160.16 167.29,159.9 168.74,159.68 170.24,159.5 171.8,159.37 173.41,159.28 175.08,159.23 176.79,159.23 178.57,159.28 180.39,159.38 182.27,159.53 184.19,159.72 186.17,159.97 188.2,160.26 190.27,160.61 192.4,161.01 194.57,161.46 196.79,161.96 199.06,162.51 201.37,163.12 203.73,163.78 206.13,164.49 208.58,165.25 211.07,166.07 213.6,166.94 216.17,167.86 218.79,168.83 221.44,169.85 224.14,170.92 226.87,172.04 229.64,173.2 232.44,174.42 235.28,175.68 238.16,176.99 241.07,178.34 244.02,179.74 246.99,181.18 250,182.66 253.04,184.18 256.11,185.74 259.2,187.34 262.33,188.97 265.48,190.64 268.65,192.34 271.85,194.07 275.08,195.83 278.33,197.62 281.6,199.43 284.89,201.27 288.2,203.13 291.53,205.01 294.87,206.91 298.24,208.82 301.62,210.75 305.01,212.69 308.42,214.64 311.84,216.6 315.27,218.56 318.71,220.53 322.17,222.49 325.63,224.46 329.09,226.42 332.57,228.38 336.05,230.33 339.53,232.27 343.02,234.19 346.51,236.11 350,238 353.49,239.87 356.98,241.73 360.47,243.56 363.95,245.36 367.43,247.13 370.91,248.88 374.37,250.59 377.83,252.26 381.29,253.9 384.73,255.5 388.16,257.05 391.58,258.57 394.99,260.03 398.38,261.45 401.76,262.82 405.13,264.14 408.47,265.4 411.8,266.61 415.11,267.76 418.4,268.85 421.67,269.88 424.92,270.85 428.15,271.76 431.35,272.6 434.52,273.37 437.67,274.08 440.8,274.71 443.89,275.28 446.96,275.77 450,276.19 453.01,276.54 455.98,276.81 458.93,277.01 461.84,277.13 464.72,277.17 467.56,277.13 470.36,277.02 473.13,276.83 475.86,276.56 478.56,276.21 481.21,275.78 483.83,275.27 486.4,274.68 488.93,274 491.42,273.25 493.87,272.43 496.27,271.52 498.63,270.53 500.94,269.46 503.21,268.32 505.43,267.1 507.6,265.8 509.73,264.42 511.8,262.98 513.83,261.45 515.81,259.86 517.73,258.19 519.61,256.45 521.43,254.64 523.21,252.77 524.92,250.82 526.59,248.81 528.2,246.74 529.76,244.61 531.26,242.41 532.71,240.16 534.1,237.85 535.44,235.49 536.72,233.07 537.94,230.6 539.1,228.08 540.21,225.52 541.26,222.91 542.25,220.26 543.19,217.56 544.06,214.83 544.87,212.07 545.63,209.27 546.33,206.44 546.96,203.58 547.54,200.7 548.05,197.79 548.51,194.86 548.9,191.92 549.24,188.95 549.51,185.98 549.73,182.99 549.88,180 549.97,177 550,174' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='6' stroke-linejoin='round'/%3E%3Ccircle cx='550' cy='174' r='7' fill='%232a6fbb'/%3E%3Ctext x='564' y='179' fill='%232a6fbb' text-anchor='start' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='350' cy='110' r='7' fill='%232a6fbb'/%3E%3Ctext x='340' y='134' fill='%232a6fbb' text-anchor='end' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='150' cy='174' r='7' fill='%232a6fbb'/%3E%3Ctext x='136' y='179' fill='%232a6fbb' text-anchor='end' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='350' cy='238' r='7' fill='%232a6fbb'/%3E%3Ctext x='362' y='260' fill='%232a6fbb' text-anchor='start' font-size='18' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='491.42' cy='74.75' r='7' fill='%23d9730d'/%3E%3Ctext x='535.42' y='72.75' fill='%23d9730d' text-anchor='start' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='208.58' cy='165.25' r='7' fill='%23d9730d'/%3E%3Ctext x='198.58' y='153.25' fill='%23d9730d' text-anchor='end' font-size='18' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='208.58' cy='182.75' r='7' fill='%23d9730d'/%3E%3Ctext x='196.58' y='202.75' fill='%23d9730d' text-anchor='end' font-size='18' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='491.42' cy='273.25' r='7' fill='%23d9730d'/%3E%3Ctext x='503.42' y='293.25' fill='%23d9730d' text-anchor='start' font-size='18' font-weight='600'%3E1%3C/text%3E%3Cpolygon points='460.42,52.75 465.42,38.75 470.42,52.75' fill='%232b2b2b' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' stroke-linejoin='round'/%3E%3Cpolygon points='472.42,52.75 477.42,38.75 482.42,52.75' fill='%232b2b2b' fill-opacity='1' stroke='%232b2b2b' stroke-width='1' stroke-linejoin='round'/%3E%3Cellipse cx='495.4213562373095' cy='61.74516600406096' rx='28' ry='13' fill='%232b2b2b'/%3E%3Ccircle cx='471.4213562373095' cy='57.74516600406096' r='11' fill='%232b2b2b'/%3E%3Cpath d='M519.4213562373095 64.74516600406096 q16 4 6 15 q-10 6 -22 2' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='5' /%3E%3Cline x1='463.42' y1='56.75' x2='469.42' y2='56.75' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='473.42' y1='56.75' x2='479.42' y2='56.75' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The rim of the drum, seen from
+the side. At the four marks it has the height 2. The cat lies at the
+height 3.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Push on the rim</th>
+<th>Answer of the plate</th>
+<th>Height</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(1,\,0)</span></td>
+<td><span class="tex">(2,\,1)</span></td>
+<td>2</td>
+</tr>
+<tr>
+<td><span class="tex">(0.6,\,0.8)</span></td>
+<td><span class="tex">(2,\,2.2)</span></td>
+<td>2.96</td>
+</tr>
+<tr>
+<td><span class="tex">(0,\,1)</span></td>
+<td><span class="tex">(1,\,2)</span></td>
+<td>2</td>
+</tr>
+<tr>
+<td><span class="tex">(-0.6,\,0.8)</span></td>
+<td><span class="tex">(-0.4,\,1)</span></td>
+<td>1.04</td>
+</tr>
+<tr>
+<td><span class="tex">(-0.8,\,0.6)</span></td>
+<td><span class="tex">(-1,\,0.4)</span></td>
+<td>1.04</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 2. The height all the way round, over the angle of the push. The dots are the rows of the table." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA wave over the angle from 0 to 360 degrees. It is 2 at 0, 3 at 45, 2 at 90, 1 at 135, and then the same again%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Cline x1='74' y1='250' x2='666' y2='250' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='255' fill='%238a8a8a' text-anchor='end' font-size='15'%3E0%3C/text%3E%3Cline x1='74' y1='188' x2='666' y2='188' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='193' fill='%238a8a8a' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='74' y1='126' x2='666' y2='126' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='131' fill='%238a8a8a' text-anchor='end' font-size='15'%3E2%3C/text%3E%3Cline x1='74' y1='64' x2='666' y2='64' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='62' y='69' fill='%238a8a8a' text-anchor='end' font-size='15'%3E3%3C/text%3E%3Cline x1='74' y1='250' x2='74' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='74' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='146' y1='250' x2='146' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='146' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E45%3C/text%3E%3Cline x1='218' y1='250' x2='218' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='218' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E90%3C/text%3E%3Cline x1='290' y1='250' x2='290' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='290' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E135%3C/text%3E%3Cline x1='362' y1='250' x2='362' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='362' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E180%3C/text%3E%3Cline x1='434' y1='250' x2='434' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='434' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E225%3C/text%3E%3Cline x1='506' y1='250' x2='506' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='506' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E270%3C/text%3E%3Cline x1='578' y1='250' x2='578' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='578' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E315%3C/text%3E%3Cline x1='650' y1='250' x2='650' y2='255' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='650' y='273' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E360%3C/text%3E%3Cpolyline points='74,126 75.6,123.84 77.2,121.68 78.8,119.52 80.4,117.37 82,115.23 83.6,113.11 85.2,111 86.8,108.91 88.4,106.84 90,104.79 91.6,102.77 93.2,100.78 94.8,98.82 96.4,96.89 98,95 99.6,93.15 101.2,91.33 102.8,89.56 104.4,87.83 106,86.15 107.6,84.51 109.2,82.93 110.8,81.4 112.4,79.93 114,78.51 115.6,77.14 117.2,75.84 118.8,74.6 120.4,73.42 122,72.31 123.6,71.26 125.2,70.27 126.8,69.36 128.4,68.51 130,67.74 131.6,67.03 133.2,66.4 134.8,65.84 136.4,65.35 138,64.94 139.6,64.6 141.2,64.34 142.8,64.15 144.4,64.04 146,64 147.6,64.04 149.2,64.15 150.8,64.34 152.4,64.6 154,64.94 155.6,65.35 157.2,65.84 158.8,66.4 160.4,67.03 162,67.74 163.6,68.51 165.2,69.36 166.8,70.27 168.4,71.26 170,72.31 171.6,73.42 173.2,74.6 174.8,75.84 176.4,77.14 178,78.51 179.6,79.93 181.2,81.4 182.8,82.93 184.4,84.51 186,86.15 187.6,87.83 189.2,89.56 190.8,91.33 192.4,93.15 194,95 195.6,96.89 197.2,98.82 198.8,100.78 200.4,102.77 202,104.79 203.6,106.84 205.2,108.91 206.8,111 208.4,113.11 210,115.23 211.6,117.37 213.2,119.52 214.8,121.68 216.4,123.84 218,126 219.6,128.16 221.2,130.32 222.8,132.48 224.4,134.63 226,136.77 227.6,138.89 229.2,141 230.8,143.09 232.4,145.16 234,147.21 235.6,149.23 237.2,151.22 238.8,153.18 240.4,155.11 242,157 243.6,158.85 245.2,160.67 246.8,162.44 248.4,164.17 250,165.85 251.6,167.49 253.2,169.07 254.8,170.6 256.4,172.07 258,173.49 259.6,174.86 261.2,176.16 262.8,177.4 264.4,178.58 266,179.69 267.6,180.74 269.2,181.73 270.8,182.64 272.4,183.49 274,184.26 275.6,184.97 277.2,185.6 278.8,186.16 280.4,186.65 282,187.06 283.6,187.4 285.2,187.66 286.8,187.85 288.4,187.96 290,188 291.6,187.96 293.2,187.85 294.8,187.66 296.4,187.4 298,187.06 299.6,186.65 301.2,186.16 302.8,185.6 304.4,184.97 306,184.26 307.6,183.49 309.2,182.64 310.8,181.73 312.4,180.74 314,179.69 315.6,178.58 317.2,177.4 318.8,176.16 320.4,174.86 322,173.49 323.6,172.07 325.2,170.6 326.8,169.07 328.4,167.49 330,165.85 331.6,164.17 333.2,162.44 334.8,160.67 336.4,158.85 338,157 339.6,155.11 341.2,153.18 342.8,151.22 344.4,149.23 346,147.21 347.6,145.16 349.2,143.09 350.8,141 352.4,138.89 354,136.77 355.6,134.63 357.2,132.48 358.8,130.32 360.4,128.16 362,126 363.6,123.84 365.2,121.68 366.8,119.52 368.4,117.37 370,115.23 371.6,113.11 373.2,111 374.8,108.91 376.4,106.84 378,104.79 379.6,102.77 381.2,100.78 382.8,98.82 384.4,96.89 386,95 387.6,93.15 389.2,91.33 390.8,89.56 392.4,87.83 394,86.15 395.6,84.51 397.2,82.93 398.8,81.4 400.4,79.93 402,78.51 403.6,77.14 405.2,75.84 406.8,74.6 408.4,73.42 410,72.31 411.6,71.26 413.2,70.27 414.8,69.36 416.4,68.51 418,67.74 419.6,67.03 421.2,66.4 422.8,65.84 424.4,65.35 426,64.94 427.6,64.6 429.2,64.34 430.8,64.15 432.4,64.04 434,64 435.6,64.04 437.2,64.15 438.8,64.34 440.4,64.6 442,64.94 443.6,65.35 445.2,65.84 446.8,66.4 448.4,67.03 450,67.74 451.6,68.51 453.2,69.36 454.8,70.27 456.4,71.26 458,72.31 459.6,73.42 461.2,74.6 462.8,75.84 464.4,77.14 466,78.51 467.6,79.93 469.2,81.4 470.8,82.93 472.4,84.51 474,86.15 475.6,87.83 477.2,89.56 478.8,91.33 480.4,93.15 482,95 483.6,96.89 485.2,98.82 486.8,100.78 488.4,102.77 490,104.79 491.6,106.84 493.2,108.91 494.8,111 496.4,113.11 498,115.23 499.6,117.37 501.2,119.52 502.8,121.68 504.4,123.84 506,126 507.6,128.16 509.2,130.32 510.8,132.48 512.4,134.63 514,136.77 515.6,138.89 517.2,141 518.8,143.09 520.4,145.16 522,147.21 523.6,149.23 525.2,151.22 526.8,153.18 528.4,155.11 530,157 531.6,158.85 533.2,160.67 534.8,162.44 536.4,164.17 538,165.85 539.6,167.49 541.2,169.07 542.8,170.6 544.4,172.07 546,173.49 547.6,174.86 549.2,176.16 550.8,177.4 552.4,178.58 554,179.69 555.6,180.74 557.2,181.73 558.8,182.64 560.4,183.49 562,184.26 563.6,184.97 565.2,185.6 566.8,186.16 568.4,186.65 570,187.06 571.6,187.4 573.2,187.66 574.8,187.85 576.4,187.96 578,188 579.6,187.96 581.2,187.85 582.8,187.66 584.4,187.4 586,187.06 587.6,186.65 589.2,186.16 590.8,185.6 592.4,184.97 594,184.26 595.6,183.49 597.2,182.64 598.8,181.73 600.4,180.74 602,179.69 603.6,178.58 605.2,177.4 606.8,176.16 608.4,174.86 610,173.49 611.6,172.07 613.2,170.6 614.8,169.07 616.4,167.49 618,165.85 619.6,164.17 621.2,162.44 622.8,160.67 624.4,158.85 626,157 627.6,155.11 629.2,153.18 630.8,151.22 632.4,149.23 634,147.21 635.6,145.16 637.2,143.09 638.8,141 640.4,138.89 642,136.77 643.6,134.63 645.2,132.48 646.8,130.32 648.4,128.16 650,126' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='146' y1='250' x2='146' y2='64' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Ctext x='146' y='50' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ehighest 3%3C/text%3E%3Cline x1='290' y1='250' x2='290' y2='219' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Ctext x='290' y='214' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Elowest 1%3C/text%3E%3Ccircle cx='74' cy='126' r='6' fill='%23d9730d'/%3E%3Ccircle cx='159.01' cy='66.48' r='6' fill='%23d9730d'/%3E%3Ccircle cx='218' cy='126' r='6' fill='%23d9730d'/%3E%3Ccircle cx='276.99' cy='185.52' r='6' fill='%23d9730d'/%3E%3Ccircle cx='303.01' cy='185.52' r='6' fill='%23d9730d'/%3E%3Ctext x='24' y='26' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eheight%3C/text%3E%3Ctext x='362' y='300' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eangle of the push, in degrees%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The height all the way round,
+over the angle of the push. The dots are the rows of the
+table.</figcaption>
+</figure>
+<p>Two things in the picture want a reason. Why is the highest point at
+<span class="tex">45</span>
+degrees, where nobody had looked? And why is it exactly
+<span class="keep"><span class="tex">3</span>,</span>
+and the lowest exactly
+<span class="keep"><span class="tex">1</span>?</span></p>
+<h2 id="the-rim-is-an-average">The rim is an average</h2>
+<p>The plate has two pushes that it does not turn. It makes
+<span class="tex">(3,3)</span>
+of
+<span class="tex">(1,1)</span>
+and
+<span class="tex">(1,-1)</span>
+of
+<span class="keep"><span class="tex">(1,-1)</span>.</span>
+So these are eigenvectors, with the eigenvalues
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+And they stand at a right angle. That is no accident. The plate is
+symmetric, which means that row
+<span class="tex">i</span>
+and column
+<span class="tex">i</span>
+hold the same numbers in the same order. For each symmetric plate with
+real numbers there are eigenvectors at right angles that serve as axes.
+This is the spectral theorem of Chapter 9.</p>
+<p>So let us measure each push along these two axes. A push of length
+<span class="tex">1</span>
+has a part
+<span class="tex">a</span>
+along the first and a part
+<span class="tex">b</span>
+along the second, and
+<span class="tex">a^2+b^2=1</span>
+by Pythagoras. The plate makes the first part
+<span class="tex">3</span>
+times as large and leaves the second as it is. The axes are at right
+angles, so nothing mixes in the dot product, and the height is</p>
+<div class="tex-d">3a^2+1b^2\qquad\text{with}\quad a^2+b^2=1</div>
+<p>This is an average of the two eigenvalues, in which
+<span class="tex">3</span>
+has the weight
+<span class="tex">a^2</span>
+and
+<span class="tex">1</span>
+has the weight
+<span class="keep"><span class="tex">b^2</span>.</span>
+Take
+<span class="keep"><span class="tex">(0.6,\,0.8)</span>.</span>
+Its part along the first axis is the dot product with the arrow of
+length
+<span class="tex">1</span>
+on this axis,
+<span class="tex">(1,1)</span>
+divided by
+<span class="keep"><span class="tex">\sqrt2</span>.</span>
+This gives
+<span class="tex">a=\frac{0.6+0.8}{\sqrt2}</span>
+and
+<span class="keep"><span class="tex">a^2=\frac{1.96}2=0.98</span>.</span>
+So
+<span class="keep"><span class="tex">b^2=0.02</span>,</span>
+and
+<span class="keep"><span class="tex">3\cdot0.98+1\cdot0.02=2.96</span>,</span>
+as on the tape.</p>
+<figure>
+<img alt="Figure 3. The drum from above. The new axes go through the highest and the lowest points, and the push (0.6, 0.8) has its parts along them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA circle with two axes at 45 and 135 degrees, and the arrow (0.6, 0.8) with a long part along the first and a short one along the second%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Ccircle cx='350' cy='184' r='130' fill='%23f5f1e8' stroke='%232b2b2b' stroke-width='3'/%3E%3Cline x1='237.85' y1='296.15' x2='462.15' y2='71.85' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Cline x1='237.85' y1='71.85' x2='462.15' y2='296.15' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Ctext x='469.5' y='64.5' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3Ehighest 3%3C/text%3E%3Ctext x='230.5' y='317.5' fill='%23d9730d' text-anchor='end' font-size='16' font-weight='600'%3Ehighest 3%3C/text%3E%3Ctext x='230.5' y='64.5' fill='%232a6fbb' text-anchor='end' font-size='16' font-weight='600'%3Elowest 1%3C/text%3E%3Ctext x='469.5' y='317.5' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Elowest 1%3C/text%3E%3Cline x1='350' y1='184' x2='422' y2='88' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='428,80 425.36,91.77 417.44,85.83' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='350' y1='184' x2='441' y2='93' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='441' y1='93' x2='428' y2='80' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Ctext x='407.5' y='150.5' fill='%23d9730d' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ea%3C/text%3E%3Cline x1='439' y1='81' x2='443' y2='53' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='445' y='47' fill='%232a6fbb' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Eb%3C/text%3E%3Ctext x='424' y='42' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(0.6, 0.8)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The drum from above. The new
+axes go through the highest and the lowest points, and the push (0.6,
+0.8) has its parts along them.</figcaption>
+</figure>
+<p>An average is never above the largest number in it and never below
+the least. It reaches the
+<span class="tex">3</span>
+only if all the weight lies there, so only at the eigenvector. The
+height at a push is called the <strong>Rayleigh quotient</strong>. For a
+push of another length one divides
+<span class="tex">\mathbf x^{\mathsf T}A\mathbf x</span>
+by
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}\mathbf x</span>.</span>
+For each symmetric plate its largest value is the largest eigenvalue,
+and its least value is the least one. The cat had measured an eigenvalue
+and gone to sleep on it.</p>
+<p>This is useful at once. Each single push gives a number that the
+largest eigenvalue cannot be below. With
+<span class="tex">(0.6,\,0.8)</span>
+one knows
+<span class="tex">2.96\le\lambda_1</span>
+without any equation. And one can climb: take the answer of the plate as
+the next push. From
+<span class="tex">(1,0)</span>
+with the height
+<span class="tex">2</span>
+one comes to
+<span class="keep"><span class="tex">(2,1)</span>,</span>
+and its height is
+<span class="keep"><span class="tex">\frac{2\cdot4+2\cdot2+2\cdot1}{5}=2.8</span>.</span>
+The next push is
+<span class="keep"><span class="tex">(5,4)</span>,</span>
+with the height
+<span class="keep"><span class="tex">\frac{122}{41}</span>,</span>
+about
+<span class="keep"><span class="tex">2.98</span>.</span>
+Each step makes the part along the first axis
+<span class="tex">3</span>
+times as large and leaves the other. For a plate with a million rows one
+climbs in such a way and does not write down a polynomial.</p>
+<p>Without symmetry all this fails. The plate with the rows
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="tex">0</span>
+has the height
+<span class="keep"><span class="tex">xy</span>,</span>
+which is
+<span class="tex">\frac12</span>
+at
+<span class="tex">45</span>
+degrees. Yet its only eigenvalue is
+<span class="keep"><span class="tex">0</span>.</span>
+All its eigenvectors lie on one line, so there are no axes to take an
+average along.</p>
+<h2 id="the-one-in-the-middle">The one in the middle</h2>
+<p>Alice asked for a plate with three dials, and the professor wrote one
+down:</p>
+<div class="tex-d">B=\begin{pmatrix}2&amp;1&amp;0\\1&amp;2&amp;1\\0&amp;1&amp;2\end{pmatrix}</div>
+<p>Its eigenvalues are
+<span class="keep"><span class="tex">2+\sqrt2</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">2-\sqrt2</span>,</span>
+so about
+<span class="keep"><span class="tex">3.41</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">0.59</span>.</span>
+The pushes of length
+<span class="tex">1</span>
+now form a sphere, and each point of it has a height. The highest is
+<span class="tex">3.41</span>
+and the lowest
+<span class="keep"><span class="tex">0.59</span>,</span>
+by the same average. But how does one see the
+<span class="keep"><span class="tex">2</span>?</span>
+It is neither the highest nor the lowest of anything.</p>
+<p>It is, if one plays a game. Cut the sphere with a plane through the
+middle. This gives a circle, a rim such as Euclid had. Somebody who
+wishes you no good picks the lowest point on it. You may choose the
+plane. How high can you make his lowest point?</p>
+<table>
+<thead>
+<tr>
+<th>Plane through the middle</th>
+<th>Lowest height</th>
+<th>Highest height</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First and second dial only</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>First and third dial only</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>The eigenvectors of
+<span class="tex">3.41</span>
+and
+<span class="tex">2</span></td>
+<td>2</td>
+<td>3.41</td>
+</tr>
+<tr>
+<td>The eigenvectors of
+<span class="tex">2</span>
+and
+<span class="tex">0.59</span></td>
+<td>0.59</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>The best that you can reach is
+<span class="keep"><span class="tex">2</span>.</span>
+In two of the rows you have it, and no plane gives more. For look at the
+plane in the last row. On its circle the heights are averages of
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">0.59</span>,</span>
+so nowhere above
+<span class="keep"><span class="tex">2</span>.</span>
+And two planes through the middle of a ball always meet, at least in a
+line. So your plane, whatever it is, has a point on that circle too, and
+there the height is at most
+<span class="keep"><span class="tex">2</span>.</span></p>
+<figure>
+<img alt="Figure 4. Two planes through the middle cut a sphere in two circles. The circles always meet, here at the two dots." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA ball with two great circles that meet in two points on opposite sides%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Ccircle cx='350' cy='176' r='148' fill='%23f5f1e8' stroke='%238a8a8a' stroke-width='2'/%3E%3Cline x1='290.26' y1='40.59' x2='288.4' y2='41.54' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='288.4' y1='41.54' x2='286.61' y2='42.65' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='286.61' y1='42.65' x2='284.91' y2='43.92' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='284.91' y1='43.92' x2='283.28' y2='45.36' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='283.28' y1='45.36' x2='281.73' y2='46.95' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='281.73' y1='46.95' x2='280.26' y2='48.7' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='280.26' y1='48.7' x2='278.88' y2='50.61' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='278.88' y1='50.61' x2='277.59' y2='52.67' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='277.59' y1='52.67' x2='276.39' y2='54.87' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='276.39' y1='54.87' x2='275.27' y2='57.23' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='275.27' y1='57.23' x2='274.25' y2='59.73' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='274.25' y1='59.73' x2='273.32' y2='62.37' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='273.32' y1='62.37' x2='272.48' y2='65.15' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='272.48' y1='65.15' x2='271.73' y2='68.07' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='271.73' y1='68.07' x2='271.08' y2='71.12' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='271.08' y1='71.12' x2='270.53' y2='74.29' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='270.53' y1='74.29' x2='270.08' y2='77.59' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='270.08' y1='77.59' x2='269.72' y2='81.01' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.72' y1='81.01' x2='269.46' y2='84.55' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.46' y1='84.55' x2='269.29' y2='88.19' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.29' y1='88.19' x2='269.23' y2='91.95' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.23' y1='91.95' x2='269.27' y2='95.8' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.27' y1='95.8' x2='269.4' y2='99.75' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.4' y1='99.75' x2='269.63' y2='103.8' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.63' y1='103.8' x2='269.96' y2='107.93' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='269.96' y1='107.93' x2='270.38' y2='112.15' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='270.38' y1='112.15' x2='270.91' y2='116.45' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='270.91' y1='116.45' x2='271.53' y2='120.81' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='271.53' y1='120.81' x2='272.24' y2='125.25' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='272.24' y1='125.25' x2='273.05' y2='129.74' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='273.05' y1='129.74' x2='273.96' y2='134.3' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='273.96' y1='134.3' x2='274.95' y2='138.9' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='274.95' y1='138.9' x2='276.04' y2='143.55' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='276.04' y1='143.55' x2='277.22' y2='148.24' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='277.22' y1='148.24' x2='278.49' y2='152.96' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='278.49' y1='152.96' x2='279.84' y2='157.71' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='279.84' y1='157.71' x2='281.28' y2='162.48' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='281.28' y1='162.48' x2='282.8' y2='167.27' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='282.8' y1='167.27' x2='284.41' y2='172.07' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='284.41' y1='172.07' x2='286.09' y2='176.88' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='286.09' y1='176.88' x2='287.85' y2='181.68' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='287.85' y1='181.68' x2='289.69' y2='186.48' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='289.69' y1='186.48' x2='291.6' y2='191.26' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='291.6' y1='191.26' x2='293.59' y2='196.02' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='293.59' y1='196.02' x2='295.64' y2='200.77' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='295.64' y1='200.77' x2='297.76' y2='205.48' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='297.76' y1='205.48' x2='299.94' y2='210.15' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='299.94' y1='210.15' x2='302.18' y2='214.78' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='302.18' y1='214.78' x2='304.48' y2='219.37' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='304.48' y1='219.37' x2='306.84' y2='223.9' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='306.84' y1='223.9' x2='309.25' y2='228.38' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='309.25' y1='228.38' x2='311.71' y2='232.79' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='311.71' y1='232.79' x2='314.21' y2='237.13' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='314.21' y1='237.13' x2='316.76' y2='241.4' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='316.76' y1='241.4' x2='319.35' y2='245.58' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='319.35' y1='245.58' x2='321.98' y2='249.69' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='321.98' y1='249.69' x2='324.64' y2='253.7' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='324.64' y1='253.7' x2='327.33' y2='257.62' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='327.33' y1='257.62' x2='330.05' y2='261.44' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='330.05' y1='261.44' x2='332.79' y2='265.15' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='332.79' y1='265.15' x2='335.56' y2='268.76' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='335.56' y1='268.76' x2='338.34' y2='272.25' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='338.34' y1='272.25' x2='341.13' y2='275.62' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='341.13' y1='275.62' x2='343.94' y2='278.88' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='343.94' y1='278.88' x2='346.76' y2='282.01' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='346.76' y1='282.01' x2='349.58' y2='285.01' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='349.58' y1='285.01' x2='352.39' y2='287.88' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='352.39' y1='287.88' x2='355.21' y2='290.61' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='355.21' y1='290.61' x2='358.02' y2='293.2' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='358.02' y1='293.2' x2='360.82' y2='295.65' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='360.82' y1='295.65' x2='363.61' y2='297.95' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='363.61' y1='297.95' x2='366.38' y2='300.1' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='366.38' y1='300.1' x2='369.13' y2='302.1' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='369.13' y1='302.1' x2='371.85' y2='303.95' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='371.85' y1='303.95' x2='374.56' y2='305.65' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='374.56' y1='305.65' x2='377.23' y2='307.18' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='377.23' y1='307.18' x2='379.86' y2='308.56' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='379.86' y1='308.56' x2='382.46' y2='309.77' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='382.46' y1='309.77' x2='385.03' y2='310.82' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='385.03' y1='310.82' x2='387.54' y2='311.71' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='387.54' y1='311.71' x2='390.02' y2='312.43' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='390.02' y1='312.43' x2='392.44' y2='312.99' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='392.44' y1='312.99' x2='394.81' y2='313.37' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='394.81' y1='313.37' x2='397.13' y2='313.6' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='397.13' y1='313.6' x2='399.39' y2='313.65' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='399.39' y1='313.65' x2='401.59' y2='313.53' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='401.59' y1='313.53' x2='403.73' y2='313.25' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='403.73' y1='313.25' x2='405.8' y2='312.8' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='405.8' y1='312.8' x2='407.81' y2='312.19' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='407.81' y1='312.19' x2='409.74' y2='311.41' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='430.04' y1='244.07' x2='428.47' y2='231.19' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='426.04' y1='217.7' x2='422.78' y2='203.76' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='418.72' y1='189.52' x2='413.91' y2='175.12' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='408.4' y1='160.74' x2='402.24' y2='146.52' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='395.52' y1='132.63' x2='388.29' y2='119.21' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='380.65' y1='106.42' x2='372.67' y2='94.38' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='364.44' y1='83.24' x2='356.06' y2='73.12' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='347.61' y1='64.12' x2='339.18' y2='56.35' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='330.87' y1='49.9' x2='322.77' y2='44.82' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='314.97' y1='41.18' x2='307.56' y2='39.01' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='300.61' y1='38.35' x2='294.2' y2='39.2' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='411.6' y1='310.46' x2='416.72' y2='306.64' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='421.12' y1='301.39' x2='424.73' y2='294.77' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='427.52' y1='286.85' x2='429.47' y2='277.71' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='430.54' y1='267.45' x2='430.73' y2='256.2' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='498' y1='175.89' x2='497.92' y2='177.99' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='497.92' y1='177.99' x2='497.66' y2='180.1' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='497.66' y1='180.1' x2='497.22' y2='182.2' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='497.22' y1='182.2' x2='496.6' y2='184.29' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='496.6' y1='184.29' x2='495.8' y2='186.37' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='495.8' y1='186.37' x2='494.82' y2='188.44' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='494.82' y1='188.44' x2='493.67' y2='190.49' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='493.67' y1='190.49' x2='492.34' y2='192.53' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='492.34' y1='192.53' x2='490.84' y2='194.54' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='490.84' y1='194.54' x2='489.17' y2='196.53' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='489.17' y1='196.53' x2='487.33' y2='198.5' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='487.33' y1='198.5' x2='485.32' y2='200.44' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='485.32' y1='200.44' x2='483.14' y2='202.35' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='483.14' y1='202.35' x2='480.81' y2='204.23' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='480.81' y1='204.23' x2='478.31' y2='206.08' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='478.31' y1='206.08' x2='475.66' y2='207.88' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='475.66' y1='207.88' x2='472.85' y2='209.65' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='472.85' y1='209.65' x2='469.9' y2='211.38' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='469.9' y1='211.38' x2='466.8' y2='213.07' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='466.8' y1='213.07' x2='463.55' y2='214.7' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='463.55' y1='214.7' x2='460.17' y2='216.3' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='460.17' y1='216.3' x2='456.65' y2='217.84' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='456.65' y1='217.84' x2='453.01' y2='219.33' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='453.01' y1='219.33' x2='449.24' y2='220.77' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='449.24' y1='220.77' x2='445.34' y2='222.16' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='445.34' y1='222.16' x2='441.34' y2='223.49' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='441.34' y1='223.49' x2='437.22' y2='224.76' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='437.22' y1='224.76' x2='432.99' y2='225.97' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='432.99' y1='225.97' x2='428.66' y2='227.12' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='428.66' y1='227.12' x2='424.24' y2='228.21' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='424.24' y1='228.21' x2='419.73' y2='229.23' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='419.73' y1='229.23' x2='415.13' y2='230.19' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='415.13' y1='230.19' x2='410.45' y2='231.09' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='410.45' y1='231.09' x2='405.7' y2='231.91' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='405.7' y1='231.91' x2='400.88' y2='232.67' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='400.88' y1='232.67' x2='396' y2='233.36' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='396' y1='233.36' x2='391.06' y2='233.98' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='391.06' y1='233.98' x2='386.07' y2='234.53' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='386.07' y1='234.53' x2='381.04' y2='235.01' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='381.04' y1='235.01' x2='375.97' y2='235.41' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='375.97' y1='235.41' x2='370.87' y2='235.75' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='370.87' y1='235.75' x2='365.75' y2='236.01' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='365.75' y1='236.01' x2='360.6' y2='236.19' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='360.6' y1='236.19' x2='355.44' y2='236.31' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='355.44' y1='236.31' x2='350.28' y2='236.35' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='350.28' y1='236.35' x2='345.11' y2='236.32' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='345.11' y1='236.32' x2='339.95' y2='236.21' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='339.95' y1='236.21' x2='334.8' y2='236.03' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='334.8' y1='236.03' x2='329.68' y2='235.78' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='329.68' y1='235.78' x2='324.57' y2='235.45' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='324.57' y1='235.45' x2='319.5' y2='235.05' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='319.5' y1='235.05' x2='314.46' y2='234.58' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='314.46' y1='234.58' x2='309.47' y2='234.04' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='309.47' y1='234.04' x2='304.53' y2='233.43' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='304.53' y1='233.43' x2='299.64' y2='232.75' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='299.64' y1='232.75' x2='294.81' y2='232' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='294.81' y1='232' x2='290.06' y2='231.18' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='290.06' y1='231.18' x2='285.37' y2='230.29' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='285.37' y1='230.29' x2='280.76' y2='229.34' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='280.76' y1='229.34' x2='276.24' y2='228.32' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='276.24' y1='228.32' x2='271.81' y2='227.24' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='271.81' y1='227.24' x2='267.47' y2='226.09' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='267.47' y1='226.09' x2='263.23' y2='224.89' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='263.23' y1='224.89' x2='259.1' y2='223.62' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='259.1' y1='223.62' x2='255.08' y2='222.3' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='255.08' y1='222.3' x2='251.17' y2='220.92' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='251.17' y1='220.92' x2='247.39' y2='219.49' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='247.39' y1='219.49' x2='243.73' y2='218' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='243.73' y1='218' x2='240.2' y2='216.46' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='240.2' y1='216.46' x2='236.8' y2='214.88' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='236.8' y1='214.88' x2='233.54' y2='213.24' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='233.54' y1='213.24' x2='230.43' y2='211.56' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='230.43' y1='211.56' x2='227.46' y2='209.84' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='227.46' y1='209.84' x2='224.64' y2='208.08' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='224.64' y1='208.08' x2='221.97' y2='206.27' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='221.97' y1='206.27' x2='219.45' y2='204.43' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='219.45' y1='204.43' x2='217.1' y2='202.56' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='217.1' y1='202.56' x2='214.91' y2='200.65' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='214.91' y1='200.65' x2='212.88' y2='198.71' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='212.88' y1='198.71' x2='211.02' y2='196.75' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='211.02' y1='196.75' x2='209.33' y2='194.76' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='209.33' y1='194.76' x2='207.81' y2='192.74' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='207.81' y1='192.74' x2='206.46' y2='190.71' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='206.46' y1='190.71' x2='205.29' y2='188.66' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='205.29' y1='188.66' x2='204.3' y2='186.59' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='204.3' y1='186.59' x2='203.48' y2='184.51' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='203.48' y1='184.51' x2='202.84' y2='182.42' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='202.84' y1='182.42' x2='202.38' y2='180.32' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='202.38' y1='180.32' x2='202.1' y2='178.22' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='202.1' y1='178.22' x2='202' y2='176.11' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='463.2' y1='137.12' x2='472.54' y2='142.16' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='480.55' y1='147.57' x2='487.12' y2='153.29' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='492.19' y1='159.26' x2='495.7' y2='165.41' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='203.4' y1='167.71' x2='206.33' y2='161.51' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='210.83' y1='155.47' x2='216.86' y2='149.65' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='224.34' y1='144.12' x2='233.2' y2='138.93' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='243.35' y1='134.16' x2='254.66' y2='129.84' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='267.01' y1='126.03' x2='280.27' y2='122.77' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='294.3' y1='120.09' x2='308.94' y2='118.02' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='324.03' y1='116.59' x2='339.4' y2='115.81' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='354.89' y1='115.68' x2='370.32' y2='116.22' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='385.54' y1='117.42' x2='400.36' y2='119.25' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='414.63' y1='121.71' x2='428.19' y2='124.76' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='440.9' y1='128.38' x2='452.61' y2='132.51' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='312.62' cy='234.39' r='7' fill='%232b2b2b'/%3E%3Cline x1='319.62' y1='229.39' x2='520' y2='70' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ccircle cx='387.38' cy='117.61' r='7' fill='%232b2b2b'/%3E%3Ctext x='524' y='66' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eboth circles meet%3C/text%3E%3Ctext x='524' y='85' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ehere%3C/text%3E%3Ctext x='188' y='250' fill='%23d9730d' text-anchor='end' font-size='16' font-weight='600'%3Eyour plane%3C/text%3E%3Ctext x='188' y='120' fill='%232a6fbb' text-anchor='end' font-size='16' font-weight='600'%3Ethe plane of the last row%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Two planes through the middle
+cut a sphere in two circles. The circles always meet, here at the two
+dots.</figcaption>
+</figure>
+<p>The other way round it is the same. If you pick the highest point and
+your opponent the plane, he cannot press it below
+<span class="keep"><span class="tex">2</span>.</span>
+So the middle eigenvalue is the largest of all lowest heights, and it is
+also the smallest of all highest heights. This is the <strong>theorem of
+Courant and Fischer</strong>, and it holds for each size of a symmetric
+plate.</p>
+<p>With four dials, for the second eigenvalue, you again choose a plane.
+The eigenvectors number
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+and
+<span class="tex">4</span>
+span a space of dimension
+<span class="keep"><span class="tex">3</span>,</span>
+and there no height is above
+<span class="keep"><span class="tex">\lambda_2</span>.</span>
+In a space of dimension
+<span class="tex">4</span>
+a plane and this space have a common line, because
+<span class="tex">2+3</span>
+is more than
+<span class="keep"><span class="tex">4</span>.</span>
+For the
+<span class="tex">k</span>-th
+eigenvalue of
+<span class="tex">n</span>
+one chooses a subspace of dimension
+<span class="keep"><span class="tex">k</span>.</span>
+It meets the space of the eigenvectors number
+<span class="tex">k</span>
+to
+<span class="keep"><span class="tex">n</span>,</span>
+because
+<span class="tex">k+(n-k+1)</span>
+is more than
+<span class="keep"><span class="tex">n</span>.</span></p>
+<figure>
+<img alt="Figure 5. The heights on four circles, from the lowest to the highest. Each bar reaches the line at 2 from above or from below, and none misses it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour bars: from 1 to 3, a point at 2, from 2 to 3.41, from 0.59 to 2, and a vertical line at 2%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Cline x1='210' y1='26' x2='210' y2='246' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='210' y='268' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Cline x1='330' y1='26' x2='330' y2='246' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='330' y='268' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Cline x1='450' y1='26' x2='450' y2='246' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='450' y='268' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Cline x1='570' y1='26' x2='570' y2='246' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='570' y='268' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Cline x1='210' y1='246' x2='654' y2='246' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='450' y1='22' x2='450' y2='246' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Ctext x='190' y='55' fill='%232b2b2b' text-anchor='end' font-size='15'%3Edials 1 and 2%3C/text%3E%3Cline x1='330' y1='50' x2='570' y2='50' stroke='%232a6fbb' stroke-width='12' stroke-linecap='round'/%3E%3Ctext x='320' y='39' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E1%3C/text%3E%3Ctext x='580' y='39' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Ctext x='190' y='107' fill='%232b2b2b' text-anchor='end' font-size='15'%3Edials 1 and 3%3C/text%3E%3Ccircle cx='450' cy='102' r='8' fill='%232a6fbb'/%3E%3Ctext x='466' y='91' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ctext x='190' y='159' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eeigenvectors 1 and 2%3C/text%3E%3Cline x1='450' y1='154' x2='619.71' y2='154' stroke='%232a6fbb' stroke-width='12' stroke-linecap='round'/%3E%3Ctext x='440' y='143' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ctext x='629.71' y='143' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3.41%3C/text%3E%3Ctext x='190' y='211' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eeigenvectors 2 and 3%3C/text%3E%3Cline x1='280.29' y1='206' x2='450' y2='206' stroke='%232a6fbb' stroke-width='12' stroke-linecap='round'/%3E%3Ctext x='270.29' y='195' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E0.59%3C/text%3E%3Ctext x='460' y='195' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E2%3C/text%3E%3Ctext x='432' y='296' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eheight%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The heights on four circles,
+from the lowest to the highest. Each bar reaches the line at 2 from
+above or from below, and none misses it.</figcaption>
+</figure>
+<h2 id="oliver-is-right">Oliver is right</h2>
+<p>What is this good for? The theorem does not mention the eigenvectors.
+It speaks of heights only, and heights are easy to compare.</p>
+<p>Oliver had found his voice again. In tale 13.4 a grain of a
+thousandth fell on a stair and moved its eigenvalues by a tenth. He had
+said that a little dust does no harm. Now he said it again, about a
+symmetric plate, if the dust is symmetric too. This time he is right,
+and here is the reason.</p>
+<p>Add the dust
+<span class="tex">E</span>
+to the plate
+<span class="keep"><span class="tex">A</span>.</span>
+Then the heights add up: the new rim is the old rim plus the heights of
+<span class="keep"><span class="tex">E</span>.</span>
+The heights of
+<span class="tex">E</span>
+are averages of its own eigenvalues. If none of these is larger in size
+than
+<span class="keep"><span class="tex">e</span>,</span>
+no point of the rim moves by more than
+<span class="keep"><span class="tex">e</span>.</span>
+Then no lowest point of a circle moves by more than
+<span class="keep"><span class="tex">e</span>,</span>
+nor does the highest of these lowest points. So no eigenvalue does. This
+is <strong>Weyl’s inequality</strong>.</p>
+<p>Try
+<span class="tex">0.1</span>
+in both corners. The dust has the eigenvalues
+<span class="tex">0.1</span>
+and
+<span class="keep"><span class="tex">-0.1</span>,</span>
+and the plate becomes
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">1.1</span>
+and
+<span class="keep"><span class="tex">1.1</span>,</span>
+<span class="keep"><span class="tex">2</span>.</span>
+Its eigenvalues are
+<span class="tex">3.1</span>
+and
+<span class="keep"><span class="tex">0.9</span>.</span>
+They moved by exactly a tenth, and a tenth was allowed. One must take
+the size of the dust as a plate, though. If
+<span class="tex">0.1</span>
+falls on all four places, the dust has the eigenvalue
+<span class="keep"><span class="tex">0.2</span>,</span>
+and the
+<span class="tex">3</span>
+becomes
+<span class="keep"><span class="tex">3.2</span>.</span></p>
+<h2 id="when-a-dial-is-covered">When a dial is covered</h2>
+<p>Another comparison costs nothing now. Cover the third dial of
+<span class="keep"><span class="tex">B</span>:</span>
+its number is always
+<span class="keep"><span class="tex">0</span>,</span>
+and its answer is not read. What is left is the plate
+<span class="tex">A</span>
+of the drum, with the eigenvalues
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Cover one more dial, and a plate with the single number
+<span class="tex">2</span>
+is left.</p>
+<figure>
+<img alt="Figure 6. The eigenvalues with three, two and one dial. Each row stands in the gaps of the row above." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree number lines with points at 3.41, 2, 0.59, then at 3 and 1, then at 2%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Cline x1='180' y1='48' x2='655' y2='48' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='158' y='53' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ethree dials%3C/text%3E%3Cline x1='180' y1='118' x2='655' y2='118' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='158' y='123' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Etwo dials%3C/text%3E%3Cline x1='305' y1='118' x2='253.22' y2='48' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='305' y1='118' x2='430' y2='48' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='555' y1='118' x2='430' y2='48' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='555' y1='118' x2='606.78' y2='48' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='180' y1='188' x2='655' y2='188' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='158' y='193' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eone dial%3C/text%3E%3Cline x1='430' y1='188' x2='305' y2='118' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cline x1='430' y1='188' x2='555' y2='118' stroke='%238a8a8a' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Ccircle cx='253.22' cy='48' r='8' fill='%232a6fbb'/%3E%3Ctext x='253.22' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0.59%3C/text%3E%3Ccircle cx='430' cy='48' r='8' fill='%232a6fbb'/%3E%3Ctext x='430' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ccircle cx='606.78' cy='48' r='8' fill='%232a6fbb'/%3E%3Ctext x='606.78' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3.41%3C/text%3E%3Ccircle cx='305' cy='118' r='8' fill='%23d9730d'/%3E%3Ctext x='305' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='555' cy='118' r='8' fill='%23d9730d'/%3E%3Ctext x='555' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3%3C/text%3E%3Ccircle cx='430' cy='188' r='8' fill='%232b2b2b'/%3E%3Ctext x='430' y='214' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='180' y='242' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='180' y1='222' x2='180' y2='228' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='305' y='242' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='305' y1='222' x2='305' y2='228' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='430' y='242' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='430' y1='222' x2='430' y2='228' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='555' y='242' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='555' y1='222' x2='555' y2='228' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The eigenvalues with three, two
+and one dial. Each row stands in the gaps of the row above.</figcaption>
+</figure>
+<p>The numbers of each row lie between those of the row above:
+<span class="keep"><span class="tex">3.41\ge3\ge2\ge1\ge0.59</span>.</span>
+The circle of the pushes with the third number
+<span class="tex">0</span>
+is one of the circles on the sphere, the first row of the table. Its
+highest point cannot be above the highest of the sphere, and it is not
+below
+<span class="keep"><span class="tex">2</span>,</span>
+because no highest point of a circle is. In the same way its lowest
+point lies between
+<span class="tex">0.59</span>
+and
+<span class="keep"><span class="tex">2</span>.</span>
+This is <strong>Cauchy interlacing</strong>, and it holds for each
+symmetric plate if one deletes a row and the column with the same
+number.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From a cat to all eigenvalues of a symmetric plate." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: a rim, new axes, an average, a game with planes, dust, a covered dial%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA rim%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea height for each push%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENew axes%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eeigenvectors at right angles%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAn average%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ehighest 3, lowest 1%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA game with planes%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe eigenvalue between%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESymmetric dust%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eno further than its size%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA covered dial%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enew ones in the gaps%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From a cat to all eigenvalues
+of a symmetric plate.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>The Measurement</strong></p>
+<div class="line-block">“It’s two,” they read, and three times
+more<br>
+    The tape said it was two.<br>
+The cat, who did not trust the score,<br>
+    Went round, as cats will do.<br>
+<br>
+He found a place that suited him<br>
+    And turned three times around,<br>
+Then gave his answer on the rim<br>
+    By sleeping, safe and sound.</div>
+</div>
+<p>Oliver crossed out what he had written on the card and wrote
+something politer. Alice looked at the place where the cat was asleep.
+It was the direction
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+with both numbers positive. The lowest point was at
+<span class="keep"><span class="tex">(1,-1)</span>,</span>
+with a minus sign. And in the plate itself there is no minus sign at
+all. Is that a coincidence, or does a plate without minus signs promise
+something?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Rayleigh quotient.</strong> For a real symmetric
+<span class="tex">n\times n</span>
+matrix
+<span class="tex">A</span>
+and
+<span class="keep"><span class="tex">\mathbf x\ne\mathbf 0</span>,</span>
+let
+<span class="keep"><span class="tex">R_A(\mathbf x)=\frac{\mathbf x^{\mathsf T}A\mathbf x}{\mathbf x^{\mathsf T}\mathbf x}</span>.</span>
+It is a weighted average of the eigenvalues
+<span class="keep"><span class="tex">\lambda_1\ge\lambda_2\ge\cdots\ge\lambda_n</span>.</span></p>
+<p><strong>Courant and Fischer.</strong> Here
+<span class="tex">S</span>
+runs over all subspaces of the given dimension, and
+<span class="tex">\mathbf x</span>
+over all vectors of
+<span class="tex">S</span>
+that are not
+<span class="keep"><span class="tex">\mathbf 0</span>:</span>
+</p>
+<div class="tex-d">\lambda_k=\max_{\dim S=k}\ \min_{\mathbf x\in S}R_A(\mathbf x)=\min_{\dim S=n-k+1}\ \max_{\mathbf x\in S}R_A(\mathbf x)</div>
+<p><strong>Weyl.</strong> If
+<span class="tex">E</span>
+is symmetric too, then
+<span class="tex">\lvert\lambda_k(A+E)-\lambda_k(A)\rvert\le\lVert E\rVert_2</span>
+for each
+<span class="keep"><span class="tex">k</span>.</span></p>
+<p><strong>Cauchy interlacing.</strong> Let
+<span class="tex">B</span>
+be real, symmetric and of size
+<span class="keep"><span class="tex">n\times n</span>,</span>
+and let
+<span class="tex">A</span>
+be
+<span class="tex">B</span>
+without row
+<span class="tex">i</span>
+and column
+<span class="keep"><span class="tex">i</span>.</span>
+Then
+</p>
+<div class="tex-d">\lambda_1(B)\ge\lambda_1(A)\ge\lambda_2(B)\ge\cdots\ge\lambda_{n-1}(A)\ge\lambda_n(B)</div>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\lambda_k(A)</span>
+is the
+<span class="tex">k</span>-th
+eigenvalue of
+<span class="tex">A</span>
+from above, and equal ones are counted one by one. “Max” over
+<span class="tex">S</span>
+and “min” over
+<span class="tex">\mathbf x</span>
+means: for each
+<span class="tex">S</span>
+find the least value, then take the largest of these.
+<span class="tex">\lVert E\rVert_2</span>
+is the norm that belongs to the length. For a symmetric
+<span class="tex">E</span>
+it is the largest size of an eigenvalue.</p>
+<p>Over the complex numbers all this holds for Hermitian matrices, those
+that stay the same if one exchanges rows and columns and takes
+conjugates. And for any real matrix
+<span class="tex">M</span>
+the square of the length of
+<span class="tex">M\mathbf x</span>
+is the height
+<span class="keep"><span class="tex">\mathbf x^{\mathsf T}M^{\mathsf T}M\mathbf x</span>.</span>
+So the longest answer to a push of length
+<span class="tex">1</span>
+is the root of the largest eigenvalue of
+<span class="keep"><span class="tex">M^{\mathsf T}M</span>,</span>
+as tale 13.1 said.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rayleigh quotient</td>
+<td>The height of a rim in each direction</td>
+<td>Ask a plate for a number</td>
+</tr>
+<tr>
+<td>Weighted average</td>
+<td>The cat on the highest point</td>
+<td>Find the largest and the least eigenvalue</td>
+</tr>
+<tr>
+<td>Courant and Fischer</td>
+<td>You choose the plane, your opponent the lowest point</td>
+<td>Reach the eigenvalues in the middle</td>
+</tr>
+<tr>
+<td>Weyl</td>
+<td>Dust that lifts each point a little</td>
+<td>Know that symmetric eigenvalues are steady</td>
+</tr>
+<tr>
+<td>Interlacing</td>
+<td>Each row in the gaps of the row above</td>
+<td>Learn from a piece of the plate</td>
+</tr>
+<tr>
+<td>No symmetry</td>
+<td>Height
+<span class="keep"><span class="tex">\frac12</span>,</span>
+eigenvalue 0</td>
+<td>Know where all this ends</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>The plate has the rows
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="keep"><span class="tex">1</span>.</span>
+Which heights do
+<span class="tex">(1,0)</span>
+and
+<span class="tex">(0.6,\,0.8)</span>
+give? What are the highest and the lowest one?</li>
+<li>A symmetric plate with three dials has the eigenvalues
+<span class="keep"><span class="tex">5</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">-1</span>.</span>
+One dial is covered. Where can the two new eigenvalues lie?</li>
+<li>Show that no number on the diagonal of a symmetric plate is larger
+than its largest eigenvalue.</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>At
+<span class="tex">(1,0)</span>
+the height is
+<span class="keep"><span class="tex">1</span>.</span>
+At
+<span class="tex">(0.6,\,0.8)</span>
+the answer of the plate is
+<span class="keep"><span class="tex">(2.2,\,2)</span>,</span>
+and the height is
+<span class="keep"><span class="tex">1.32+1.6=2.92</span>.</span>
+The eigenvectors are
+<span class="tex">(1,1)</span>
+with
+<span class="tex">3</span>
+and
+<span class="tex">(1,-1)</span>
+with
+<span class="keep"><span class="tex">-1</span>,</span>
+so the highest is
+<span class="tex">3</span>
+and the lowest
+<span class="keep"><span class="tex">-1</span>.</span></li>
+<li>The larger lies between
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">5</span>,</span>
+the smaller between
+<span class="tex">-1</span>
+and
+<span class="keep"><span class="tex">2</span>.</span></li>
+<li>The number in place
+<span class="tex">i</span>
+of the diagonal is the height at the push with
+<span class="tex">1</span>
+on dial
+<span class="tex">i</span>
+and
+<span class="tex">0</span>
+elsewhere, and no height is above the largest eigenvalue.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Two pages from a hotel.</strong> In 1992 Noam Nisan and Mario
+Szegedy made a conjecture about the sensitivity of Boolean functions,
+the building blocks of computer circuits. It stayed open for nearly
+thirty years. In 2018 it occurred to Hao Huang to use the interlacing
+theorem of Cauchy. In June 2019 he sat in a hotel in Madrid, writing a
+proposal for a grant, and saw that he only had to change the signs of
+some numbers in his matrix. His proof takes two pages.</p>
+<div class="source">
+<p>Source: Erica Klarreich, “Decades-Old Computer Science Conjecture
+Solved in Two Pages”, Quanta Magazine, 25 July 2019.</p>
+</div>
+<p><strong>A book with two names.</strong> Richard Courant worked on
+eigenvalues at Göttingen. In 1924 he published the “Methoden der
+mathematischen Physik”, jointly with David Hilbert. Courant was the sole
+author of the text. Hilbert’s share were his lecture notes, and by this
+time he took no more than a passing interest in the book that was being
+written under his name. Courant began a second volume the year after,
+with Friedrichs as his assistant.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Richard Courant”,
+MacTutor History of Mathematics, University of St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/13-04/">← 13.4 Circles in the Chalk</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/13-06/">13.6 No Minus Signs in Here →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

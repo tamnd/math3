@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ruler Goes through the Machine: Math 3.0 Tales</title>
+<meta name="description" content="The Ruler Goes through the Machine, a tale of Math 3.0. The Invisible Dimensions, chapter 8: A Ruler for Turning Numbers.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/08-05/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/08-05/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/08-05/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/08-05/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/08-05/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 8. A Ruler for Turning Numbers</p>
+<h1>The Ruler Goes through the Machine</h1>
+</header>
+<div class="motto">
+<p>I went in with length one and came out with length one. What happened
+in between is my own affair.</p>
+<p>An arrow, on arrival in Hall Three</p>
+</div>
+<p><em>Dear Ruler Maker, the arrow you sent us had length 1 on your bill
+and
+<span class="tex">\sqrt2</span>
+on our table. We do not pay for wood that we did not order. Hall
+Three.</em></p>
+<p>The ruler maker read the letter twice, and the second time aloud. She
+had measured that arrow herself, one evening, under both lamps. But
+between her bench and Hall Three every arrow goes through a transport
+machine, and nobody had ever looked at its plate. Alice went and copied
+it. Next to the machine stood a new one, which was still packed in
+straw, and she copied that plate as well:</p>
+<div class="tex-d">L=\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix},\qquad U=\frac15\begin{pmatrix}3&amp;4i\\4i&amp;3\end{pmatrix}.</div>
+<p>The old machine
+<span class="tex">L</span>
+looks quite harmless. The new one, with its fifths and its
+<span class="keep"><span class="tex">4i</span>,</span>
+looks as if nothing that goes in would come out whole.</p>
+<h2 id="four-arrows-on-a-journey">Four arrows on a journey</h2>
+<p>Alice sent four arrows through both machines. For the arrow
+<span class="tex">(2,i)</span>
+the new machine gives</p>
+<div class="tex-d">U\begin{pmatrix}2\\i\end{pmatrix}=\frac15\begin{pmatrix}6-4\\8i+3i\end{pmatrix}=\frac15\begin{pmatrix}2\\11i\end{pmatrix},</div>
+<p>and the square of its length is
+<span class="keep"><span class="tex">\frac{4+121}{25}=5</span>.</span>
+Before the journey it was
+<span class="tex">4+1=5</span>
+too.</p>
+<table>
+<thead>
+<tr>
+<th>Arrow</th>
+<th>Square of the length before</th>
+<th>after
+<span class="tex">L</span></th>
+<th>after
+<span class="tex">U</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(1,0)</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+</tr>
+<tr>
+<td><span class="tex">(0,1)</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">1</span></td>
+</tr>
+<tr>
+<td><span class="tex">(1,1)</span></td>
+<td><span class="tex">2</span></td>
+<td><span class="tex">5</span></td>
+<td><span class="tex">2</span></td>
+</tr>
+<tr>
+<td><span class="tex">(2,i)</span></td>
+<td><span class="tex">5</span></td>
+<td><span class="tex">6</span></td>
+<td><span class="tex">5</span></td>
+</tr>
+</tbody>
+</table>
+<p>So the old machine had stretched the wood. Whoever tests it with
+<span class="tex">(1,0)</span>
+alone finds nothing. And what about the new one? The table says nothing
+on a fifth arrow.</p>
+<figure>
+<img alt="Figure 1. The squares of the lengths of the four arrows. Each bar shows what the first dial gives and what the second dial gives." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 292' width='700' height='292' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESquares of the lengths before and after two machines%3C/title%3E%3Crect width='700' height='292' fill='%23fff'/%3E%3Cline x1='40' y1='232' x2='690' y2='232' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='32' y='237' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='40' y1='164' x2='690' y2='164' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='32' y='169' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='40' y1='96' x2='690' y2='96' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='32' y='101' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='40' y1='28' x2='690' y2='28' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='32' y='33' fill='%238a8a8a' text-anchor='end' font-size='14'%3E6%3C/text%3E%3Crect x='56' y='198' width='38' height='34' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='75' y='191' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='75' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebefore%3C/text%3E%3Crect x='102' y='198' width='38' height='34' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='121' y='191' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='121' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EL%3C/text%3E%3Crect x='148' y='219.76' width='38' height='12.24' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='148' y='198' width='38' height='21.76' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='167' y='191' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='167' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EU%3C/text%3E%3Ctext x='121' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(1, 0)%3C/text%3E%3Crect x='218' y='198' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='237' y='191' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='237' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebefore%3C/text%3E%3Crect x='264' y='198' width='38' height='34' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='264' y='164' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='283' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='283' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EL%3C/text%3E%3Crect x='310' y='210.24' width='38' height='21.76' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='310' y='198' width='38' height='12.24' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='329' y='191' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='329' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EU%3C/text%3E%3Ctext x='283' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(0, 1)%3C/text%3E%3Crect x='380' y='198' width='38' height='34' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='380' y='164' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='399' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='399' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebefore%3C/text%3E%3Crect x='426' y='96' width='38' height='136' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='426' y='62' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='445' y='55' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='445' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EL%3C/text%3E%3Crect x='472' y='198' width='38' height='34' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='472' y='164' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='491' y='157' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='491' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EU%3C/text%3E%3Ctext x='445' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(1, 1)%3C/text%3E%3Crect x='542' y='96' width='38' height='136' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='542' y='62' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='561' y='55' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='561' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebefore%3C/text%3E%3Crect x='588' y='62' width='38' height='170' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='588' y='28' width='38' height='34' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='607' y='21' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E6%3C/text%3E%3Ctext x='607' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EL%3C/text%3E%3Crect x='634' y='226.56' width='38' height='5.44' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Crect x='634' y='62' width='38' height='164.56' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='653' y='55' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E5%3C/text%3E%3Ctext x='653' y='250' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EU%3C/text%3E%3Ctext x='607' y='274' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(2, i)%3C/text%3E%3Cline x1='40' y1='232' x2='690' y2='232' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='60' y='12' width='14' height='14' rx='0' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='80' y='24' fill='%232b2b2b' text-anchor='start' font-size='15'%3Efirst dial%3C/text%3E%3Crect x='220' y='12' width='14' height='14' rx='0' fill='%23d9730d' fill-opacity='0.75'/%3E%3Ctext x='240' y='24' fill='%232b2b2b' text-anchor='start' font-size='15'%3Esecond dial%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The squares of the lengths of
+the four arrows. Each bar shows what the first dial gives and what the
+second dial gives.</figcaption>
+</figure>
+<h2 id="it-is-enough-to-look-at-the-plate">It is enough to look at the
+plate</h2>
+<p>An arrow
+<span class="tex">(a,b)</span>
+is
+<span class="tex">a</span>
+times the first rod and
+<span class="tex">b</span>
+times the second one. The machine sends the rods to the two columns
+<span class="tex">c_1</span>
+and
+<span class="tex">c_2</span>
+of its plate, and so
+<span class="tex">(a,b)</span>
+becomes
+<span class="keep"><span class="tex">ac_1+bc_2</span>.</span>
+Alice let the ruler loose on this sum. The square of the length of
+<span class="tex">ac_1+bc_2</span>
+is</p>
+<div class="tex-d">|a|^2\lVert c_1\rVert^2+2\operatorname{Re}\bigl(\bar a\,b\,\langle c_1,c_2\rangle\bigr)+|b|^2\lVert c_2\rVert^2,</div>
+<p>where
+<span class="tex">\operatorname{Re}</span>
+stands for the real part of a number. If both columns have length
+<span class="tex">1</span>
+and the ruler shows
+<span class="tex">0</span>
+between them, only
+<span class="tex">|a|^2+|b|^2</span>
+is left. This is the square of the length before the journey. So for a
+box with two dials, three measurements on the plate are enough for all
+arrows. With more dials the same sum has more terms. Then one measures
+the length of every column, and lays the ruler between every two
+columns.</p>
+<p>For
+<span class="tex">U</span>
+the columns are
+<span class="tex">\frac15(3,4i)</span>
+and
+<span class="keep"><span class="tex">\frac15(4i,3)</span>.</span>
+Their lengths are
+<span class="keep"><span class="tex">1</span>,</span>
+because
+<span class="keep"><span class="tex">9+16=25</span>.</span>
+Between them the ruler shows</p>
+<div class="tex-d">\tfrac1{25}\bigl(3\cdot4i+\overline{4i}\cdot3\bigr)=\tfrac1{25}(12i-12i)=0.</div>
+<p>Oliver had suggested a cheaper copy of the machine, without any
+<span class="keep"><span class="tex">i</span>:</span></p>
+<div class="tex-d">\frac15\begin{pmatrix}3&amp;4\\4&amp;3\end{pmatrix}.</div>
+<p>The columns still have length
+<span class="keep"><span class="tex">1</span>,</span>
+but the ruler shows
+<span class="tex">\frac{24}{25}</span>
+between them, and
+<span class="tex">(1,1)</span>
+comes out as
+<span class="keep"><span class="tex">\frac15(7,7)</span>.</span>
+The square of the length grows from
+<span class="tex">2</span>
+to
+<span class="keep"><span class="tex">\frac{98}{25}</span>.</span>
+With four positive numbers nothing can cancel between the columns.
+Something must turn the other way. In
+<span class="tex">U</span>
+the mirror and the
+<span class="tex">i</span>
+do this, and a minus sign can do it too: the rows
+<span class="tex">\frac15(3,-4)</span>
+and
+<span class="tex">\frac15(4,3)</span>
+also pass the test.</p>
+<table>
+
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Plate</th>
+<th>Length of
+<span class="tex">c_1</span></th>
+<th>Length of
+<span class="tex">c_2</span></th>
+<th><span class="tex">\langle c_1,c_2\rangle</span></th>
+<th>Keeps all lengths?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>old machine
+<span class="tex">L</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">\sqrt2</span></td>
+<td><span class="tex">1</span></td>
+<td>no</td>
+</tr>
+<tr>
+<td>cheap copy</td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">\frac{24}{25}</span></td>
+<td>no</td>
+</tr>
+<tr>
+<td>new machine
+<span class="tex">U</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">0</span></td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 2. The columns of the new machine are at right angles. Those of the cheap copy are not, although each has length 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 322' width='700' height='322' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe ruler between the two columns, for two plates%3C/title%3E%3Crect width='700' height='322' fill='%23fff'/%3E%3Ctext x='14' y='80' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe new%3C/text%3E%3Ctext x='14' y='100' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Emachine%3C/text%3E%3Crect x='142' y='48' width='170' height='92' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='188' cy='94' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='156' y1='94' x2='220' y2='94' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='188' y1='62' x2='188' y2='126' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='188' y1='94' x2='195.24' y2='94' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='203.6,94 194.24,98.21 194.24,89.79' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='188' cy='94' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='266' cy='94' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='234' y1='94' x2='298' y2='94' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='266' y1='62' x2='266' y2='126' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='266' y1='94' x2='266' y2='84.2' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='266,73.2 271.4,85.2 260.6,85.2' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='266' cy='94' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='227' y='162' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/5 %C2%B7 (3, 4i)%3C/text%3E%3Ctext x='227' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efirst column%3C/text%3E%3Crect x='334' y='48' width='170' height='92' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='380' cy='94' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='348' y1='94' x2='412' y2='94' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='380' y1='62' x2='380' y2='126' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='380' y1='94' x2='380' y2='84.2' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='380,73.2 385.4,85.2 374.6,85.2' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='380' cy='94' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='458' cy='94' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='426' y1='94' x2='490' y2='94' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='458' y1='62' x2='458' y2='126' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='458' y1='94' x2='465.24' y2='94' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='473.6,94 464.24,98.21 464.24,89.79' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='458' cy='94' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='419' y='162' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/5 %C2%B7 (4i, 3)%3C/text%3E%3Ctext x='419' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esecond column%3C/text%3E%3Ctext x='324' y='102' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E,%3C/text%3E%3Ctext x='526' y='100' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Ccircle cx='602' cy='94' r='42' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='560' y1='94' x2='644' y2='94' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='602' y1='52' x2='602' y2='136' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='602' cy='94' r='5' fill='%232a6fbb'/%3E%3Ccircle cx='602' cy='94' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='602' y='162' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='602' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe ruler shows%3C/text%3E%3Ctext x='14' y='224' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ethe cheap%3C/text%3E%3Ctext x='14' y='244' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ecopy%3C/text%3E%3Crect x='142' y='192' width='170' height='92' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='188' cy='238' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='156' y1='238' x2='220' y2='238' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='188' y1='206' x2='188' y2='270' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='188' y1='238' x2='195.24' y2='238' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='203.6,238 194.24,242.21 194.24,233.79' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='188' cy='238' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='266' cy='238' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='234' y1='238' x2='298' y2='238' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='266' y1='206' x2='266' y2='270' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='266' y1='238' x2='275.8' y2='238' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='286.8,238 274.8,243.4 274.8,232.6' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='266' cy='238' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='227' y='306' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/5 %C2%B7 (3, 4)%3C/text%3E%3Crect x='334' y='192' width='170' height='92' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='380' cy='238' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='348' y1='238' x2='412' y2='238' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='380' y1='206' x2='380' y2='270' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='380' y1='238' x2='389.8' y2='238' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='400.8,238 388.8,243.4 388.8,232.6' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='380' cy='238' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='458' cy='238' r='32' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='426' y1='238' x2='490' y2='238' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='458' y1='206' x2='458' y2='270' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='458' y1='238' x2='465.24' y2='238' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='473.6,238 464.24,242.21 464.24,233.79' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='458' cy='238' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='419' y='306' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1/5 %C2%B7 (4, 3)%3C/text%3E%3Ctext x='324' y='246' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E,%3C/text%3E%3Ctext x='526' y='244' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Ccircle cx='602' cy='238' r='42' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='560' y1='238' x2='644' y2='238' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='602' y1='196' x2='602' y2='280' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='602' y1='238' x2='621.72' y2='238' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='632.72,238 620.72,243.4 620.72,232.6' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='602' cy='238' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='602' y='306' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E24/25%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The columns of the new machine
+are at right angles. Those of the cheap copy are not, although each has
+length 1.</figcaption>
+</figure>
+<p>The three measurements are also necessary. If all lengths stay the
+same, then
+<span class="tex">(1,0)</span>
+and
+<span class="tex">(0,1)</span>
+say that the columns have length
+<span class="keep"><span class="tex">1</span>.</span>
+The arrow
+<span class="tex">(1,1)</span>
+says that the real part of
+<span class="tex">\langle c_1,c_2\rangle</span>
+is
+<span class="keep"><span class="tex">0</span>.</span>
+And
+<span class="tex">(1,i)</span>
+says the same of the real part of
+<span class="keep"><span class="tex">i\langle c_1,c_2\rangle</span>,</span>
+so the imaginary part is
+<span class="tex">0</span>
+as well.</p>
+<div class="verse">
+<p><strong>Before You Send It</strong></p>
+<div class="line-block">Don’t try the arrows one by one,<br>
+There always will be more.<br>
+Just lay the columns on the bench,<br>
+And ask, before the door:<br>
+<br>
+Has each the length of one? And then:<br>
+Do they stand square, these two?<br>
+If all three answers come out right,<br>
+Then all the wood goes through.</div>
+</div>
+<h2 id="the-whole-ruler-goes-through">The whole ruler goes through</h2>
+<p>A machine that changes no length changes nothing else that the ruler
+shows. For two arrows
+<span class="tex">w</span>
+and
+<span class="keep"><span class="tex">v</span>,</span>
+the polarization of 8.2 makes
+<span class="tex">4\langle w,v\rangle</span>
+from four lengths:</p>
+<div class="tex-d">\lVert w+v\rVert^2+i\lVert iw+v\rVert^2-\lVert-w+v\rVert^2-i\lVert-iw+v\rVert^2.</div>
+<p>For
+<span class="tex">Uw</span>
+and
+<span class="tex">Uv</span>
+it takes the lengths of
+<span class="keep"><span class="tex">Uw+Uv</span>,</span>
+<span class="tex">iUw+Uv</span>
+and so on. But these are
+<span class="keep"><span class="tex">U(w+v)</span>,</span>
+<span class="tex">U(iw+v)</span>
+and so on, and
+<span class="tex">U</span>
+changes no length. So the four numbers are the same, and with them the
+answer of the ruler:</p>
+<div class="tex-d">\langle Uw,Uv\rangle=\langle w,v\rangle\qquad\text{for all }w\text{ and }v.</div>
+<p>Right angles stay right angles, and rods come out as rods. Such a
+machine is called <strong>unitary</strong>. With two dials and only real
+numbers we know these machines from A1: they are the turns and the
+reflections. With more dials one machine can turn a pair of dials and
+reflect another dial at the same time.</p>
+<figure>
+<img alt="Figure 3. Two real machines and the circle of all arrows of length 1. The quarter turn keeps the circle, the old machine L makes an ellipse of it. The black arrow shows where (1, 0) goes, the orange one where (0, 1) goes." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 240' width='700' height='240' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EWhat two machines make of the circle of all arrows of length 1%3C/title%3E%3Crect width='700' height='240' fill='%23fff'/%3E%3Cline x1='8' y1='140' x2='200' y2='140' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='104' y1='56' x2='104' y2='224' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cellipse cx='104' cy='140' rx='52' ry='52' fill='none' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='6 5'/%3E%3Cpolygon points='156,140 155.84,135.92 155.36,131.87 154.56,127.86 153.45,123.93 152.04,120.1 150.33,116.39 148.34,112.83 146.07,109.44 143.54,106.23 140.77,103.23 137.77,100.46 134.56,97.93 131.17,95.66 127.61,93.67 123.9,91.96 120.07,90.55 116.14,89.44 112.13,88.64 108.08,88.16 104,88 99.92,88.16 95.87,88.64 91.86,89.44 87.93,90.55 84.1,91.96 80.39,93.67 76.83,95.66 73.44,97.93 70.23,100.46 67.23,103.23 64.46,106.23 61.93,109.44 59.66,112.83 57.67,116.39 55.96,120.1 54.55,123.93 53.44,127.86 52.64,131.87 52.16,135.92 52,140 52.16,144.08 52.64,148.13 53.44,152.14 54.55,156.07 55.96,159.9 57.67,163.61 59.66,167.17 61.93,170.56 64.46,173.77 67.23,176.77 70.23,179.54 73.44,182.07 76.83,184.34 80.39,186.33 84.1,188.04 87.93,189.45 91.86,190.56 95.87,191.36 99.92,191.84 104,192 108.08,191.84 112.13,191.36 116.14,190.56 120.07,189.45 123.9,188.04 127.61,186.33 131.17,184.34 134.56,182.07 137.77,179.54 140.77,176.77 143.54,173.77 146.07,170.56 148.34,167.17 150.33,163.61 152.04,159.9 153.45,156.07 154.56,152.14 155.36,148.13 155.84,144.08' fill='%232a6fbb' fill-opacity='0.14'/%3E%3Cpolyline points='156,140 155.84,135.92 155.36,131.87 154.56,127.86 153.45,123.93 152.04,120.1 150.33,116.39 148.34,112.83 146.07,109.44 143.54,106.23 140.77,103.23 137.77,100.46 134.56,97.93 131.17,95.66 127.61,93.67 123.9,91.96 120.07,90.55 116.14,89.44 112.13,88.64 108.08,88.16 104,88 99.92,88.16 95.87,88.64 91.86,89.44 87.93,90.55 84.1,91.96 80.39,93.67 76.83,95.66 73.44,97.93 70.23,100.46 67.23,103.23 64.46,106.23 61.93,109.44 59.66,112.83 57.67,116.39 55.96,120.1 54.55,123.93 53.44,127.86 52.64,131.87 52.16,135.92 52,140 52.16,144.08 52.64,148.13 53.44,152.14 54.55,156.07 55.96,159.9 57.67,163.61 59.66,167.17 61.93,170.56 64.46,173.77 67.23,176.77 70.23,179.54 73.44,182.07 76.83,184.34 80.39,186.33 84.1,188.04 87.93,189.45 91.86,190.56 95.87,191.36 99.92,191.84 104,192 108.08,191.84 112.13,191.36 116.14,190.56 120.07,189.45 123.9,188.04 127.61,186.33 131.17,184.34 134.56,182.07 137.77,179.54 140.77,176.77 143.54,173.77 146.07,170.56 148.34,167.17 150.33,163.61 152.04,159.9 153.45,156.07 154.56,152.14 155.36,148.13 155.84,144.08 156,140' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='104' y1='140' x2='146' y2='140' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='156,140 145,144.95 145,135.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='104' y1='140' x2='104' y2='98' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='104,88 108.95,99 99.05,99' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='104' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebefore%3C/text%3E%3Cline x1='246' y1='140' x2='438' y2='140' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='342' y1='56' x2='342' y2='224' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cellipse cx='342' cy='140' rx='52' ry='52' fill='none' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='6 5'/%3E%3Cpolygon points='342,88 337.92,88.16 333.87,88.64 329.86,89.44 325.93,90.55 322.1,91.96 318.39,93.67 314.83,95.66 311.44,97.93 308.23,100.46 305.23,103.23 302.46,106.23 299.93,109.44 297.66,112.83 295.67,116.39 293.96,120.1 292.55,123.93 291.44,127.86 290.64,131.87 290.16,135.92 290,140 290.16,144.08 290.64,148.13 291.44,152.14 292.55,156.07 293.96,159.9 295.67,163.61 297.66,167.17 299.93,170.56 302.46,173.77 305.23,176.77 308.23,179.54 311.44,182.07 314.83,184.34 318.39,186.33 322.1,188.04 325.93,189.45 329.86,190.56 333.87,191.36 337.92,191.84 342,192 346.08,191.84 350.13,191.36 354.14,190.56 358.07,189.45 361.9,188.04 365.61,186.33 369.17,184.34 372.56,182.07 375.77,179.54 378.77,176.77 381.54,173.77 384.07,170.56 386.34,167.17 388.33,163.61 390.04,159.9 391.45,156.07 392.56,152.14 393.36,148.13 393.84,144.08 394,140 393.84,135.92 393.36,131.87 392.56,127.86 391.45,123.93 390.04,120.1 388.33,116.39 386.34,112.83 384.07,109.44 381.54,106.23 378.77,103.23 375.77,100.46 372.56,97.93 369.17,95.66 365.61,93.67 361.9,91.96 358.07,90.55 354.14,89.44 350.13,88.64 346.08,88.16' fill='%232a6fbb' fill-opacity='0.14'/%3E%3Cpolyline points='342,88 337.92,88.16 333.87,88.64 329.86,89.44 325.93,90.55 322.1,91.96 318.39,93.67 314.83,95.66 311.44,97.93 308.23,100.46 305.23,103.23 302.46,106.23 299.93,109.44 297.66,112.83 295.67,116.39 293.96,120.1 292.55,123.93 291.44,127.86 290.64,131.87 290.16,135.92 290,140 290.16,144.08 290.64,148.13 291.44,152.14 292.55,156.07 293.96,159.9 295.67,163.61 297.66,167.17 299.93,170.56 302.46,173.77 305.23,176.77 308.23,179.54 311.44,182.07 314.83,184.34 318.39,186.33 322.1,188.04 325.93,189.45 329.86,190.56 333.87,191.36 337.92,191.84 342,192 346.08,191.84 350.13,191.36 354.14,190.56 358.07,189.45 361.9,188.04 365.61,186.33 369.17,184.34 372.56,182.07 375.77,179.54 378.77,176.77 381.54,173.77 384.07,170.56 386.34,167.17 388.33,163.61 390.04,159.9 391.45,156.07 392.56,152.14 393.36,148.13 393.84,144.08 394,140 393.84,135.92 393.36,131.87 392.56,127.86 391.45,123.93 390.04,120.1 388.33,116.39 386.34,112.83 384.07,109.44 381.54,106.23 378.77,103.23 375.77,100.46 372.56,97.93 369.17,95.66 365.61,93.67 361.9,91.96 358.07,90.55 354.14,89.44 350.13,88.64 346.08,88.16 342,88' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='342' y1='140' x2='342' y2='98' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='342,88 346.95,99 337.05,99' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='342' y1='140' x2='300' y2='140' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='290,140 301,135.05 301,144.95' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='342' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ea quarter turn%3C/text%3E%3Cline x1='484' y1='140' x2='676' y2='140' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='580' y1='56' x2='580' y2='224' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cellipse cx='580' cy='140' rx='52' ry='52' fill='none' stroke='%238a8a8a' stroke-width='1.5' stroke-dasharray='6 5'/%3E%3Cpolygon points='632,140 635.92,135.92 639.49,131.87 642.7,127.86 645.52,123.93 647.94,120.1 649.94,116.39 651.51,112.83 652.63,109.44 653.31,106.23 653.54,103.23 653.31,100.46 652.63,97.93 651.51,95.66 649.94,93.67 647.94,91.96 645.52,90.55 642.7,89.44 639.49,88.64 635.92,88.16 632,88 627.76,88.16 623.23,88.64 618.42,89.44 613.39,90.55 608.14,91.96 602.72,93.67 597.17,95.66 591.5,97.93 585.77,100.46 580,103.23 574.23,106.23 568.5,109.44 562.83,112.83 557.28,116.39 551.86,120.1 546.61,123.93 541.58,127.86 536.77,131.87 532.24,135.92 528,140 524.08,144.08 520.51,148.13 517.3,152.14 514.48,156.07 512.06,159.9 510.06,163.61 508.49,167.17 507.37,170.56 506.69,173.77 506.46,176.77 506.69,179.54 507.37,182.07 508.49,184.34 510.06,186.33 512.06,188.04 514.48,189.45 517.3,190.56 520.51,191.36 524.08,191.84 528,192 532.24,191.84 536.77,191.36 541.58,190.56 546.61,189.45 551.86,188.04 557.28,186.33 562.83,184.34 568.5,182.07 574.23,179.54 580,176.77 585.77,173.77 591.5,170.56 597.17,167.17 602.72,163.61 608.14,159.9 613.39,156.07 618.42,152.14 623.23,148.13 627.76,144.08' fill='%232a6fbb' fill-opacity='0.14'/%3E%3Cpolyline points='632,140 635.92,135.92 639.49,131.87 642.7,127.86 645.52,123.93 647.94,120.1 649.94,116.39 651.51,112.83 652.63,109.44 653.31,106.23 653.54,103.23 653.31,100.46 652.63,97.93 651.51,95.66 649.94,93.67 647.94,91.96 645.52,90.55 642.7,89.44 639.49,88.64 635.92,88.16 632,88 627.76,88.16 623.23,88.64 618.42,89.44 613.39,90.55 608.14,91.96 602.72,93.67 597.17,95.66 591.5,97.93 585.77,100.46 580,103.23 574.23,106.23 568.5,109.44 562.83,112.83 557.28,116.39 551.86,120.1 546.61,123.93 541.58,127.86 536.77,131.87 532.24,135.92 528,140 524.08,144.08 520.51,148.13 517.3,152.14 514.48,156.07 512.06,159.9 510.06,163.61 508.49,167.17 507.37,170.56 506.69,173.77 506.46,176.77 506.69,179.54 507.37,182.07 508.49,184.34 510.06,186.33 512.06,188.04 514.48,189.45 517.3,190.56 520.51,191.36 524.08,191.84 528,192 532.24,191.84 536.77,191.36 541.58,190.56 546.61,189.45 551.86,188.04 557.28,186.33 562.83,184.34 568.5,182.07 574.23,179.54 580,176.77 585.77,173.77 591.5,170.56 597.17,167.17 602.72,163.61 608.14,159.9 613.39,156.07 618.42,152.14 623.23,148.13 627.76,144.08 632,140' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='580' y1='140' x2='622' y2='140' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='632,140 621,144.95 621,135.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='580' y1='140' x2='624.93' y2='95.07' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='632,88 627.72,99.28 620.72,92.28' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='580' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe old machine L%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Two real machines and the
+circle of all arrows of length 1. The quarter turn keeps the circle, the
+old machine L makes an ellipse of it. The black arrow shows where (1, 0)
+goes, the orange one where (0, 1) goes.</figcaption>
+</figure>
+<p>Now the partner from 8.4 can help. It carries the left
+<span class="tex">U</span>
+over to the right, and the equation reads
+<span class="tex">\langle w,U^*Uv\rangle=\langle w,v\rangle</span>
+for all
+<span class="keep"><span class="tex">w</span>.</span>
+Two arrows that give the same number with every
+<span class="tex">w</span>
+are the same arrow. So
+<span class="keep"><span class="tex">U^*Uv=v</span>,</span>
+or for short</p>
+<div class="tex-d">U^*U=I,</div>
+<p>where
+<span class="tex">I</span>
+is the machine that does nothing. One can also read this backwards. If
+<span class="keep"><span class="tex">U^*U=I</span>,</span>
+then
+<span class="keep"><span class="tex">\langle Uv,Uv\rangle=\langle v,U^*Uv\rangle=\langle v,v\rangle</span>,</span>
+and no length changes. Here was the answer to Alice’s question from last
+time: a machine is undone by its partner if and only if it keeps all
+lengths. One does not have to solve equations for the way back. One
+turns the plate over and mirrors it, and the partner</p>
+<div class="tex-d">U^*=\frac15\begin{pmatrix}3&amp;-4i\\-4i&amp;3\end{pmatrix}</div>
+<p>makes
+<span class="tex">(2,i)</span>
+again of
+<span class="keep"><span class="tex">\frac15(2,11i)</span>.</span></p>
+<h2 id="where-the-numbers-of-such-a-machine-lie">Where the numbers of
+such a machine lie</h2>
+<p>Some arrows only get a factor in the machine. They are called
+eigenvectors, and the factor is the eigenvalue. For our
+<span class="tex">U</span>
+they are quickly found:</p>
+<div class="tex-d">U\begin{pmatrix}1\\1\end{pmatrix}=\frac{3+4i}5\begin{pmatrix}1\\1\end{pmatrix},\qquad U\begin{pmatrix}1\\-1\end{pmatrix}=\frac{3-4i}5\begin{pmatrix}1\\-1\end{pmatrix}.</div>
+<p>If
+<span class="keep"><span class="tex">Uv=\lambda v</span>,</span>
+then
+<span class="tex">v</span>
+comes out
+<span class="tex">|\lambda|</span>
+times as long. A unitary machine does not allow this, so
+<span class="keep"><span class="tex">|\lambda|=1</span>:</span>
+every eigenvalue lies on the circle of the numbers of size
+<span class="keep"><span class="tex">1</span>.</span>
+The factor can only turn the hands, all of them by the same angle. The
+quarter turn of the plane has no eigenvector with real numbers. On our
+boxes it has two:
+<span class="tex">(1,-i)</span>
+gets the factor
+<span class="keep"><span class="tex">i</span>,</span>
+and
+<span class="tex">(1,i)</span>
+gets
+<span class="keep"><span class="tex">-i</span>.</span></p>
+<figure>
+<img alt="Figure 4. The eigenvalues of U and of the quarter turn. All of them lie on the circle of the numbers of size 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 316' width='700' height='316' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EEigenvalues on the circle of the numbers of size 1%3C/title%3E%3Crect width='700' height='316' fill='%23fff'/%3E%3Cline x1='232' y1='158' x2='479' y2='158' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='486,158 478,161.6 478,154.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='350' y1='276' x2='350' y2='29' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='350,22 353.6,30 346.4,30' fill='%238a8a8a' fill-opacity='1'/%3E%3Cellipse cx='350' cy='158' rx='118' ry='118' fill='none' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='350' y1='158' x2='420.8' y2='63.6' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='420.8' cy='63.6' r='7' fill='%232a6fbb'/%3E%3Ctext x='434.8' y='57.6' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3E(3 + 4i)/5%3C/text%3E%3Cline x1='350' y1='158' x2='420.8' y2='252.4' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='420.8' cy='252.4' r='7' fill='%232a6fbb'/%3E%3Ctext x='434.8' y='270.4' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3E(3 %E2%88%92 4i)/5%3C/text%3E%3Cline x1='350' y1='158' x2='350' y2='40' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='40' r='7' fill='%23d9730d'/%3E%3Ctext x='336' y='34' fill='%232b2b2b' text-anchor='end' font-size='17' font-weight='600'%3Ei%3C/text%3E%3Cline x1='350' y1='158' x2='350' y2='276' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='350' cy='276' r='7' fill='%23d9730d'/%3E%3Ctext x='336' y='294' fill='%232b2b2b' text-anchor='end' font-size='17' font-weight='600'%3E%E2%88%92i%3C/text%3E%3Ctext x='486' y='148' fill='%232b2b2b' text-anchor='start' font-size='16'%3E1%3C/text%3E%3Ctext x='218' y='180' fill='%232b2b2b' text-anchor='end' font-size='16'%3E%E2%88%921%3C/text%3E%3Cline x1='255.6' y1='87.2' x2='210' y2='70' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='204' y='74' fill='%232b2b2b' text-anchor='end' font-size='16'%3Esize 1%3C/text%3E%3Ctext x='338' y='177' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The eigenvalues of U and of the
+quarter turn. All of them lie on the circle of the numbers of size
+1.</figcaption>
+</figure>
+<p>And look at the two eigenvectors:
+<span class="tex">(1,1)</span>
+and
+<span class="tex">(1,-1)</span>
+are orthogonal. They had to be. If
+<span class="tex">Uw=\lambda w</span>
+and
+<span class="keep"><span class="tex">Uv=\mu v</span>,</span>
+with two different numbers (the Greek letters are called lambda and mu),
+then the ruler shows</p>
+<div class="tex-d">\langle w,v\rangle=\langle Uw,Uv\rangle=\bar\lambda\mu\,\langle w,v\rangle.</div>
+<p>Because
+<span class="keep"><span class="tex">|\lambda|=1</span>,</span>
+<span class="keep"><span class="tex">\bar\lambda=\frac1\lambda</span>.</span>
+So
+<span class="tex">\bar\lambda\mu=\frac\mu\lambda</span>
+is not
+<span class="keep"><span class="tex">1</span>,</span>
+and only
+<span class="tex">\langle w,v\rangle=0</span>
+remains.</p>
+<p>Cut to length
+<span class="keep"><span class="tex">1</span>,</span>
+these two arrows are new rods. Let them be the columns of a plate
+<span class="keep"><span class="tex">P</span>.</span>
+Then
+<span class="tex">P</span>
+turns the coordinates in the new rods into the numbers on the dials. Its
+columns are rods, so
+<span class="tex">P</span>
+is unitary, and
+<span class="tex">P^*</span>
+goes the way back. What does the plate of
+<span class="tex">U</span>
+look like for somebody who counts in the new rods? He goes from his
+coordinates to the dials, lets the machine run, and goes back:</p>
+<div class="tex-d">P^*UP=\frac15\begin{pmatrix}3+4i&amp;0\\0&amp;3-4i\end{pmatrix},\qquad P=\frac1{\sqrt2}\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}.</div>
+<p>In these rods the machine multiplies each coordinate by one number
+and mixes nothing.</p>
+<h2 id="two-dials-that-come-back">Two dials that come back</h2>
+<p>The new machine passed, and it came out of the straw. Oliver thought
+of a test without a ruler: let the machine run until everything is back.
+He tried it on dials 5 to 8 of Number Eight, the machine with eight
+dials from 8.4. At each beat dials 5 and 6 make a quarter turn,
+<span class="tex">(a,b)</span>
+becomes
+<span class="keep"><span class="tex">(-b,a)</span>.</span>
+On dials 7 and 8
+<span class="tex">(a,b)</span>
+becomes
+<span class="keep"><span class="tex">(-b,\ a-b)</span>.</span>
+After four beats the first pair is back at the start, and the second
+pair after three.</p>
+<p>“What always comes back must be all right,” said Oliver. Alice asked
+him to measure on the way.</p>
+<figure>
+<img alt="Figure 5. Squares of the lengths, starting from (1, 1). Below each bar stands the arrow after this beat. Dials 5 and 6 are back after four beats, dials 7 and 8 after three." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 258' width='700' height='258' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESquares of the lengths during four beats of Number Eight%3C/title%3E%3Crect width='700' height='258' fill='%23fff'/%3E%3Ctext x='350' y='22' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Esquare of the length%3C/text%3E%3Ctext x='176' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Edials 5 and 6%3C/text%3E%3Cline x1='14' y1='196' x2='338' y2='196' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='48' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E(1, 1)%3C/text%3E%3Crect x='27' y='92' width='42' height='104' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Ctext x='48' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='48' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 0%3C/text%3E%3Ctext x='112' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(%E2%88%921, 1)%3C/text%3E%3Crect x='91' y='92' width='42' height='104' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Ctext x='112' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='112' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 1%3C/text%3E%3Ctext x='176' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(%E2%88%921, %E2%88%921)%3C/text%3E%3Crect x='155' y='92' width='42' height='104' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Ctext x='176' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='176' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 2%3C/text%3E%3Ctext x='240' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(1, %E2%88%921)%3C/text%3E%3Crect x='219' y='92' width='42' height='104' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Ctext x='240' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='240' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 3%3C/text%3E%3Ctext x='304' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E(1, 1)%3C/text%3E%3Crect x='283' y='92' width='42' height='104' rx='0' fill='%232a6fbb' fill-opacity='0.7'/%3E%3Ctext x='304' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='304' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 4%3C/text%3E%3Ctext x='524' y='52' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Edials 7 and 8%3C/text%3E%3Cline x1='362' y1='196' x2='686' y2='196' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='396' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E(1, 1)%3C/text%3E%3Crect x='375' y='92' width='42' height='104' rx='0' fill='%23d9730d' fill-opacity='0.7'/%3E%3Ctext x='396' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='396' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 0%3C/text%3E%3Ctext x='460' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(%E2%88%921, 0)%3C/text%3E%3Crect x='439' y='144' width='42' height='52' rx='0' fill='%23d9730d' fill-opacity='0.7'/%3E%3Ctext x='460' y='137' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='460' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 1%3C/text%3E%3Ctext x='524' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(0, %E2%88%921)%3C/text%3E%3Crect x='503' y='144' width='42' height='52' rx='0' fill='%23d9730d' fill-opacity='0.7'/%3E%3Ctext x='524' y='137' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='524' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 2%3C/text%3E%3Ctext x='588' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E(1, 1)%3C/text%3E%3Crect x='567' y='92' width='42' height='104' rx='0' fill='%23d9730d' fill-opacity='0.7'/%3E%3Ctext x='588' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='588' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 3%3C/text%3E%3Ctext x='652' y='238' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(%E2%88%921, 0)%3C/text%3E%3Crect x='631' y='144' width='42' height='52' rx='0' fill='%23d9730d' fill-opacity='0.7'/%3E%3Ctext x='652' y='137' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ctext x='652' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebeat 4%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Squares of the lengths,
+starting from (1, 1). Below each bar stands the arrow after this beat.
+Dials 5 and 6 are back after four beats, dials 7 and 8 after
+three.</figcaption>
+</figure>
+<p>The second pair does come back after three beats, but on the way the
+arrow is shorter. The plate has the column
+<span class="keep"><span class="tex">(-1,-1)</span>,</span>
+and its length is
+<span class="keep"><span class="tex">\sqrt2</span>.</span>
+Even its eigenvalues lie on the circle. After three beats each
+eigenvector is back, so the third power of its factor is
+<span class="keep"><span class="tex">1</span>,</span>
+and then the factor has the size
+<span class="keep"><span class="tex">1</span>.</span>
+So a machine whose eigenvalues all lie on the circle can still change
+lengths.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From a letter of complaint to dials that come back." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe steps of the tale%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA complaint%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1 became %E2%88%9A2%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThree measurements%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ecolumns tell it all%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe ruler agrees%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Elengths, then angles%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe way back%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe partner undoes it%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFactors of size 1%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethey turn the hands%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDials that come back%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eand yet not unitary%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From a letter of complaint to
+dials that come back.</figcaption>
+</figure>
+<p>The ruler maker answered Hall Three. She wrote that the wood was a
+present, and that from now on everything would travel through the
+machine with the
+<span class="keep"><span class="tex">4i</span>.</span></p>
+<div class="verse">
+<p><strong>The Transport Machine</strong></p>
+<div class="line-block">It turns the hands, it mixes them,<br>
+As if it did not care,<br>
+And yet the ruler on its bench<br>
+Finds every length still there.<br>
+<br>
+And should you want your arrow back,<br>
+The partner knows the way.<br>
+It puts each hand back where it stood<br>
+When it was sent away.</div>
+</div>
+<p>One plate was left over in the straw, and there was an
+<span class="tex">i</span>
+in it. Alice turned it over, mirrored it, and it was the same plate as
+before. What does a machine do that is its own partner?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Unitary operator.</strong> Let
+<span class="tex">U</span>
+be an operator on a complex inner product space
+<span class="tex">V</span>
+of finite dimension. The following statements say the same, and then
+<span class="tex">U</span>
+is called unitary:</p>
+<ol>
+<li><span class="tex">\langle Uw,Uv\rangle=\langle w,v\rangle</span>
+for all
+<span class="tex">v,w</span>
+in
+<span class="keep"><span class="tex">V</span>;</span></li>
+<li><span class="tex">\lVert Uv\rVert=\lVert v\rVert</span>
+for all
+<span class="tex">v</span>
+in
+<span class="keep"><span class="tex">V</span>;</span></li>
+<li><span class="keep"><span class="tex">U^*U=I</span>,</span>
+that is,
+<span class="keep"><span class="tex">U^{-1}=U^*</span>;</span></li>
+<li><span class="tex">U</span>
+sends every orthonormal basis to an orthonormal basis;</li>
+<li>in an orthonormal basis the columns of the matrix of
+<span class="tex">U</span>
+are orthonormal.</li>
+</ol>
+<p><strong>Eigenvalues.</strong> Every eigenvalue of a unitary operator
+satisfies
+<span class="keep"><span class="tex">|\lambda|=1</span>,</span>
+and eigenvectors for different eigenvalues are orthogonal.</p>
+<p><strong>New axes.</strong> If one passes from one orthonormal basis
+to another, the matrix
+<span class="tex">A</span>
+of an operator becomes
+<span class="tex">P^*AP</span>
+with a unitary matrix
+<span class="keep"><span class="tex">P</span>.</span></p>
+</blockquote>
+<p>An operator is a linear map from a space to itself.
+<span class="tex">I</span>
+is the identity and
+<span class="tex">U^{-1}</span>
+the inverse map. In test 3 the equation
+<span class="tex">U^*U=I</span>
+is enough, because in finite dimension a map that loses no vector can be
+inverted. In the last statement the columns of
+<span class="tex">P</span>
+are the new basis vectors, written in the old axes. If two unitary
+machines run one after the other, the result is unitary, because no
+length changes on either journey.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unitary</td>
+<td>The ruler shows the same before and after the journey</td>
+<td>Machines that keep lengths and right angles</td>
+</tr>
+<tr>
+<td>Test of the columns</td>
+<td>For two dials, three measurements on the plate</td>
+<td>Decide it for all arrows at once</td>
+</tr>
+<tr>
+<td><span class="tex">U^*U=I</span></td>
+<td>The partner walks the way back</td>
+<td>An inverse without solving equations</td>
+</tr>
+<tr>
+<td><span class="tex">\lvert\lambda\rvert=1</span></td>
+<td>The factor only turns the hands</td>
+<td>Where eigenvalues can lie</td>
+</tr>
+<tr>
+<td>New axes
+<span class="tex">P^*AP</span></td>
+<td>To the dials, through the machine, and back</td>
+<td>The plate for other rods</td>
+</tr>
+<tr>
+<td>Dials 7 and 8</td>
+<td>They come back, but not with the same length</td>
+<td>Coming back is not enough</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A plate has the rows
+<span class="tex">(1,i)</span>
+and
+<span class="keep"><span class="tex">(i,1)</span>.</span>
+By which positive number must one divide it to make it unitary?</li>
+<li>For which numbers
+<span class="tex">c</span>
+is the machine “multiply by
+<span class="keep"><span class="tex">c</span>”</span>
+unitary?</li>
+<li>A machine multiplies the first dial by
+<span class="tex">i</span>
+and the second by
+<span class="keep"><span class="tex">-1</span>.</span>
+Is it unitary? What are its eigenvalues, and after how many beats is
+every arrow back?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>By
+<span class="keep"><span class="tex">\sqrt2</span>.</span>
+Both columns have length
+<span class="keep"><span class="tex">\sqrt2</span>,</span>
+and between them the ruler shows
+<span class="keep"><span class="tex">1\cdot i+(-i)\cdot1=0</span>.</span></li>
+<li>For the numbers with
+<span class="keep"><span class="tex">|c|=1</span>,</span>
+because the length of
+<span class="tex">cv</span>
+is
+<span class="tex">|c|</span>
+times the length of
+<span class="keep"><span class="tex">v</span>.</span></li>
+<li>Yes: the columns are
+<span class="tex">(i,0)</span>
+and
+<span class="keep"><span class="tex">(0,-1)</span>,</span>
+both have length
+<span class="keep"><span class="tex">1</span>,</span>
+and they are orthogonal. The eigenvalues are
+<span class="tex">i</span>
+and
+<span class="keep"><span class="tex">-1</span>.</span>
+After four beats every arrow is back, because
+<span class="tex">i^4=1</span>
+and
+<span class="keep"><span class="tex">(-1)^4=1</span>,</span>
+and earlier
+<span class="tex">i</span>
+is not yet at
+<span class="keep"><span class="tex">1</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Where the name comes from.</strong> According to C. C.
+MacDuffee’s book on matrices of 1933, Alfred Loewy introduced the term
+“unitary matrix”. He did it in a paper of 1900 on families of real
+quadratic forms and of Hermitian forms. The plates of Hermitian forms
+are the subject of our next tale.</p>
+<div class="source">
+<p>Source: Jeff Miller and contributors, “Earliest Known Uses of Some of
+the Words of Mathematics (U)”, MacTutor History of Mathematics
+Archive.</p>
+</div>
+<p><strong>Alfred Loewy (1873 to 1935).</strong> He taught at the
+University of Freiburg from 1897. By 1916 he had lost the sight of one
+eye, and after a failed operation in 1928 he was blind. He went on
+teaching. In 1933 he was forced to retire, because the new Civil Service
+Law in Germany removed Jewish teachers from the universities. He died in
+Freiburg two years later.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Alfred Loewy”, MacTutor
+History of Mathematics Archive.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/08-04/">← 8.4 The Same Push from the Other Side</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/08-06/">8.6 A Plate with i in It →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

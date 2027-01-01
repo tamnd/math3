@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Never More Than Eight: Math 3.0 Tales</title>
-<meta name="description" content="Never More Than Eight, a tale of Math 3.0. The Invisible Dimensions, chapter 5: The Shortest Way to Silence.">
+<title>The Shortcut on the Blackboard: Math 3.0 Tales</title>
+<meta name="description" content="The Shortcut on the Blackboard, a tale of Math 3.0. The Invisible Dimensions, chapter 5: The Shortest Way to Silence.">
 <meta name="author" content="Duc-Tam Nguyen">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="/katex/katex.css">
 <link rel="stylesheet" href="/css/math3.css">
 <link rel="stylesheet" href="/css/tales.css">
-<script src="/tales/js/tales.js" defer></script>
-<script src="/tales/js/A2/05-04.js" defer></script>
+
 </head>
 <body class="tale-page">
 <a class="skip" href="#main">Skip to the content</a>
@@ -37,448 +36,547 @@
 <article class="tale undergraduate">
 <header>
 <p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 5. The Shortest Way to Silence</p>
-<h1>Never More Than Eight</h1>
+<h1>The Shortcut on the Blackboard</h1>
 </header>
-<div class="sofar">
-<p><strong>The story so far.</strong> Number Eight is never quiet, but
-seven of her beats and a little adding give nought. The recipe is
-<em>t</em>⁷ + <em>t</em>⁶ + 2<em>t</em>⁵ + <em>t</em>⁴ + <em>t</em>³.
-Ninety-three strokes are left on the brake lever. The riddle on the door
-begins with the words “Wherever you start”, and the children have tried
-one start.</p>
+<div class="motto">
+<p>Please do not hang anything here. The last thing was wrong, and it
+left a hole.</p>
+<p>Notice beside a nail in the drawing office</p>
 </div>
-<p>“Eight,” said Oliver at breakfast. “It’s enough to try eight starts.
-One dial at 1 and the others at nought, and then the next dial. All the
-others are mixtures of those.”</p>
-<p>“And for each start eight turns, to be sure,” said Alice. “That’s
-sixty-four.”</p>
-<p>“And we’ve ninety-three.”</p>
-<p>“Then you have twenty-nine,” said Dunmirra, “and I have two people
-without hands.”</p>
-<p>Oliver put his hands under the table. “And then we’ve got eight
-recipes,” he said more slowly. “One for each start. And we must do them
-one after the other, so that everything is quiet. If each has eight
-beats, it gets sixty-four beats long.”</p>
-<p>“It comes to sixty-four the other way as well,” said Alice. She had
-written it on the edge of the newspaper. “If a recipe is good for all
-starts, then it makes a plate out of nothing but noughts. Our plate has
-sixty-four numbers. That’s sixty-four things that must come out right at
-once.”</p>
-<p>It was the twenty-sixth of December. A recipe with sixty-four jars.
-The professor passed the bread, and nobody took any.</p>
-<h2 id="something-from-the-sail-loft">Something from the sail loft</h2>
-<p>It was Oliver who thought of the sail loft. In the summer they had
-stood there in front of a crooked board, and they had taken away a
-number from it until a square went flat. Out of that had come a recipe,
-with a square in front. It had been good for finding roads.</p>
-<p>“What was it <em>made</em> of?” he asked. “Of the board! It had two
-rows, and the recipe had two beats. So for eight rows it would have
-eight.”</p>
-<p>“That was a recipe for numbers,” said Alice.</p>
-<p>“We put a machine into a recipe four days ago. Why not this one? Why
-not the machine into her <em>own</em> recipe?”</p>
-<p>Dunmirra put the lid with two dials on the trainer and took a plate
-from the drawer without choosing. Alice took <em>t</em> away from the
-two numbers on the slope and worked out the square.</p>
-<div class="tex-d">\begin{gathered}A=\begin{bmatrix}2&amp;1\\1&amp;1\end{bmatrix}\\[4pt](2-t)(1-t)-1\cdot1=t^2-3t+1\end{gathered}</div>
-<p>Then Oliver cranked, with one finger. Two turns from the start 1, 0.
-Two turns from the start 0, 1.</p>
+<p>Oliver’s proof fitted on one line of the blackboard, and so he had
+put a golden frame around the blackboard. He carried it into the drawing
+office under his arm and asked for a hammer and a nail.</p>
+<p>The day before, he had wondered if a recipe that silences a machine
+can be read off its plate. Now he had one. It was an old friend from A1:
+the characteristic polynomial, which A1 used in Chapter 8 to find
+eigenvalues. The machine on the table had two dials and this plate:</p>
+<div class="tex-d">A=\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}</div>
+<p>The plate
+<span class="tex">xI</span>
+has
+<span class="tex">x</span>
+twice on the main diagonal and 0 beside it. Take
+<span class="tex">A</span>
+away from it:</p>
+<div class="tex-d">xI-A=\begin{pmatrix}x-1&amp;-2\\-3&amp;x-4\end{pmatrix}</div>
+<p>The recipe is the determinant of this plate. For two dials that is
+one diagonal product minus the other:</p>
+<div class="tex-d">\det(xI-A)=(x-1)(x-4)-(-2)(-3)=x^2-5x-2</div>
+<p>Alice put the machine in. Two beats are
+<span class="keep"><span class="tex">A^2</span>.</span>
+If the recipe is silent,
+<span class="tex">A^2</span>
+must be equal to
+<span class="keep"><span class="tex">5A+2I</span>.</span>
+She computed the four entries on both sides.</p>
 <table>
 <thead>
 <tr>
-<th>Start</th>
-<th>slip 0</th>
-<th>slip 1</th>
-<th>slip 2</th>
+<th>Entry</th>
+<th><span class="tex">A^2</span></th>
+<th><span class="tex">5A+2I</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1, 0</td>
-<td>1, 0</td>
-<td>2, 1</td>
-<td>5, 3</td>
+<td>row 1, column 1</td>
+<td><span class="tex">1\cdot1+2\cdot3=7</span></td>
+<td><span class="tex">5\cdot1+2=7</span></td>
 </tr>
 <tr>
-<td>0, 1</td>
-<td>0, 1</td>
-<td>1, 1</td>
-<td>3, 2</td>
+<td>row 1, column 2</td>
+<td><span class="tex">1\cdot2+2\cdot4=10</span></td>
+<td><span class="tex">5\cdot2=10</span></td>
+</tr>
+<tr>
+<td>row 2, column 1</td>
+<td><span class="tex">3\cdot1+4\cdot3=15</span></td>
+<td><span class="tex">5\cdot3=15</span></td>
+</tr>
+<tr>
+<td>row 2, column 2</td>
+<td><span class="tex">3\cdot2+4\cdot4=22</span></td>
+<td><span class="tex">5\cdot4+2=22</span></td>
 </tr>
 </tbody>
 </table>
-<p>Stop here for a moment, and do it for him. Take slip 2, take away
-three times slip 1, and add slip 0. What comes out in the first row, and
-what in the second? And was it the plate, or was it luck?</p>
-<div id="two-numbers" class="play">
-<p><img alt="The plate 2, 1, 1, 1 goes into the recipe t² less so many t plus a number. The two numbers are question marks. On the right all four windows show nought" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 240' width='460' height='240' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThe plate 2, 1, 1, 1 goes into the recipe t%C2%B2 less so many t plus a number. The two numbers are question marks. On the right all four windows show nought%3C/title%3E%3Crect width='460' height='240' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='460.0' height='240.0' fill='%23f6f1e3' /%3E%3Crect x='30.0' y='50.0' width='132.0' height='132.0' fill='%23c9ced3' rx='6' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='37.0' y='57.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='63.0' y='92.1' font-size='26' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Crect x='103.0' y='57.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='129.0' y='92.1' font-size='26' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='37.0' y='123.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='63.0' y='158.1' font-size='26' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='103.0' y='123.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='129.0' y='158.1' font-size='26' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Cline x1='176.0' y1='116.0' x2='266.4' y2='116.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='276.0,116.0 265.0,111.1 265.0,120.9' fill='%233b3a36'/%3E%3Ctext x='226.0' y='98.0' font-size='21' fill='%23c2410c' text-anchor='middle' font-weight='700'%3Et%C2%B2 %E2%88%92 ?t + ?%3C/text%3E%3Crect x='294.0' y='50.0' width='132.0' height='132.0' fill='%23c9ced3' rx='6' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='301.0' y='57.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='327.0' y='92.1' font-size='26' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='367.0' y='57.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='393.0' y='92.1' font-size='26' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='301.0' y='123.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='327.0' y='158.1' font-size='26' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='367.0' y='123.0' width='52.0' height='52.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='393.0' y='158.1' font-size='26' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3C/svg%3E"></p>
-<p><strong>Two numbers for a plate.</strong> Choose the two numbers of
-the recipe until all four windows show nought. Can you read them off the
-plate before you begin? The last job saves you ten turns. On paper: work
-out the plate for two beats, and then compare window by window.</p>
-</div>
-<p>“Nought and nought,” said Oliver. “Nought and nought!”</p>
-<p>They tried four more plates before lunch. It came out each time. The
-three was the sum of the two numbers on the slope, and the one was the
-size of the square. “But four plates aren’t all plates,” said Alice, and
-Oliver said that he knew that, thank you, and went away with a piece of
-chalk.</p>
-<h2 id="one-line">One line</h2>
-<p>He came to supper late, and he did not sit down.</p>
-<p>“I have it,” he said. “For all plates. For eight dials, for eighty.
-It’s one line. You must come and see it.”</p>
-<p>He had written it on the iron door of the crank house, as high as he
-could reach.</p>
-<div class="tex-d">\det(A\cdot I-A)=\det(0)=0</div>
-<p>“The recipe is the square of <em>t</em> less the plate,” he said.
-“Yes? With <em>t</em> on the slope. And now I put the machine in where
-<em>t</em> is. The machine less the machine. That’s nothing, and nothing
-has no square. Finished!” He made a bow. Under it he had written his
-name and the date.</p>
-<p>The professor looked at the line for a long time. Then he asked if
-there was any soup left. Oliver took this for praise.</p>
+<p>The hummer was silent. Nobody had looked for a mixture among five
+plates, and nobody had given a single push. And Oliver had no doubt that
+it works for each plate, because the proof was on the blackboard.</p>
 <figure>
-<img alt="Figure 1. The evening of the twenty-sixth. Oliver has proved it in one line. Euclid has turned his back on it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 430' width='760' height='430' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThe iron door of the crank house. High up on it is written in chalk det(A %C2%B7 I %E2%88%92 A) = det(0) = 0, underlined, and below it Oliver, 26. 12. Oliver points up at it. Dunmirra and the professor stand on the left, Alice on the right. The cat sits in front of the door and looks away from the line%3C/title%3E%3Crect width='760' height='430' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='760.0' height='430.0' fill='%235b463e' /%3E%3Crect x='0.0' y='372.0' width='760.0' height='58.0' fill='%232f343b' /%3E%3Cline x1='0.0' y1='28.0' x2='760.0' y2='28.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='62.0' x2='760.0' y2='62.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='96.0' x2='760.0' y2='96.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='130.0' x2='760.0' y2='130.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='164.0' x2='760.0' y2='164.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='198.0' x2='760.0' y2='198.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='232.0' x2='760.0' y2='232.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='266.0' x2='760.0' y2='266.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='300.0' x2='760.0' y2='300.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='334.0' x2='760.0' y2='334.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='368.0' x2='760.0' y2='368.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Crect x='196.0' y='30.0' width='392.0' height='342.0' fill='%236d7680' rx='8' stroke='%233b3a36' stroke-width='5'/%3E%3Crect x='212.0' y='46.0' width='360.0' height='326.0' fill='%2359626b' stroke='%233b3a36' stroke-width='1.6'/%3E%3Ccircle cx='204.0' cy='50.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='90.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='130.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='170.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='210.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='250.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='290.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='204.0' cy='330.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='50.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='90.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='130.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='170.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='210.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='250.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='290.0' r='3.6' fill='%233b3a36' /%3E%3Ccircle cx='580.0' cy='330.0' r='3.6' fill='%233b3a36' /%3E%3Ctext x='392.0' y='122.0' font-size='27' fill='%23fffdf7' text-anchor='middle' font-weight='700'%3Edet(A %C2%B7 I %E2%88%92 A) = det(0) = 0%3C/text%3E%3Cline x1='240.0' y1='140.0' x2='546.0' y2='137.0' stroke='%23fffdf7' stroke-width='2.6' stroke-linecap='round' /%3E%3Ctext x='496.0' y='172.0' font-size='19' fill='%23fffdf7' text-anchor='middle' font-style='italic' transform='rotate(-4 496 172)'%3EOliver, 26. 12.%3C/text%3E%3Crect x='552.0' y='218.0' width='12.0' height='46.0' fill='%233b3a36' rx='5'/%3E%3Cg transform='translate(300 376) scale(1.12 1.12)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-106.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-106.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-106.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='334.0' y='236.0' width='16.0' height='7.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1' transform='rotate(-50 340 240)'/%3E%3Cg transform='translate(60 376) scale(1.05 1.05)'%3E%3Cpath d='M-6 -26.1 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -26.1 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -122.0 L11 -122.0 L15 -22.1 L-15 -22.1 Z' fill='%234b5a52' stroke='%234b5a52' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-116.0' x2='36.2' y2='-85.8' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-116.0' x2='36.2' y2='-85.8' stroke='%234b5a52' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='36.2' cy='-85.8' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-141.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -108.0 L12 -108.0 L15 -23.1 L-5 -23.1 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-159.0' r='8' fill='%233b3a36'/%3E%3Cpath d='M-15.5 -136.0 C-20 -159.0 12 -165.0 15 -146.0 C6 -148.0 -5 -149.0 -15.5 -136.0 Z' fill='%233b3a36'/%3E%3Ccircle cx='4' cy='-142.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-142.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -135.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(146 376) scale(1.08 1.08)'%3E%3Cpath d='M-6 -24.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -24.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -110.0 L11 -110.0 L15 -20.4 L-15 -20.4 Z' fill='%236b5b8c' stroke='%236b5b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='3' y1='-110.0' x2='4' y2='-20.4' stroke='%23fff' stroke-width='1.5' opacity='.6'/%3E%3Cline x1='7' y1='-104.0' x2='46.5' y2='-118.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-104.0' x2='46.5' y2='-118.4' stroke='%236b5b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='46.5' cy='-118.4' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-129.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-15 -123.0 C-26 -127.0 -24 -141.0 -15 -141.0 C-10 -151.0 4 -149.0 6 -143.0 C0 -139.0 -8 -137.0 -15 -123.0 Z' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Cpath d='M2 -122.0 q6 -4 12 1 q-6 3 -12 -1' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Ccircle cx='4' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Cg fill='none' stroke='%233b3a36' stroke-width='1.2'%3E%3Ccircle cx='3.4' cy='-130.0' r='4'/%3E%3Ccircle cx='11.6' cy='-130.0' r='4'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate(650 376) scale(-1.1 1.1)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='30.6' y2='-37.5' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='30.6' y2='-37.5' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='30.6' cy='-37.5' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle cx='446.0' cy='362.0' r='40' fill='%23c79a2b' opacity='.28'/%3E%3Cg transform='translate(446 396) scale(0.85 0.85)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Ccircle cx='440.0' cy='364.0' r='3.4' fill='%23c2410c' /%3E%3Cline x1='433.0' y1='369.0' x2='448.0' y2='361.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 1. The evening of the
-twenty-sixth. Oliver has proved it in one line. Euclid has turned his
-back on it.</figcaption>
+<img alt="Figure 1. Oliver with his framed proof, and the draughtswoman with the nail. The machine on the table is the one that the proof is about." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOliver holds a framed blackboard with one line on it. The draughtswoman stands beside a table with a machine%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cline x1='20' y1='280' x2='680' y2='280' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='70' y='30' width='300' height='90' rx='4' fill='%232f4a3f' fill-opacity='1' stroke='%23d9a41c' stroke-width='10'/%3E%3Ctext x='220' y='82' fill='%23ffffff' text-anchor='middle' font-size='16'%3Edet(AI %E2%88%92 A) = det 0 = 0%3C/text%3E%3Cg transform='translate(220 280) scale(1.15 1.15)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='12.9' y2='-109.5' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='12.9' y2='-109.5' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='12.9' cy='-109.5' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='235' y1='162' x2='238' y2='130' stroke='%232f6f8f' stroke-width='9' stroke-linecap='round'/%3E%3Cline x1='208' y1='192' x2='192' y2='130' stroke='%232f6f8f' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='192' cy='126' r='5' fill='%23f0c8a0'/%3E%3Ccircle cx='238' cy='126' r='5' fill='%23f0c8a0'/%3E%3Cg transform='translate(420 280) scale(-1.1 1.1)'%3E%3Cpath d='M-6 -21.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -21.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -88.0 L11 -88.0 L15 -17.4 L-15 -17.4 Z' fill='%23446' stroke='%23446' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-82.0' x2='46.5' y2='-96.4' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-82.0' x2='46.5' y2='-96.4' stroke='%23446' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='46.5' cy='-96.4' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-107.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -74.0 L12 -74.0 L15 -18.4 L-5 -18.4 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-125.0' r='8' fill='%23222'/%3E%3Cpath d='M-15.5 -102.0 C-20 -125.0 12 -131.0 15 -112.0 C6 -114.0 -5 -115.0 -15.5 -102.0 Z' fill='%23222'/%3E%3Ccircle cx='4' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-108.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -101.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cline x1='368' y1='176' x2='368' y2='148' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='362' y1='148' x2='374' y2='148' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Crect x='490' y='206' width='180' height='12' rx='0' fill='%23b58a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='502' y='218' width='11' height='62' rx='0' fill='%23b58a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='646' y='218' width='11' height='62' rx='0' fill='%23b58a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='512' y='96' width='136' height='110' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='532' y='108' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='555' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='583' y='108' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='606' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='532' y='149' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='555' y='173' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='583' y='149' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='606' y='173' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M532 103H525V190H532' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M629 103H636V190H629' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Oliver with his framed proof,
+and the draughtswoman with the nail. The machine on the table is the one
+that the proof is about.</figcaption>
 </figure>
-<p>He was happy the whole evening. He washed up and sang. He explained
-it to Euclid, and then to the brake lever.</p>
-<p>Alice lay awake. It was a fine line, and she had found nothing wrong
-with it. She only had the feeling that it had been too cheap. Such a
-line would let one buy other things too, she thought. About one in the
-morning she lit a candle and tried to buy something.</p>
-<h2 id="something-is-bought-too-cheaply">Something is bought too
-cheaply</h2>
-<p>“Oliver,” she said at breakfast, “what else can one ask about a
-plate, apart from the square?”</p>
-<p>“The sum on the slope,” said Oliver. “Why?”</p>
-<p>“Then we’ll take <em>t</em> less the plate, and ask for the sum on
-the slope. That’s <em>t</em> less 2 and <em>t</em> less 1. So it’s a
-recipe, 2<em>t</em> less 3. And now your line. I put the machine in
-where <em>t</em> is. The machine less the machine is nothing, and
-nothing has the sum nought. So twice the machine less three must be
-nought.”</p>
-<p>“Yes,” said Oliver. “So?”</p>
-<p>She pushed the paper across to him.</p>
-<div class="tex-d">2A-3I=\begin{bmatrix}4&amp;2\\2&amp;2\end{bmatrix}-\begin{bmatrix}3&amp;0\\0&amp;3\end{bmatrix}=\begin{bmatrix}1&amp;2\\2&amp;-1\end{bmatrix}</div>
-<p>He did the sum again. Then he did it a third time. There was no
-nought in it anywhere.</p>
-<p>“It’s the same line,” said Alice. “Word for word. I’m sorry. I only
-didn’t want to say it in the night.”</p>
-<p>“But it <em>comes out</em>!” said Oliver. “We tried five plates!”</p>
-<p>“Yes. I think it’s true. Only not because of that.” She drew a square
-with four windows. “The <em>t</em> sits in a window. In a window there’s
-room for one number. You want to push the whole machine in there, and
-she has four numbers herself. And even if she did fit, one number comes
-out of a square. We want a whole plate.”</p>
-<figure>
-<img alt="Figure 2. In the window there is room for one number. The machine is a whole plate." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 330' width='760' height='330' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EOn the left is a square with four windows, in them t %E2%88%92 2, %E2%88%921, %E2%88%921 and t %E2%88%92 1. The first window has a red frame. On the right is the plate A with its own four windows, 2, 1, 1 and 1. A red arrow wants to push the whole plate into the one window, and the arrow is crossed out%3C/title%3E%3Crect width='760' height='330' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='760.0' height='330.0' fill='%23f6f1e3' /%3E%3Crect x='60.0' y='78.0' width='200.0' height='200.0' fill='%23c9ced3' rx='6' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='67.0' y='85.0' width='86.0' height='86.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='110.0' y='136.8' font-size='25' fill='%233b3a36' text-anchor='middle' font-weight='700'%3Et %E2%88%92 2%3C/text%3E%3Crect x='167.0' y='85.0' width='86.0' height='86.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='210.0' y='136.8' font-size='25' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Crect x='67.0' y='185.0' width='86.0' height='86.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='110.0' y='236.8' font-size='25' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Crect x='167.0' y='185.0' width='86.0' height='86.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='210.0' y='236.8' font-size='25' fill='%233b3a36' text-anchor='middle' font-weight='700'%3Et %E2%88%92 1%3C/text%3E%3Crect x='67.0' y='85.0' width='86.0' height='86.0' fill='none' stroke='%23c2410c' stroke-width='5' rx='3'/%3E%3Crect x='520.0' y='82.0' width='168.0' height='168.0' fill='%23c9ced3' rx='6' stroke='%233b3a36' stroke-width='3'/%3E%3Crect x='527.0' y='89.0' width='70.0' height='70.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='562.0' y='133.8' font-size='28' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Crect x='611.0' y='89.0' width='70.0' height='70.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='646.0' y='133.8' font-size='28' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='527.0' y='173.0' width='70.0' height='70.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='562.0' y='217.8' font-size='28' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='611.0' y='173.0' width='70.0' height='70.0' fill='%23fffdf7' stroke='%233b3a36' stroke-width='1.8'/%3E%3Ctext x='646.0' y='217.8' font-size='28' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Cpath d='M604 74 C560 0 160 6 119 60' fill='none' stroke='%23c2410c' stroke-width='4'/%3E%3Cline x1='119.0' y1='58.0' x2='113.8' y2='70.5' stroke='%23c2410c' stroke-width='4' stroke-linecap='round' /%3E%3Cpolygon points='109.0,82.0 120.4,71.3 108.6,66.4' fill='%23c2410c'/%3E%3Cline x1='343.0' y1='6.0' x2='377.0' y2='40.0' stroke='%23c2410c' stroke-width='6' stroke-linecap='round' /%3E%3Cline x1='377.0' y1='6.0' x2='343.0' y2='40.0' stroke='%23c2410c' stroke-width='6' stroke-linecap='round' /%3E%3Ctext x='160.0' y='310.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700' font-style='italic'%3Et%3C/text%3E%3Ctext x='604.0' y='310.0' font-size='28' fill='%231d4ed8' text-anchor='middle' font-weight='700' font-style='italic'%3EA%3C/text%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 2. In the window there is room for
-one number. The machine is a whole plate.</figcaption>
-</figure>
-<p>“A true sentence with a wrong reason,” said the professor. “I’ve
-always been a little afraid of those. The false ones get found out.”</p>
-<p>Oliver took a wet cloth and went over to the crank house. One heard
-him wipe for a long time, though it had only been one line.</p>
-<h2 id="the-iron-stair">The iron stair</h2>
-<p>At noon he still sat on the iron stair that led up to the gallery.
-Two hundred turns for nothing. One line for nothing. Sixty-four numbers,
-and four days left. Alice sat down one step below him, and for a while
-neither of them said a word.</p>
-<p>“I wanted to have <em>one</em> that was mine,” said Oliver.</p>
-<p>“What if you put the machine in later?” said Alice. “First you do
-everything with <em>t</em>, as long as it’s a number. And only when no
-more windows are open…”</p>
-<p>“There’s nothing to do with it. There’s <em>t</em> less the plate.
-What would I do with that?” He scratched the rust with his nail. “Undo
-it, at most.”</p>
-<p>They both knew how to undo four numbers. They had needed it in the
-summer, for the field with the well. One changes places on the slope,
-turns the two other signs round, and divides by the square at the end.
-Oliver left out the dividing, because he was too tired for it.</p>
-<div class="tex-d">\begin{gathered}\begin{bmatrix}t-2&amp;-1\\-1&amp;t-1\end{bmatrix}\begin{bmatrix}t-1&amp;1\\1&amp;t-2\end{bmatrix}\\[4pt]{}=(t^2-3t+1)\begin{bmatrix}1&amp;0\\0&amp;1\end{bmatrix}\end{gathered}</div>
-<p>“There’s the recipe,” said Alice. “On the right. And it’s a plate
-now, and not one number!”</p>
-<p>“But the <em>t</em> is still in the windows.”</p>
-<p>“Then take it out. Sort it by jars, like at the baker’s. All that has
-a <em>t</em>, and all that has none.”</p>
-<p>So the first plate was <em>t</em> less <em>A</em>. The second was
-<em>t</em> plus something without a <em>t</em>, and this something they
-called <em>C</em>. It had the windows −1, 1, 1 and −2. Now there were no
-windows with letters in them any more, only jars and plates. What stood
-on the left in a jar had to be the same as on the right, jar by jar. It
-made three small lines.</p>
-<div class="tex-d">\begin{aligned}\text{jar }t^2:&amp;&amp;I&amp;=I\\\text{jar }t:&amp;&amp;C-A&amp;=-3I\\\text{jar }1:&amp;&amp;-AC&amp;=I\end{aligned}</div>
-<p>“They’re true,” said Alice. “Each one by itself. And there’s no
-<em>t</em> in them, so nobody can put anything in the wrong place.”</p>
-<p>Oliver wrote each line on a slip of its own and laid the slips on the
-stair, the highest jar on the highest step. He looked at the right-hand
-side. I, minus three I, I. What he <em>wanted</em> to have there was
-<em>A</em>², minus three <em>A</em>, and I.</p>
-<p>“The top one needs two beats,” he said slowly. “The middle one needs
-one beat. The bottom one doesn’t need any. I’m allowed to do that. If
-two plates are the same, they’re the same after a beat, too.”</p>
-<p>He took the chalk and wrote the beats in front.</p>
-<div class="tex-d">\begin{aligned}A^2&amp;=A^2\\AC-A^2&amp;=-3A\\-AC&amp;=I\end{aligned}</div>
-<p>And there he stopped, with the chalk in the air. Something had gone
-down the stair, step by step, and it was Euclid. He walked over all
-three slips and sat down at the bottom, where there was nothing.</p>
-<p>“Alice,” said Oliver. “Look at the <em>left</em>.”</p>
-<p>The <em>A</em>² of the top step stood on the second step again, with
-a minus. The <em>AC</em> of the second step stood on the third one
-again, with a minus. Each thing was there twice, once for and once
-against. If one swept the stair from top to bottom, nothing was left on
-the left side. And on the right stood <em>A</em>² − 3<em>A</em> + I.</p>
-<div class="tex-d">0=A^2-3A+I</div>
-<figure>
-<img alt="Figure 3. The stair. On the left, each plate meets itself with a minus one step lower. On the right the recipe is left, with the machine in it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 460' width='760' height='460' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThree steps of an iron stair. On the top step: A%C2%B2 = A%C2%B2. On the middle step: %E2%88%92A%C2%B2 and AC on the left, %E2%88%923A on the right. On the lowest step: %E2%88%92AC on the left, I on the right. A blue bow joins A%C2%B2 with %E2%88%92A%C2%B2, and a green bow joins AC with %E2%88%92AC. Below stands 0 = A%C2%B2 %E2%88%92 3A + I, and beside it sits the cat%3C/title%3E%3Crect width='760' height='460' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='760.0' height='460.0' fill='%23f6f1e3' /%3E%3Crect x='56.0' y='22.0' width='648.0' height='82.0' fill='%23dfe3e6' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='56.0' y='104.0' width='648.0' height='30.0' fill='%236d7680' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='80.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='120.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='160.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='200.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='240.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='280.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='320.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='360.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='400.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='440.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='480.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='520.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='560.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='600.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='640.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='680.0' cy='119.0' r='2.6' fill='%233b3a36' /%3E%3Ctext x='470.0' y='74.0' font-size='30' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E=%3C/text%3E%3Crect x='520.0' y='38.0' width='116.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='578.0' y='72.0' font-size='27' fill='%233b3a36' text-anchor='middle' font-weight='700'%3EA%C2%B2%3C/text%3E%3Crect x='40.0' y='134.0' width='680.0' height='82.0' fill='%23dfe3e6' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='40.0' y='216.0' width='680.0' height='30.0' fill='%236d7680' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='80.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='120.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='160.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='200.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='240.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='280.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='320.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='360.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='400.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='440.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='480.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='520.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='560.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='600.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='640.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='680.0' cy='231.0' r='2.6' fill='%233b3a36' /%3E%3Ctext x='470.0' y='186.0' font-size='30' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E=%3C/text%3E%3Crect x='520.0' y='150.0' width='116.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='578.0' y='184.0' font-size='27' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%923A%3C/text%3E%3Crect x='24.0' y='246.0' width='712.0' height='82.0' fill='%23dfe3e6' stroke='%233b3a36' stroke-width='2'/%3E%3Crect x='24.0' y='328.0' width='712.0' height='30.0' fill='%236d7680' stroke='%233b3a36' stroke-width='2'/%3E%3Ccircle cx='80.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='120.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='160.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='200.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='240.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='280.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='320.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='360.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='400.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='440.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='480.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='520.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='560.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='600.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='640.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ccircle cx='680.0' cy='343.0' r='2.6' fill='%233b3a36' /%3E%3Ctext x='470.0' y='298.0' font-size='30' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E=%3C/text%3E%3Crect x='520.0' y='262.0' width='116.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%233b3a36' stroke-width='2.4'/%3E%3Ctext x='578.0' y='296.0' font-size='27' fill='%233b3a36' text-anchor='middle' font-weight='700'%3EI%3C/text%3E%3Crect x='144.0' y='38.0' width='112.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%231d4ed8' stroke-width='3'/%3E%3Ctext x='200.0' y='72.0' font-size='27' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3EA%C2%B2%3C/text%3E%3Crect x='144.0' y='150.0' width='112.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%231d4ed8' stroke-width='3'/%3E%3Ctext x='200.0' y='184.0' font-size='27' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E%E2%88%92A%C2%B2%3C/text%3E%3Crect x='316.0' y='150.0' width='112.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='3'/%3E%3Ctext x='372.0' y='184.0' font-size='27' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3EAC%3C/text%3E%3Crect x='316.0' y='262.0' width='112.0' height='50.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='3'/%3E%3Ctext x='372.0' y='296.0' font-size='27' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E%E2%88%92AC%3C/text%3E%3Cpath d='M140 63 C106 82 106 156 140 175' fill='none' stroke='%231d4ed8' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M312 175 C278 194 278 268 312 287' fill='none' stroke='%234d7c5a' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='372.0' y='432.0' font-size='34' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='470.0' y='431.0' font-size='30' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E=%3C/text%3E%3Ctext x='594.0' y='431.0' font-size='27' fill='%233b3a36' text-anchor='middle' font-weight='700'%3EA%C2%B2 %E2%88%92 3A + I%3C/text%3E%3Ccircle cx='200.0' cy='418.0' r='34' fill='%23c79a2b' opacity='.4'/%3E%3Cg transform='translate(200 450) scale(0.8 0.8)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Ccircle cx='194.0' cy='420.0' r='3.2' fill='%23c2410c' /%3E%3Cline x1='187.0' y1='425.0' x2='202.0' y2='417.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Figure 3. The stair. On the left, each
-plate meets itself with a minus one step lower. On the right the recipe
-is left, with the machine in it.</figcaption>
-</figure>
-<p>“With eight dials it’s nine steps,” said Oliver. His voice was a
-little hoarse. “I don’t know what’s in the <em>C</em>s. There’d be a
-whole pile of them. But I don’t <em>need</em> to know. Each of them
-comes twice!”</p>
-<p>“The undoing plate for eight dials,” said Alice, “has got highest jar
-seven. It’s made of squares with seven rows. So it goes down properly,
-step by step, and nothing hangs over at the end.”</p>
-<p>Dunmirra had come with the lamp. She looked at the three slips and
-then at the cat. “That takes more than a line,” she said.</p>
-<p>“Yes,” said Oliver. “But it holds.”</p>
-<p>He did not write his name under it. Alice did that later, when he had
-gone to wash.</p>
-<h2 id="seven-or-eight">Seven or eight</h2>
-<p>“This has two names already,” said the professor in the evening.
-“It’s called the theorem of <strong>Cayley and Hamilton</strong>. The
-recipe that you get from the square is the <strong>characteristic
-polynomial</strong>. Each machine makes her own characteristic recipe
-quiet.”</p>
-<p>“So eight beats are enough,” said Oliver. “For Number Eight, and for
-all starts. Never more than eight.”</p>
-<p>“And our seven?” asked Alice. “Seven is the shortest for <em>one</em>
-start. The recipe with eight makes that start quiet as well. So it’s a
-multiple of the seven. One factor is missing, <em>t</em> less
-something.”</p>
-<p>“What?”</p>
-<p>She went over to the big plate with the candle. She did not need the
-sixty-four numbers. She only read those on the slope, from top left to
-bottom right, and added them up. It came to minus one. So in the long
-recipe there had to be plus one of <em>t</em>⁷, and in the short one
-there already was. If one had taken away anything at all from the
-missing <em>t</em>, it would have changed that number. So nothing was
-taken away. The missing factor was <em>t</em>, just like that.</p>
-<div class="tex-d">\begin{gathered}t\,(t^7+t^6+2t^5+t^4+t^3)\\{}=t^8+t^7+2t^6+t^5+t^4\end{gathered}</div>
-<p>“That one is quiet wherever you start,” said Oliver. “Without a
-single turn.” He looked over at the brake lever. There were still
-ninety-three strokes. “And the riddle? The <em>shortest</em> for
-all?”</p>
-<p>“Seven or eight,” said Alice. “Either it’s enough to have <em>t</em>
-three times, or one needs it four times.”</p>
-<h2 id="the-mathematical-secret">The mathematical secret</h2>
-<p>For a square plate
+<h2 id="the-line-in-the-frame">The line in the frame</h2>
+<p>On the blackboard it said: in
+<span class="tex">\det(xI-A)</span>
+put
 <span class="tex">A</span>
-the characteristic polynomial is
-<span class="keep"><span class="tex">\chi_A(t)=\det(tI-A)</span>.</span>
-With
-<span class="tex">n</span>
-rows it has degree
-<span class="keep"><span class="tex">n</span>.</span>
-The <strong>theorem of Cayley and Hamilton</strong> says</p>
-<div class="tex-d">\chi_A(A)=0</div>
-<p>The proof is Oliver’s stair. The plate
-<span class="tex">tI-A</span>
-has an undoing plate
-<span class="tex">B(t)</span>
-without division, the adjugate, and
-<span class="keep"><span class="tex">(tI-A)\,B(t)=\chi_A(t)\,I</span>.</span>
-The windows of
-<span class="tex">B(t)</span>
-are squares with
-<span class="tex">n-1</span>
-rows, so the highest jar is
-<span class="keep"><span class="tex">t^{n-1}</span>.</span>
-Sort by jars:
-<span class="tex">B(t)=B_0+B_1t+\dots+B_{n-1}t^{n-1}</span>
-and
-<span class="keep"><span class="tex">\chi_A(t)=c_0+c_1t+\dots+t^n</span>.</span>
-Then</p>
-<div class="tex-d">\begin{aligned}B_{n-1}&amp;=I\\B_{k-1}-AB_k&amp;=c_kI\\-AB_0&amp;=c_0I\end{aligned}</div>
-<p>Multiply the line of
-<span class="tex">t^k</span>
-from the left by
-<span class="tex">A^k</span>
-and add up all of them. On the left everything cancels, and on the right
-there is
-<span class="keep"><span class="tex">\chi_A(A)</span>.</span></p>
-<p>The one-line proof is a famous trap. In
-<span class="tex">\det(tI-A)</span>
+in the place of
+<span class="keep"><span class="tex">x</span>.</span>
+We get
+<span class="keep"><span class="tex">\det(AI-A)=\det 0=0</span>.</span></p>
+<p>The draughtswoman held the nail. Professor Abel held the blackboard,
+at arm’s length. “This 0 at the end,” he asked, “is it a number or a
+plate?”</p>
+<p>It is a number. A determinant gives one number for a whole plate. But
+the recipe with the machine in it is
+<span class="keep"><span class="tex">A^2-5A-2I</span>,</span>
+and this is a plate with four entries. The line in the frame says
+nothing about these four.</p>
+<figure>
+<img alt="Figure 2. The line on the blackboard gives one number. What the hummer hears is a plate with four entries." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOn the left one cell with 0. On the right a plate with four entries 0. Below, the plate %E2%88%923, 4, 6, 3, which hums%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Ctext x='150' y='32' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ethe line%3C/text%3E%3Ctext x='470' y='32' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ethe hummer%3C/text%3E%3Crect x='127' y='72' width='46' height='36' rx='4' fill='%238a8a8a' fill-opacity='0.3'/%3E%3Ctext x='150' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='150' y='158' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eone number%3C/text%3E%3Crect x='421' y='52' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='444' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='472' y='52' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='495' y='76' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='421' y='93' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='444' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='472' y='93' width='46' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='495' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cpath d='M421 47H414V134H421' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M518 47H525V134H518' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='470' y='158' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EA%C2%B2 %E2%88%92 5A %E2%88%92 2I, four entries%3C/text%3E%3Ctext x='300' y='98' fill='%23d9730d' text-anchor='middle' font-size='34' font-weight='600'%3E%E2%89%A0%3C/text%3E%3Cline x1='40' y1='184' x2='660' y2='184' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Ctext x='150' y='220' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethe second line, with the trace%3C/text%3E%3Crect x='127' y='248' width='46' height='36' rx='4' fill='%238a8a8a' fill-opacity='0.3'/%3E%3Ctext x='150' y='272' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='421' y='228' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='444' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%923%3C/text%3E%3Crect x='472' y='228' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='495' y='252' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='421' y='269' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='444' y='293' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='472' y='269' width='46' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='495' y='293' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M421 223H414V310H421' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M518 223H525V310H518' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='300' y='274' fill='%23d9730d' text-anchor='middle' font-size='34' font-weight='600'%3E%E2%89%A0%3C/text%3E%3Ctext x='470' y='334' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2A %E2%88%92 5I hums%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The line on the blackboard
+gives one number. What the hummer hears is a plate with four
+entries.</figcaption>
+</figure>
+<p>Oliver thought that this was a small matter, since there is a 0 on
+both sides. So the professor took the chalk and wrote a second line
+below the first, with the same trick. In place of the determinant he
+took the trace, the sum of the numbers on the main diagonal:</p>
+<div class="tex-d">\operatorname{tr}(xI-A)=(x-1)+(x-4)=2x-5</div>
+<p>Put
+<span class="tex">A</span>
+in the place of
+<span class="keep"><span class="tex">x</span>,</span>
+and the left side is the trace of a plate of zeros, which is 0. So the
+recipe
+<span class="tex">2x-5</span>
+should silence
+<span class="tex">A</span>
+too. In fact</p>
+<div class="tex-d">2A-5I=\begin{pmatrix}2-5&amp;4\\6&amp;8-5\end{pmatrix}=\begin{pmatrix}-3&amp;4\\6&amp;3\end{pmatrix}</div>
+<p>and the hummer could be heard in the corridor. The same line proves a
+true sentence and a false one, and so it proves neither.</p>
+<p>The fault sits in the corner of the plate. The first entry of
+<span class="tex">xI-A</span>
+is
+<span class="keep"><span class="tex">x-1</span>,</span>
+one place for one number. A plate with four entries does not go into it.
+In
+<span class="tex">\det(xI-A)</span>
 the letter
-<span class="tex">t</span>
-is a number in a window. And
-<span class="tex">\det(AI-A)</span>
-would be a number, while
-<span class="tex">\chi_A(A)</span>
-is a plate.</p>
-<p>Now it is clear that the minimal polynomial
+<span class="tex">x</span>
+stands for a number, and it must do so until the determinant is
+finished.</p>
+<div class="verse">
+<p><strong>In the Frame</strong></p>
+<div class="line-block">He put the plate where x should be.<br>
+A nought came out for all to see.<br>
+But it was one lone number, though<br>
+The plate has four of them to show.</div>
+</div>
+<h2 id="three-lines-that-cancel">Three lines that cancel</h2>
+<p>Oliver looked at the nail. The recipe is silent all the same, so
+there must be an honest reason, and it is not much longer.</p>
+<p>It begins with a second plate, which A1 used in Chapter 7 and called
+the <strong>adjugate</strong>. For two dials one exchanges the two
+entries on the main diagonal and changes the sign of the other two. A
+plate times its adjugate is the determinant times
+<span class="keep"><span class="tex">I</span>.</span>
+The adjugate of
+<span class="tex">xI-A</span>
+is</p>
+<div class="tex-d">B(x)=\begin{pmatrix}x-4&amp;2\\3&amp;x-1\end{pmatrix}=xI+B_0,\qquad B_0=\begin{pmatrix}-4&amp;2\\3&amp;-1\end{pmatrix}</div>
+<p>We multiply the two plates and keep
+<span class="tex">x</span>
+as a letter. In the first corner stands
+<span class="keep"><span class="tex">(x-1)(x-4)-2\cdot3</span>,</span>
+and beside it
+<span class="keep"><span class="tex">(x-1)\cdot2-2\,(x-1)=0</span>.</span>
+The other two entries come in the same way, and so</p>
+<div class="tex-d">(xI-A)(xI+B_0)=(x^2-5x-2)\,I</div>
+<p>Multiplied out, the left side is
+<span class="keep"><span class="tex">x^2I+x\,(B_0-A)-AB_0</span>.</span>
+No value was put in for
+<span class="keep"><span class="tex">x</span>,</span>
+it was a letter all the time. So in each of the four places the same
+recipe in
+<span class="tex">x</span>
+stands on both sides, and the same recipe has the same coefficients. We
+write the four coefficients of a power together as one plate. This gives
+one line for each power, and there is no
+<span class="tex">x</span>
+in any of them any more.</p>
+<p>Now we may multiply each line by a plate, as we may with any equation
+between plates. We multiply the line of
+<span class="tex">x^2</span>
+by
+<span class="keep"><span class="tex">A^2</span>,</span>
+the line of
+<span class="tex">x</span>
+by
+<span class="tex">A</span>
+and the last line by
+<span class="keep"><span class="tex">I</span>,</span>
+each time from the left.</p>
+<table>
+<thead>
+<tr>
+<th>Power</th>
+<th>The line</th>
+<th>times</th>
+<th>Left side</th>
+<th>Right side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">x^2</span></td>
+<td><span class="tex">I=I</span></td>
+<td><span class="tex">A^2</span></td>
+<td><span class="tex">A^2</span></td>
+<td><span class="tex">A^2</span></td>
+</tr>
+<tr>
+<td><span class="tex">x</span></td>
+<td><span class="tex">B_0-A=-5I</span></td>
+<td><span class="tex">A</span></td>
+<td><span class="tex">AB_0-A^2</span></td>
+<td><span class="tex">-5A</span></td>
+</tr>
+<tr>
+<td><span class="tex">1</span></td>
+<td><span class="tex">-AB_0=-2I</span></td>
+<td><span class="tex">I</span></td>
+<td><span class="tex">-AB_0</span></td>
+<td><span class="tex">-2I</span></td>
+</tr>
+<tr>
+<td>sum</td>
+<td></td>
+<td></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">A^2-5A-2I</span></td>
+</tr>
+</tbody>
+</table>
+<p>On the left
+<span class="tex">A^2</span>
+comes once with plus and once with minus, and so does
+<span class="keep"><span class="tex">AB_0</span>.</span>
+Nothing stays. So nothing stays on the right, and there stands the
+recipe with the machine in it.</p>
+<figure>
+<img alt="Figure 3. The left side of the three lines. Each plate comes once with plus and once with minus." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree lines with A squared and A times B nought, each once with plus and once with minus, and the sum 0%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='36' y='52' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ex%C2%B2 line%3C/text%3E%3Crect x='170' y='24' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='225' y='51' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ A%C2%B2%3C/text%3E%3Ctext x='460' y='52' fill='%232b2b2b' text-anchor='middle' font-size='20'%3E=%3C/text%3E%3Crect x='510' y='24' width='120' height='42' rx='4' fill='%238a8a8a' fill-opacity='0.2'/%3E%3Ctext x='570' y='51' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA%C2%B2%3C/text%3E%3Ctext x='36' y='114' fill='%232b2b2b' text-anchor='start' font-size='16'%3Ex line%3C/text%3E%3Crect x='170' y='86' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='225' y='113' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%92 A%C2%B2%3C/text%3E%3Crect x='300' y='86' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='355' y='113' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E+ AB%E2%82%80%3C/text%3E%3Ctext x='460' y='114' fill='%232b2b2b' text-anchor='middle' font-size='20'%3E=%3C/text%3E%3Crect x='510' y='86' width='120' height='42' rx='4' fill='%238a8a8a' fill-opacity='0.2'/%3E%3Ctext x='570' y='113' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%92 5A%3C/text%3E%3Ctext x='36' y='176' fill='%232b2b2b' text-anchor='start' font-size='16'%3Elast line%3C/text%3E%3Crect x='300' y='148' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='355' y='175' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%92 AB%E2%82%80%3C/text%3E%3Ctext x='460' y='176' fill='%232b2b2b' text-anchor='middle' font-size='20'%3E=%3C/text%3E%3Crect x='510' y='148' width='120' height='42' rx='4' fill='%238a8a8a' fill-opacity='0.2'/%3E%3Ctext x='570' y='175' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%92 2I%3C/text%3E%3Cline x1='225' y1='68' x2='225' y2='84' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='355' y1='130' x2='355' y2='146' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='36' y1='212' x2='650' y2='212' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='36' y='250' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Esum%3C/text%3E%3Ctext x='225' y='250' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E0%3C/text%3E%3Ctext x='355' y='250' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E0%3C/text%3E%3Ctext x='460' y='250' fill='%232b2b2b' text-anchor='middle' font-size='20'%3E=%3C/text%3E%3Ctext x='570' y='250' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EA%C2%B2 %E2%88%92 5A %E2%88%92 2I%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The left side of the three
+lines. Each plate comes once with plus and once with minus.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Three Lines</strong></p>
+<div class="line-block">Three lines, and each is given A.<br>
+What one brings in, one takes away.<br>
+The left side cancels bit by bit.<br>
+The right side has to equal it.</div>
+</div>
+<p>With
+<span class="tex">n</span>
+dials the table has
+<span class="tex">n+1</span>
+lines and cancels in the same way, each line with the next. The adjugate
+is then built from smaller determinants. That it does its work for each
+size we take on trust here. The proof is in the handbook, section 5.4.
+It uses only adding and multiplying, so it holds over each field, and
+also on the clocks.</p>
+<p>This is the <strong>Cayley-Hamilton theorem</strong>: each plate of
+finite size is silenced by its own characteristic polynomial,
+<span class="keep"><span class="tex">\det(xI-A)</span>.</span>
+The handbook writes
+<span class="tex">\chi_A</span>
+for it, with the Greek letter chi.</p>
+<h2 id="what-one-saves">What one saves</h2>
+<p>The characteristic polynomial of a machine with
+<span class="tex">n</span>
+dials has degree
+<span class="keep"><span class="tex">n</span>.</span>
+So the shortest recipe has degree
+<span class="tex">n</span>
+at most. In 5.3 we knew only that
+<span class="tex">n^2+1</span>
+plates are enough to find a mixture. For ten dials these were 101
+plates, and now 11 are enough.</p>
+<figure>
+<img alt="Figure 4. How many plates one needs at most for a recipe: in 5.3 and now." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars for 2, 3, 5 and 10 dials: 5, 10, 26 and 101 plates against 3, 4, 6 and 11%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Ctext x='36' y='30' fill='%232b2b2b' text-anchor='start' font-size='16'%3Eplates at most%3C/text%3E%3Cline x1='70' y1='280' x2='560' y2='280' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='60' y='285' fill='%232b2b2b' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='70' y1='225' x2='560' y2='225' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='60' y='230' fill='%232b2b2b' text-anchor='end' font-size='14'%3E25%3C/text%3E%3Cline x1='70' y1='170' x2='560' y2='170' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='60' y='175' fill='%232b2b2b' text-anchor='end' font-size='14'%3E50%3C/text%3E%3Cline x1='70' y1='115' x2='560' y2='115' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='60' y='120' fill='%232b2b2b' text-anchor='end' font-size='14'%3E75%3C/text%3E%3Cline x1='70' y1='60' x2='560' y2='60' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='60' y='65' fill='%232b2b2b' text-anchor='end' font-size='14'%3E100%3C/text%3E%3Crect x='100' y='269' width='38' height='11' rx='0' fill='%238a8a8a' fill-opacity='0.8'/%3E%3Ctext x='119' y='263' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E5%3C/text%3E%3Crect x='142' y='273.4' width='38' height='6.6' rx='0' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='161' y='267.4' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E3%3C/text%3E%3Ctext x='140' y='302' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='218' y='258' width='38' height='22' rx='0' fill='%238a8a8a' fill-opacity='0.8'/%3E%3Ctext x='237' y='252' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E10%3C/text%3E%3Crect x='260' y='271.2' width='38' height='8.8' rx='0' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='279' y='265.2' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E4%3C/text%3E%3Ctext x='258' y='302' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='336' y='222.8' width='38' height='57.2' rx='0' fill='%238a8a8a' fill-opacity='0.8'/%3E%3Ctext x='355' y='216.8' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E26%3C/text%3E%3Crect x='378' y='266.8' width='38' height='13.2' rx='0' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='397' y='260.8' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E6%3C/text%3E%3Ctext x='376' y='302' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='454' y='57.8' width='38' height='222.2' rx='0' fill='%238a8a8a' fill-opacity='0.8'/%3E%3Ctext x='473' y='51.8' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E101%3C/text%3E%3Crect x='496' y='255.8' width='38' height='24.2' rx='0' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='515' y='249.8' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E11%3C/text%3E%3Ctext x='494' y='302' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Ctext x='315' y='328' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Edials%3C/text%3E%3Crect x='575' y='107' width='16' height='16' rx='0' fill='%238a8a8a' fill-opacity='0.8'/%3E%3Ctext x='598' y='120' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ein 5.3%3C/text%3E%3Crect x='575' y='137' width='16' height='16' rx='0' fill='%23d9730d' fill-opacity='0.8'/%3E%3Ctext x='598' y='150' fill='%232b2b2b' text-anchor='start' font-size='14'%3Enow%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. How many plates one needs at
+most for a recipe: in 5.3 and now.</figcaption>
+</figure>
+<p>The shortest recipe divides each recipe that is silent, so it divides
+the characteristic one. Both have the same roots, because the roots of
+both are the eigenvalues. But they need not be equal. The two machines
+from the day with the cold tea show it, and so does a machine that only
+multiplies by 2.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Plate with three dials</th>
+<th>Characteristic polynomial</th>
+<th>Shortest recipe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="keep"><span class="tex">D</span>:</span>
+2, 2, 3 on the diagonal, 0 beside it</td>
+<td><span class="tex">(x-2)^2(x-3)</span></td>
+<td><span class="tex">(x-2)(x-3)</span></td>
+</tr>
+<tr>
+<td><span class="keep"><span class="tex">J</span>:</span>
+the same with a 1 above the diagonal</td>
+<td><span class="tex">(x-2)^2(x-3)</span></td>
+<td><span class="tex">(x-2)^2(x-3)</span></td>
+</tr>
+<tr>
+<td><span class="tex">2I</span></td>
+<td><span class="tex">(x-2)^3</span></td>
+<td><span class="tex">x-2</span></td>
+</tr>
+</tbody>
+</table>
+<p>Each root stands in both columns, in the last one perhaps with a
+smaller power. So whoever has the characteristic polynomial in factors
+has only a few cards to test.</p>
+<p>The stoker liked something else. He had to press the button a hundred
+times each night. From
+<span class="tex">A^2=5A+2I</span>
+one gets three beats without multiplying any two plates:</p>
+<div class="tex-d">A^3=5A^2+2A=5\,(5A+2I)+2A=27A+10I</div>
+<p>Each further beat goes the same way, and so each power of
+<span class="tex">A</span>
+is some number of
+<span class="tex">A</span>
+and some number of
+<span class="keep"><span class="tex">I</span>.</span>
+One can even go back by a beat. From
+<span class="tex">A^2-5A=2I</span>
+we get
+<span class="keep"><span class="tex">A\cdot\tfrac12(A-5I)=I</span>,</span>
+and so</p>
+<div class="tex-d">A^{-1}=\tfrac12\,(A-5I)=\begin{pmatrix}-2&amp;1\\\tfrac32&amp;-\tfrac12\end{pmatrix}</div>
+<p>This needs a constant term that is not 0. One finds this term with 0
+in the place of
+<span class="keep"><span class="tex">x</span>:</span>
+it is
+<span class="keep"><span class="tex">\det(-A)</span>,</span>
+and that is
+<span class="tex">\det A</span>
+or
+<span class="keep"><span class="tex">-\det A</span>.</span>
+For two dials it is
+<span class="keep"><span class="tex">\det A</span>,</span>
+here
+<span class="keep"><span class="tex">1\cdot4-2\cdot3=-2</span>.</span>
+The plate
+<span class="tex">\begin{pmatrix}1&amp;2\\2&amp;4\end{pmatrix}</span>
+has determinant 0 and the recipe
+<span class="keep"><span class="tex">x^2-5x</span>.</span>
+There is nothing to divide by, and this plate has no inverse.</p>
+<figure>
+<img alt="Figure 5. Each power of A is a mixture of A and I. Two numbers describe it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table: the powers of A from minus one to three as numbers of A and of I%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='150' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Epower%3C/text%3E%3Ctext x='300' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Etimes A%3C/text%3E%3Ctext x='450' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Etimes I%3C/text%3E%3Ctext x='150' y='74' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EA%E2%81%BB%C2%B9%3C/text%3E%3Crect x='245' y='46' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='300' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0.5%3C/text%3E%3Crect x='395' y='46' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='450' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%922.5%3C/text%3E%3Ctext x='150' y='128' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EI%3C/text%3E%3Crect x='245' y='100' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.08'/%3E%3Ctext x='300' y='127' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='395' y='100' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='450' y='127' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Ctext x='150' y='182' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EA%3C/text%3E%3Crect x='245' y='154' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='300' y='181' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='395' y='154' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='450' y='181' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='150' y='236' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EA%C2%B2%3C/text%3E%3Crect x='245' y='208' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='300' y='235' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='395' y='208' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='450' y='235' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Ctext x='150' y='290' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EA%C2%B3%3C/text%3E%3Crect x='245' y='262' width='110' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='300' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E27%3C/text%3E%3Crect x='395' y='262' width='110' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='450' y='289' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E10%3C/text%3E%3Cline x1='540' y1='120' x2='540' y2='80' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='540,70 544.95,81 535.05,81' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='552' y='100' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eone beat back%3C/text%3E%3Cline x1='540' y1='180' x2='540' y2='290' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='540,300 535.05,289 544.95,289' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='552' y='245' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emore beats%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Each power of A is a mixture of
+A and I. Two numbers describe it.</figcaption>
+</figure>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. Oliver’s line goes straight to the result and breaks. The long way holds." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo ways from the plate A to the result. The short one is broken, the long one goes through three boxes%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Crect x='20' y='122' width='130' height='56' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='85' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ethe plate A%3C/text%3E%3Crect x='570' y='122' width='110' height='56' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='625' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E%3C/text%3E%3Ctext x='590' y='156' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E%CF%87%3C/text%3E%3Ctext x='599' y='160' fill='%232b2b2b' text-anchor='start' font-size='10' font-weight='600'%3EA%3C/text%3E%3Ctext x='608' y='156' fill='%232b2b2b' text-anchor='start' font-size='15' font-weight='600'%3E(A) = 0%3C/text%3E%3Cline x1='150' y1='138' x2='264' y2='74' stroke='%23d9730d' stroke-width='3' stroke-linecap='round' stroke-dasharray='8 7'/%3E%3Cline x1='466' y1='74' x2='566' y2='138' stroke='%23d9730d' stroke-width='3' stroke-linecap='round' stroke-dasharray='8 7'/%3E%3Ctext x='365' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eput A into the determinant%3C/text%3E%3Ctext x='365' y='74' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Enumber, not plate%3C/text%3E%3Cline x1='338' y1='46' x2='352' y2='58' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='352' y1='46' x2='338' y2='58' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='85' y1='180' x2='85' y2='202' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='85,212 80.05,201 89.95,201' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='20' y='214' width='140' height='56' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='90' y='248' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Eadjugate%3C/text%3E%3Cline x1='162' y1='242' x2='196' y2='242' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='206,242 195,246.95 195,237.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='208' y='214' width='170' height='56' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='293' y='248' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ecompare the powers%3C/text%3E%3Cline x1='380' y1='242' x2='414' y2='242' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='424,242 413,246.95 413,237.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='426' y='214' width='254' height='56' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='553' y='248' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Emultiply by A%C2%B2, A, I and add%3C/text%3E%3Cline x1='625' y1='212' x2='625' y2='190' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='625,180 629.95,191 620.05,191' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Oliver’s line goes straight to
+the result and breaks. The long way holds.</figcaption>
+</figure>
+<p>A recipe that silences the machine can be read off the plate, and it
+has only the degree
+<span class="keep"><span class="tex">n</span>.</span>
+Oliver’s result was right, but his line did not prove it. The proof is
+the table, where each plate on the left comes once with plus and once
+with minus.</p>
+<p>Oliver wiped his line away and wrote the table in its place. It
+needed the whole blackboard and a part of the golden frame. Meanwhile
+the draughtswoman wrote the recipe of
+<span class="tex">D</span>
+on a card and cut it at the bracket, into
+<span class="tex">x-2</span>
+and
+<span class="keep"><span class="tex">x-3</span>.</span>
+Each piece alone makes the hummer hum. But what does a piece do with the
+pushes?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>The characteristic polynomial.</strong> For an
+<span class="tex">n\times n</span>
+matrix
+<span class="tex">A</span>
+over a field
+<span class="tex">F</span>
+let
+<span class="keep"><span class="tex">\chi_A(x)=\det(xI-A)</span>.</span>
+It has degree
+<span class="tex">n</span>
+and leading coefficient 1.</p>
+<p><strong>Theorem (Cayley-Hamilton).</strong>
+<span class="keep"><span class="tex">\chi_A(A)=0</span>.</span>
+The same holds for an operator on a space of finite dimension.</p>
+<p><strong>Consequences.</strong> The minimal polynomial
 <span class="tex">m_A</span>
 divides
-<span class="keep"><span class="tex">\chi_A</span>.</span>
-So its degree is at most
+<span class="keep"><span class="tex">\chi_A</span>,</span>
+its degree is at most
 <span class="keep"><span class="tex">n</span>,</span>
-and not
-<span class="keep"><span class="tex">n^2</span>.</span>
-Both have the same roots, namely the eigenvalues.</p>
-<p>The theorem also saves work. Divide
-<span class="tex">t^N</span>
-by
-<span class="tex">\chi_A</span>
-or by
-<span class="keep"><span class="tex">m_A</span>,</span>
-and keep the rest
-<span class="keep"><span class="tex">r</span>.</span>
-Then
-<span class="keep"><span class="tex">A^N=r(A)</span>,</span>
-because the multiple is nought. For the sliding plate with rows
-<span class="tex">1\;1</span>
+and the two have the same roots in
+<span class="keep"><span class="tex">F</span>.</span></p>
+<p><strong>The inverse.</strong> If
+<span class="keep"><span class="tex">\det A\neq0</span>,</span>
+then
+<span class="tex">A^{-1}</span>
+is a polynomial in
+<span class="keep"><span class="tex">A</span>.</span></p>
+</blockquote>
+<p>The 0 in the theorem is a matrix. In
+<span class="tex">\chi_A(A)</span>
+one first computes the coefficients with the letter
+<span class="tex">x</span>
+and then puts the matrix into the finished polynomial.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">\chi_A(A)=0</span></td>
+<td><span class="tex">A^2</span>
 and
-<span class="tex">0\;1</span>
-the recipe is
-<span class="keep"><span class="tex">(t-1)^2</span>,</span>
-and</p>
-<div class="tex-d">A^{100}=100A-99I</div>
-<p>One turn, a little adding, and you have made a hundred.</p>
-<h2 id="puzzles">Puzzles</h2>
+<span class="keep"><span class="tex">5A+2I</span>,</span>
+four entries</td>
+<td>Read a silent recipe off the plate</td>
+</tr>
+<tr>
+<td>The false line</td>
+<td>One number and four entries</td>
+<td>Ask what kind of thing a 0 is</td>
+</tr>
+<tr>
+<td>The test with the trace</td>
+<td><span class="tex">2A-5I</span>
+hums</td>
+<td>See if a proof proves too much</td>
+</tr>
+<tr>
+<td>The true reason</td>
+<td>Each plate with plus and with minus</td>
+<td>Carry the theorem to all sizes</td>
+</tr>
+<tr>
+<td><span class="tex">m_A</span>
+divides
+<span class="tex">\chi_A</span></td>
+<td>2, 2, 3</td>
+<td>Have few cards to test</td>
+</tr>
+<tr>
+<td>Powers and inverse</td>
+<td><span class="tex">27A+10I</span></td>
+<td>Calculate without multiplying plates</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
 <ol>
-<li>The board from the sail loft had the rows
-<span class="tex">4\;1</span>
-and
-<span class="keep"><span class="tex">2\;3</span>.</span>
-What is its recipe? Work out
-<span class="tex">A^2</span>
-and check that the recipe gives nought.</li>
-<li>From
-<span class="tex">A^2-3A+I=0</span>
-one can read off the plate that undoes the
-<span class="tex">A</span>
-of this tale, without a formula. How?</li>
-<li>Oliver finds a plate with two rows whose slope adds up to nought and
-whose square has the size 1. What does the machine do after two beats?
-And after four?</li>
+<li>Find the characteristic polynomial of
+<span class="tex">\begin{pmatrix}2&amp;1\\1&amp;1\end{pmatrix}</span>
+and write the inverse as a mixture of this plate and
+<span class="keep"><span class="tex">I</span>.</span></li>
+<li>The shear
+<span class="tex">S=\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}</span>
+has the recipe
+<span class="keep"><span class="tex">(x-1)^2</span>.</span>
+Show that
+<span class="keep"><span class="tex">S^{100}=100S-99I</span>,</span>
+without a hundred products.</li>
+<li>On the clock with two hours, take
+<span class="keep"><span class="tex">G=\begin{pmatrix}1&amp;1\\1&amp;0\end{pmatrix}</span>.</span>
+What is
+<span class="tex">G^2</span>
+as a mixture, and after how many beats is everything as it was?</li>
 </ol>
 <div class="answers">
-<p><strong>1.</strong> The slope gives 7 and the square gives 10, so
-<span class="keep"><span class="tex">t^2-7t+10</span>.</span>
-The rows of
-<span class="tex">A^2</span>
-are
-<span class="tex">18\;7</span>
-and
-<span class="keep"><span class="tex">14\;11</span>.</span>
-Take away
-<span class="tex">28\;7</span>
-and
-<span class="keep"><span class="tex">14\;21</span>,</span>
-then add 10 on the slope, and all four windows show nought.
-<strong>2.</strong> Write it as
-<span class="keep"><span class="tex">A(3I-A)=I</span>.</span>
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">(x-2)(x-1)-1=x^2-3x+1</span>.</span>
 So
-<span class="tex">3I-A</span>
-undoes it, with the rows
-<span class="tex">1\;-1</span>
+<span class="keep"><span class="tex">3A-A^2=I</span>,</span>
+and the inverse is
+<span class="keep"><span class="tex">3I-A=\begin{pmatrix}1&amp;-1\\-1&amp;2\end{pmatrix}</span>.</span></li>
+<li>Let
+<span class="keep"><span class="tex">N=S-I</span>.</span>
+Then
+<span class="keep"><span class="tex">N^2=0</span>,</span>
+so each further factor
+<span class="tex">I+N</span>
+only adds one
+<span class="keep"><span class="tex">N</span>:</span>
+<span class="keep"><span class="tex">S^2=I+2N</span>,</span>
+<span class="keep"><span class="tex">S^3=I+3N</span>,</span>
 and
-<span class="keep"><span class="tex">-1\;2</span>.</span>
-<strong>3.</strong> The recipe is
-<span class="keep"><span class="tex">t^2+1</span>,</span>
-so
-<span class="keep"><span class="tex">A^2=-I</span>:</span>
-after two beats each dial shows the opposite of the start. After four
-beats everything is as it was at the start. A quarter turn does this,
-but many other plates do it as well.</p>
+<span class="keep"><span class="tex">S^{100}=I+100N=100S-99I=\begin{pmatrix}1&amp;100\\0&amp;1\end{pmatrix}</span>.</span></li>
+<li>The recipe is
+<span class="keep"><span class="tex">x^2-x-1</span>,</span>
+and on this clock
+<span class="tex">-1</span>
+is 1, so
+<span class="keep"><span class="tex">G^2=G+I</span>.</span>
+Then
+<span class="keep"><span class="tex">G^3=G^2+G=2G+I=I</span>,</span>
+because 2 is 0. After three beats everything is as it was.</li>
+</ol>
 </div>
-<h2 id="where-the-story-is-not-quite-true">Where the story is not quite
-true</h2>
-<p>Alice checks two plates against each other jar by jar. This is
-allowed because the line is true for every number <em>t</em>, and two
-recipes that agree for all numbers have the same spoons. On a clock with
-few hours that is not enough. There one counts with the jars from the
-beginning, and the stair stands just as well.</p>
-<p>And nobody in a workshop takes the characteristic recipe of a large
-plate in order to find its eigenvalues. A small rounding error in the
-spoons can move the roots a long way.</p>
-<h2 id="on-the-landing">On the landing</h2>
-<p>Oliver swept the iron stair on that evening, from top to bottom,
-though nobody had asked him to.</p>
-<div class="verse">
-<div class="line-block">I wrote it on an iron door,<br>
-one line, and signed my name.<br>
-It proved a thing, and then one more<br>
-that wasn’t true, the same.</div>
-<div class="line-block">So now I take it step by step,<br>
-each plate comes twice, not once,<br>
-and what the upper step has kept<br>
-the lower step confronts.</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The labour of a formal proof.</strong> In 1858 Arthur Cayley
+published a memoir on matrices. In it he showed that a matrix of two
+rows satisfies its own characteristic equation, and he wrote that he had
+checked it for three rows. For the general case he had “not thought it
+necessary to undertake the labour of a formal proof”. William Rowan
+Hamilton had found a special case a few years before, with his
+quaternions. The first proof for all sizes came from Georg Frobenius in
+1878, and he did not know Cayley’s memoir. When he had read it, he named
+the theorem after Cayley.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Matrices and
+determinants”, MacTutor History of Mathematics Archive.</p>
 </div>
-<p>“<em>Confronts</em>,” said Alice.</p>
-<p>“You try to find something for <em>once</em>,” said Oliver.</p>
-<h2 id="two-cards-from-the-professors-drawer">Two cards from the
-professor’s drawer</h2>
-<p><em>Everything on a card is true. Everything else is a tale.</em></p>
-<div class="card">
-<p><strong>It really happened · The lost book of mistakes</strong></p>
-<p>Euclid, the Greek one, did not only write a book about what is true.
-He also wrote one about what only looks true. It was called
-<em>Fallacies</em>, and it is lost. We know about it from Proclus, who
-lived around the year 450 and still praised it. Many things, he says,
-seem to follow from the principles but lead away from them, and they
-deceive people who do not look closely. Therefore Euclid had put the
-kinds of error in order and gave exercises for each, “setting the true
-side by side with the false”. So more than two thousand years ago there
-was already a schoolbook for lines like the one on the iron door.</p>
-<p><em>Source: “Euclid of Alexandria”, MacTutor History of Mathematics
-Archive, University of St Andrews.</em></p>
-</div>
-<div class="card">
-<p><strong>Whose theorem is it? · Two names and a third</strong></p>
-<p>William Rowan Hamilton had proved only a special case, with four
-rows, when he worked on his quaternions. Arthur Cayley had proved it for
-two rows and for three. Neither of them had a proof for all sizes. That
-came in 1878 from Georg Frobenius, and he did not know Cayley’s work at
-that time. He did not even use the word matrix. In 1896 he came across
-Cayley’s old paper. From then on he said matrix, and he gave the theorem
-to Cayley, though he had been the first to prove the whole of it. In its
-name today there are two people, and he is not one of them.</p>
-<p><em>Source: “Matrices and determinants”, MacTutor History of
-Mathematics Archive, University of St Andrews.</em></p>
-</div>
-<div class="links">
-<p><strong>Next tale:</strong> 5.5, <em>Three Parts, Three Rooms</em>,
-in which Alice meets the cake again.</p>
-<p><strong>Look back:</strong> A1 8.2, <em>The Equation That Finds the
-Special Arrows</em>, where the recipe comes from, and A1 7.7 for the way
-back without cranking. In 5.3, <em>The Shortest Recipe</em>, there was
-only one start.</p>
-<p><strong>A postcard from the station N2</strong> (Multivariable
-Calculus): <em>“Dear Oliver, our machine has another plate at each
-place. We put the place in first and write the plate afterwards.
-Somebody once did it the other way round. We are still looking for him.
-Edmund &amp; Sons, Tangent Branch.”</em></p>
-<p><strong>In the Math3 Handbook:</strong> A2, section 5.4, theorem
-<code>thm:minp-cayley-hamilton</code>, pitfall
-<code>pit:minp-fake-proof</code> and example
-<code>ex:minp-power</code>.</p>
-</div>
+</section>
 </article>
-<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/05-03/">← 5.3 The Shortest Recipe</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/05-05/">5.5 Three Parts, Three Rooms →</a></nav>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/05-03/">← 5.3 One Beat Too Few</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/05-05/">5.5 Four Dials, Two Dials, Two Dials →</a></nav>
 </main>
 
 <footer class="colophon">
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.10.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
   </div>
 </footer>
 </body>

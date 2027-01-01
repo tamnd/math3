@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Same Push from the Other Side: Math 3.0 Tales</title>
+<meta name="description" content="The Same Push from the Other Side, a tale of Math 3.0. The Invisible Dimensions, chapter 8: A Ruler for Turning Numbers.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/08-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/08-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/08-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/08-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/08-04/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 8. A Ruler for Turning Numbers</p>
+<h1>The Same Push from the Other Side</h1>
+</header>
+<div class="motto">
+<p>They told me to bring it from the other side. I have walked round it
+three times now.</p>
+<p>A porter, with a machine on his back</p>
+</div>
+<p>On the right end of the bench the ruler maker ate her soup at noon,
+and there the porters had put the machine. It was as big as a stove, it
+hummed, and they were gone before she could say anything. Each arrow
+that came to the right side of the ruler had to pass through it first.
+On its plate stood</p>
+<div class="tex-d">T=\begin{pmatrix}1&amp;i\\0&amp;2\end{pmatrix}.</div>
+<p>She wanted her place back. The left end of the bench was free. But a
+customer was already using the numbers that came out here, and not one
+of them was allowed to change. So she needed something for the left end
+that gives the same numbers, for all arrows on both sides. “Then we
+carry the stove across,” said Oliver, and rolled up his sleeves.</p>
+<h2 id="three-tries-two-of-them-wrong">Three tries, two of them
+wrong</h2>
+<p>They took two arrows for a test,
+<span class="tex">w=(i,1)</span>
+for the left side and
+<span class="tex">v=(1,1)</span>
+for the right. With the stove on the right,
+<span class="tex">v</span>
+becomes
+<span class="keep"><span class="tex">Tv=(1+i,\ 2)</span>,</span>
+and the ruler shows</p>
+<div class="tex-d">\langle w,Tv\rangle=-i\,(1+i)+1\cdot2=3-i.</div>
+<p>This number must stay. Then the stove went to the left. There it
+makes
+<span class="tex">(2i,2)</span>
+of
+<span class="keep"><span class="tex">w</span>,</span>
+and the ruler shows
+<span class="keep"><span class="tex">2-2i</span>.</span>
+Oliver rolled his sleeves down again. Alice remembered that rows and
+columns had to change places somewhere, and she turned the plate over at
+its main diagonal. This time
+<span class="tex">1-i</span>
+came out. Then she also mirrored the numbers on the plate.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>On the left stands</th>
+<th><span class="tex">w=(i,1)</span>
+becomes</th>
+<th>The ruler with
+<span class="tex">v=(1,1)</span>
+shows</th>
+<th>Right number
+<span class="keep"><span class="tex">3-i</span>?</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">T</span>
+itself</td>
+<td><span class="tex">(2i,\ 2)</span></td>
+<td><span class="tex">-2i+2=2-2i</span></td>
+<td>no</td>
+</tr>
+<tr>
+<td><span class="tex">T</span>
+turned over</td>
+<td><span class="tex">(i,\ 1)</span></td>
+<td><span class="tex">-i+1=1-i</span></td>
+<td>no</td>
+</tr>
+<tr>
+<td><span class="tex">T</span>
+turned over and mirrored</td>
+<td><span class="tex">(i,\ 3)</span></td>
+<td><span class="tex">-i+3=3-i</span></td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p>The third machine has the plate that we met in 8.1 as the conjugate
+transpose:</p>
+<div class="tex-d">T^*=\begin{pmatrix}1&amp;0\\-i&amp;2\end{pmatrix}.</div>
+<p>One right number may be luck. “I can’t sell luck to a customer,” said
+the ruler maker.</p>
+<figure>
+<img alt="Figure 1. Above, the machine T works on the right arrow. Below, its partner works on the left arrow. The ruler shows the same number." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 324' width='700' height='324' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo ways to the same number%3C/title%3E%3Crect width='700' height='324' fill='%23fff'/%3E%3Ctext x='262' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe machine on the right%3C/text%3E%3Cpath d='M24 44L16 84L24 124' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Ctext x='113' y='150' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ew = (i, 1)%3C/text%3E%3Crect x='32' y='40' width='162' height='88' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='76' cy='84' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='46' y1='84' x2='106' y2='84' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='76' y1='54' x2='76' y2='114' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='76' y1='84' x2='76' y2='73' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='76,62 81.4,74 70.6,74' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='76' cy='84' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='150' cy='84' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='120' y1='84' x2='180' y2='84' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='150' y1='54' x2='150' y2='114' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='150' y1='84' x2='161' y2='84' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='172,84 160,89.4 160,78.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='150' cy='84' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='204' y='92' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E,%3C/text%3E%3Crect x='222' y='52' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='241' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='265' y='52' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='284' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ei%3C/text%3E%3Crect x='222' y='89' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='241' y='111' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='265' y='89' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='284' y='111' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M222 47H215V126H222' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M303 47H310V126H303' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='399' y='150' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ev = (1, 1)%3C/text%3E%3Crect x='318' y='40' width='162' height='88' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='362' cy='84' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='332' y1='84' x2='392' y2='84' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='362' y1='54' x2='362' y2='114' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='362' y1='84' x2='373' y2='84' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='384,84 372,89.4 372,78.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='362' cy='84' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='436' cy='84' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='406' y1='84' x2='466' y2='84' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='436' y1='54' x2='436' y2='114' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='436' y1='84' x2='447' y2='84' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='458,84 446,89.4 446,78.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='436' cy='84' r='3.5' fill='%232b2b2b'/%3E%3Cpath d='M488 44L496 84L488 124' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Ctext x='520' y='90' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Ccircle cx='606' cy='84' r='42' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='564' y1='84' x2='648' y2='84' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='606' y1='42' x2='606' y2='126' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='606' y1='84' x2='631.56' y2='92.52' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='642,96 628.91,97.33 632.32,87.08' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='606' cy='84' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='606' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe ruler shows%3C/text%3E%3Ctext x='606' y='150' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 %E2%88%92 i%3C/text%3E%3Ctext x='262' y='186' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe partner on the left%3C/text%3E%3Cpath d='M24 206L16 246L24 286' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Crect x='38' y='214' width='38' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='57' y='236' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='81' y='214' width='38' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='100' y='236' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='38' y='251' width='38' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='57' y='273' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%92i%3C/text%3E%3Crect x='81' y='251' width='38' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='100' y='273' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M38 209H31V288H38' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M119 209H126V288H119' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='215' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ew = (i, 1)%3C/text%3E%3Crect x='134' y='202' width='162' height='88' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='178' cy='246' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='148' y1='246' x2='208' y2='246' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='216' x2='178' y2='276' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='178' y1='246' x2='178' y2='235' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='178,224 183.4,236 172.6,236' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='178' cy='246' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='252' cy='246' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='222' y1='246' x2='282' y2='246' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='252' y1='216' x2='252' y2='276' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='252' y1='246' x2='263' y2='246' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='274,246 262,251.4 262,240.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='252' cy='246' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='306' y='254' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E,%3C/text%3E%3Ctext x='399' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ev = (1, 1)%3C/text%3E%3Crect x='318' y='202' width='162' height='88' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='362' cy='246' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='332' y1='246' x2='392' y2='246' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='362' y1='216' x2='362' y2='276' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='362' y1='246' x2='373' y2='246' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='384,246 372,251.4 372,240.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='362' cy='246' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='436' cy='246' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='406' y1='246' x2='466' y2='246' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='436' y1='216' x2='436' y2='276' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='436' y1='246' x2='447' y2='246' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='458,246 446,251.4 446,240.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='436' cy='246' r='3.5' fill='%232b2b2b'/%3E%3Cpath d='M488 206L496 246L488 286' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Ctext x='520' y='252' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E=%3C/text%3E%3Ccircle cx='606' cy='246' r='42' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='564' y1='246' x2='648' y2='246' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='606' y1='204' x2='606' y2='288' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='606' y1='246' x2='631.56' y2='254.52' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='642,258 628.91,259.33 632.32,249.08' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='606' cy='246' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='606' y='186' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe ruler shows%3C/text%3E%3Ctext x='606' y='312' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E3 %E2%88%92 i%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Above, the machine T works on
+the right arrow. Below, its partner works on the left arrow. The ruler
+shows the same number.</figcaption>
+</figure>
+<h2 id="four-knocks">Four knocks</h2>
+<p>Rods settle the matter. Let
+<span class="tex">e_1=(1,0)</span>
+and
+<span class="keep"><span class="tex">e_2=(0,1)</span>.</span>
+If the rod
+<span class="tex">e_j</span>
+lies on the left and
+<span class="tex">e_k</span>
+goes through
+<span class="tex">T</span>
+on the right, then
+<span class="tex">Te_k</span>
+is column
+<span class="tex">k</span>
+of the plate, and the ruler picks its entry in row
+<span class="keep"><span class="tex">j</span>.</span>
+With four such knocks all four entries of
+<span class="tex">T</span>
+are read off.</p>
+<p>Now let an unknown machine
+<span class="tex">S</span>
+stand on the left. The rod
+<span class="tex">e_j</span>
+becomes column
+<span class="tex">j</span>
+of the plate of
+<span class="keep"><span class="tex">S</span>.</span>
+The ruler mirrors it and picks the entry in row
+<span class="keep"><span class="tex">k</span>.</span>
+So the numbers agree if and only if</p>
+<div class="tex-d">\overline{\text{row }k,\text{ column }j\text{ of }S}\;=\;\text{row }j,\text{ column }k\text{ of }T.</div>
+<p>This says: turn over and mirror. If the numbers agree for the rods,
+they agree for all arrows, because every arrow is a sum of multiples of
+rods, and on both sides of the ruler a sum gives the sum of the numbers.
+So
+<span class="tex">T^*</span>
+gives the right number every time, and no other machine does.</p>
+<div class="verse">
+<p><strong>Instructions for Porters</strong></p>
+<div class="line-block">If you would move it to the left,<br>
+Do this before you go:<br>
+Take every row and stand it up,<br>
+A column for each row.<br>
+<br>
+Then mirror every number there<br>
+And write down what you see.<br>
+The ruler shows the same as then,<br>
+And now the seat is free.</div>
+</div>
+<h2 id="what-the-partner-is">What the partner is</h2>
+<p>There is also a reason that needs no plate. Let
+<span class="tex">w</span>
+lie on the left, and let the machine
+<span class="tex">T</span>
+stand on the right. Bring an arrow
+<span class="keep"><span class="tex">v</span>:</span>
+a number comes out. A sum gives the sum of the numbers, a multiple the
+multiple. So
+<span class="keep"><span class="tex">w</span>,</span>
+the ruler and
+<span class="tex">T</span>
+together are a gauge! From 8.3 we know what is in a gauge, if the space
+has finite dimension: exactly one arrow. This arrow is called
+<span class="keep"><span class="tex">T^*w</span>.</span>
+It satisfies</p>
+<div class="tex-d">\langle T^*w,v\rangle=\langle w,Tv\rangle\qquad\text{for all }v\text{ and }w.</div>
+<p>Another
+<span class="tex">w</span>
+gives another gauge with another arrow, and so
+<span class="tex">T^*</span>
+is a machine that takes
+<span class="tex">w</span>
+and gives
+<span class="keep"><span class="tex">T^*w</span>.</span>
+It is linear as well. Put
+<span class="tex">cw</span>
+on the left. The ruler mirrors the factor when it leaves the left side,
+and mirrors it again when it goes back:</p>
+<div class="tex-d">\langle T^*(cw),v\rangle=\langle cw,Tv\rangle=\bar c\,\langle T^*w,v\rangle=\langle c\,T^*w,v\rangle.</div>
+<p>So
+<span class="keep"><span class="tex">T^*(cw)=c\,T^*w</span>,</span>
+and sums go the same way without any mirror. This machine is called the
+<strong>adjoint</strong> of
+<span class="keep"><span class="tex">T</span>.</span>
+The Works say partner. In Chapter 3 the dual map of
+<span class="tex">T</span>
+took a gauge and gave a new gauge: first
+<span class="keep"><span class="tex">T</span>,</span>
+then the old gauge. The partner does this too. If
+<span class="tex">w</span>
+is the arrow behind the old gauge,
+<span class="tex">T^*w</span>
+is the arrow behind the new one.</p>
+<figure>
+<img alt="Figure 2. The arrow w, the ruler and the machine T form one gauge. The arrow behind its glass is T*w." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo gauges that always show the same number%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='14' y='40' width='340' height='126' rx='16' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='3'/%3E%3Ctext x='184' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ew, the ruler and T%3C/text%3E%3Crect x='26' y='59' width='162' height='88' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='70' cy='103' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='40' y1='103' x2='100' y2='103' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='73' x2='70' y2='133' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='70' y1='103' x2='70' y2='92' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='70,81 75.4,93 64.6,93' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='70' cy='103' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='144' cy='103' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='114' y1='103' x2='174' y2='103' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='144' y1='73' x2='144' y2='133' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='144' y1='103' x2='155' y2='103' stroke='%238a8a8a' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='166,103 154,108.4 154,97.6' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='144' cy='103' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='196' y='111' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E,%3C/text%3E%3Crect x='211' y='71' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='230' y='93' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='254' y='71' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='273' y='93' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ei%3C/text%3E%3Crect x='211' y='108' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='230' y='130' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='254' y='108' width='38' height='32' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='273' y='130' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M211 66H204V145H211' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M292 66H299V145H292' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='384' y='110' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E=%3C/text%3E%3Crect x='414' y='40' width='272' height='126' rx='16' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='3'/%3E%3Ctext x='550' y='26' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ET*w and the ruler%3C/text%3E%3Crect x='426' y='59' width='162' height='88' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ccircle cx='470' cy='103' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='440' y1='103' x2='500' y2='103' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='470' y1='73' x2='470' y2='133' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='470' y1='103' x2='470' y2='98.4' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='470,94 472.43,99.4 467.57,99.4' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='470' cy='103' r='3.5' fill='%232b2b2b'/%3E%3Ccircle cx='544' cy='103' r='30' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='514' y1='103' x2='574' y2='103' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='544' y1='73' x2='544' y2='133' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='544' y1='103' x2='560' y2='103' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='571,103 559,108.4 559,97.6' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='544' cy='103' r='3.5' fill='%232b2b2b'/%3E%3Ctext x='600' y='111' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E,%3C/text%3E%3Ctext x='107' y='190' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ew = (i, 1)%3C/text%3E%3Ctext x='507' y='190' fill='%232b2b2b' text-anchor='middle' font-size='16'%3ET*w = (i, 3)%3C/text%3E%3Crect x='308' y='78' width='40' height='50' rx='6' fill='none' stroke='%232b2b2b' stroke-width='2' stroke-dasharray='5 5'/%3E%3Ctext x='328' y='110' fill='%232b2b2b' text-anchor='middle' font-size='20' font-style='italic'%3Ev%3C/text%3E%3Cline x1='484' y1='212' x2='328' y2='212' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='328' y1='212' x2='328' y2='144' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='328,134 332.95,145 323.05,145' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='622' y='78' width='40' height='50' rx='6' fill='none' stroke='%232b2b2b' stroke-width='2' stroke-dasharray='5 5'/%3E%3Ctext x='642' y='110' fill='%232b2b2b' text-anchor='middle' font-size='20' font-style='italic'%3Ev%3C/text%3E%3Cline x1='484' y1='212' x2='642' y2='212' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='642' y1='212' x2='642' y2='144' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='642,134 646.95,145 637.05,145' fill='%232b2b2b' fill-opacity='1'/%3E%3Ccircle cx='484' cy='212' r='5' fill='%232b2b2b'/%3E%3Ctext x='484' y='238' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eyou bring v%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The arrow w, the ruler and the
+machine T form one gauge. The arrow behind its glass is
+T*w.</figcaption>
+</figure>
+<p>The word <em>turned over</em> does not occur in this definition, and
+there is a good reason. Give the second dial of the ruler the weight
+<span class="keep"><span class="tex">2</span>,</span>
+and the short rule for the plate is wrong. Take the machine that sends
+<span class="tex">(0,1)</span>
+to
+<span class="tex">(1,0)</span>
+and
+<span class="tex">(1,0)</span>
+to
+<span class="keep"><span class="tex">0</span>.</span>
+With
+<span class="tex">(1,0)</span>
+on the left and
+<span class="tex">(0,1)</span>
+on the right the number is
+<span class="keep"><span class="tex">1</span>.</span>
+The plate that is turned over sends the left arrow to
+<span class="keep"><span class="tex">(0,1)</span>,</span>
+and this ruler shows
+<span class="keep"><span class="tex">2\cdot1\cdot1=2</span>.</span>
+The true partner sends it to
+<span class="keep"><span class="tex">(0,\frac12)</span>.</span>
+For this ruler
+<span class="tex">(0,1)</span>
+is no rod, because its length is
+<span class="keep"><span class="tex">\sqrt2</span>.</span>
+The partner belongs to the machine and to the ruler. Its plate is the
+conjugate transpose if the axes are rods, and in general one must
+calculate.</p>
+<h2 id="two-machines-in-a-row">Two machines in a row</h2>
+<p>Behind the stove
+<span class="tex">T</span>
+there was a second machine
+<span class="keep"><span class="tex">S</span>.</span>
+An arrow
+<span class="tex">v</span>
+first went through
+<span class="tex">T</span>
+and then through
+<span class="keep"><span class="tex">S</span>,</span>
+and then it came to the ruler:
+<span class="keep"><span class="tex">\langle w,S\,T\,v\rangle</span>.</span>
+The two must be moved one after the other, and the one that stands at
+the ruler goes first. When
+<span class="tex">S</span>
+has changed sides, the ruler shows
+<span class="keep"><span class="tex">\langle S^*w,Tv\rangle</span>.</span>
+Now
+<span class="tex">T</span>
+stands at the ruler and can go too:
+<span class="keep"><span class="tex">\langle T^*S^*w,v\rangle</span>.</span>
+So the order is reversed,</p>
+<div class="tex-d">(ST)^*=T^*S^*.</div>
+<figure>
+<img alt="Figure 3. Two machines change sides. The one next to the ruler goes first, so the partners stand in the reversed order." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe order of two machines is reversed when they change sides%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='343' y='30' width='14' height='204' rx='4' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='350' y='20' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eruler%3C/text%3E%3Crect x='282' y='40' width='48' height='44' rx='22' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='306' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-style='italic'%3Ew%3C/text%3E%3Crect x='370' y='40' width='48' height='44' rx='4' fill='%23d9730d' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='370' y='40' width='48' height='44' rx='4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='394' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ES%3C/text%3E%3Crect x='426' y='40' width='48' height='44' rx='4' fill='%23d9730d' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='426' y='40' width='48' height='44' rx='4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='450' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ET%3C/text%3E%3Crect x='482' y='40' width='48' height='44' rx='22' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='506' y='68' fill='%232b2b2b' text-anchor='middle' font-size='18' font-style='italic'%3Ev%3C/text%3E%3Crect x='282' y='110' width='48' height='44' rx='22' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='306' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-style='italic'%3Ew%3C/text%3E%3Crect x='226' y='110' width='48' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='226' y='110' width='48' height='44' rx='4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='250' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ES*%3C/text%3E%3Crect x='370' y='110' width='48' height='44' rx='4' fill='%23d9730d' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='370' y='110' width='48' height='44' rx='4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='394' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ET%3C/text%3E%3Crect x='426' y='110' width='48' height='44' rx='22' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='450' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-style='italic'%3Ev%3C/text%3E%3Ctext x='688' y='138' fill='%232b2b2b' text-anchor='end' font-size='16'%3Efirst S changes sides%3C/text%3E%3Crect x='282' y='180' width='48' height='44' rx='22' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='306' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-style='italic'%3Ew%3C/text%3E%3Crect x='226' y='180' width='48' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='226' y='180' width='48' height='44' rx='4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='250' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ES*%3C/text%3E%3Crect x='170' y='180' width='48' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='170' y='180' width='48' height='44' rx='4' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='194' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ET*%3C/text%3E%3Crect x='370' y='180' width='48' height='44' rx='22' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='394' y='208' fill='%232b2b2b' text-anchor='middle' font-size='18' font-style='italic'%3Ev%3C/text%3E%3Ctext x='688' y='208' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ethen T changes sides%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Two machines change sides. The
+one next to the ruler goes first, so the partners stand in the reversed
+order.</figcaption>
+</figure>
+<p>There are two smaller rules. A factor
+<span class="tex">c</span>
+of the machine changes sides too, and there it is mirrored:
+<span class="keep"><span class="tex">(cT)^*=\bar c\,T^*</span>.</span>
+If one turns over and mirrors twice, everything is as it was:
+<span class="keep"><span class="tex">T^{**}=T</span>.</span></p>
+<h2 id="what-never-comes-out">What never comes out</h2>
+<p>The ruler maker had her soup place back. Why should anybody else want
+a partner? Because it answers a question that one cannot answer by
+trying. Take the machine</p>
+<div class="tex-d">T=\begin{pmatrix}1&amp;i\\i&amp;-1\end{pmatrix}.</div>
+<p>It makes
+<span class="tex">(v_1+iv_2,\ iv_1-v_2)</span>
+of
+<span class="keep"><span class="tex">v</span>,</span>
+and this is
+<span class="tex">(v_1+iv_2)</span>
+times
+<span class="keep"><span class="tex">(1,i)</span>.</span>
+So all that comes out is a multiple of
+<span class="keep"><span class="tex">(1,i)</span>.</span>
+Which arrows stand at a right angle to everything that ever comes out?
+Such an arrow
+<span class="tex">w</span>
+satisfies
+<span class="tex">\langle w,Tv\rangle=0</span>
+for all
+<span class="keep"><span class="tex">v</span>.</span>
+On the other side this reads
+<span class="tex">\langle T^*w,v\rangle=0</span>
+for all
+<span class="keep"><span class="tex">v</span>,</span>
+and then
+<span class="tex">T^*w</span>
+is orthogonal even to itself and so it is
+<span class="keep"><span class="tex">0</span>.</span>
+In short: the arrows orthogonal to the image of
+<span class="tex">T</span>
+are the arrows that
+<span class="tex">T^*</span>
+sends to
+<span class="keep"><span class="tex">0</span>,</span>
+its <strong>kernel</strong>.</p>
+<p>Here
+<span class="tex">T^*w=0</span>
+says that
+<span class="keep"><span class="tex">w_1-iw_2=0</span>,</span>
+and its solutions are the multiples of
+<span class="keep"><span class="tex">(1,-i)</span>.</span>
+One arrow now checks each wish
+<span class="keep"><span class="tex">b</span>.</span>
+If the ruler does not show
+<span class="tex">0</span>
+between
+<span class="tex">(1,-i)</span>
+and
+<span class="keep"><span class="tex">b</span>,</span>
+the machine cannot make
+<span class="keep"><span class="tex">b</span>.</span>
+And if it shows
+<span class="keep"><span class="tex">0</span>?</span>
+Then
+<span class="keep"><span class="tex">b_1+ib_2=0</span>,</span>
+so
+<span class="tex">b_2=ib_1</span>
+and
+<span class="keep"><span class="tex">b=b_1(1,i)</span>.</span>
+The machine makes this from
+<span class="keep"><span class="tex">(b_1,0)</span>.</span>
+So the test never errs:</p>
+<table>
+<thead>
+<tr>
+<th>Wish
+<span class="tex">b</span></th>
+<th><span class="tex">\langle(1,-i),b\rangle</span></th>
+<th>Can the machine make it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(2,2i)</span></td>
+<td><span class="tex">2+i\cdot2i=0</span></td>
+<td>yes, from
+<span class="tex">(2,0)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(1,0)</span></td>
+<td><span class="tex">1</span></td>
+<td>no</td>
+</tr>
+<tr>
+<td><span class="tex">(1,1)</span></td>
+<td><span class="tex">1+i</span></td>
+<td>no</td>
+</tr>
+<tr>
+<td><span class="tex">(i,-1)</span></td>
+<td><span class="tex">i-i=0</span></td>
+<td>yes, from
+<span class="tex">(i,0)</span></td>
+</tr>
+</tbody>
+</table>
+<p>After a “no” one can stop trying.</p>
+<figure>
+<img alt="Figure 4. The same with real numbers. The machine sends (x, y) to (2x + 4y, x + 2y), which is always on the blue line. Its partner sends the whole orange line to 0." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' width='700' height='340' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe image of a real machine and the kernel of its partner%3C/title%3E%3Crect width='700' height='340' fill='%23fff'/%3E%3Cline x1='60' y1='328' x2='60' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='104' y1='328' x2='104' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='148' y1='328' x2='148' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='192' y1='328' x2='192' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='280' y1='328' x2='280' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='324' y1='328' x2='324' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='368' y1='328' x2='368' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='412' y1='328' x2='412' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='456' y1='328' x2='456' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='500' y1='328' x2='500' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='544' y1='328' x2='544' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='328' x2='544' y2='328' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='284' x2='544' y2='284' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='240' x2='544' y2='240' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='152' x2='544' y2='152' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='108' x2='544' y2='108' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='64' x2='544' y2='64' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='20' x2='544' y2='20' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='60' y1='196' x2='555' y2='196' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='562,196 554,199.6 554,192.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='236' y1='328' x2='236' y2='9' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='236,2 239.6,10 232.4,10' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='56' y='188' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%924%3C/text%3E%3Ctext x='144' y='188' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Ctext x='324' y='215' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Ctext x='412' y='215' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Ctext x='500' y='215' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Ctext x='226' y='289' fill='%238a8a8a' text-anchor='end' font-size='14'%3E%E2%88%922%3C/text%3E%3Ctext x='246' y='113' fill='%238a8a8a' text-anchor='start' font-size='14'%3E2%3C/text%3E%3Cline x1='60' y1='284' x2='544' y2='42' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='148' y1='20' x2='302' y2='328' stroke='%23d9730d' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='280' y1='196' x2='318.34' y2='157.66' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cpolygon points='324,152 320.5,161.23 314.77,155.5' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='280' cy='196' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='324' cy='152' r='6' fill='%232a6fbb'/%3E%3Cline x1='236' y1='152' x2='404.24' y2='109.94' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cpolygon points='412,108 404.25,114.11 402.29,106.25' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='236' cy='152' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='412' cy='108' r='6' fill='%232a6fbb'/%3E%3Cline x1='280' y1='152' x2='492.57' y2='66.97' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cpolygon points='500,64 493.15,71.1 490.14,63.58' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='280' cy='152' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='500' cy='64' r='6' fill='%232a6fbb'/%3E%3Cline x1='192' y1='196' x2='153.66' y2='234.34' stroke='%238a8a8a' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cpolygon points='148,240 151.5,230.77 157.23,236.5' fill='%238a8a8a' fill-opacity='1'/%3E%3Ccircle cx='192' cy='196' r='5' fill='%232b2b2b'/%3E%3Ccircle cx='148' cy='240' r='6' fill='%232a6fbb'/%3E%3Cpath d='M251.84 188.08L243.92 172.24L228.08 180.16' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='542' y='21.8' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Eall that comes out of T%3C/text%3E%3Crect x='310' y='294.4' width='176' height='22' rx='0' fill='%23fff' fill-opacity='0.9'/%3E%3Ctext x='314' y='310.4' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ewhat T* sends to 0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The same with real numbers. The
+machine sends (x, y) to (2x + 4y, x + 2y), which is always on the blue
+line. Its partner sends the whole orange line to 0.</figcaption>
+</figure>
+<p>In general one counts. In a space of dimension
+<span class="keep"><span class="tex">n</span>,</span>
+let
+<span class="tex">r</span>
+be the rank of
+<span class="keep"><span class="tex">T</span>,</span>
+the dimension of its image. Then the arrows orthogonal to the image have
+the dimension
+<span class="keep"><span class="tex">n-r</span>.</span>
+The arrows orthogonal to all of these have the dimension
+<span class="tex">r</span>
+again, and the image is among them, so it is all of them. This is why
+the test works for every machine. The partner sends
+<span class="tex">n-r</span>
+directions to
+<span class="keep"><span class="tex">0</span>.</span>
+What a machine sends to
+<span class="tex">0</span>
+and what comes out of it always have the dimensions
+<span class="tex">n</span>
+together, so
+<span class="tex">r</span>
+directions come out of the partner too: a machine and its partner have
+the same rank.</p>
+<p>We can try this count on a large machine. At the bottom of the Works
+stands Number Eight, which we know since 1.2. It has eight dials, and at
+each beat a fixed linear rule changes the eight numbers. Dials 1 to 3
+are a stair: the number on dial 3 goes to dial 2, the one on dial 2 to
+dial 1, and the one on dial 1 is gone. The number on dial 4 is gone too.
+Dials 5 to 8 mix their numbers and lose nothing. So one beat sends two
+directions to
+<span class="keep"><span class="tex">0</span>,</span>
+and the rank is
+<span class="keep"><span class="tex">8-2=6</span>.</span>
+Its plate has only real numbers, so for the partner one just turns it
+over, and then the stair runs the other way.</p>
+<figure>
+<img alt="Figure 5. The first four dials of Number Eight and of its partner in one beat. The other four dials are not shown." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 262' width='700' height='262' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe stair of Number Eight and the stair of its partner%3C/title%3E%3Crect width='700' height='262' fill='%23fff'/%3E%3Ctext x='220' y='24' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3ENumber Eight%3C/text%3E%3Ccircle cx='130' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='130' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ea%3C/text%3E%3Ctext x='130' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 1%3C/text%3E%3Ccircle cx='190' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='190' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Eb%3C/text%3E%3Ctext x='190' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 2%3C/text%3E%3Ccircle cx='250' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='250' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ec%3C/text%3E%3Ctext x='250' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 3%3C/text%3E%3Ccircle cx='310' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='310' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ed%3C/text%3E%3Ctext x='310' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 4%3C/text%3E%3Ccircle cx='130' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='130' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Eb%3C/text%3E%3Ccircle cx='190' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='190' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ec%3C/text%3E%3Ccircle cx='250' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='250' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E0%3C/text%3E%3Ccircle cx='310' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='310' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E0%3C/text%3E%3Cline x1='184' y1='114' x2='142.38' y2='164.3' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='136,172 139.2,160.37 146.83,166.68' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='244' y1='114' x2='202.38' y2='164.3' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='196,172 199.2,160.37 206.83,166.68' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='532' y='24' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Eits partner%3C/text%3E%3Ccircle cx='442' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='442' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ea%3C/text%3E%3Ctext x='442' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 1%3C/text%3E%3Ccircle cx='502' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='502' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Eb%3C/text%3E%3Ctext x='502' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 2%3C/text%3E%3Ccircle cx='562' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='562' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ec%3C/text%3E%3Ctext x='562' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 3%3C/text%3E%3Ccircle cx='622' cy='86' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='622' y='92' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ed%3C/text%3E%3Ctext x='622' y='54' fill='%238a8a8a' text-anchor='middle' font-size='14'%3Edial 4%3C/text%3E%3Ccircle cx='442' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='442' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E0%3C/text%3E%3Ccircle cx='502' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='502' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Ea%3C/text%3E%3Ccircle cx='562' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='562' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600' font-style='italic'%3Eb%3C/text%3E%3Ccircle cx='622' cy='200' r='24' fill='%23fff' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='622' y='206' fill='%232b2b2b' text-anchor='middle' font-size='18'%3E0%3C/text%3E%3Cline x1='448' y1='114' x2='489.62' y2='164.3' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='496,172 485.17,166.68 492.8,160.37' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='508' y1='114' x2='549.62' y2='164.3' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='556,172 545.17,166.68 552.8,160.37' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='8' y='92' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ebefore%3C/text%3E%3Ctext x='8' y='197' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eone beat%3C/text%3E%3Ctext x='8' y='215' fill='%232b2b2b' text-anchor='start' font-size='15'%3Elater%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The first four dials of Number
+Eight and of its partner in one beat. The other four dials are not
+shown.</figcaption>
+</figure>
+<p>After a beat Number Eight always shows
+<span class="tex">0</span>
+on dials 3 and 4, because no number goes there. So the partner sends the
+arrows with numbers on dials 3 and 4 only to
+<span class="keep"><span class="tex">0</span>.</span>
+These are two directions, and the count says that there are no more.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. From the soup place to the arrows that never come out." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 214' width='700' height='214' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe steps of the tale%3C/title%3E%3Crect width='700' height='214' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA place for soup%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe machine must move%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThree tries%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eturned and mirrored%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA gauge again%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewhy there is a partner%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo in a row%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe order is reversed%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EWhat never comes out%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe kernel of T*%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENumber Eight%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe stair runs back%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. From the soup place to the
+arrows that never come out.</figcaption>
+</figure>
+<p>The porters came back in the evening and carried the stove away. They
+did not notice that the machine at the other end was a different
+one.</p>
+<div class="verse">
+<p><strong>What Never Comes Out</strong></p>
+<div class="line-block">To learn what never will come out,<br>
+Don’t stand beside the door.<br>
+Go round and see what falls from sight<br>
+Upon the partner’s floor.<br>
+<br>
+For all the partner brings to nought<br>
+Stands square to great and small,<br>
+To everything that ever came<br>
+Or will come out at all.</div>
+</div>
+<p>Alice sent the arrow
+<span class="tex">(1,0)</span>
+first through the stove and then through its partner, and hoped that it
+would come back. It came back as
+<span class="keep"><span class="tex">(1,-i)</span>.</span>
+Is there a machine that is undone by its partner?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Adjoint.</strong> Let
+<span class="tex">V</span>
+and
+<span class="tex">W</span>
+be complex inner product spaces of finite dimension, and let
+<span class="tex">T:V\to W</span>
+be linear. There is exactly one map
+<span class="tex">T^*:W\to V</span>
+with</p>
+<div class="tex-d">\langle T^*w,v\rangle=\langle w,Tv\rangle\quad\text{for all }v\text{ in }V,\ w\text{ in }W.</div>
+<p>It is linear, and it is called the adjoint of
+<span class="keep"><span class="tex">T</span>.</span></p>
+<p><strong>Matrix.</strong> In orthonormal bases the matrix of
+<span class="tex">T^*</span>
+is the conjugate transpose of the matrix of
+<span class="keep"><span class="tex">T</span>.</span></p>
+<p><strong>Rules.</strong>
+<span class="keep"><span class="tex">(S+T)^*=S^*+T^*</span>,</span>
+<span class="keep"><span class="tex">(cT)^*=\bar c\,T^*</span>,</span>
+<span class="keep"><span class="tex">(ST)^*=T^*S^*</span>,</span>
+<span class="keep"><span class="tex">T^{**}=T</span>.</span></p>
+<p><strong>Kernel and image.</strong> The kernel of
+<span class="tex">T^*</span>
+consists of all vectors that are orthogonal to the image of
+<span class="keep"><span class="tex">T</span>.</span>
+<span class="tex">T</span>
+and
+<span class="tex">T^*</span>
+have the same rank.</p>
+</blockquote>
+<p>The star makes a partner out of a machine. The notation
+<span class="tex">T:V\to W</span>
+says that
+<span class="tex">T</span>
+takes vectors from
+<span class="tex">V</span>
+and gives vectors in
+<span class="keep"><span class="tex">W</span>,</span>
+and the partner goes back. In the story
+<span class="tex">V</span>
+and
+<span class="tex">W</span>
+are the same space. In the formula with the two brackets the left
+bracket is the ruler of
+<span class="keep"><span class="tex">V</span>,</span>
+and the right one is the ruler of
+<span class="keep"><span class="tex">W</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adjoint
+<span class="tex">T^*</span></td>
+<td>The stove goes to the other end of the bench</td>
+<td>Move a machine from one side of the ruler to the other</td>
+</tr>
+<tr>
+<td>Why it exists</td>
+<td><span class="keep"><span class="tex">w</span>,</span>
+the ruler and
+<span class="tex">T</span>
+are one gauge</td>
+<td>It works without a matrix</td>
+</tr>
+<tr>
+<td>Conjugate transpose</td>
+<td>Turn the plate over and mirror</td>
+<td>The matrix of
+<span class="keep"><span class="tex">T^*</span>,</span>
+if the axes are rods</td>
+</tr>
+<tr>
+<td><span class="tex">(ST)^*=T^*S^*</span></td>
+<td>The one next to the ruler goes first</td>
+<td>Partners of long products</td>
+</tr>
+<tr>
+<td>Kernel of
+<span class="tex">T^*</span></td>
+<td>What is at a right angle to all that comes out</td>
+<td>Tell which arrows cannot be reached</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A machine has the plate with the rows
+<span class="tex">(2,\ i)</span>
+and
+<span class="keep"><span class="tex">(1,\ 1-i)</span>.</span>
+Write down the plate of its partner.</li>
+<li>What is the partner of the machine that multiplies each arrow by
+<span class="keep"><span class="tex">3i</span>?</span>
+For which numbers
+<span class="tex">c</span>
+is “multiply by
+<span class="keep"><span class="tex">c</span>”</span>
+its own partner?</li>
+<li>A machine on arrows with five dials has a partner that sends only
+the multiples of one arrow
+<span class="tex">w\ne0</span>
+to
+<span class="keep"><span class="tex">0</span>.</span>
+What is the rank of the machine, and how does one test whether it can
+make a given arrow
+<span class="keep"><span class="tex">b</span>?</span></li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The rows are
+<span class="tex">(2,\ 1)</span>
+and
+<span class="keep"><span class="tex">(-i,\ 1+i)</span>.</span></li>
+<li>Multiply by
+<span class="keep"><span class="tex">-3i</span>,</span>
+because
+<span class="keep"><span class="tex">\langle w,3iv\rangle=3i\langle w,v\rangle=\langle-3iw,v\rangle</span>.</span>
+The machine is its own partner if
+<span class="keep"><span class="tex">\bar c=c</span>,</span>
+that is, for real
+<span class="keep"><span class="tex">c</span>.</span></li>
+<li>The kernel of the partner has dimension
+<span class="keep"><span class="tex">1</span>,</span>
+so the rank is
+<span class="keep"><span class="tex">5-1=4</span>.</span>
+The machine can make
+<span class="tex">b</span>
+if and only if
+<span class="keep"><span class="tex">\langle w,b\rangle=0</span>,</span>
+because its image has dimension
+<span class="tex">4</span>
+and is exactly the set of arrows that are orthogonal to
+<span class="keep"><span class="tex">w</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>One word, several things.</strong> Lagrange wrote
+<em>équation adjointe</em> in his work on differential equations. The
+English word came slowly. In 1889 T. Craig told the readers of his book
+that he had found no English term and had taken “adjunct”, after the
+German <em>adjungirte</em>. Now he preferred “associate”, and “adjoint”
+only for the equation of Lagrange.</p>
+<div class="source">
+<p>Source: Jeff Miller and contributors, “Earliest Known Uses of Some of
+the Words of Mathematics (A)”, MacTutor History of Mathematics
+Archive.</p>
+</div>
+<p><strong>A trap in old books.</strong> Maxime Bôcher’s algebra book of
+1907 calls something else the adjoint of a matrix: the matrix of the
+cofactors, turned over, which one needs for the inverse. Some books
+still use the word in this way. If a text says “adjoint”, look whether
+it speaks of a ruler or of determinants.</p>
+<div class="source">
+<p>Source: Jeff Miller and contributors, “Earliest Known Uses of Some of
+the Words of Mathematics (A)”, MacTutor History of Mathematics
+Archive.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/08-03/">← 8.3 Behind the Glass of the Gauge</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/08-05/">8.5 The Ruler Goes through the Machine →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Square Corners First: Math 3.0 Tales</title>
+<meta name="description" content="Square Corners First, a tale of Math 3.0. The Invisible Dimensions, chapter 9: The Right Way to Stand.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/09-01/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/09-01/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/09-01/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/09-01/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/09-01/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 9. The Right Way to Stand</p>
+<h1>Square Corners First</h1>
+</header>
+<div class="motto">
+<p>I can draw a circle too, but people do not hang you on a nail for
+that.</p>
+<p>The square, to the compasses</p>
+</div>
+<p>Above the lathe there hung a lamp, a square and a sentence. The
+square was a tool with two steel arms that meet at a right angle, and it
+had a nail to itself, as a grandfather has in other people’s houses. The
+sentence was written on the wall in chalk: <em>Square corners
+first.</em> It had been wiped off by sleeves and written again so many
+times that the wall was hollow there.</p>
+<p>Under the lamp the turner was eating his bread. This was the turning
+shop of the Dark Works, and on the shelves lay castings, which had come
+from the foundry as rough and grey as potatoes. Each casting was a small
+machine. Before one can turn a thing on a lathe one must clamp it, and
+the turner had a casting on his bench that he could clamp in only one
+place. He had looked at it for an hour, and now he had begun to look at
+Oliver.</p>
+<h2 id="a-line-that-the-machine-keeps">A line that the machine
+keeps</h2>
+<p>The machine had two dials and a brass plate:</p>
+<div class="tex-d">A=\begin{pmatrix}1&amp;1\\-1&amp;3\end{pmatrix}</div>
+<p>Whoever knocks on such a machine gives it a push, which is a list of
+two numbers, and the dials show the answer. The first column of the
+plate is the answer to the push
+<span class="tex">(1,0)</span>
+and the second is the answer to
+<span class="keep"><span class="tex">(0,1)</span>.</span>
+Each other push is made of these two, so its answer is too. The push
+<span class="keep"><span class="tex">(2,1)</span>,</span>
+for instance, is twice the first and once the second, and its answer is
+<span class="keep"><span class="tex">2\cdot(1,-1)+(1,3)=(3,1)</span>.</span></p>
+<p>The turner clamps a casting between rods. A <strong>rod</strong> is a
+push that somebody has chosen to measure with. With two dials one needs
+two rods in different directions, and then each push is so much of the
+first and so much of the second. Two such rods are a basis, and in the
+turning shop a basis is called a <strong>set-up</strong>. Somebody
+chooses it, and this somebody is then to blame.</p>
+<p>The best rod lies on a line that the machine keeps. For a push on
+this line the answer lies on the same line. The push only becomes longer
+or shorter, or is turned right round, and the whole machine is one
+number along this line. Such a push is an eigenvector and the number is
+its eigenvalue. If there are two such lines, one puts a rod on each and
+the work is done.</p>
+<p>Oliver was sure that every machine with two dials has two such lines,
+and that one only has to look long enough. He took off his jacket and
+began to knock.</p>
+<table>
+<thead>
+<tr>
+<th>Push</th>
+<th>Answer</th>
+<th>What happened to the arrow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1, 0)</td>
+<td>(1, −1)</td>
+<td>turned to the right</td>
+</tr>
+<tr>
+<td>(0, 1)</td>
+<td>(1, 3)</td>
+<td>turned to the right</td>
+</tr>
+<tr>
+<td>(2, 1)</td>
+<td>(3, 1)</td>
+<td>turned to the right</td>
+</tr>
+<tr>
+<td>(1, 2)</td>
+<td>(3, 5)</td>
+<td>turned to the right</td>
+</tr>
+<tr>
+<td>(1, −1)</td>
+<td>(0, −4)</td>
+<td>turned to the right</td>
+</tr>
+<tr>
+<td>(1, 1)</td>
+<td>(2, 2)</td>
+<td>kept, two times as long</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 1. Eight pushes (blue) and the directions of their answers (orange). The arrows show directions, not lengths. Six answers are turned to the right. On the dashed line push and answer lie on each other." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EEight blue arrows in eight directions, and beside each one an orange arrow that is turned to the right. On one dashed line the two arrows lie on each other%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cpath d='M107.0 97.0A24 24 0 0 0 114.0 80.0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' /%3E%3Cline x1='90' y1='80' x2='123.94' y2='113.94' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='131.01,121.01 119.73,116.73 126.73,109.73' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='90' y1='80' x2='138' y2='80' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='148,80 137,84.95 137,75.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='90' cy='80' r='4' fill='%232b2b2b'/%3E%3Cline x1='313.91' y1='29.09' x2='212.09' y2='130.91' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='263' y1='80' x2='293.41' y2='49.59' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Cpolygon points='304.01,38.99 297.79,55.39 287.61,45.21' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='263' y1='80' x2='280.54' y2='62.46' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='287.61,55.39 283.33,66.67 276.33,59.67' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='263' cy='80' r='4' fill='%232b2b2b'/%3E%3Cpath d='M443.6 57.2A24 24 0 0 0 436.0 56.0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' /%3E%3Cline x1='436' y1='80' x2='451.18' y2='34.46' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='454.34,24.98 455.56,36.98 446.17,33.85' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='436' y1='80' x2='436' y2='32' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='436,22 440.95,33 431.05,33' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='436' cy='80' r='4' fill='%232b2b2b'/%3E%3Cpath d='M609.0 56.0A24 24 0 0 0 592.0 63.0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' /%3E%3Cline x1='609' y1='80' x2='609' y2='32' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='609,22 613.95,33 604.05,33' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='609' y1='80' x2='575.06' y2='46.06' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='567.99,38.99 579.27,43.27 572.27,50.27' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='609' cy='80' r='4' fill='%232b2b2b'/%3E%3Cpath d='M73.0 213.0A24 24 0 0 0 66.0 230.0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' /%3E%3Cline x1='90' y1='230' x2='56.06' y2='196.06' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='48.99,188.99 60.27,193.27 53.27,200.27' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='90' y1='230' x2='42' y2='230' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='32,230 43,225.05 43,234.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='90' cy='230' r='4' fill='%232b2b2b'/%3E%3Cline x1='212.09' y1='280.91' x2='313.91' y2='179.09' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='263' y1='230' x2='232.59' y2='260.41' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Cpolygon points='221.99,271.01 228.21,254.61 238.39,264.79' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='263' y1='230' x2='245.46' y2='247.54' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='238.39,254.61 242.67,243.33 249.67,250.33' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='263' cy='230' r='4' fill='%232b2b2b'/%3E%3Cpath d='M428.4 252.8A24 24 0 0 0 436.0 254.0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' /%3E%3Cline x1='436' y1='230' x2='420.82' y2='275.54' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='417.66,285.02 416.44,273.02 425.83,276.15' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='436' y1='230' x2='436' y2='278' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='436,288 431.05,277 440.95,277' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='436' cy='230' r='4' fill='%232b2b2b'/%3E%3Cpath d='M609.0 254.0A24 24 0 0 0 626.0 247.0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5' /%3E%3Cline x1='609' y1='230' x2='609' y2='278' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='609,288 604.05,277 613.95,277' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='609' y1='230' x2='642.94' y2='263.94' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='650.01,271.01 638.73,266.73 645.73,259.73' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='609' cy='230' r='4' fill='%232b2b2b'/%3E%3Cline x1='60' y1='335' x2='105' y2='335' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='115,335 104,339.95 104,330.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='126' y='340' fill='%232b2b2b' text-anchor='start' font-size='15'%3Epush%3C/text%3E%3Cline x1='240' y1='335' x2='285' y2='335' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='295,335 284,339.95 284,330.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='306' y='340' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eanswer%3C/text%3E%3Cline x1='450' y1='335' x2='500' y2='335' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='511' y='340' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ekept line%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Eight pushes (blue) and the
+directions of their answers (orange). The arrows show directions, not
+lengths. Six answers are turned to the right. On the dashed line push
+and answer lie on each other.</figcaption>
+</figure>
+<p>By noon he had one line, that of
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+and a blister. Alice asked the plate instead. A push
+<span class="tex">(x,y)</span>
+has the answer
+<span class="keep"><span class="tex">(x+y,\,-x+3y)</span>.</span>
+If the line is kept, the answer has the same proportions as the push, so
+<span class="keep"><span class="tex">(x+y)\,y=(-x+3y)\,x</span>.</span>
+Put all of it on one side, and it becomes</p>
+<div class="tex-d">x^2-2xy+y^2=(x-y)^2=0.</div>
+<p>A square is
+<span class="tex">0</span>
+only if
+<span class="keep"><span class="tex">x=y</span>.</span>
+So there is one kept line and no second one, however long one
+knocks.</p>
+<h2 id="two-rods-that-stand-too-close">Two rods that stand too
+close</h2>
+<p>Oliver did not come back from his work without a second rod. The push
+<span class="tex">(99,100)</span>
+has the answer
+<span class="keep"><span class="tex">(199,201)</span>,</span>
+and that is very nearly the same direction. He clamped the machine
+between
+<span class="tex">(1,1)</span>
+and
+<span class="tex">(99,100)</span>
+and stepped back. The two rods stood so close together that the turner
+took them for one and hung his cap on it.</p>
+<p>They are a basis. But look what they make of the small push
+<span class="keep"><span class="tex">(0,1)</span>.</span>
+To reach it, one must take the second rod once and the first rod
+<span class="tex">-99</span>
+times:</p>
+<div class="tex-d">(0,1)=(99,100)-99\cdot(1,1)</div>
+<p>A push of length
+<span class="tex">1</span>
+falls into two pieces that are each about
+<span class="tex">140</span>
+long and nearly cancel. If somebody reads one of them wrong by one part
+in a hundred, the mistake is larger than the push.</p>
+<figure>
+<img alt="Figure 2. Left: the rods of Oliver, drawn with the same length. Right: the first rod, and a second one that was put there with the square." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ELeft two rods that nearly lie on each other, right two rods at a right angle%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='170' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe rods of Oliver%3C/text%3E%3Ctext x='520' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EWith the square%3C/text%3E%3Cline x1='120' y1='240' x2='275.56' y2='84.44' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='282.63,77.37 278.36,88.64 271.36,81.64' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='120' y1='240' x2='274.78' y2='83.66' stroke='%23d9730d' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='281.82,76.55 277.59,87.85 270.56,80.88' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='294.63' y='111.37' fill='%232b2b2b' text-anchor='start' font-size='15'%3E(1, 1)%3C/text%3E%3Ctext x='256.63' y='83.37' fill='%232b2b2b' text-anchor='end' font-size='15'%3E(99, 100)%3C/text%3E%3Cline x1='518.38' y1='221.62' x2='500' y2='203.23' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='481.62' y1='221.62' x2='500' y2='203.23' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='500' y1='240' x2='598.99' y2='141.01' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='606.07,133.93 601.79,145.21 594.79,138.21' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='500' y1='240' x2='401.01' y2='141.01' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='393.93,133.93 405.21,138.21 398.21,145.21' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='610.07' y='121.93' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Efirst rod%3C/text%3E%3Ctext x='389.93' y='121.93' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esecond rod%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Left: the rods of Oliver, drawn
+with the same length. Right: the first rod, and a second one that was
+put there with the square.</figcaption>
+</figure>
+<p>“Pretty,” said the turner. “Now give me my cap.” He took the square
+from its nail, laid one arm along
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+and put the second rod where the other arm was. That is the direction of
+<span class="keep"><span class="tex">(-1,1)</span>.</span>
+He made both rods
+<span class="tex">1</span>
+long. A rod
+<span class="tex">(1,1)</span>
+has the length
+<span class="tex">\sqrt2</span>
+by Pythagoras, so he divided:</p>
+<div class="tex-d">\mathbf q_1=\tfrac1{\sqrt2}(1,1),\qquad \mathbf q_2=\tfrac1{\sqrt2}(-1,1).</div>
+<p>Such a set-up is called <strong>orthonormal</strong>: its rods stand
+at right angles to each other, and each has the length
+<span class="keep"><span class="tex">1</span>.</span>
+With it no piece of a push is ever longer than the push, because the
+push is the long side of a right-angled triangle.</p>
+<p>But the machine does not keep the second rod. Oliver pointed this out
+at once.</p>
+<h2 id="the-plate-for-the-new-rods">The plate for the new rods</h2>
+<p>What the machine does to the second rod can be asked with one knock.
+The push
+<span class="tex">(-1,1)</span>
+has the answer
+<span class="keep"><span class="tex">(0,4)</span>.</span>
+Now read this answer with the new rods. It is made of both of them, and
+each of them twice:</p>
+<div class="tex-d">(0,4)=2\cdot(1,1)+2\cdot(-1,1).</div>
+<p>The factor
+<span class="tex">\frac1{\sqrt2}</span>
+stands on both sides and changes nothing. So somebody who knows only the
+new rods writes another plate for the same machine:</p>
+<div class="tex-d">T=\begin{pmatrix}2&amp;2\\0&amp;2\end{pmatrix}</div>
+<figure>
+<img alt="Figure 3. The answer (0, 4) to the push (−1, 1) is made of two steps along the first rod and two steps along the second." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 400' width='700' height='400' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA plane with the push (%E2%88%921, 1) and the answer (0, 4), which is the long diagonal of a square with sides along the two rods%3C/title%3E%3Crect width='700' height='400' fill='%23fff'/%3E%3Cline x1='132' y1='340' x2='132' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='132' y='360' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Cline x1='198' y1='340' x2='198' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='198' y='360' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='264' y1='340' x2='264' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='264' y='360' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='396' y1='340' x2='396' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='396' y='360' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='462' y1='340' x2='462' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='462' y='360' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='528' y1='340' x2='528' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='528' y='360' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='132' y1='274' x2='528' y2='274' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='320' y='279' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='132' y1='208' x2='528' y2='208' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='320' y='213' fill='%238a8a8a' text-anchor='end' font-size='14'%3E2%3C/text%3E%3Cline x1='132' y1='142' x2='528' y2='142' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='320' y='147' fill='%238a8a8a' text-anchor='end' font-size='14'%3E3%3C/text%3E%3Cline x1='132' y1='76' x2='528' y2='76' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='320' y='81' fill='%238a8a8a' text-anchor='end' font-size='14'%3E4%3C/text%3E%3Cline x1='132' y1='340' x2='539' y2='340' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='546,340 538,343.6 538,336.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='330' y1='340' x2='330' y2='65' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='330,58 333.6,66 326.4,66' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='320' y='360' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cpolygon points='330,340 462,208 330,76 198,208' fill='%23f5f1e8' fill-opacity='0.7' stroke='%238a8a8a' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cline x1='330' y1='340' x2='388.93' y2='281.07' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='396,274 391.72,285.28 384.72,278.28' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='396' y1='274' x2='454.93' y2='215.07' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='462,208 457.72,219.28 450.72,212.28' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='462' y1='208' x2='403.07' y2='149.07' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='396,142 407.28,146.28 400.28,153.28' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='396' y1='142' x2='337.07' y2='83.07' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='330,76 341.28,80.28 334.28,87.28' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='330' y1='340' x2='271.07' y2='281.07' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='264,274 275.28,278.28 268.28,285.28' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='330' y1='340' x2='330' y2='86' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='330,76 334.95,87 325.05,87' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='252' y='294' fill='%232b2b2b' text-anchor='end' font-size='15'%3Epush (%E2%88%921, 1)%3C/text%3E%3Ctext x='296' y='66' fill='%232b2b2b' text-anchor='end' font-size='15'%3Eanswer (0, 4)%3C/text%3E%3Ctext x='457.6' y='278' fill='%232b2b2b' text-anchor='start' font-size='15'%3E2 %C2%B7 (1, 1)%3C/text%3E%3Ctext x='418.6' y='135.4' fill='%232b2b2b' text-anchor='start' font-size='15'%3E2 %C2%B7 (%E2%88%921, 1)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The answer (0, 4) to the push
+(−1, 1) is made of two steps along the first rod and two steps along the
+second.</figcaption>
+</figure>
+<p>The first column says: the first rod comes back doubled. The second
+says: the second rod comes back doubled and drags two of the first
+along. The
+<span class="tex">0</span>
+in the lower corner is what the kept line has given us. A plate with
+nothing but
+<span class="tex">0</span>
+below its main diagonal is called <strong>upper triangular</strong>, and
+with such a plate one can calculate from the bottom to the top. Suppose
+that the readings
+<span class="tex">(4,2)</span>
+have come out, and somebody asks what went in. The last line says that
+twice the second number is
+<span class="keep"><span class="tex">2</span>,</span>
+so it is
+<span class="keep"><span class="tex">1</span>.</span>
+Then the first line says that twice the first number and
+<span class="tex">2</span>
+make
+<span class="keep"><span class="tex">4</span>,</span>
+so the first number is
+<span class="tex">1</span>
+too.</p>
+<p>Alice tested the new plate on the push
+<span class="keep"><span class="tex">(0,1)</span>.</span>
+It is
+<span class="keep"><span class="tex">\frac12(1,1)+\frac12(-1,1)</span>.</span>
+A rod of length
+<span class="tex">1</span>
+is only
+<span class="tex">\frac1{\sqrt2}</span>
+of
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+so one needs more of it, and the readings along
+<span class="tex">\mathbf q_1</span>
+and
+<span class="tex">\mathbf q_2</span>
+are both
+<span class="keep"><span class="tex">\frac{\sqrt2}2</span>,</span>
+about
+<span class="keep"><span class="tex">0.71</span>.</span>
+The plate
+<span class="tex">T</span>
+makes
+<span class="tex">2\sqrt2</span>
+and
+<span class="tex">\sqrt2</span>
+of them, about
+<span class="tex">2.83</span>
+and
+<span class="keep"><span class="tex">1.41</span>.</span>
+On the old dials this is</p>
+<div class="tex-d">2\sqrt2\,\mathbf q_1+\sqrt2\,\mathbf q_2=2\cdot(1,1)+1\cdot(-1,1)=(1,3),</div>
+<p>and that is what they had shown in the morning.</p>
+<figure>
+<img alt="Figure 4. Two ways to the same answer. The upper way uses the old plate, the lower way goes through the readings along the new rods, rounded to two places." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe push (0, 1) goes to (1, 3) in two ways: with the old plate, or with the readings 0.71, 0.71 and then 2.83, 1.41 along the rods%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='12' y='78' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ethe old dials%3C/text%3E%3Ctext x='12' y='238' fill='%232b2b2b' text-anchor='start' font-size='15'%3Ealong the rods%3C/text%3E%3Crect x='153' y='47' width='124' height='50' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='215' y='78' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(0, 1)%3C/text%3E%3Crect x='503' y='47' width='124' height='50' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='565' y='78' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(1, 3)%3C/text%3E%3Crect x='153' y='207' width='124' height='50' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='215' y='238' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(0.71, 0.71)%3C/text%3E%3Crect x='503' y='207' width='124' height='50' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='565' y='238' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(2.83, 1.41)%3C/text%3E%3Cline x1='283' y1='72' x2='487' y2='72' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='497,72 486,76.95 486,67.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='283' y1='232' x2='487' y2='232' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='497,232 486,236.95 486,227.05' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='215' y1='103' x2='215' y2='191' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='215,201 210.05,190 219.95,190' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='565' y1='201' x2='565' y2='113' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='565,103 569.95,114 560.05,114' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='390' y='58' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplate A%3C/text%3E%3Ctext x='390' y='218' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eplate T%3C/text%3E%3Ctext x='229' y='157' fill='%232b2b2b' text-anchor='start' font-size='15'%3Emeasure: Q*%3C/text%3E%3Ctext x='551' y='157' fill='%232b2b2b' text-anchor='end' font-size='15'%3Ego back: Q%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Two ways to the same answer.
+The upper way uses the old plate, the lower way goes through the
+readings along the new rods, rounded to two places.</figcaption>
+</figure>
+<p>The lower way in Figure 4 can be written in one line. Put the rods as
+columns into a matrix
+<span class="keep"><span class="tex">Q</span>.</span>
+Then
+<span class="tex">Q</span>
+leads from the readings along the rods to the old dials. The way back is
+<span class="keep"><span class="tex">Q^{*}</span>,</span>
+the adjoint of
+<span class="keep"><span class="tex">Q</span>,</span>
+because each entry of
+<span class="tex">Q^{*}\mathbf v</span>
+is the inner product of one rod with
+<span class="keep"><span class="tex">\mathbf v</span>,</span>
+and with rods of length
+<span class="tex">1</span>
+at right angles that is the reading. (For real numbers
+<span class="tex">Q^{*}</span>
+is
+<span class="tex">Q</span>
+with its rows and columns exchanged.) So</p>
+<div class="tex-d">A=Q\,T\,Q^{*}</div>
+<p>and one reads it from the right: measure with the rods, use the
+simple plate, go back to the dials.</p>
+<h2 id="one-dial-fewer-after-each-rod">One dial fewer after each
+rod</h2>
+<p>“With two dials that is a trick,” said Oliver. “The next one will
+have three.”</p>
+<p>The turner went to the shelf and got one with three. He looked for
+one kept line and put the first rod on it. Everything at a right angle
+to this rod is a room with only two dimensions. The machine need not
+keep this room, for its answers can lean over towards the first rod. He
+wrote down in the top row how far they lean, as with the
+<span class="tex">2</span>
+in the upper corner of
+<span class="keep"><span class="tex">T</span>,</span>
+and did not look at that part any more. What was left was a smaller
+machine on a room with two dimensions, and with that he began again. So
+the second rod lies on a line that the smaller machine keeps. The whole
+machine need not keep it, for there the second rod may lean on the
+first.</p>
+<figure>
+<img alt="Figure 5. Three dials. After each rod the rest is a smaller machine. A star is a number that can be anything." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 230' width='700' height='230' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree plates with three rows. In the first one the lower part is unknown, in the last one all numbers below the diagonal are 0%3C/title%3E%3Crect width='700' height='230' fill='%23fff'/%3E%3Ctext x='122' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etwo are left%3C/text%3E%3Crect x='40' y='58' width='52' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='66' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%CE%BB%E2%82%81%3C/text%3E%3Crect x='97' y='58' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='123' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='154' y='58' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='180' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='40' y='105' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='66' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='97' y='105' width='52' height='42' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='123' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E?%3C/text%3E%3Crect x='154' y='105' width='52' height='42' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='180' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E?%3C/text%3E%3Crect x='40' y='152' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='66' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='97' y='152' width='52' height='42' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='123' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E?%3C/text%3E%3Crect x='154' y='152' width='52' height='42' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='180' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E?%3C/text%3E%3Cpath d='M40 53H33V199H40' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M206 53H213V199H206' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='218' y1='126' x2='244' y2='126' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='254,126 243,130.95 243,121.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='352' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eone is left%3C/text%3E%3Crect x='270' y='58' width='52' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='296' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%CE%BB%E2%82%81%3C/text%3E%3Crect x='327' y='58' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='353' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='384' y='58' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='410' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='270' y='105' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='296' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='327' y='105' width='52' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='353' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%CE%BB%E2%82%82%3C/text%3E%3Crect x='384' y='105' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='410' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='270' y='152' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='296' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='327' y='152' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='353' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='384' y='152' width='52' height='42' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='410' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E?%3C/text%3E%3Cpath d='M270 53H263V199H270' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M436 53H443V199H436' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='448' y1='126' x2='474' y2='126' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='484,126 473,130.95 473,121.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='582' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efinished%3C/text%3E%3Crect x='500' y='58' width='52' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='526' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%CE%BB%E2%82%81%3C/text%3E%3Crect x='557' y='58' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='583' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='614' y='58' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='640' y='85' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='500' y='105' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='526' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='557' y='105' width='52' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='583' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%CE%BB%E2%82%82%3C/text%3E%3Crect x='614' y='105' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='640' y='132' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%97%3C/text%3E%3Crect x='500' y='152' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='526' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='557' y='152' width='52' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='583' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='614' y='152' width='52' height='42' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='640' y='179' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%CE%BB%E2%82%83%3C/text%3E%3Cpath d='M500 53H493V199H500' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M666 53H673V199H666' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Three dials. After each rod the
+rest is a smaller machine. A star is a number that can be
+anything.</figcaption>
+</figure>
+<p>So it goes on with any finite number of dials. Each rod costs one
+dimension, and after the last rod nothing is left. In the finished plate
+all the places below the diagonal are
+<span class="keep"><span class="tex">0</span>.</span></p>
+<p>The diagonal has the eigenvalues, each one as often as it is a root
+of the characteristic polynomial. This polynomial is the determinant of
+<span class="keep"><span class="tex">\lambda I-T</span>,</span>
+and it is the same for every set-up. For a triangular plate the
+determinant is the product of the numbers on the diagonal, here
+<span class="keep"><span class="tex">(\lambda-2)(\lambda-2)</span>.</span>
+So the number
+<span class="tex">2</span>
+stands there twice, although there was only one line for it.</p>
+<div class="verse">
+<p><strong>The Turner’s Rule</strong></p>
+<div class="line-block">Find me one line that the engine will
+keep,<br>
+    And that is the place for rod one.<br>
+The next must be square to it, slanting or steep,<br>
+    And then all the clamping is done.<br>
+<br>
+It need not be kept, and it need not be neat,<br>
+    It may lean on the first, if it must.<br>
+But the first never leans on the second one’s feet,<br>
+    And that is a zero to trust.</div>
+</div>
+<p>One question is open: is there always a first line to begin with?
+Take the quarter turn, which sends
+<span class="tex">(1,0)</span>
+to
+<span class="tex">(0,1)</span>
+and
+<span class="tex">(0,1)</span>
+to
+<span class="keep"><span class="tex">(-1,0)</span>.</span>
+It turns every arrow by a right angle, so among the real numbers it
+keeps no line at all, and the turner cannot even begin. With the turning
+numbers, which other people call complex, he can. The number
+<span class="tex">i</span>
+is itself a quarter turn, for
+<span class="keep"><span class="tex">i\cdot i=-1</span>.</span>
+The push
+<span class="tex">(1,-i)</span>
+has the answer
+<span class="keep"><span class="tex">(i,1)</span>,</span>
+and this is
+<span class="tex">i</span>
+times the push. The push
+<span class="tex">(1,i)</span>
+comes back multiplied by
+<span class="keep"><span class="tex">-i</span>.</span></p>
+<p>Are these two at a right angle? For complex lists the ruler of
+Chapter 8 takes the first list with its conjugates, so that
+<span class="tex">-i</span>
+becomes
+<span class="keep"><span class="tex">i</span>.</span>
+The two pushes give
+<span class="keep"><span class="tex">1\cdot1+i\cdot i=0</span>,</span>
+so yes.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>The quarter turn</th>
+<th>Kept lines</th>
+<th>Plate on the best set-up at right angles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>with real numbers</td>
+<td>none</td>
+<td>it stays
+<span class="tex">\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}</span></td>
+</tr>
+<tr>
+<td>with complex numbers</td>
+<td>those of
+<span class="tex">(1,-i)</span>
+and
+<span class="tex">(1,i)</span></td>
+<td><span class="tex">\begin{pmatrix}i&amp;0\\0&amp;-i\end{pmatrix}</span></td>
+</tr>
+</tbody>
+</table>
+<p>Over the complex numbers each polynomial has a root, so the
+characteristic polynomial has one, and this gives the first line,
+whatever the machine is. (That each polynomial has a root is the
+fundamental theorem of algebra. We take it on trust here, and the later
+volume A3 will prove it.)</p>
+<p>If all the eigenvalues of a real plate are real, as with our
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">2</span>,</span>
+the real numbers are enough. The polynomial of the whole machine is
+<span class="tex">\lambda-\lambda_1</span>
+times the polynomial of the smaller one. So the smaller machine has only
+real eigenvalues too, and there is a real line for each rod.</p>
+<h2 id="the-2-that-would-not-leave">The 2 that would not leave</h2>
+<p>Oliver was still not content with the
+<span class="tex">2</span>
+in the upper corner. If the lower corner could be made
+<span class="keep"><span class="tex">0</span>,</span>
+he thought, one only had to turn the rods a little further to get rid of
+the other corner as well. He turned them by some degrees and read the
+plate again. The
+<span class="tex">2</span>
+had become smaller. But now there was something in the lower corner.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>First rod along</th>
+<th>Plate</th>
+<th>Sum of the squares of its four
+numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1, 0)</td>
+<td><span class="tex">\begin{pmatrix}1&amp;1\\-1&amp;3\end{pmatrix}</span></td>
+<td>1 + 1 + 1 + 9 = 12</td>
+</tr>
+<tr>
+<td>(3, 4)</td>
+<td><span class="tex">\begin{pmatrix}2.28&amp;1.96\\-0.04&amp;1.72\end{pmatrix}</span></td>
+<td>5.20 + 3.84 + 0.00 + 2.96 = 12.00</td>
+</tr>
+<tr>
+<td>(1, 1)</td>
+<td><span class="tex">\begin{pmatrix}2&amp;2\\0&amp;2\end{pmatrix}</span></td>
+<td>4 + 4 + 0 + 4 = 12</td>
+</tr>
+</tbody>
+</table>
+<p>The sum in the last column stays the same. Here is the reason. The
+sum of the squares in one column is the squared length of this column,
+and
+<span class="tex">Q^{*}</span>
+keeps all lengths, so
+<span class="tex">Q^{*}A</span>
+has the same sum as
+<span class="keep"><span class="tex">A</span>.</span>
+For the
+<span class="tex">Q</span>
+on the other side the same is true with the rows. So
+<span class="keep"><span class="tex">Q^{*}AQ</span>,</span>
+which is the new plate, has the sum of
+<span class="keep"><span class="tex">A</span>.</span></p>
+<figure>
+<img alt="Figure 6. The squares of the four numbers for the three set-ups. They change places, and their sum is 12 each time." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree bars of equal length. Each one is divided into the squares of the four numbers of a plate%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='174' y='28' fill='%232b2b2b' text-anchor='end' font-size='14'%3Efirst rod along%3C/text%3E%3Ctext x='174' y='71' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(1, 0)%3C/text%3E%3Crect x='190' y='44' width='38' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.75' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='209' y='71' fill='%23fff' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Crect x='228' y='44' width='38' height='42' rx='0' fill='%23d9730d' fill-opacity='0.7' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='247' y='71' fill='%23fff' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Crect x='266' y='44' width='38' height='42' rx='0' fill='%232b2b2b' fill-opacity='0.8' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='285' y='71' fill='%23fff' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Crect x='304' y='44' width='342' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.3' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='475' y='71' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E9%3C/text%3E%3Ctext x='174' y='133' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(3, 4)%3C/text%3E%3Crect x='190' y='106' width='197.54' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.75' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='288.77' y='133' fill='%23fff' text-anchor='middle' font-size='15'%3E5.2%3C/text%3E%3Crect x='387.54' y='106' width='145.98' height='42' rx='0' fill='%23d9730d' fill-opacity='0.7' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='460.53' y='133' fill='%23fff' text-anchor='middle' font-size='15'%3E3.84%3C/text%3E%3Crect x='533.52' y='106' width='0.06' height='42' rx='0' fill='%232b2b2b' fill-opacity='0.8'/%3E%3Crect x='533.58' y='106' width='112.42' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.3' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='589.79' y='133' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2.96%3C/text%3E%3Ctext x='174' y='195' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(1, 1)%3C/text%3E%3Crect x='190' y='168' width='152' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.75' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='266' y='195' fill='%23fff' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Crect x='342' y='168' width='152' height='42' rx='0' fill='%23d9730d' fill-opacity='0.7' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='418' y='195' fill='%23fff' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Crect x='494' y='168' width='152' height='42' rx='0' fill='%232a6fbb' fill-opacity='0.3' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='570' y='195' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Cline x1='190' y1='236' x2='646' y2='236' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='190' y1='230' x2='190' y2='242' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='646' y1='230' x2='646' y2='242' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='418' y='257' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esum 12%3C/text%3E%3Crect x='190' y='276' width='16' height='16' rx='3' fill='%232a6fbb' fill-opacity='0.75'/%3E%3Ctext x='214' y='289' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eupper left%3C/text%3E%3Crect x='430' y='276' width='16' height='16' rx='3' fill='%23d9730d' fill-opacity='0.7'/%3E%3Ctext x='454' y='289' fill='%232b2b2b' text-anchor='start' font-size='14'%3Eupper right%3C/text%3E%3Crect x='190' y='302' width='16' height='16' rx='3' fill='%232b2b2b' fill-opacity='0.8'/%3E%3Ctext x='214' y='315' fill='%232b2b2b' text-anchor='start' font-size='14'%3Elower left%3C/text%3E%3Crect x='430' y='302' width='16' height='16' rx='3' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='454' y='315' fill='%232b2b2b' text-anchor='start' font-size='14'%3Elower right%3C/text%3E%3Cline x1='190' y1='40' x2='190' y2='214' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The squares of the four numbers
+for the three set-ups. They change places, and their sum is 12 each
+time.</figcaption>
+</figure>
+<p>If the lower corner is
+<span class="keep"><span class="tex">0</span>,</span>
+the diagonal has the eigenvalues, and their squares use up
+<span class="tex">4+4=8</span>
+of the
+<span class="keep"><span class="tex">12</span>.</span>
+The other
+<span class="tex">4</span>
+must go somewhere, and there is only the upper corner. So the size of
+the
+<span class="tex">2</span>
+was decided before anybody touched a rod. If nothing is left for the
+corner, the machine comes apart completely along right angles.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From one kept line to the finished plate." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFive steps: kept line, square, new plate, one dial fewer, Schur form%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EKept line%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone is enough%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESquare%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enext rod at 90%C2%B0%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENew plate%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0 below the diagonal%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne dial fewer%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ebegin again%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESchur form%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA = QTQ*%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From one kept line to the
+finished plate.</figcaption>
+</figure>
+<p>The turner clamped his casting, put on his cap, and wiped the bread
+from the square. Then he nodded towards the shelf. Some of the castings
+there, he said, stand without a number in the upper corner either. They
+can be taken apart completely, and with right angles only. He had never
+marked them.</p>
+<p>Must one clamp each casting on the shelf to find out which ones these
+are? Or can one hear it from outside, with a knock?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Schur form:</strong> a square matrix
+<span class="tex">A</span>
+is in Schur form when it is written as
+<span class="keep"><span class="tex">A=QTQ^{*}</span>,</span>
+where
+<span class="tex">Q</span>
+is unitary, that is
+<span class="keep"><span class="tex">Q^{*}Q=I</span>,</span>
+and
+<span class="tex">T</span>
+is upper triangular.</p>
+<p><strong>Schur’s theorem:</strong> each operator on a complex inner
+product space of finite dimension has an orthonormal basis in which its
+matrix is upper triangular. So each complex square matrix has a Schur
+form.</p>
+<p><strong>The diagonal of
+<span class="tex">T</span></strong>
+has the eigenvalues, each as often as it is a root of the characteristic
+polynomial. Their order can be chosen.</p>
+<p><strong>The sum of squares:</strong>
+<span class="keep"><span class="tex">\displaystyle\sum_{j,k}|a_{jk}|^2=\sum_{j}|\lambda_j|^2+\sum_{j&lt;k}|t_{jk}|^2</span>.</span></p>
+<p><strong>Over the real numbers</strong> the theorem holds for the
+matrices with only real eigenvalues, with a real
+<span class="keep"><span class="tex">Q</span>.</span></p>
+</blockquote>
+<p>How to read the signs: the columns of
+<span class="tex">Q</span>
+are the rods, and
+<span class="tex">Q^{*}</span>
+is
+<span class="tex">Q</span>
+with rows and columns exchanged and each number replaced by its
+conjugate. A matrix with
+<span class="tex">Q^{*}Q=I</span>
+is called unitary, or orthogonal if it is real. It keeps all lengths.
+The number
+<span class="tex">a_{jk}</span>
+stands in row
+<span class="tex">j</span>
+and column
+<span class="tex">k</span>
+of
+<span class="keep"><span class="tex">A</span>,</span>
+and
+<span class="tex">j&lt;k</span>
+means the places above the diagonal. The bars
+<span class="tex">|\ |</span>
+mean the size of a complex number. The Schur form is not unique, for the
+rods can be taken in another order, and the numbers above the diagonal
+then change. The sum of their squares does not.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kept line</td>
+<td>The one arrow that is not turned to the right</td>
+<td>Put the first rod somewhere useful</td>
+</tr>
+<tr>
+<td>Orthonormal set-up</td>
+<td>The square on its nail</td>
+<td>No piece is longer than the push</td>
+</tr>
+<tr>
+<td>Upper triangular plate</td>
+<td>The second rod leans on the first</td>
+<td>Calculate from the bottom to the top</td>
+</tr>
+<tr>
+<td>Schur’s theorem</td>
+<td>One dial fewer after each rod</td>
+<td>A set-up for each complex machine</td>
+</tr>
+<tr>
+<td>Sum of squares</td>
+<td>Twelve stays twelve</td>
+<td>Know what no turning of rods can remove</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>The plate
+<span class="tex">\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix}</span>
+is not upper triangular. Which rods must one take, and in which order,
+to make it so?</li>
+<li>Why can the turner always begin if a real machine has three dials,
+even without complex numbers? And why does this not always help him with
+the second rod?</li>
+<li>Suppose that a machine has the plate
+<span class="keep"><span class="tex">\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}</span>.</span>
+What does the sum of squares say about its upper corner in a Schur form,
+if you know that the eigenvalues are
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">1</span>?</span></li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The old rods
+<span class="tex">(0,1)</span>
+and
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+in this order. The machine sends
+<span class="tex">(0,1)</span>
+to the vector
+<span class="tex">0</span>
+and
+<span class="tex">(1,0)</span>
+to
+<span class="keep"><span class="tex">(0,1)</span>,</span>
+so the plate becomes
+<span class="keep"><span class="tex">\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}</span>.</span></li>
+<li>The characteristic polynomial then has the degree
+<span class="keep"><span class="tex">3</span>,</span>
+and the curve of such a polynomial comes from one side of the axis and
+ends on the other, so it has a real root and there is a real kept line.
+The rest is a machine with two dials, and this can be a quarter
+turn.</li>
+<li>The sum of the squares of the entries is
+<span class="keep"><span class="tex">4+1+1+4=10</span>,</span>
+and the eigenvalues use
+<span class="keep"><span class="tex">9+1=10</span>.</span>
+Nothing is left for the corner, so it is
+<span class="keep"><span class="tex">0</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>The man at the far end of the hall.</strong> The theorem has
+its name from Issai Schur, who taught in Berlin for many years. His
+lectures were prepared with great care, and they were popular. Walter
+Ledermann remembered an algebra course with about
+<span class="tex">400</span>
+students in the hall. If he could only get a seat at the back, he used a
+pair of opera glasses to see something of the speaker. In 1935 the
+National Socialists took Schur’s chair from him because he was a Jew,
+and in 1939 he left Germany for Palestine. The theorem that has his name
+finds, for every complex square matrix, a set-up in which all numbers
+below the diagonal are zero.</p>
+<div class="source">
+<p>Source: MacTutor History of Mathematics Archive, University of St
+Andrews, “Issai Schur”.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/08-08/">← 8.8 The Workshop of the Ruler Maker</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/09-02/">9.2 Forward and Back, Back and Forward →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

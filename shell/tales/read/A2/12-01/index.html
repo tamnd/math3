@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Left Edge, Right Edge: Math 3.0 Tales</title>
+<meta name="description" content="Left Edge, Right Edge, a tale of Math 3.0. The Invisible Dimensions, chapter 12: Parcels with Too Many Edges.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/12-01/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/12-01/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/12-01/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/12-01/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/12-01/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 12. Parcels with Too Many Edges</p>
+<h1>Left Edge, Right Edge</h1>
+</header>
+<div class="motto">
+<p>I have never lost a parcel. Twice I have found fewer than there
+were.</p>
+<p>The porter, at the yearly count</p>
+</div>
+<p>On Monday evening the porter of the Dark Works added up his book and
+learned that there was no copper in the parcel room. He was standing on
+it at the time.</p>
+<p>The parcel room is the lowest stop of the lift. It has a long table,
+one lamp, a great deal of string, and a floor of square tiles. The
+porter is an old man in a grey-green coat, with a pencil behind his ear,
+and he writes a label for everything that comes down. Once a year he
+counts it all. The count takes a week, two people must count each thing,
+and at the end the porter adds the two numbers and halves the sum. This
+year the two people were Alice and Oliver.</p>
+<p>They had begun with an easy one, a single copper sheet flat on the
+floor, with four straight sides that lean. Alice measured it from the
+right and Oliver from the left, and both of them used the rule that is
+printed in the cover of the book. Alice wrote
+<span class="keep"><span class="tex">5</span>.</span>
+Oliver wrote
+<span class="keep"><span class="tex">-5</span>.</span>
+Together this is
+<span class="keep"><span class="tex">0</span>,</span>
+and half of
+<span class="tex">0</span>
+is
+<span class="keep"><span class="tex">0</span>.</span>
+The porter trusts his book. He wrote <em>No copper</em> on a label and
+looked about for something to tie it to.</p>
+<p>How can a sheet have less than nothing? And why would anybody print a
+rule in a book that says so?</p>
+<h2 id="five-tiles-or-five-less-than-none">Five tiles, or five less than
+none</h2>
+<p>A sheet like this is known if one knows the two edges that start at
+one corner. Lay that corner on a crossing of the tiles. One edge,
+<span class="keep"><span class="tex">u</span>,</span>
+goes two tiles across and one up. The other,
+<span class="keep"><span class="tex">v</span>,</span>
+goes one across and three up. So
+<span class="tex">u=(2,1)</span>
+and
+<span class="keep"><span class="tex">v=(1,3)</span>.</span>
+The rule in the cover says: first edge across times second edge up,
+minus first edge up times second edge across.</p>
+<table>
+<thead>
+<tr>
+<th>Who</th>
+<th>First edge</th>
+<th>Second edge</th>
+<th>The rule</th>
+<th>In the book</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alice</td>
+<td><span class="tex">u=(2,1)</span></td>
+<td><span class="tex">v=(1,3)</span></td>
+<td><span class="tex">2\cdot3-1\cdot1</span></td>
+<td><span class="tex">5</span></td>
+</tr>
+<tr>
+<td>Oliver</td>
+<td><span class="tex">v=(1,3)</span></td>
+<td><span class="tex">u=(2,1)</span></td>
+<td><span class="tex">1\cdot1-3\cdot2</span></td>
+<td><span class="tex">-5</span></td>
+</tr>
+</tbody>
+</table>
+<p>The
+<span class="tex">5</span>
+is honest copper. The sheet lies in a rectangle of
+<span class="tex">3</span>
+by
+<span class="tex">4</span>
+tiles, and what sticks out can be cut off and counted: two triangles of
+<span class="tex">1</span>
+tile, two of
+<span class="keep"><span class="tex">1\frac12</span>,</span>
+and two single tiles. This makes
+<span class="keep"><span class="tex">7</span>,</span>
+and
+<span class="keep"><span class="tex">12-7=5</span>.</span></p>
+<figure>
+<img alt="Figure 1. The copper sheet on the tiles. The pale corners are 7 tiles together, so 5 tiles are left for the copper." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA copper sheet with four slanted sides in a rectangle of 3 by 4 tiles. The porter stands beside it%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='60' y='31' width='264' height='264' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cline x1='60' y1='295' x2='60' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='126' y1='295' x2='126' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='192' y1='295' x2='192' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='258' y1='295' x2='258' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='324' y1='295' x2='324' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='295' x2='324' y2='295' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='229' x2='324' y2='229' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='163' x2='324' y2='163' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='97' x2='324' y2='97' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='31' x2='324' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='60,295 258,295 258,31 60,31' fill='%23dce8f3' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cline x1='126' y1='295' x2='126' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='192' y1='295' x2='192' y2='31' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='229' x2='258' y2='229' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='163' x2='258' y2='163' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='60' y1='97' x2='258' y2='97' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='60,295 192,229 258,31 126,97' fill='%23d98a5b' fill-opacity='0.9' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='192' y1='229' x2='258' y2='229' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Cline x1='192' y1='295' x2='192' y2='229' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Cline x1='60' y1='97' x2='126' y2='97' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Cline x1='126' y1='97' x2='126' y2='31' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 4'/%3E%3Ctext x='155.7' y='285.48' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='225' y='272.28' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='243.48' y='184.5' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%C2%BD%3C/text%3E%3Ctext x='162.3' y='62.4' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='93' y='74.28' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='78.48' y='154.8' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1%C2%BD%3C/text%3E%3Cline x1='60' y1='295' x2='178.58' y2='235.71' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='192,229 180.91,242.6 174.47,229.72' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='60' y1='295' x2='121.26' y2='111.23' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='126,97 127.77,114.46 114.11,109.9' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='139.2' y='238.9' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3Eu%3C/text%3E%3Ctext x='116.76' y='176.2' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3Ev%3C/text%3E%3Crect x='356' y='55' width='20' height='20' rx='0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='388' y='70' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Erectangle%3C/text%3E%3Ctext x='388' y='93' fill='%232b2b2b' text-anchor='start' font-size='16'%3E3 %C2%B7 4 = 12%3C/text%3E%3Crect x='356' y='117' width='20' height='20' rx='0' fill='%23dce8f3' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='388' y='132' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Epale corners%3C/text%3E%3Ctext x='388' y='155' fill='%232b2b2b' text-anchor='start' font-size='16'%3E1 + 1 + 1 + 1 + 1%C2%BD + 1%C2%BD = 7%3C/text%3E%3Crect x='356' y='179' width='20' height='20' rx='0' fill='%23d98a5b' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='388' y='194' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ecopper%3C/text%3E%3Ctext x='388' y='217' fill='%232b2b2b' text-anchor='start' font-size='16'%3E12 %E2%88%92 7 = 5%3C/text%3E%3Cg transform='translate(632 305) scale(-1.25 1.25)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%235f7565' stroke='%235f7565' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='26.7' y2='-50.9' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='26.7' y2='-50.9' stroke='%235f7565' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='26.7' cy='-50.9' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%238c8c8c'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%238c8c8c'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The copper sheet on the tiles.
+The pale corners are 7 tiles together, so 5 tiles are left for the
+copper.</figcaption>
+</figure>
+<p>The minus sign says something else. Put a hand on the first edge and
+turn it to the second by the shorter way. Alice’s hand goes against the
+clock, and Oliver’s goes with it. So the rule gives two answers at once.
+The size says how many tiles are covered, and the sign says which way
+one turned. A number like this is called a <strong>signed area</strong>,
+and we write it
+<span class="keep"><span class="tex">f(\text{first edge},\text{second edge})</span>.</span>
+Here
+<span class="tex">f(u,v)=5</span>
+and
+<span class="keep"><span class="tex">f(v,u)=-5</span>.</span></p>
+<figure>
+<img alt="Figure 2. The same sheet twice. From u to v the hand turns against the clock, from v to u with the clock." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe same sheet twice. On the left an arrow turns from u to v, on the right from v to u%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Crect x='90' y='54' width='208' height='208' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cline x1='90' y1='262' x2='90' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='142' y1='262' x2='142' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='194' y1='262' x2='194' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='246' y1='262' x2='246' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='298' y1='262' x2='298' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='90' y1='262' x2='298' y2='262' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='90' y1='210' x2='298' y2='210' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='90' y1='158' x2='298' y2='158' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='90' y1='106' x2='298' y2='106' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='90' y1='54' x2='298' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='90,262 194,210 246,54 142,106' fill='%23d98a5b' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='90' y1='262' x2='180.58' y2='216.71' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='194,210 182.91,223.6 176.47,210.72' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='90' y1='262' x2='137.26' y2='120.23' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='142,106 143.77,123.46 130.11,118.9' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='210.4' y='229.44' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3Eu%3C/text%3E%3Ctext x='123.44' y='103.4' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3Ev%3C/text%3E%3Cpolyline points='152.61,230.7 151.55,228.66 150.43,226.67 149.24,224.71 147.99,222.79 146.67,220.91 145.3,219.08 143.87,217.3 142.37,215.56 140.83,213.87 139.22,212.23 137.57,210.65 135.86,209.12 134.11,207.65 132.31,206.23 130.46,204.88' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cline x1='130.46' y1='204.88' x2='122.24' y2='200.71' stroke='%232a6fbb' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='112.14,195.59 125.64,196.22 120.62,206.11' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='191.4' y='142.4' fill='%232b2b2b' text-anchor='middle' font-size='30' font-weight='600'%3E5%3C/text%3E%3Ctext x='194' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eu first, then v%3C/text%3E%3Crect x='430' y='54' width='208' height='208' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cline x1='430' y1='262' x2='430' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='482' y1='262' x2='482' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='534' y1='262' x2='534' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='586' y1='262' x2='586' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='638' y1='262' x2='638' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='430' y1='262' x2='638' y2='262' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='430' y1='210' x2='638' y2='210' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='430' y1='158' x2='638' y2='158' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='430' y1='106' x2='638' y2='106' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='430' y1='54' x2='638' y2='54' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='430,262 534,210 586,54 482,106' fill='%23d98a5b' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='430' y1='262' x2='520.58' y2='216.71' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='534,210 522.91,223.6 516.47,210.72' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='430' y1='262' x2='477.26' y2='120.23' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='482,106 483.77,123.46 470.11,118.9' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='550.4' y='229.44' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3Eu%3C/text%3E%3Ctext x='463.44' y='103.4' fill='%232b2b2b' text-anchor='middle' font-size='19' font-weight='600'%3Ev%3C/text%3E%3Cpolyline points='452.14,195.59 454.3,196.35 456.43,197.18 458.54,198.08 460.61,199.05 462.66,200.09 464.67,201.19 466.64,202.35 468.57,203.58 470.46,204.88 472.31,206.23 474.11,207.65 475.86,209.12 477.57,210.65 479.22,212.23 480.83,213.87' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cline x1='480.83' y1='213.87' x2='486.11' y2='221.42' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='492.61,230.7 481,223.78 490.08,217.42' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='531.4' y='142.4' fill='%232b2b2b' text-anchor='middle' font-size='30' font-weight='600'%3E%E2%88%925%3C/text%3E%3Ctext x='534' y='298' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ev first, then u%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The same sheet twice. From u to
+v the hand turns against the clock, from v to u with the
+clock.</figcaption>
+</figure>
+<h2 id="the-rug-that-was-rolled-back">The rug that was rolled back</h2>
+<p>Oliver was ready to cross out all minus signs with one long stroke.
+The porter lent him the pencil, and Alice asked him to count one more
+thing first.</p>
+<p>Behind the table lay a rug. Its front edge was the same
+<span class="tex">u=(2,1)</span>
+as before. One can push this edge along
+<span class="keep"><span class="tex">v</span>,</span>
+and it covers the
+<span class="tex">5</span>
+tiles of the copper sheet. Now pull it from there along
+<span class="keep"><span class="tex">w=(-1,-2)</span>,</span>
+which goes back and a little to the left. On the way back it passes
+<span class="tex">3</span>
+tiles and uncovers them again. Both ways together are one push along
+<span class="keep"><span class="tex">v+w=(0,1)</span>,</span>
+straight up by one tile.</p>
+<table>
+<thead>
+<tr>
+<th>The front edge
+<span class="tex">u</span>
+is pushed along</th>
+<th>Tiles passed</th>
+<th>With sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">v=(1,3)</span></td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td><span class="tex">w=(-1,-2)</span></td>
+<td>3</td>
+<td>−3</td>
+</tr>
+<tr>
+<td>both, which is
+<span class="tex">v+w=(0,1)</span></td>
+<td>2</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 3. The front edge goes out along v and back along w. The two dark triangles have the same size. The rug of the last row is the sheet of u and v + w." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree pictures of a rug: 5 tiles covered, 3 tiles uncovered, 2 tiles left. Two equal triangles are dark in the second one%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Crect x='40' y='48' width='192' height='192' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cline x1='40' y1='240' x2='40' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='88' y1='240' x2='88' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='136' y1='240' x2='136' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='184' y1='240' x2='184' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='232' y1='240' x2='232' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='40' y1='240' x2='232' y2='240' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='40' y1='192' x2='232' y2='192' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='40' y1='144' x2='232' y2='144' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='40' y1='96' x2='232' y2='96' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='40' y1='48' x2='232' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='40,240 136,192 184,48 88,96' fill='%232a6fbb' fill-opacity='0.45' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='40' y1='240' x2='83.57' y2='109.28' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='88,96 89.66,112.36 76.85,108.1' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='136' y1='192' x2='179.57' y2='61.28' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='184,48 185.66,64.36 172.85,60.1' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='54.4' y='148.8' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ev%3C/text%3E%3Cline x1='40' y1='240' x2='136' y2='192' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='98.8' y='235.2' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eu%3C/text%3E%3Ctext x='112' y='151.2' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E5%3C/text%3E%3Ctext x='136' y='272' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eout along v%3C/text%3E%3Crect x='270' y='48' width='192' height='192' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cline x1='270' y1='240' x2='270' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='318' y1='240' x2='318' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='366' y1='240' x2='366' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='414' y1='240' x2='414' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='462' y1='240' x2='462' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='270' y1='240' x2='462' y2='240' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='270' y1='192' x2='462' y2='192' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='270' y1='144' x2='462' y2='144' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='270' y1='96' x2='462' y2='96' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='270' y1='48' x2='462' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='270,240 366,192 414,48 318,96' fill='%232a6fbb' fill-opacity='0.2' stroke='%238a8a8a' stroke-width='2' stroke-linejoin='round'/%3E%3Cpolygon points='318,96 414,48 366,144 270,192' fill='%23d9730d' fill-opacity='0.5' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cpolygon points='270,240 318,96 270,192' fill='%232b2b2b' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cpolygon points='366,192 414,48 366,144' fill='%232b2b2b' fill-opacity='0.55' stroke='%232b2b2b' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cline x1='318' y1='96' x2='276.26' y2='179.48' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='270,192 270.67,175.56 282.75,181.6' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='414' y1='48' x2='372.26' y2='131.48' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='366,144 366.67,127.56 378.75,133.6' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='283.44' y='127.2' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ew%3C/text%3E%3Cline x1='270' y1='240' x2='366' y2='192' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='328.8' y='235.2' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eu%3C/text%3E%3Ctext x='344.4' y='120' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E%E2%88%923%3C/text%3E%3Ctext x='366' y='272' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eback along w%3C/text%3E%3Crect x='500' y='48' width='192' height='192' rx='0' fill='%23f5f1e8' fill-opacity='1'/%3E%3Cline x1='500' y1='240' x2='500' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='548' y1='240' x2='548' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='596' y1='240' x2='596' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='644' y1='240' x2='644' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='692' y1='240' x2='692' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='500' y1='240' x2='692' y2='240' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='500' y1='192' x2='692' y2='192' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='500' y1='144' x2='692' y2='144' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='500' y1='96' x2='692' y2='96' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='500' y1='48' x2='692' y2='48' stroke='%23d8d2c4' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='500,240 596,192 596,144 500,192' fill='%232a6fbb' fill-opacity='0.45' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='500' y1='240' x2='500' y2='206' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='500,192 506.75,207 493.25,207' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='596' y1='192' x2='596' y2='158' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='596,144 602.75,159 589.25,159' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='526.4' y='157.44' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ev + w%3C/text%3E%3Cline x1='500' y1='240' x2='596' y2='192' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='558.8' y='235.2' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eu%3C/text%3E%3Ctext x='548' y='200.64' fill='%232b2b2b' text-anchor='middle' font-size='22' font-weight='600'%3E2%3C/text%3E%3Ctext x='596' y='272' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ewhat is left%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The front edge goes out along v
+and back along w. The two dark triangles have the same size. The rug of
+the last row is the sheet of u and v + w.</figcaption>
+</figure>
+<p>The rug in the last row can be counted on the floor. It is
+<span class="tex">2</span>
+tiles. (Figure 3 marks two narrow triangles of the same size. The way
+back uncovers the left one too many and the right one too few.) With the
+signs the column is right, because
+<span class="keep"><span class="tex">5-3=2</span>.</span>
+Without them the porter would have to believe that
+<span class="keep"><span class="tex">5+3=2</span>,</span>
+and that was a thing which not even his book had ever asked of him.</p>
+<div class="verse">
+<p><strong>The Rug</strong></p>
+<div class="line-block">I pushed a rug across the floor,<br>
+    Five tiles it hid from view.<br>
+I pulled it three tiles back, no more,<br>
+    And then it covered two.<br>
+<br>
+A clerk who never asked which way<br>
+    Wrote “eight” and gave a shrug.<br>
+He can explain on counting day<br>
+    Who has the missing rug.</div>
+</div>
+<p>So the sign is the price for a rule that is fair to each edge. Fair
+means two things, while the other edge is held still. If one edge
+becomes twice as long, the number doubles. If one edge is a sum, then
+the number is the sum of the two numbers. This is what we call linear,
+once for the first place and once for the second. A rule with two such
+places is <strong>bilinear</strong>. With
+<span class="tex">k</span>
+places it is
+<strong><span class="tex">k</span>-linear</strong>,
+and the word for all of them is <strong>multilinear</strong>.</p>
+<h2 id="where-the-sign-comes-from">Where the sign comes from</h2>
+<p>One more thing may be expected of an area. If somebody hands in the
+same edge twice, the sheet has no width, and the number should be
+<span class="keep"><span class="tex">0</span>.</span></p>
+<p>Professor Abel, who had come down with the last lift to see how the
+count was going, now asked for a clean label. He wrote on it nothing but
+these two wishes: fair to each edge, and
+<span class="tex">0</span>
+for equal edges. Then he asked what such a rule does if the edges change
+places. Nobody had told it to turn a sign. Oliver found the answer by a
+trick: he handed in the edge
+<span class="tex">v+w</span>
+twice. This must give
+<span class="keep"><span class="tex">0</span>.</span>
+But the rule is fair, so it may also take the sums apart:</p>
+<div class="tex-d">\begin{aligned}0&amp;=f(v+w,\,v+w)\\&amp;=f(v,v)+f(v,w)+f(w,v)+f(w,w)\\&amp;=0+f(v,w)+f(w,v)+0.\end{aligned}</div>
+<p>So
+<span class="keep"><span class="tex">f(w,v)=-f(v,w)</span>.</span>
+The two wishes leave no other way. A multilinear rule that gives
+<span class="tex">0</span>
+whenever two of its edges are equal is called
+<strong>alternating</strong>. In everyday speech the word means that two
+things take turns, like the left foot and the right. Here plus and minus
+take turns.</p>
+<p>There are also number worlds in which
+<span class="keep"><span class="tex">1+1=0</span>,</span>
+for example a clock with only two hours. There
+<span class="tex">-1</span>
+and
+<span class="tex">1</span>
+are the same number, and nobody can see a sign turn. Take on this clock
+the rule “first number of one edge times first number of the other”. An
+exchange of the edges keeps its value, and there this is the same as a
+change of sign. But for the edge
+<span class="tex">(1,0)</span>
+taken twice it gives
+<span class="keep"><span class="tex">1</span>,</span>
+so it is not alternating. That is why one asks for the
+<span class="tex">0</span>
+and lets the sign follow.</p>
+<p>The two wishes give more than the sign. Let
+<span class="tex">e_1</span>
+be the edge of one tile across and
+<span class="tex">e_2</span>
+the edge of one tile up. Then
+<span class="tex">u=2e_1+e_2</span>
+and
+<span class="keep"><span class="tex">v=e_1+3e_2</span>.</span>
+A fair rule takes both sums apart into four pieces:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><span class="tex">e_1</span></th>
+<th><span class="tex">3e_2</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">2e_1</span></td>
+<td><span class="tex">2\,f(e_1,e_1)=0</span></td>
+<td><span class="tex">6\,f(e_1,e_2)</span></td>
+</tr>
+<tr>
+<td><span class="tex">e_2</span></td>
+<td><span class="tex">f(e_2,e_1)=-f(e_1,e_2)</span></td>
+<td><span class="tex">3\,f(e_2,e_2)=0</span></td>
+</tr>
+</tbody>
+</table>
+<p>The sum is
+<span class="keep"><span class="tex">5\,f(e_1,e_2)</span>.</span>
+So every alternating rule for two edges in the plane gives
+<span class="tex">5</span>
+times what it gives for one tile. If it counts one tile as
+<span class="keep"><span class="tex">1</span>,</span>
+it is the rule in the cover. The printer had no choice.</p>
+<figure>
+<img alt="Figure 4. The four pieces. Two have equal edges and vanish. The other two are one kind of tile. From e₁ to e₂ the hand turns against the clock, from e₂ to e₁ with the clock." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour boxes: two flat lines with the number 0, six blue tiles, and one orange tile with a minus%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Crect x='20' y='12' width='325' height='164' rx='8' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='40' y='46' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3E2e%E2%82%81 and e%E2%82%81%3C/text%3E%3Cline x1='195' y1='122' x2='254' y2='122' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='267,122 253,128.3 253,115.7' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='195' y1='114' x2='218' y2='114' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='231,114 217,120.3 217,107.7' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='104' y='112' fill='%232b2b2b' text-anchor='middle' font-size='24' font-weight='600'%3E0%3C/text%3E%3Crect x='355' y='12' width='325' height='164' rx='8' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='375' y='46' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3E2e%E2%82%81 and 3e%E2%82%82%3C/text%3E%3Crect x='530' y='116' width='36' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Crect x='530' y='80' width='36' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Crect x='530' y='44' width='36' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Crect x='566' y='116' width='36' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Crect x='566' y='80' width='36' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Crect x='566' y='44' width='36' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Cline x1='530' y1='152' x2='589' y2='152' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='602,152 588,158.3 588,145.7' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='530' y1='152' x2='530' y2='57' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='530,44 536.3,58 523.7,58' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='439' y='112' fill='%232b2b2b' text-anchor='middle' font-size='24' font-weight='600'%3E6 tiles%3C/text%3E%3Crect x='20' y='186' width='325' height='164' rx='8' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='40' y='220' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3Ee%E2%82%82 and e%E2%82%81%3C/text%3E%3Crect x='195' y='290' width='36' height='36' rx='0' fill='%23d9730d' fill-opacity='0.6' stroke='%23fff' stroke-width='2'/%3E%3Cline x1='195' y1='326' x2='218' y2='326' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='231,326 217,332.3 217,319.7' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='195' y1='326' x2='195' y2='303' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='195,290 201.3,304 188.7,304' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='104' y='286' fill='%232b2b2b' text-anchor='middle' font-size='24' font-weight='600'%3E%E2%88%921 tile%3C/text%3E%3Crect x='355' y='186' width='325' height='164' rx='8' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='375' y='220' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3Ee%E2%82%82 and 3e%E2%82%82%3C/text%3E%3Cline x1='550' y1='326' x2='550' y2='231' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='550,218 556.3,232 543.7,232' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='558' y1='326' x2='558' y2='303' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='558,290 564.3,304 551.7,304' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='439' y='286' fill='%232b2b2b' text-anchor='middle' font-size='24' font-weight='600'%3E0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The four pieces. Two have equal
+edges and vanish. The other two are one kind of tile. From e₁ to e₂ the
+hand turns against the clock, from e₂ to e₁ with the clock.</figcaption>
+</figure>
+<h2 id="a-pile-that-leans">A pile that leans</h2>
+<p>What happens if one adds to one edge a piece of the other? Take
+<span class="tex">v+u</span>
+in place of
+<span class="keep"><span class="tex">v</span>.</span>
+The rule is fair, so
+<span class="keep"><span class="tex">f(u,v+u)=f(u,v)+f(u,u)</span>,</span>
+and the last number is
+<span class="keep"><span class="tex">0</span>.</span>
+It stays
+<span class="keep"><span class="tex">5</span>,</span>
+and it would also stay
+<span class="tex">5</span>
+with
+<span class="tex">v-u</span>
+or with
+<span class="keep"><span class="tex">v+100u</span>.</span>
+The porter knows this from a pile of paper. Push the pile so that it
+leans. It still has the same number of sheets, each as long as
+before.</p>
+<figure>
+<img alt="Figure 5. A leaning pile. The second edge is v − u, v and v + u. The base and the height do not change, and the area is 5 each time." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree slanted sheets over the same base u. Their upper sides lie on one dashed line%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cline x1='110' y1='220' x2='190' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='106.92' y1='213.85' x2='186.92' y2='173.85' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='103.85' y1='207.69' x2='183.85' y2='167.69' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='100.77' y1='201.54' x2='180.77' y2='161.54' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='97.69' y1='195.38' x2='177.69' y2='155.38' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='94.62' y1='189.23' x2='174.62' y2='149.23' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='91.54' y1='183.08' x2='171.54' y2='143.08' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='88.46' y1='176.92' x2='168.46' y2='136.92' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='85.38' y1='170.77' x2='165.38' y2='130.77' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='82.31' y1='164.62' x2='162.31' y2='124.62' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='79.23' y1='158.46' x2='159.23' y2='118.46' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='76.15' y1='152.31' x2='156.15' y2='112.31' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='73.08' y1='146.15' x2='153.08' y2='106.15' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='70' y1='140' x2='150' y2='100' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='70' y1='140' x2='110' y2='220' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='150' y1='100' x2='190' y2='180' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='50' y1='150' x2='210' y2='70' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='50' y1='250' x2='210' y2='170' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='160' y='228' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eu%3C/text%3E%3Ctext x='150' y='262' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ev %E2%88%92 u%3C/text%3E%3Ctext x='150' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Earea 5%3C/text%3E%3Cline x1='270' y1='220' x2='350' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='273.08' y1='210.77' x2='353.08' y2='170.77' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='276.15' y1='201.54' x2='356.15' y2='161.54' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='279.23' y1='192.31' x2='359.23' y2='152.31' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='282.31' y1='183.08' x2='362.31' y2='143.08' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='285.38' y1='173.85' x2='365.38' y2='133.85' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='288.46' y1='164.62' x2='368.46' y2='124.62' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='291.54' y1='155.38' x2='371.54' y2='115.38' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='294.62' y1='146.15' x2='374.62' y2='106.15' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='297.69' y1='136.92' x2='377.69' y2='96.92' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='300.77' y1='127.69' x2='380.77' y2='87.69' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='303.85' y1='118.46' x2='383.85' y2='78.46' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='306.92' y1='109.23' x2='386.92' y2='69.23' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='310' y1='100' x2='390' y2='60' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='310' y1='100' x2='270' y2='220' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='390' y1='60' x2='350' y2='180' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='250' y1='130' x2='410' y2='50' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='250' y1='230' x2='410' y2='150' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='320' y='228' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eu%3C/text%3E%3Ctext x='310' y='262' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ev%3C/text%3E%3Ctext x='310' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Earea 5%3C/text%3E%3Cline x1='462' y1='220' x2='542' y2='180' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='471.23' y1='207.69' x2='551.23' y2='167.69' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='480.46' y1='195.38' x2='560.46' y2='155.38' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='489.69' y1='183.08' x2='569.69' y2='143.08' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='498.92' y1='170.77' x2='578.92' y2='130.77' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='508.15' y1='158.46' x2='588.15' y2='118.46' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='517.38' y1='146.15' x2='597.38' y2='106.15' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='526.62' y1='133.85' x2='606.62' y2='93.85' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='535.85' y1='121.54' x2='615.85' y2='81.54' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='545.08' y1='109.23' x2='625.08' y2='69.23' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='554.31' y1='96.92' x2='634.31' y2='56.92' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='563.54' y1='84.62' x2='643.54' y2='44.62' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='572.77' y1='72.31' x2='652.77' y2='32.31' stroke='%232a6fbb' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='582' y1='60' x2='662' y2='20' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='582' y1='60' x2='462' y2='220' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='662' y1='20' x2='542' y2='180' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='442' y1='130' x2='682' y2='10' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='442' y1='230' x2='682' y2='110' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='512' y='228' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Eu%3C/text%3E%3Ctext x='502' y='262' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Ev + u%3C/text%3E%3Ctext x='502' y='284' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Earea 5%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. A leaning pile. The second edge
+is v − u, v and v + u. The base and the height do not change, and the
+area is 5 each time.</figcaption>
+</figure>
+<p>The same trick shows when an alternating rule must give
+<span class="keep"><span class="tex">0</span>.</span>
+If one edge is made of the others, one can take these pieces away until
+it is
+<span class="keep"><span class="tex">0</span>,</span>
+and a fair rule gives
+<span class="tex">0</span>
+for an edge without length. So dependent edges give
+<span class="keep"><span class="tex">0</span>.</span>
+Three edges flat on the floor are always dependent, and so every
+alternating rule for three edges in the plane is
+<span class="keep"><span class="tex">0</span>.</span>
+They make a box without height.</p>
+<h2 id="three-edges-six-orders">Three edges, six orders</h2>
+<p>A box in space has three edges at a corner. Hold one of them still,
+and for the other two everything is as before. So each exchange of two
+edges turns the sign, and an order is worth
+<span class="tex">1</span>
+or
+<span class="tex">-1</span>
+according to the number of exchanges that lead back to
+<span class="keep"><span class="tex">1,2,3</span>.</span></p>
+<table>
+<thead>
+<tr>
+<th>Order of the edges</th>
+<th>Exchanges of two neighbours</th>
+<th>Sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 2 3</td>
+<td>0</td>
+<td>+</td>
+</tr>
+<tr>
+<td>2 1 3 and 1 3 2</td>
+<td>1</td>
+<td>−</td>
+</tr>
+<tr>
+<td>2 3 1 and 3 1 2</td>
+<td>2</td>
+<td>+</td>
+</tr>
+<tr>
+<td>3 2 1</td>
+<td>3</td>
+<td>−</td>
+</tr>
+</tbody>
+</table>
+<p>One may sort with more exchanges or with fewer, but for one order
+their number is always even, or always odd. Chapter 7 of the first
+volume, A1, shows this. So the sign is safe.</p>
+<p>If each of the three edges is a sum of
+<span class="keep"><span class="tex">e_1</span>,</span>
+<span class="tex">e_2</span>
+and
+<span class="keep"><span class="tex">e_3</span>,</span>
+a fair rule makes
+<span class="tex">3\cdot3\cdot3=27</span>
+pieces. All those in which one
+<span class="tex">e</span>
+comes twice are
+<span class="keep"><span class="tex">0</span>.</span>
+What is left is
+<span class="tex">6</span>
+pieces, one for each order in the table, each with its sign. This is the
+determinant of the
+<span class="tex">3</span>
+by
+<span class="tex">3</span>
+matrix that has the edges as rows, times the value for the unit box. In
+the same way, with
+<span class="tex">n</span>
+edges in
+<span class="tex">n</span>
+dimensions the
+<span class="tex">n^n</span>
+pieces shrink to
+<span class="keep"><span class="tex">n!</span>,</span>
+and there is one alternating rule only, up to a factor. If the unit box
+counts as
+<span class="keep"><span class="tex">1</span>,</span>
+it is the determinant, and this number is the <strong>signed
+volume</strong> of the box.</p>
+<figure>
+<img alt="Figure 6. Six orders of three edges. A line between two orders is one exchange, and it always leads from a plus to a minus." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix orders of 1, 2, 3 in a ring, with plus and minus in turn%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='350' y1='40' x2='540.53' y2='102.5' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='540.53' y1='102.5' x2='540.53' y2='227.5' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='540.53' y1='227.5' x2='350' y2='290' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='350' y1='290' x2='159.47' y2='227.5' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='159.47' y1='227.5' x2='159.47' y2='102.5' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='159.47' y1='102.5' x2='350' y2='40' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Crect x='284' y='14' width='132' height='52' rx='9' fill='%23fff' fill-opacity='1'/%3E%3Crect x='284' y='14' width='132' height='52' rx='9' fill='%232a6fbb' fill-opacity='0.22' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='334' y='47' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E1 2 3%3C/text%3E%3Ctext x='394' y='48' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E+%3C/text%3E%3Crect x='474.53' y='76.5' width='132' height='52' rx='9' fill='%23fff' fill-opacity='1'/%3E%3Crect x='474.53' y='76.5' width='132' height='52' rx='9' fill='%23d9730d' fill-opacity='0.22' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='524.53' y='109.5' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E2 1 3%3C/text%3E%3Ctext x='584.53' y='110.5' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E%E2%88%92%3C/text%3E%3Crect x='474.53' y='201.5' width='132' height='52' rx='9' fill='%23fff' fill-opacity='1'/%3E%3Crect x='474.53' y='201.5' width='132' height='52' rx='9' fill='%232a6fbb' fill-opacity='0.22' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='524.53' y='234.5' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E2 3 1%3C/text%3E%3Ctext x='584.53' y='235.5' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E+%3C/text%3E%3Crect x='284' y='264' width='132' height='52' rx='9' fill='%23fff' fill-opacity='1'/%3E%3Crect x='284' y='264' width='132' height='52' rx='9' fill='%23d9730d' fill-opacity='0.22' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='334' y='297' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E3 2 1%3C/text%3E%3Ctext x='394' y='298' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E%E2%88%92%3C/text%3E%3Crect x='93.47' y='201.5' width='132' height='52' rx='9' fill='%23fff' fill-opacity='1'/%3E%3Crect x='93.47' y='201.5' width='132' height='52' rx='9' fill='%232a6fbb' fill-opacity='0.22' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='143.47' y='234.5' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E3 1 2%3C/text%3E%3Ctext x='203.47' y='235.5' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E+%3C/text%3E%3Crect x='93.47' y='76.5' width='132' height='52' rx='9' fill='%23fff' fill-opacity='1'/%3E%3Crect x='93.47' y='76.5' width='132' height='52' rx='9' fill='%23d9730d' fill-opacity='0.22' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='143.47' y='109.5' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E1 3 2%3C/text%3E%3Ctext x='203.47' y='110.5' fill='%232b2b2b' text-anchor='middle' font-size='26' font-weight='600'%3E%E2%88%92%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Six orders of three edges. A
+line between two orders is one exchange, and it always leads from a plus
+to a minus.</figcaption>
+</figure>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From two countings to one rule." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: two countings, fair to each edge, the same edge twice, v + w twice, four pieces, n edges%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo countings%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5 and %E2%88%925%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFair to each edge%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5 %E2%88%92 3 = 2 tiles of rug%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe same edge twice%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ealways 0%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe edge v + w twice%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eso the sign must turn%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EFour pieces%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5 times one tile%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3En edges%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe determinant%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From two countings to one
+rule.</figcaption>
+</figure>
+<p>Oliver gave back the pencil, unused. He measured the sheet again with
+the edges in Alice’s order. The porter wrote
+<span class="tex">5</span>
+and
+<span class="keep"><span class="tex">5</span>,</span>
+halved the
+<span class="keep"><span class="tex">10</span>,</span>
+and took the label <em>No copper</em> off his own coat button. Then he
+put a notice on the wall.</p>
+<div class="verse">
+<p><strong>Notice</strong></p>
+<div class="line-block">One edge first and one edge next,<br>
+    Both of you one way:<br>
+Then the porter is not vexed<br>
+    On the counting day.<br>
+<br>
+Change the two: the tiles remain,<br>
+    But the sign has turned.<br>
+Name one edge, and it again:<br>
+    Nought is all you’ve earned.</div>
+</div>
+<p>On Tuesday morning the lift came down with a box. It would not stand
+on the floor and it would not lie on it. Alice looked for the corner and
+counted the edges that started there. One, two, three, and then one
+more. How many different sheets can one lay on four edges?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>Multilinear:</strong> a map
+<span class="tex">f(v_1,\ldots,v_k)</span>
+from
+<span class="tex">k</span>
+vectors of a space
+<span class="tex">V</span>
+to the field is
+<span class="tex">k</span>-linear
+if it is linear in each place while the other vectors are held
+fixed.</p>
+<p><strong>Alternating:</strong> it is alternating if it gives
+<span class="tex">0</span>
+whenever two of its vectors are equal.</p>
+<p><strong>What follows:</strong> if two vectors change places, the
+value changes its sign. If one adds a multiple of one vector to another,
+the value stays. For linearly dependent vectors the value is
+<span class="keep"><span class="tex">0</span>.</span></p>
+<p><strong>As many vectors as dimensions:</strong> on a space with a
+basis
+<span class="tex">e_1,\ldots,e_n</span>
+each alternating
+<span class="tex">n</span>-linear
+map is
+<span class="keep"><span class="tex">f(v_1,\ldots,v_n)=\det(M)\cdot f(e_1,\ldots,e_n)</span>.</span>
+The rows of
+<span class="tex">M</span>
+are the coordinates of the
+<span class="keep"><span class="tex">v_i</span>.</span></p>
+</blockquote>
+<p>All this holds over every field. Over a field with
+<span class="tex">1+1=0</span>
+the change of sign says nothing, and only the condition with equal
+vectors is strong enough. Without the word alternating there are many
+more rules: a
+<span class="tex">k</span>-linear
+map on a space of dimension
+<span class="tex">n</span>
+is free to choose
+<span class="tex">n^k</span>
+values, one for each list of
+<span class="tex">k</span>
+basis vectors.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Signed area</td>
+<td>A copper sheet, measured from the right and from the left</td>
+<td>Know the size and the turn at once</td>
+</tr>
+<tr>
+<td>Multilinear</td>
+<td>A rug that is pushed out and pulled back</td>
+<td>Areas may be added, piece by piece</td>
+</tr>
+<tr>
+<td>Alternating</td>
+<td>The same edge handed in twice</td>
+<td>One wish from which the sign follows</td>
+</tr>
+<tr>
+<td>Dependent edges give 0</td>
+<td>A box without height</td>
+<td>See that edges lie in one plane</td>
+</tr>
+<tr>
+<td>Adding one edge to another</td>
+<td>A pile of paper that leans</td>
+<td>Change edges without a change of area</td>
+</tr>
+<tr>
+<td>Determinant</td>
+<td>The rule that the printer had to print</td>
+<td>Signed volume of a box with
+<span class="tex">n</span>
+edges</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>An alternating rule for three edges in space gives
+<span class="tex">2</span>
+for
+<span class="keep"><span class="tex">e_1,e_2,e_3</span>.</span>
+What does it give for
+<span class="keep"><span class="tex">e_3,e_1,e_2</span>,</span>
+and what for
+<span class="keep"><span class="tex">e_1+e_2,\ e_2,\ e_3</span>?</span></li>
+<li>How many values may one choose for a
+<span class="tex">3</span>-linear
+rule on the plane, and how many if it must be alternating?</li>
+<li>What would go wrong in the porter’s book if a rule gave the plain
+area without a sign for all sheets, and he wished to add the sheets of
+<span class="tex">v</span>
+and
+<span class="tex">w</span>
+over the same edge?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>Both times
+<span class="keep"><span class="tex">2</span>.</span>
+The order
+<span class="tex">3,1,2</span>
+needs two exchanges, and two turns of the sign cancel. In the second
+case one basis edge was added to another, and this changes nothing.</li>
+<li>Without the condition
+<span class="keep"><span class="tex">2\cdot2\cdot2=8</span>,</span>
+one for each list of three edges from
+<span class="tex">e_1</span>
+and
+<span class="keep"><span class="tex">e_2</span>.</span>
+In each such list one edge comes twice, so an alternating rule is
+<span class="tex">0</span>
+everywhere and there is nothing to choose.</li>
+<li>If
+<span class="tex">v</span>
+and
+<span class="tex">w</span>
+point to different sides of the edge
+<span class="keep"><span class="tex">u</span>,</span>
+the areas would add although the rug was pulled back. With
+<span class="tex">5</span>
+and
+<span class="tex">3</span>
+he would get
+<span class="tex">8</span>
+tiles, and
+<span class="tex">2</span>
+are on the floor.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>First the sign, then the zero.</strong> Alexandre-Théophile
+Vandermonde wrote only four papers on mathematics. The last, on
+elimination, came out in 1772. Earlier writers had used determinants as
+a tool to solve equations, and he looked at the determinant as a
+function with properties of its own. He showed what an exchange of two
+rows or two columns does, and from this he concluded that a determinant
+with two equal rows is zero. In our tale the zero came first and the
+sign followed. The determinant that carries his name today does not
+appear in any of the four papers. Lebesgue guessed that somebody had
+misread his notation.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Alexandre-Théophile
+Vandermonde”, MacTutor.</p>
+</div>
+<p><strong>A referee without humour.</strong> If one takes the six
+pieces of a determinant and leaves out all minus signs, one gets the
+permanent. Thomas Muir used the word in this sense in 1882, and he had
+it from Cauchy, who wrote in 1812 of “permanent” symmetric functions. In
+the twentieth century Henryk Minc wrote about permanents, and a referee
+scolded him for the invention of this ludicrous name. An exchange of two
+rows leaves a permanent as it is, but two equal rows do not make it
+zero.</p>
+<div class="source">
+<p>Source: J. Miller (ed.), “Earliest Known Uses of Some of the Words of
+Mathematics (P)”, MacTutor.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/11-08/">← 11.8 Counter Closed, Please Bring Beans</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/12-02/">12.2 Six Faces of a Box with Four Edges →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

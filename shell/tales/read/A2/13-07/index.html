@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Long to Shuffle: Math 3.0 Tales</title>
+<meta name="description" content="How Long to Shuffle, a tale of Math 3.0. The Invisible Dimensions, chapter 13: The Room with an Echo.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/13-07/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/13-07/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/13-07/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/13-07/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/13-07/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 13. The Room with an Echo</p>
+<h1>How Long to Shuffle</h1>
+</header>
+<div class="motto">
+<p>I have been shuffled. I did not feel it.</p>
+<p>The card at the very bottom of the pack</p>
+</div>
+<p>Oliver shuffled three times and began to deal, and nobody picked up a
+card. In the lunch room of the Dark Works there is a card game every
+Thursday, and since Oliver shuffles, nobody trusts it.</p>
+<p>His way is this. He takes the top card, pushes it in at any place,
+and that is one shuffle. He likes to be first, so he likes to be
+finished. It looks mixed, he said. Alice, who likes to know why, asked
+how one can see that a pack is mixed, and how long one would have to
+shuffle until it is. Old Professor Abel put his sandwich down. He said
+that a pack of 52 cards is rather large to begin with, and that there
+were moths.</p>
+<h2 id="moths-in-two-halls">Moths in two halls</h2>
+<p>Moths live in two halls under the Valley of Engines. Each night nine
+tenths of those in the left hall stay there, and one tenth flies to the
+right. From the right hall one fifth flies to the left, and four fifths
+stay. This is a plate again, a matrix, and it takes the shares of both
+halls and answers with the shares of the next night:</p>
+<div class="tex-d">P=\begin{pmatrix}0.9&amp;0.2\\0.1&amp;0.8\end{pmatrix}</div>
+<p>No number is negative, and each column adds up to
+<span class="keep"><span class="tex">1</span>,</span>
+since no moth gets lost. Such a plate is called
+<strong>stochastic</strong>, and the process a <strong>Markov
+chain</strong>.</p>
+<figure>
+<img alt="Figure 1. The two halls. Each arrow shows which share flies, or stays, in one night. With 15 moths, 10 on the left and 5 on the right is the steady state, for then one moth flies each way." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 245' width='700' height='245' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo rooms with arrows: 0.9 stays on the left, 0.1 flies right, 0.2 flies left, 0.8 stays on the right%3C/title%3E%3Crect width='700' height='245' fill='%23fff'/%3E%3Crect x='130' y='90' width='140' height='110' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='200' y='226' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eleft hall%3C/text%3E%3Cpath d='M151.0 122 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='151' y1='119.75' x2='147.6' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M151.0 122 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='151' y1='119.75' x2='154.4' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='151' y1='119.75' x2='151' y2='129.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M175.5 130 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='175.5' y1='127.75' x2='172.1' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M175.5 130 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='175.5' y1='127.75' x2='178.9' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='175.5' y1='127.75' x2='175.5' y2='137.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M200.0 122 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='200' y1='119.75' x2='196.6' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M200.0 122 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='200' y1='119.75' x2='203.4' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='200' y1='119.75' x2='200' y2='129.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M224.5 130 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='224.5' y1='127.75' x2='221.1' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M224.5 130 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='224.5' y1='127.75' x2='227.9' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='224.5' y1='127.75' x2='224.5' y2='137.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M249.0 122 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='249' y1='119.75' x2='245.6' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M249.0 122 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='249' y1='119.75' x2='252.4' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='249' y1='119.75' x2='249' y2='129.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M151.0 176 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='151' y1='173.75' x2='147.6' y2='167.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M151.0 176 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='151' y1='173.75' x2='154.4' y2='167.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='151' y1='173.75' x2='151' y2='183.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M175.5 168 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='175.5' y1='165.75' x2='172.1' y2='159.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M175.5 168 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='175.5' y1='165.75' x2='178.9' y2='159.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='175.5' y1='165.75' x2='175.5' y2='175.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M200.0 176 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='200' y1='173.75' x2='196.6' y2='167.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M200.0 176 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='200' y1='173.75' x2='203.4' y2='167.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='200' y1='173.75' x2='200' y2='183.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M224.5 168 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='224.5' y1='165.75' x2='221.1' y2='159.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M224.5 168 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='224.5' y1='165.75' x2='227.9' y2='159.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='224.5' y1='165.75' x2='224.5' y2='175.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M249.0 176 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='249' y1='173.75' x2='245.6' y2='167.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M249.0 176 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='249' y1='173.75' x2='252.4' y2='167.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='249' y1='173.75' x2='249' y2='183.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Crect x='430' y='90' width='140' height='110' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='500' y='226' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eright hall%3C/text%3E%3Cpath d='M451.0 122 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='451' y1='119.75' x2='447.6' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M451.0 122 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='451' y1='119.75' x2='454.4' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='451' y1='119.75' x2='451' y2='129.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M475.5 130 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='475.5' y1='127.75' x2='472.1' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M475.5 130 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='475.5' y1='127.75' x2='478.9' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='475.5' y1='127.75' x2='475.5' y2='137.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M500.0 122 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='500' y1='119.75' x2='496.6' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M500.0 122 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='500' y1='119.75' x2='503.4' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='500' y1='119.75' x2='500' y2='129.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M524.5 130 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='524.5' y1='127.75' x2='521.1' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M524.5 130 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='524.5' y1='127.75' x2='527.9' y2='121.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='524.5' y1='127.75' x2='524.5' y2='137.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cpath d='M549.0 122 q-3.4 -8.5 -10.2 -7.6499999999999995 q-0.85 6.8 4.25 8.5 q-2.55 5.95 1.7 6.8 q3.4 -1.7 4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='549' y1='119.75' x2='545.6' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M549.0 122 q3.4 -8.5 10.2 -7.6499999999999995 q0.85 6.8 -4.25 8.5 q2.55 5.95 -1.7 6.8 q-3.4 -1.7 -4.25 -7.6499999999999995 z' fill='%238a8a8a' fill-opacity='0.75' /%3E%3Cline x1='549' y1='119.75' x2='552.4' y2='113.8' stroke='%232b2b2b' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='549' y1='119.75' x2='549' y2='129.1' stroke='%232b2b2b' stroke-width='2.125' stroke-linecap='round'/%3E%3Cline x1='282' y1='118' x2='408' y2='118' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='418,118 407,122.95 407,113.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='350' y='106' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0.1%3C/text%3E%3Cline x1='418' y1='172' x2='292' y2='172' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='282,172 293,167.05 293,176.95' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='350' y='196' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0.2%3C/text%3E%3Cpath d='M170 84 C140 24 260 24 232 74' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' /%3E%3Cline x1='235' y1='69' x2='231.8' y2='76.32' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='228,85 227.88,73.51 236.52,77.29' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='200' y='28' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0.9%3C/text%3E%3Cpath d='M470 84 C440 24 560 24 532 74' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' /%3E%3Cline x1='535' y1='69' x2='531.8' y2='76.32' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='528,85 527.88,73.51 536.52,77.29' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='500' y='28' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E0.8%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The two halls. Each arrow shows
+which share flies, or stays, in one night. With 15 moths, 10 on the left
+and 5 on the right is the steady state, for then one moth flies each
+way.</figcaption>
+</figure>
+<p>All entries are positive. So tale 13.6 promises that the plate keeps
+exactly one direction with positive numbers, and that each start without
+minus signs comes to it. Here it is
+<span class="keep"><span class="tex">\mathbf q=\left(\frac23,\frac13\right)</span>,</span>
+because
+<span class="keep"><span class="tex">0.9\cdot\frac23+0.2\cdot\frac13=\frac23</span>.</span>
+This is the <strong>steady state</strong>: as many moths fly to the
+right as to the left. Now let all moths begin on the left. In each night
+some moths would have to change halls to give the steady state. We call
+their share the <em>share astray</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Night</th>
+<th>Share on the left</th>
+<th>Share astray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>0.333</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.9</td>
+<td>0.233</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.83</td>
+<td>0.163</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.781</td>
+<td>0.114</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0.747</td>
+<td>0.080</td>
+</tr>
+</tbody>
+</table>
+<p>Oliver asked in which night it is exactly right. It never is. But
+look at the last column: each number is
+<span class="tex">0.7</span>
+times the one above it. So after
+<span class="tex">k</span>
+nights the share astray is
+<span class="keep"><span class="tex">\frac13\cdot0.7^k</span>.</span>
+Alice asked in another way: after how many nights is it less than one
+moth in a thousand? After 17, for
+<span class="tex">\frac13\cdot0.7^{17}</span>
+is about
+<span class="keep"><span class="tex">0.0008</span>,</span>
+and with
+<span class="tex">16</span>
+it is still
+<span class="keep"><span class="tex">0.0011</span>.</span></p>
+<figure>
+<img alt="Figure 2. The share on the left sinks to two thirds. The orange part is the share astray, and each bar of it is 0.7 times the one before." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars for the nights 0 to 8 that sink from 1 to two thirds. The part above two thirds is orange%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Cline x1='80' y1='280' x2='584' y2='280' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='68' y='285' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Cline x1='80' y1='236' x2='584' y2='236' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='68' y='241' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0.2%3C/text%3E%3Cline x1='80' y1='192' x2='584' y2='192' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='68' y='197' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0.4%3C/text%3E%3Cline x1='80' y1='148' x2='584' y2='148' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='68' y='153' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0.6%3C/text%3E%3Cline x1='80' y1='104' x2='584' y2='104' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='68' y='109' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0.8%3C/text%3E%3Cline x1='80' y1='60' x2='584' y2='60' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='68' y='65' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Crect x='89' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='89' y='60' width='38' height='73.33' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='108' y='52' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Ctext x='108' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Crect x='145' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='145' y='82' width='38' height='51.33' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='164' y='74' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.9%3C/text%3E%3Ctext x='164' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Crect x='201' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='201' y='97.4' width='38' height='35.93' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='220' y='89.4' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.83%3C/text%3E%3Ctext x='220' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Crect x='257' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='257' y='108.18' width='38' height='25.15' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='276' y='100.18' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.781%3C/text%3E%3Ctext x='276' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Crect x='313' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='313' y='115.73' width='38' height='17.61' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='332' y='107.73' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.747%3C/text%3E%3Ctext x='332' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Crect x='369' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='369' y='121.01' width='38' height='12.33' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='388' y='113.01' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.723%3C/text%3E%3Ctext x='388' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Crect x='425' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='425' y='124.71' width='38' height='8.63' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='444' y='116.71' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.706%3C/text%3E%3Ctext x='444' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Crect x='481' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='481' y='127.29' width='38' height='6.04' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='500' y='119.29' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.694%3C/text%3E%3Ctext x='500' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E7%3C/text%3E%3Crect x='537' y='133.33' width='38' height='146.67' rx='0' fill='%232a6fbb' fill-opacity='0.5'/%3E%3Crect x='537' y='129.11' width='38' height='4.23' rx='0' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='556' y='121.11' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.686%3C/text%3E%3Ctext x='556' y='300' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E8%3C/text%3E%3Cline x1='80' y1='133.33' x2='584' y2='133.33' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Ctext x='592' y='138.33' fill='%232b2b2b' text-anchor='start' font-size='14'%3Etwo thirds%3C/text%3E%3Ctext x='24' y='26' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eshare on the left%3C/text%3E%3Ctext x='332' y='328' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Enights%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The share on the left sinks to
+two thirds. The orange part is the share astray, and each bar of it is
+0.7 times the one before.</figcaption>
+</figure>
+<h2 id="where-the-0.7-comes-from">Where the 0.7 comes from</h2>
+<p>The difference between two lots of moths has the sum
+<span class="keep"><span class="tex">0</span>:</span>
+what is too much on one side is missing on the other. So at the start
+the difference from
+<span class="tex">\mathbf q</span>
+is
+<span class="keep"><span class="tex">\frac13(1,-1)</span>.</span>
+Let the plate act on
+<span class="keep"><span class="tex">(1,-1)</span>.</span>
+It gives
+<span class="keep"><span class="tex">(0.9-0.2,\ 0.1-0.8)=(0.7,-0.7)</span>.</span>
+So
+<span class="tex">(1,-1)</span>
+is an eigenvector, and
+<span class="tex">0.7</span>
+is its eigenvalue, the second one of the plate. The first is
+<span class="tex">1</span>
+and belongs to
+<span class="keep"><span class="tex">\mathbf q</span>.</span></p>
+<p>With more halls it goes the same way. Each push with the sum
+<span class="tex">1</span>
+is
+<span class="tex">\mathbf q</span>
+plus a difference with the sum
+<span class="keep"><span class="tex">0</span>.</span>
+The plate keeps
+<span class="keep"><span class="tex">\mathbf q</span>,</span>
+and from a difference with the sum
+<span class="tex">0</span>
+it makes another one. Now let some power of the plate be positive, so
+let it be primitive, as tale 13.6 calls it. Then
+<span class="tex">1</span>
+is a simple eigenvalue and belongs to
+<span class="keep"><span class="tex">\mathbf q</span>,</span>
+and all others are less than
+<span class="tex">1</span>
+in size. Let
+<span class="tex">\gamma</span>
+be the largest of these sizes. In tale 13.2 we saw what powers do: in
+the long run each step leaves about
+<span class="tex">\gamma</span>
+times the difference before it.</p>
+<p>What counts is how far
+<span class="tex">\gamma</span>
+is from
+<span class="keep"><span class="tex">1</span>.</span>
+The number
+<span class="tex">1-\gamma</span>
+is called the <strong>spectral gap</strong>. With
+<span class="tex">\gamma=0.9</span>
+the gap is
+<span class="keep"><span class="tex">\frac1{10}</span>,</span>
+and ten steps leave
+<span class="tex">0.9^{10}\approx0.35</span>
+of the difference. With
+<span class="tex">\gamma=0.99</span>
+the gap is
+<span class="keep"><span class="tex">\frac1{100}</span>,</span>
+and a hundred steps leave
+<span class="keep"><span class="tex">0.99^{100}\approx0.37</span>.</span>
+So it is for each small gap: about
+<span class="tex">\frac1{1-\gamma}</span>
+steps leave a little more than a third, near to
+<span class="tex">\frac1e\approx0.37</span>
+with the number
+<span class="keep"><span class="tex">e\approx2.7</span>.</span>
+A gap half as wide means to wait two times as long.</p>
+<h2 id="two-rings-of-lamps">Two rings of lamps</h2>
+<p>Dunmirra, the forewoman, had a question about her lamps. In one
+corridor
+<span class="tex">8</span>
+of them hang in a ring, in another
+<span class="keep"><span class="tex">16</span>,</span>
+each at the same distance from the next. In the evening all moths of the
+corridor sit on one lamp. At each beat half of them rest. A quarter fly
+to the next lamp on the left, and a quarter to the next on the right.
+When are they spread evenly?</p>
+<p>Two times as many lamps, two times as long, said Oliver. It sounded
+reasonable, and Alice counted.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Lamps
+<span class="tex">n</span></th>
+<th><span class="tex">\gamma</span></th>
+<th>Gap</th>
+<th>Beats until less than
+<span class="tex">\frac1{100}</span>
+is astray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8</td>
+<td>0.854</td>
+<td>0.146</td>
+<td>26</td>
+</tr>
+<tr>
+<td>16</td>
+<td>0.962</td>
+<td>0.038</td>
+<td>107</td>
+</tr>
+</tbody>
+</table>
+<p>It takes about four times as long. The difference that lives longest
+is a wave with one hill and one valley, on opposite sides of the ring.
+Round the
+<span class="tex">8</span>
+lamps it has the values</p>
+<div class="tex-d">1,\ \ 0.707,\ \ 0,\ \ -0.707,\ \ -1,\ \ -0.707,\ \ 0,\ \ 0.707</div>
+<p>At the hill the mean of both neighbours is
+<span class="keep"><span class="tex">0.707</span>.</span>
+At the next lamp it is
+<span class="keep"><span class="tex">\frac12(1+0)=0.5</span>,</span>
+and that is
+<span class="tex">0.707</span>
+times
+<span class="keep"><span class="tex">0.707</span>.</span>
+It is the same at each lamp: the neighbours have
+<span class="tex">0.707</span>
+times the value of the lamp itself. Half of the moths stay and half come
+from the neighbours, so one beat multiplies the wave by
+<span class="keep"><span class="tex">\frac12+\frac12\cdot0.707=0.854</span>.</span></p>
+<p>The number
+<span class="tex">0.707</span>
+is the cosine of
+<span class="tex">45</span>
+degrees, one eighth of the full turn
+<span class="keep"><span class="tex">2\pi</span>.</span>
+With
+<span class="tex">n</span>
+lamps it is one
+<span class="tex">n</span>-th
+of the turn:</p>
+<div class="tex-d">\gamma=\tfrac12+\tfrac12\cos\tfrac{2\pi}n</div>
+<p>Waves with more hills are evened out sooner. With two times as many
+lamps the angle is halved, and for small angles the cosine then comes
+about four times as near to
+<span class="keep"><span class="tex">1</span>.</span>
+So the gap is about a quarter, and the wait is four times as long.</p>
+<figure>
+<img alt="Figure 3. Both rings after 10 beats, all moths having started at the top. The larger the dot, the more moths. In the small ring the moths have reached every lamp in good number. In the large one hardly any have come to the lowest lamp." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA ring of 8 dots of nearly equal size and a ring of 16 dots that are large at the top and tiny at the bottom%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Cellipse cx='175' cy='160' rx='84' ry='84' fill='none' stroke='%238a8a8a' stroke-width='1' stroke-dasharray='4 4'/%3E%3Ccircle cx='175' cy='76' r='5' fill='%23fff'/%3E%3Cellipse cx='175' cy='76' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='175' cy='76' r='19.33' fill='%23d9730d'/%3E%3Ccircle cx='234.4' cy='100.6' r='5' fill='%23fff'/%3E%3Cellipse cx='234.4' cy='100.6' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='234.4' cy='100.6' r='18.47' fill='%23d9730d'/%3E%3Ccircle cx='259' cy='160' r='5' fill='%23fff'/%3E%3Cellipse cx='259' cy='160' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='259' cy='160' r='16.25' fill='%23d9730d'/%3E%3Ccircle cx='234.4' cy='219.4' r='5' fill='%23fff'/%3E%3Cellipse cx='234.4' cy='219.4' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='234.4' cy='219.4' r='13.7' fill='%23d9730d'/%3E%3Ccircle cx='175' cy='244' r='5' fill='%23fff'/%3E%3Cellipse cx='175' cy='244' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='175' cy='244' r='12.51' fill='%23d9730d'/%3E%3Ccircle cx='115.6' cy='219.4' r='5' fill='%23fff'/%3E%3Cellipse cx='115.6' cy='219.4' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='115.6' cy='219.4' r='13.7' fill='%23d9730d'/%3E%3Ccircle cx='91' cy='160' r='5' fill='%23fff'/%3E%3Cellipse cx='91' cy='160' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='91' cy='160' r='16.25' fill='%23d9730d'/%3E%3Ccircle cx='115.6' cy='100.6' r='5' fill='%23fff'/%3E%3Cellipse cx='115.6' cy='100.6' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='115.6' cy='100.6' r='18.47' fill='%23d9730d'/%3E%3Ctext x='175' y='166' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E8 lamps%3C/text%3E%3Cellipse cx='495' cy='160' rx='120' ry='120' fill='none' stroke='%238a8a8a' stroke-width='1' stroke-dasharray='4 4'/%3E%3Ccircle cx='495' cy='40' r='5' fill='%23fff'/%3E%3Cellipse cx='495' cy='40' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='495' cy='40' r='19.31' fill='%23d9730d'/%3E%3Ccircle cx='540.92' cy='49.13' r='5' fill='%23fff'/%3E%3Cellipse cx='540.92' cy='49.13' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='540.92' cy='49.13' r='18.41' fill='%23d9730d'/%3E%3Ccircle cx='579.85' cy='75.15' r='5' fill='%23fff'/%3E%3Cellipse cx='579.85' cy='75.15' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='579.85' cy='75.15' r='15.94' fill='%23d9730d'/%3E%3Ccircle cx='605.87' cy='114.08' r='5' fill='%23fff'/%3E%3Cellipse cx='605.87' cy='114.08' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='605.87' cy='114.08' r='12.51' fill='%23d9730d'/%3E%3Ccircle cx='615' cy='160' r='5' fill='%23fff'/%3E%3Cellipse cx='615' cy='160' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='615' cy='160' r='8.84' fill='%23d9730d'/%3E%3Ccircle cx='605.87' cy='205.92' r='5' fill='%23fff'/%3E%3Cellipse cx='605.87' cy='205.92' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='605.87' cy='205.92' r='5.59' fill='%23d9730d'/%3E%3Ccircle cx='579.85' cy='244.85' r='5' fill='%23fff'/%3E%3Cellipse cx='579.85' cy='244.85' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='579.85' cy='244.85' r='3.13' fill='%23d9730d'/%3E%3Ccircle cx='540.92' cy='270.87' r='5' fill='%23fff'/%3E%3Cellipse cx='540.92' cy='270.87' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='540.92' cy='270.87' r='1.53' fill='%23d9730d'/%3E%3Ccircle cx='495' cy='280' r='5' fill='%23fff'/%3E%3Cellipse cx='495' cy='280' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='495' cy='280' r='0.88' fill='%23d9730d'/%3E%3Ccircle cx='449.08' cy='270.87' r='5' fill='%23fff'/%3E%3Cellipse cx='449.08' cy='270.87' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='449.08' cy='270.87' r='1.53' fill='%23d9730d'/%3E%3Ccircle cx='410.15' cy='244.85' r='5' fill='%23fff'/%3E%3Cellipse cx='410.15' cy='244.85' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='410.15' cy='244.85' r='3.13' fill='%23d9730d'/%3E%3Ccircle cx='384.13' cy='205.92' r='5' fill='%23fff'/%3E%3Cellipse cx='384.13' cy='205.92' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='384.13' cy='205.92' r='5.59' fill='%23d9730d'/%3E%3Ccircle cx='375' cy='160' r='5' fill='%23fff'/%3E%3Cellipse cx='375' cy='160' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='375' cy='160' r='8.84' fill='%23d9730d'/%3E%3Ccircle cx='384.13' cy='114.08' r='5' fill='%23fff'/%3E%3Cellipse cx='384.13' cy='114.08' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='384.13' cy='114.08' r='12.51' fill='%23d9730d'/%3E%3Ccircle cx='410.15' cy='75.15' r='5' fill='%23fff'/%3E%3Cellipse cx='410.15' cy='75.15' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='410.15' cy='75.15' r='15.94' fill='%23d9730d'/%3E%3Ccircle cx='449.08' cy='49.13' r='5' fill='%23fff'/%3E%3Cellipse cx='449.08' cy='49.13' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='449.08' cy='49.13' r='18.41' fill='%23d9730d'/%3E%3Ctext x='495' y='166' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E16 lamps%3C/text%3E%3Ctext x='350' y='334' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eafter 10 beats%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Both rings after 10 beats, all
+moths having started at the top. The larger the dot, the more moths. In
+the small ring the moths have reached every lamp in good number. In the
+large one hardly any have come to the lowest lamp.</figcaption>
+</figure>
+<figure>
+<img alt="Figure 4. The share astray, for both rings. Each line on the scale is a tenth of the one above, so a steady factor gives a straight line. The line of the large ring is about four times as flat." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 376' width='700' height='376' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo falling lines on a scale of tenths over the beats. The line for 8 lamps reaches one hundredth at beat 26, the line for 16 lamps at beat 107%3C/title%3E%3Crect width='700' height='376' fill='%23fff'/%3E%3Cline x1='90' y1='53' x2='634.5' y2='53' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='78' y='58' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3Cline x1='90' y1='163' x2='634.5' y2='163' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='78' y='168' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0.1%3C/text%3E%3Cline x1='90' y1='273' x2='634.5' y2='273' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='78' y='278' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0.01%3C/text%3E%3Cline x1='90' y1='273' x2='634.5' y2='273' stroke='%232b2b2b' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='6 5'/%3E%3Cline x1='90' y1='306' x2='634.5' y2='306' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='90' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Ctext x='180' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E20%3C/text%3E%3Ctext x='270' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E40%3C/text%3E%3Ctext x='360' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E60%3C/text%3E%3Ctext x='450' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E80%3C/text%3E%3Ctext x='540' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E100%3C/text%3E%3Ctext x='630' y='328' fill='%238a8a8a' text-anchor='middle' font-size='14'%3E120%3C/text%3E%3Cpolyline points='90,59.38 94.5,75.45 99,86.11 103.5,96.03 108,105.11 112.5,113.6 117,121.72 121.5,129.61 126,137.36 130.5,145.04 135,152.67 139.5,160.28 144,167.86 148.5,175.44 153,183.01 157.5,190.58 162,198.15 166.5,205.72 171,213.28 175.5,220.85 180,228.41 184.5,235.98 189,243.54 193.5,251.11 198,258.67 202.5,266.24 207,273.8 211.5,281.37 216,288.93 220.5,296.5' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='207' y1='273' x2='207' y2='306' stroke='%23d9730d' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='207' cy='273' r='6' fill='%23d9730d'/%3E%3Ctext x='219' y='261' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3E26%3C/text%3E%3Cpolyline points='90,56.08 94.5,62.92 99,70.9 103.5,73.12 108,76.05 112.5,79.18 117,82.3 121.5,85.36 126,87.5 130.5,89.45 135,91.45 139.5,93.46 144,95.49 148.5,97.51 153,99.53 157.5,101.54 162,103.54 166.5,105.53 171,107.5 175.5,109.47 180,111.42 184.5,113.37 189,115.3 193.5,117.23 198,119.15 202.5,121.06 207,122.97 211.5,124.87 216,126.77 220.5,128.66 225,130.54 229.5,132.43 234,134.31 238.5,136.18 243,138.06 247.5,139.93 252,141.8 256.5,143.67 261,145.53 265.5,147.4 270,149.26 274.5,151.13 279,152.99 283.5,154.85 288,156.71 292.5,158.57 297,160.43 301.5,162.28 306,164.14 310.5,166 315,167.86 319.5,169.71 324,171.57 328.5,173.42 333,175.28 337.5,177.13 342,178.99 346.5,180.85 351,182.7 355.5,184.55 360,186.41 364.5,188.26 369,190.12 373.5,191.97 378,193.83 382.5,195.68 387,197.54 391.5,199.39 396,201.24 400.5,203.1 405,204.95 409.5,206.81 414,208.66 418.5,210.51 423,212.37 427.5,214.22 432,216.08 436.5,217.93 441,219.78 445.5,221.64 450,223.49 454.5,225.34 459,227.2 463.5,229.05 468,230.91 472.5,232.76 477,234.61 481.5,236.47 486,238.32 490.5,240.17 495,242.03 499.5,243.88 504,245.74 508.5,247.59 513,249.44 517.5,251.3 522,253.15 526.5,255 531,256.86 535.5,258.71 540,260.57 544.5,262.42 549,264.27 553.5,266.13 558,267.98 562.5,269.83 567,271.69 571.5,273.54 576,275.4 580.5,277.25 585,279.1 589.5,280.96 594,282.81 598.5,284.66 603,286.52 607.5,288.37 612,290.23 616.5,292.08 621,293.93 625.5,295.79 630,297.64' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='571.5' y1='273' x2='571.5' y2='306' stroke='%232a6fbb' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='571.5' cy='273' r='6' fill='%232a6fbb'/%3E%3Ctext x='583.5' y='261' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3E107%3C/text%3E%3Ctext x='162' y='170.76' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3E8 lamps%3C/text%3E%3Ctext x='369' y='170.76' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3E16 lamps%3C/text%3E%3Ctext x='24' y='26' fill='%232b2b2b' text-anchor='start' font-size='15'%3Eshare astray%3C/text%3E%3Ctext x='360' y='356' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ebeats%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The share astray, for both
+rings. Each line on the scale is a tenth of the one above, so a steady
+factor gives a straight line. The line of the large ring is about four
+times as flat.</figcaption>
+</figure>
+<h2 id="the-committee-for-doing-nothing">The Committee for Doing
+Nothing</h2>
+<p>Alice had an idea how to save time. If no moth rested, everything
+would happen two times as fast.</p>
+<p>Oliver objected. He did this lying down, on a bench, as the chairman
+and only member of the Committee for Doing Nothing, which he had just
+founded. Rest is useful, he said, and he asked her to try it.</p>
+<p>She tried the ring with
+<span class="tex">8</span>
+lamps, numbered from
+<span class="tex">0</span>
+to
+<span class="keep"><span class="tex">7</span>.</span>
+At the start all moths sit on lamp
+<span class="keep"><span class="tex">0</span>.</span>
+After one beat they are on the lamps
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">7</span>,</span>
+after two beats on
+<span class="keep"><span class="tex">0</span>,</span>
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">6</span>.</span>
+Each flight leads from an even lamp to an odd one, and back from an odd
+one to an even one. So after each beat at least half of the lamps are
+empty, and at least half of the moths are astray, for ever.</p>
+<figure>
+<img alt="Figure 5. Eight lamps without rest, after 10 beats and after 11. The moths are all on even lamps, and then all on odd ones." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo rings of 8 lamps. After 10 beats only the even lamps have moths, after 11 beats only the odd lamps%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Cellipse cx='190' cy='156' rx='92' ry='92' fill='none' stroke='%238a8a8a' stroke-width='1' stroke-dasharray='4 4'/%3E%3Ccircle cx='190' cy='64' r='5' fill='%23fff'/%3E%3Cellipse cx='190' cy='64' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='190' cy='64' r='20.62' fill='%23d9730d'/%3E%3Ctext x='190' y='32' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ccircle cx='255.05' cy='90.95' r='5' fill='%23fff'/%3E%3Cellipse cx='255.05' cy='90.95' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='281.22' y='69.78' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ccircle cx='282' cy='156' r='5' fill='%23fff'/%3E%3Cellipse cx='282' cy='156' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='282' cy='156' r='20' fill='%23d9730d'/%3E%3Ctext x='319' y='161' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ccircle cx='255.05' cy='221.05' r='5' fill='%23fff'/%3E%3Cellipse cx='255.05' cy='221.05' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='281.22' y='252.22' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ccircle cx='190' cy='248' r='5' fill='%23fff'/%3E%3Cellipse cx='190' cy='248' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='190' cy='248' r='19.36' fill='%23d9730d'/%3E%3Ctext x='190' y='290' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Ccircle cx='124.95' cy='221.05' r='5' fill='%23fff'/%3E%3Cellipse cx='124.95' cy='221.05' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='98.78' y='252.22' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Ccircle cx='98' cy='156' r='5' fill='%23fff'/%3E%3Cellipse cx='98' cy='156' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='98' cy='156' r='20' fill='%23d9730d'/%3E%3Ctext x='61' y='161' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Ccircle cx='124.95' cy='90.95' r='5' fill='%23fff'/%3E%3Cellipse cx='124.95' cy='90.95' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='98.78' y='69.78' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E7%3C/text%3E%3Ctext x='190' y='162' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eafter 10 beats%3C/text%3E%3Cellipse cx='510' cy='156' rx='92' ry='92' fill='none' stroke='%238a8a8a' stroke-width='1' stroke-dasharray='4 4'/%3E%3Ccircle cx='510' cy='64' r='5' fill='%23fff'/%3E%3Cellipse cx='510' cy='64' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='510' y='32' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ccircle cx='575.05' cy='90.95' r='5' fill='%23fff'/%3E%3Cellipse cx='575.05' cy='90.95' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='575.05' cy='90.95' r='20.31' fill='%23d9730d'/%3E%3Ctext x='601.22' y='69.78' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ccircle cx='602' cy='156' r='5' fill='%23fff'/%3E%3Cellipse cx='602' cy='156' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='639' y='161' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ccircle cx='575.05' cy='221.05' r='5' fill='%23fff'/%3E%3Cellipse cx='575.05' cy='221.05' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='575.05' cy='221.05' r='19.69' fill='%23d9730d'/%3E%3Ctext x='601.22' y='252.22' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ccircle cx='510' cy='248' r='5' fill='%23fff'/%3E%3Cellipse cx='510' cy='248' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='510' y='290' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Ccircle cx='444.95' cy='221.05' r='5' fill='%23fff'/%3E%3Cellipse cx='444.95' cy='221.05' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='444.95' cy='221.05' r='19.69' fill='%23d9730d'/%3E%3Ctext x='418.78' y='252.22' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Ccircle cx='418' cy='156' r='5' fill='%23fff'/%3E%3Cellipse cx='418' cy='156' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ctext x='381' y='161' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Ccircle cx='444.95' cy='90.95' r='5' fill='%23fff'/%3E%3Cellipse cx='444.95' cy='90.95' rx='5' ry='5' fill='none' stroke='%238a8a8a' stroke-width='1'/%3E%3Ccircle cx='444.95' cy='90.95' r='20.31' fill='%23d9730d'/%3E%3Ctext x='418.78' y='69.78' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E7%3C/text%3E%3Ctext x='510' y='162' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eafter 11 beats%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Eight lamps without rest, after
+10 beats and after 11. The moths are all on even lamps, and then all on
+odd ones.</figcaption>
+</figure>
+<p>The plate shows it. The push with
+<span class="tex">1</span>
+on the even lamps and
+<span class="tex">-1</span>
+on the odd ones is turned into its opposite at each beat. Its eigenvalue
+is
+<span class="keep"><span class="tex">-1</span>,</span>
+which is as large in size as
+<span class="keep"><span class="tex">1</span>,</span>
+and so nothing shrinks. This plate is irreducible, for each lamp can be
+reached from each, but it is not primitive.</p>
+<p>Now let half of them rest. Then each eigenvalue
+<span class="tex">\lambda</span>
+becomes
+<span class="keep"><span class="tex">\frac12+\frac12\lambda</span>,</span>
+the mean of
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">\lambda</span>.</span>
+The
+<span class="tex">1</span>
+stays
+<span class="keep"><span class="tex">1</span>,</span>
+and the
+<span class="tex">-1</span>
+becomes
+<span class="keep"><span class="tex">0</span>.</span>
+The push that would have swung for ever is gone after a single beat.
+This works for each irreducible chain, and the steady state is the same
+as before. The chairman was right, and he was the only one not to be
+surprised. But rest has its price: the moths in the two halls, who
+settle well without it, would only become slower.</p>
+<h2 id="three-cards">Three cards</h2>
+<p>Now the cards. The professor took only three of them, A, B and C.
+Then there are six orders, and the “halls” are these orders. One shuffle
+is Oliver’s: take the top card and put it back at the top, in the middle
+or at the bottom, each with the chance one third. After
+<span class="tex">k</span>
+shuffles there are
+<span class="tex">3^k</span>
+equally likely ways, and one can count where they end.</p>
+<table>
+<thead>
+<tr>
+<th>Shuffles</th>
+<th>ABC</th>
+<th>ACB</th>
+<th>BAC</th>
+<th>BCA</th>
+<th>CAB</th>
+<th>CBA</th>
+<th>Share astray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td><span class="tex">\frac56</span></td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td><span class="tex">\frac12</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td><span class="tex">\frac16</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>5</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td>4</td>
+<td>4</td>
+<td><span class="tex">\frac1{18}</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td>14</td>
+<td>13</td>
+<td>14</td>
+<td>14</td>
+<td>13</td>
+<td>13</td>
+<td><span class="tex">\frac1{54}</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 6. The chances of the six orders after 0 to 3 shuffles. The line is one sixth." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour small bar charts for the six orders of A, B and C. The bars come nearer to one sixth%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Cline x1='44' y1='170' x2='180' y2='170' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Crect x='48' y='40' width='17' height='130' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='56.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='56.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='56.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='70' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='78.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='78.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='78.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='92' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='100.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='100.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='100.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='114' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='122.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='122.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='122.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Crect x='136' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='144.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='144.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='144.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='158' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='166.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='166.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='166.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Cline x1='44' y1='148.33' x2='180' y2='148.33' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 4'/%3E%3Ctext x='110' y='240' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Eno shuffle%3C/text%3E%3Cline x1='210' y1='170' x2='346' y2='170' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Crect x='214' y='126.67' width='17' height='43.33' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='222.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='222.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='222.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='236' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='244.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='244.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='244.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='258' y='126.67' width='17' height='43.33' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='266.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='266.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='266.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='280' y='126.67' width='17' height='43.33' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='288.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='288.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='288.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Crect x='302' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='310.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='310.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='310.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='324' y='170' width='17' height='0' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='332.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='332.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='332.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Cline x1='210' y1='148.33' x2='346' y2='148.33' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 4'/%3E%3Ctext x='276' y='240' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Eone shuffle%3C/text%3E%3Cline x1='376' y1='170' x2='512' y2='170' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Crect x='380' y='141.11' width='17' height='28.89' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='388.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='388.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='388.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='402' y='155.56' width='17' height='14.44' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='410.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='410.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='410.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='424' y='141.11' width='17' height='28.89' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='432.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='432.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='432.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='446' y='141.11' width='17' height='28.89' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='454.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='454.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='454.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Crect x='468' y='155.56' width='17' height='14.44' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='476.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='476.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='476.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='490' y='155.56' width='17' height='14.44' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='498.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='498.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='498.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Cline x1='376' y1='148.33' x2='512' y2='148.33' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 4'/%3E%3Ctext x='442' y='240' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Etwo shuffles%3C/text%3E%3Cline x1='542' y1='170' x2='678' y2='170' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round'/%3E%3Crect x='546' y='145.93' width='17' height='24.07' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='554.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='554.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='554.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='568' y='150.74' width='17' height='19.26' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='576.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='576.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='576.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='590' y='145.93' width='17' height='24.07' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='598.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='598.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='598.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Crect x='612' y='145.93' width='17' height='24.07' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='620.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='620.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='620.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Crect x='634' y='150.74' width='17' height='19.26' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='642.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='642.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Ctext x='642.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Crect x='656' y='150.74' width='17' height='19.26' rx='0' fill='%232a6fbb' fill-opacity='0.85'/%3E%3Ctext x='664.5' y='188' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EC%3C/text%3E%3Ctext x='664.5' y='203' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EB%3C/text%3E%3Ctext x='664.5' y='218' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EA%3C/text%3E%3Cline x1='542' y1='148.33' x2='678' y2='148.33' stroke='%23d9730d' stroke-width='2' stroke-linecap='round' stroke-dasharray='6 4'/%3E%3Ctext x='608' y='240' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3Ethree shuffles%3C/text%3E%3Ctext x='34' y='175' fill='%238a8a8a' text-anchor='end' font-size='14'%3E0%3C/text%3E%3Ctext x='34' y='153.33' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1/6%3C/text%3E%3Ctext x='34' y='45' fill='%238a8a8a' text-anchor='end' font-size='14'%3E1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The chances of the six orders
+after 0 to 3 shuffles. The line is one sixth.</figcaption>
+</figure>
+<p>From the first shuffle on, the share astray shrinks by the factor
+<span class="keep"><span class="tex">\frac13</span>,</span>
+and this is the second eigenvalue. So three shuffles are not bad, for
+three cards.</p>
+<p>And for
+<span class="keep"><span class="tex">52</span>?</span>
+The gap is
+<span class="keep"><span class="tex">\frac1{26}</span>,</span>
+which we take on trust, so near the end about
+<span class="tex">26</span>
+shuffles leave a third of the share astray. But that does not say how
+long the beginning takes. For this, watch the card at the very bottom.
+It rises by one place each time a card is pushed in below it. Those
+below it lie there in each order with the same chance, since each was
+pushed in at any place. Once the bottom card has come to the top and is
+pushed in itself, all orders of the pack are equally likely.</p>
+<p>At first only one of the
+<span class="tex">52</span>
+places is below it, so it waits
+<span class="tex">52</span>
+shuffles on average. Then two places are below it, and it waits
+<span class="keep"><span class="tex">\frac{52}2</span>,</span>
+then
+<span class="keep"><span class="tex">\frac{52}3</span>,</span>
+and so on:</p>
+<div class="tex-d">52\left(1+\tfrac12+\tfrac13+\dots+\tfrac1{52}\right)\approx236</div>
+<p>So a pack of
+<span class="tex">52</span>
+needs about
+<span class="tex">236</span>
+of Oliver’s shuffles on average until it is mixed. After
+<span class="tex">441</span>
+shuffles the chance that the bottom card is not yet through is less than
+<span class="keep"><span class="tex">\frac1{100}</span>,</span>
+and the share astray is then less than
+<span class="tex">\frac1{100}</span>
+too.</p>
+<p>Oliver had moved three cards at most. The professor went through the
+pack, and there were the other
+<span class="keep"><span class="tex">49</span>,</span>
+in the order in which the last game had left them.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From a pack that looks mixed to a number that says when." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: two halls, the share astray, the gap, two rings, a little rest, a pack of cards%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo halls%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emoths fly each night%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe share astray%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0.7 of it stays each night%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe gap%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ehow far from 1%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo rings%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Edouble ring, fourfold wait%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA little rest%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea swinging chain settles%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA pack of cards%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe bottom card comes up%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From a pack that looks mixed to
+a number that says when.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Minutes of the Committee</strong></p>
+<div class="line-block">From even lamps to odd they went<br>
+    And back again, all night.<br>
+So many flaps, and all well meant,<br>
+    But never was it right.<br>
+<br>
+The lazy ones, who sat about<br>
+    As often as they flew,<br>
+Were all the sooner evened out,<br>
+    With nothing more to do.</div>
+</div>
+<p>They played in the end, with three cards and four shuffles, and
+Oliver lost to the moth on the lamp shade, or so he says. Alice put the
+three cards in her pocket. Three cards, a ring of eight lamps, a plate
+with four numbers: nothing in this hall had been larger than that. How
+much of it would fit on a kitchen table at home?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>The rate of a Markov chain.</strong> Let
+<span class="tex">P</span>
+be a stochastic matrix (no entry is negative, each column has the sum 1)
+that is primitive, with the steady state
+<span class="keep"><span class="tex">\mathbf q</span>.</span>
+Let
+<span class="tex">\gamma</span>
+be the largest size of an eigenvalue other than the simple eigenvalue 1.
+Then
+<span class="keep"><span class="tex">\gamma&lt;1</span>.</span>
+With
+<span class="tex">\mathbf 1=(1,\dots,1)</span>
+and
+<span class="keep"><span class="tex">Q=P-\mathbf q\,\mathbf 1^{\mathsf T}</span>,</span>
+for each start
+<span class="tex">\mathbf x</span>
+with the sum 1 and no negative entry, and each
+<span class="keep"><span class="tex">k\ge1</span>:</span>
+</p>
+<div class="tex-d">P^k\mathbf x-\mathbf q=Q^k\mathbf x\qquad\lim_{k\to\infty}\lVert Q^k\rVert^{1/k}=\gamma</div>
+<p><strong>Spectral gap.</strong> The number
+<span class="keep"><span class="tex">1-\gamma</span>.</span>
+In the long run about
+<span class="tex">\frac1{1-\gamma}</span>
+steps, or fewer, divide the distance to
+<span class="tex">\mathbf q</span>
+by
+<span class="keep"><span class="tex">e</span>,</span>
+since
+<span class="keep"><span class="tex">\gamma\le e^{-(1-\gamma)}</span>.</span></p>
+<p><strong>Laziness.</strong> If
+<span class="tex">P</span>
+is only irreducible, it still has exactly one steady state, but
+<span class="tex">P^k\mathbf x</span>
+need not go to it. For
+<span class="tex">\frac12(I+P)</span>
+it does, and the steady state is the same.</p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\mathbf q\,\mathbf 1^{\mathsf T}</span>
+is the matrix in which each column is
+<span class="keep"><span class="tex">\mathbf q</span>.</span>
+It turns each start with the sum 1 into
+<span class="tex">\mathbf q</span>
+at once, so
+<span class="tex">Q</span>
+is what
+<span class="tex">P</span>
+does apart from that. The bars are any norm of matrices that belongs to
+a ruler for pushes.</p>
+<p>Why is
+<span class="keep"><span class="tex">P^k=\mathbf q\,\mathbf 1^{\mathsf T}+Q^k</span>?</span>
+Because
+<span class="tex">P\mathbf q=\mathbf q</span>
+and
+<span class="keep"><span class="tex">\mathbf 1^{\mathsf T}P=\mathbf 1^{\mathsf T}</span>,</span>
+the products of
+<span class="tex">\mathbf q\,\mathbf 1^{\mathsf T}</span>
+and
+<span class="tex">Q</span>
+are
+<span class="tex">0</span>
+in both orders, and nothing mixes. The eigenvalues of
+<span class="tex">Q</span>
+are those of
+<span class="keep"><span class="tex">P</span>,</span>
+with one
+<span class="tex">1</span>
+replaced by
+<span class="keep"><span class="tex">0</span>.</span>
+So its spectral radius is
+<span class="keep"><span class="tex">\gamma</span>,</span>
+and Gelfand’s formula of tale 13.2 gives the limit. If
+<span class="tex">P</span>
+has no basis of eigenvectors, the difference can shrink more slowly than
+<span class="tex">\gamma^k</span>
+for a while, but not more slowly than
+<span class="tex">(\gamma+\varepsilon)^k</span>
+times a constant, for each
+<span class="keep"><span class="tex">\varepsilon&gt;0</span>.</span>
+And
+<span class="tex">\frac12(I+P)</span>
+is primitive because a moth that may rest can arrive at each lamp at any
+later beat too.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Steady state</td>
+<td>As many moths fly left as right</td>
+<td>Know where it ends</td>
+</tr>
+<tr>
+<td>Second eigenvalue</td>
+<td>0.7 of the share astray is left after each night</td>
+<td>Know how fast it ends</td>
+</tr>
+<tr>
+<td>Spectral gap</td>
+<td>A flat wave on a long ring</td>
+<td>Estimate how long to wait</td>
+</tr>
+<tr>
+<td>The share astray</td>
+<td>Moths that would have to move</td>
+<td>Say what “mixed enough” means</td>
+</tr>
+<tr>
+<td>Laziness</td>
+<td>The Committee for Doing Nothing</td>
+<td>Stop a chain that takes turns</td>
+</tr>
+<tr>
+<td>Shuffling</td>
+<td>The bottom card on its way to the top</td>
+<td>Decide when one may deal</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>In two other halls half of the moths on the left fly away each
+night, and a quarter of those on the right. Find the steady state and
+the second eigenvalue. After how many nights is less than one thousandth
+of the first difference left?</li>
+<li>Four lamps hang in a ring, and half of the moths rest at each beat.
+What is
+<span class="keep"><span class="tex">\gamma</span>?</span>
+What goes wrong if none rest?</li>
+<li>A pack has 10 cards, and Oliver shuffles in his way. What is the
+second eigenvalue, and how many shuffles divide the share astray by
+about
+<span class="tex">2.7</span>
+in the long run? How many does it take on average until the bottom card
+has come up and is pushed in?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The steady state is
+<span class="keep"><span class="tex">\left(\frac13,\frac23\right)</span>,</span>
+for then one sixth flies in each direction. The plate has the columns
+<span class="keep"><span class="tex">\frac12</span>,</span>
+<span class="tex">\frac12</span>
+and
+<span class="keep"><span class="tex">\frac14</span>,</span>
+<span class="keep"><span class="tex">\frac34</span>,</span>
+and it turns
+<span class="tex">(1,-1)</span>
+into
+<span class="keep"><span class="tex">\frac14(1,-1)</span>.</span>
+Since
+<span class="keep"><span class="tex">4^5=1024</span>,</span>
+five nights are enough.</li>
+<li><span class="keep"><span class="tex">\gamma=\frac12+\frac12\cos\frac{2\pi}4=\frac12</span>.</span>
+Without rest all moths are on even lamps and then on odd ones, and it
+never settles.</li>
+<li>It is
+<span class="keep"><span class="tex">\frac8{10}</span>.</span>
+The gap is
+<span class="keep"><span class="tex">\frac15</span>,</span>
+so about 5 shuffles. The bottom card needs
+<span class="tex">10\left(1+\frac12+\dots+\frac1{10}\right)\approx29</span>
+on average.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Seven times.</strong> Persi Diaconis ran away from home at
+the age of 14 to go on the road with a master of sleight of hand, and
+became a professional magician. At 24 he began to take college classes,
+to learn how to calculate the chances in gambling games. In 1992 he and
+Dave Bayer proved that it takes about seven ordinary riffle shuffles, in
+which the two halves of the pack run into each other, to mix a deck.
+Another way of mixing is to push the cards round on a table with both
+hands. How long that takes nobody knew when this was written in
+2015.</p>
+<div class="source">
+<p>Source: Erica Klarreich, “For Persi Diaconis’ Next Magic Trick”,
+Quanta Magazine, 14 April 2015.</p>
+</div>
+<p><strong>Chains without a use.</strong> Andrei Markov developed the
+theory of his chains as a purely mathematical work, without considering
+physical applications. He did apply it to chains with two states, and
+these were not halls but letters: vowels and consonants in literary
+texts, for he was interested in poetry. In 1923 Norbert Wiener became
+the first to treat a continuous Markov process rigorously, and in the
+1930s Andrei Kolmogorov laid the foundation of a general theory.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Andrei Andreyevich
+Markov”, MacTutor History of Mathematics, University of St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/13-06/">← 13.6 No Minus Signs in Here</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/13-08/">13.8 The Hall on a Kitchen Table →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

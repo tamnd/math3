@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Công thức ngắn nhất: Truyện Xứ Toán</title>
-<meta name="description" content="Công thức ngắn nhất, một truyện trong bộ Truyện Xứ Toán. Những chiều không gian vô hình, chương 5: Đường ngắn nhất tới im lặng.">
+<title>Thiếu một nhịp: Truyện Xứ Toán</title>
+<meta name="description" content="Thiếu một nhịp, một truyện trong bộ Truyện Xứ Toán. Những chiều không gian vô hình, chương 5: Đường ngắn nhất tới im lặng.">
 <meta name="author" content="Duc-Tam Nguyen">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="/katex/katex.css">
 <link rel="stylesheet" href="/css/math3.css">
 <link rel="stylesheet" href="/css/tales.css">
-<script src="/tales/js/tales.js" defer></script>
-<script src="/tales/js/A2/05-03.js" defer></script>
+
 </head>
 <body class="tale-page">
 <a class="skip" href="#main">Chuyển đến nội dung</a>
@@ -37,451 +36,591 @@
 <article class="tale undergraduate">
 <header>
 <p class="kicker"><a href="/vi/tales/read/A2/">A2 · Những chiều không gian vô hình</a> · Chương 5. Đường ngắn nhất tới im lặng</p>
-<h1>Công thức ngắn nhất</h1>
+<h1>Thiếu một nhịp</h1>
 </header>
-<div class="sofar">
-<p><strong>Chuyện đã qua.</strong> Thả cỗ máy vào công thức cũng được.
-Khi đó <em>x</em> là một nhịp, còn số một là nhịp không quay vòng nào.
-Cái tay quay lớn đã quay ba vòng, và trên cần phanh còn hai trăm chín
-mươi bảy vạch. Alice hỏi có công thức nào mà chẳng ra gì không. Oliver
-bảo cứ đợi là được.</p>
+<div class="motto">
+<p>Hộp ù im thì dọn trà. Gần như im vẫn là một tiếng kêu.</p>
+<p>Nội quy phòng vẽ</p>
 </div>
-<p>“Cô ấy im chưa?” Oliver hỏi.</p>
-<p>“Chưa,” Alice nói.</p>
-<p>Lúc ấy là sau vòng thứ mười. Bốn mặt số đã về không từ sau ba nhịp và
-nằm im ở đó. Bốn mặt kia thì không. Với Oliver, chuyện này đơn giản.
-“Chúng chỉ chậm hơn thôi,” cậu nói. “Chắc tại nặng. Hay là rồi chúng
-cũng mệt.” Cậu nhổ nước bọt vào lòng bàn tay, vì đã thấy người ta làm
-thế trong sách.</p>
-<p>“Cô ấy im chưa?”</p>
-<p>“Chưa.”</p>
-<p>Ngày hai mươi ba họ quay tám mươi vòng. Giáo sư mang theo một cái gối
-để kê vai. Alice ngồi trước các mặt số, chỉ phải nói đúng một chữ, và cô
-nói nó tám mươi lần. Dunmirra xóa tám hàng vạch và không nói gì.</p>
-<p>Ngày hai mươi tư họ quay tám mươi vòng. Tối hôm ấy mỗi người được một
-quả cam, còn Euclid được cái nơ.</p>
-<p>“Giờ thì sao?”</p>
-<p>“Chưa,” Alice nói. Cô có cảm giác mình đã nói tiếng “chưa” này rồi.
-Không phải một tiếng na ná thế, mà chính tiếng này.</p>
-<p>Ngày hai mươi lăm, sau bốn mươi vòng nữa, Oliver buông tay quay, tựa
-lưng vào thành sắt rồi trượt xuống ngồi bệt trên sàn. Cậu nhìn hai bàn
-tay mình. Chúng có màu của thanh hạnh nhân phết mứt. Trên cần phanh đã
-mất hai mươi hàng, trông nó như bị hói.</p>
-<p>“Hai trăm,” Dunmirra nói. “Còn chín mươi bảy. Tôi nói ra vì ngồi dưới
-đó cháu không thấy được.”</p>
+<p>Ở phòng vẽ, hễ hộp ù im tiếng là dọn trà, nên Oliver rất quan tâm đến
+sự im lặng. Hộp ù là cái hộp gỗ có dây nối tới từng mặt số. Hễ còn một
+mặt số chưa về 0 là hộp còn kêu.</p>
+<p>Chiều hôm ấy có hai cỗ máy đặt cạnh nhau, máy nào cũng ba mặt số.
+Oliver nghiêng đầu đọc các số trên đường chéo chính của hai tấm biển.
+Bên trái là 2, 2, 3. Bên phải cũng 2, 2, 3. Thế là cậu đi đặt ấm nước
+lên bếp.</p>
+<div class="tex-d">D=\begin{pmatrix}2&amp;0&amp;0\\0&amp;2&amp;0\\0&amp;0&amp;3\end{pmatrix}\qquad J=\begin{pmatrix}2&amp;1&amp;0\\0&amp;2&amp;0\\0&amp;0&amp;3\end{pmatrix}</div>
 <figure>
-<img alt="Hình 1. Sau hai trăm vòng. Bốn mặt số im, y như lúc sau vòng thứ ba, còn bốn mặt kia thì không." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 430' width='760' height='430' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EThe hall by night. Oliver sits on the floor with his back against the iron of Number Eight and looks at his red hands. The long crank above him stands still. Four of the eight dials point straight up and are grey, and the four others tremble. Dunmirra holds the brake lever, where only the lowest third still has strokes of chalk. Alice, the professor and the cat stand on the right%3C/title%3E%3Crect width='760' height='430' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='760.0' height='430.0' fill='%235b463e' /%3E%3Crect x='0.0' y='372.0' width='760.0' height='58.0' fill='%232f343b' /%3E%3Cline x1='0.0' y1='28.0' x2='760.0' y2='28.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='62.0' x2='760.0' y2='62.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='96.0' x2='760.0' y2='96.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='130.0' x2='760.0' y2='130.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='164.0' x2='760.0' y2='164.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='198.0' x2='760.0' y2='198.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='232.0' x2='760.0' y2='232.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='266.0' x2='760.0' y2='266.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='300.0' x2='760.0' y2='300.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='334.0' x2='760.0' y2='334.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Cline x1='0.0' y1='368.0' x2='760.0' y2='368.0' stroke='%234d3a33' stroke-width='1.2' stroke-linecap='round' /%3E%3Crect x='176.0' y='26.0' width='420.0' height='346.0' fill='%233f454d' rx='12' stroke='%233b3a36' stroke-width='4'/%3E%3Ccircle cx='222.0' cy='76.0' r='19' fill='%23aab0b4' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='222.0' y1='76.0' x2='222.0' y2='62.3' stroke='%236d7680' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='222.0' cy='76.0' r='2.4' fill='%236d7680' /%3E%3Ccircle cx='269.0' cy='76.0' r='19' fill='%23aab0b4' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='269.0' y1='76.0' x2='269.0' y2='62.3' stroke='%236d7680' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='269.0' cy='76.0' r='2.4' fill='%236d7680' /%3E%3Ccircle cx='316.0' cy='76.0' r='19' fill='%23aab0b4' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='316.0' y1='76.0' x2='316.0' y2='62.3' stroke='%236d7680' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='316.0' cy='76.0' r='2.4' fill='%236d7680' /%3E%3Ccircle cx='363.0' cy='76.0' r='19' fill='%23aab0b4' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='363.0' y1='76.0' x2='363.0' y2='62.3' stroke='%236d7680' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='363.0' cy='76.0' r='2.4' fill='%236d7680' /%3E%3Ccircle cx='410.0' cy='76.0' r='19' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='410.0' y1='76.0' x2='423.4' y2='73.2' stroke='%233b3a36' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='410.0' cy='76.0' r='2.4' fill='%233b3a36' /%3E%3Cpath d='M386.0 67 q-5 9 0 18 M434.0 67 q5 9 0 18' fill='none' stroke='%23c79a2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='457.0' cy='76.0' r='19' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='457.0' y1='76.0' x2='443.6' y2='73.2' stroke='%233b3a36' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='457.0' cy='76.0' r='2.4' fill='%233b3a36' /%3E%3Cpath d='M433.0 67 q-5 9 0 18 M481.0 67 q5 9 0 18' fill='none' stroke='%23c79a2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='504.0' cy='76.0' r='19' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='504.0' y1='76.0' x2='494.9' y2='65.8' stroke='%233b3a36' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='504.0' cy='76.0' r='2.4' fill='%233b3a36' /%3E%3Cpath d='M480.0 67 q-5 9 0 18 M528.0 67 q5 9 0 18' fill='none' stroke='%23c79a2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='551.0' cy='76.0' r='19' fill='%23fffdf7' stroke='%233b3a36' stroke-width='2.4'/%3E%3Cline x1='551.0' y1='76.0' x2='560.1' y2='65.8' stroke='%233b3a36' stroke-width='2.2' stroke-linecap='round' /%3E%3Ccircle cx='551.0' cy='76.0' r='2.4' fill='%233b3a36' /%3E%3Cpath d='M527.0 67 q-5 9 0 18 M575.0 67 q5 9 0 18' fill='none' stroke='%23c79a2b' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='390' cy='270' r='150' fill='%23c79a2b' opacity='.12'/%3E%3Ccircle cx='430.0' cy='236.0' r='50' fill='%236d7680' stroke='%233b3a36' stroke-width='3'/%3E%3Ccircle cx='470.0' cy='236.0' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='458.3' cy='264.3' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='430.0' cy='276.0' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='401.7' cy='264.3' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='390.0' cy='236.0' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='401.7' cy='207.7' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='430.0' cy='196.0' r='3.4' fill='%233f454d' /%3E%3Ccircle cx='458.3' cy='207.7' r='3.4' fill='%233f454d' /%3E%3Cline x1='352.0' y1='266.0' x2='508.0' y2='206.0' stroke='%233b3a36' stroke-width='19' stroke-linecap='round' /%3E%3Cline x1='352.0' y1='266.0' x2='508.0' y2='206.0' stroke='%239aa2aa' stroke-width='13' stroke-linecap='round' /%3E%3Ccircle cx='430.0' cy='236.0' r='15' fill='%233b3a36' /%3E%3Ccircle cx='430.0' cy='236.0' r='7' fill='%23c79a2b' /%3E%3Cline x1='339.0' y1='266.0' x2='365.0' y2='266.0' stroke='%23b08a5b' stroke-width='13' stroke-linecap='round' /%3E%3Cline x1='495.0' y1='206.0' x2='521.0' y2='206.0' stroke='%23b08a5b' stroke-width='13' stroke-linecap='round' /%3E%3Cline x1='262.0' y1='321.3' x2='258.6' y2='370.6' stroke='%23fffdf7' stroke-width='35.84' stroke-linecap='round' /%3E%3Cline x1='262.0' y1='323.5' x2='258.6' y2='370.6' stroke='%232f6f8f' stroke-width='30.240000000000002' stroke-linecap='round' /%3E%3Cline x1='247.4' y1='359.4' x2='274.3' y2='359.4' stroke='%23ffffff' stroke-width='3.3600000000000003' stroke-linecap='round' opacity='.75'/%3E%3Cline x1='247.4' y1='345.9' x2='274.3' y2='345.9' stroke='%23ffffff' stroke-width='3.3600000000000003' stroke-linecap='round' opacity='.75'/%3E%3Cline x1='247.4' y1='332.5' x2='274.3' y2='332.5' stroke='%23ffffff' stroke-width='3.3600000000000003' stroke-linecap='round' opacity='.75'/%3E%3Cpath d='M262 373.92 L300.08 345.92 L326.96000000000004 378.4' fill='none' stroke='%234a4a55' stroke-width='11.200000000000001' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='324.7' y1='379.5' x2='338.2' y2='379.5' stroke='%233b3a36' stroke-width='8.96' stroke-linecap='round' /%3E%3Cline x1='266.5' y1='325.8' x2='297.8' y2='325.8' stroke='%23fffdf7' stroke-width='13.440000000000001' stroke-linecap='round' /%3E%3Cline x1='266.5' y1='325.8' x2='297.8' y2='325.8' stroke='%232f6f8f' stroke-width='9.520000000000001' stroke-linecap='round' /%3E%3Ccircle cx='303.4' cy='323.5' r='6.720000000000001' fill='%23e79a80' /%3E%3Ccircle cx='300.1' cy='332.5' r='6.048000000000001' fill='%23e79a80' /%3E%3Ccircle cx='265.4' cy='294.4' r='20.160000000000004' fill='%23f0cba8' /%3E%3Cpath d='M244.07999999999998 294.4 A19 19 0 0 1 284.4 285.44 L270.96 284.32 L266.48 267.52 L259.76 283.2 L248.56 298.88 Z' fill='%238a5a2b'/%3E%3Ccircle cx='272.1' cy='295.5' r='2.128' fill='%233b3a36' /%3E%3Ccircle cx='279.9' cy='295.5' r='2.128' fill='%233b3a36' /%3E%3Cline x1='271.0' y1='306.7' x2='278.8' y2='305.6' stroke='%233b3a36' stroke-width='1.6' stroke-linecap='round' /%3E%3Cline x1='100.0' y1='372.0' x2='78.0' y2='118.0' stroke='%233b3a36' stroke-width='17' stroke-linecap='round' /%3E%3Cline x1='100.0' y1='372.0' x2='78.0' y2='118.0' stroke='%238a6a45' stroke-width='11' stroke-linecap='round' /%3E%3Cline x1='89.6' y1='278.0' x2='90.1' y2='283.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='91.8' y1='278.0' x2='92.3' y2='283.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='94.0' y1='278.0' x2='94.5' y2='283.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.2' y1='278.0' x2='96.7' y2='283.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='98.4' y1='278.0' x2='98.9' y2='283.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='90.3' y1='286.4' x2='90.8' y2='291.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='92.5' y1='286.4' x2='93.0' y2='291.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='94.7' y1='286.4' x2='95.2' y2='291.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.9' y1='286.4' x2='97.4' y2='291.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.1' y1='286.4' x2='99.6' y2='291.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='91.0' y1='294.8' x2='91.5' y2='299.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='93.2' y1='294.8' x2='93.7' y2='299.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='95.4' y1='294.8' x2='95.9' y2='299.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='97.6' y1='294.8' x2='98.1' y2='299.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.8' y1='294.8' x2='100.3' y2='299.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='91.8' y1='303.2' x2='92.3' y2='308.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='94.0' y1='303.2' x2='94.5' y2='308.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.2' y1='303.2' x2='96.7' y2='308.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='98.4' y1='303.2' x2='98.9' y2='308.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='100.6' y1='303.2' x2='101.1' y2='308.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='92.5' y1='311.6' x2='93.0' y2='316.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='94.7' y1='311.6' x2='95.2' y2='316.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.9' y1='311.6' x2='97.4' y2='316.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.1' y1='311.6' x2='99.6' y2='316.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='101.3' y1='311.6' x2='101.8' y2='316.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='93.2' y1='320.0' x2='93.7' y2='325.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='95.4' y1='320.0' x2='95.9' y2='325.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='97.6' y1='320.0' x2='98.1' y2='325.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.8' y1='320.0' x2='100.3' y2='325.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='102.0' y1='320.0' x2='102.5' y2='325.0' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='93.9' y1='328.4' x2='94.4' y2='333.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.1' y1='328.4' x2='96.6' y2='333.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='98.3' y1='328.4' x2='98.8' y2='333.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='100.5' y1='328.4' x2='101.0' y2='333.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='102.7' y1='328.4' x2='103.2' y2='333.4' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='94.6' y1='336.8' x2='95.1' y2='341.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.8' y1='336.8' x2='97.3' y2='341.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.0' y1='336.8' x2='99.5' y2='341.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='101.2' y1='336.8' x2='101.7' y2='341.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='103.4' y1='336.8' x2='103.9' y2='341.8' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='95.4' y1='345.2' x2='95.9' y2='350.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='97.6' y1='345.2' x2='98.1' y2='350.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.8' y1='345.2' x2='100.3' y2='350.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='102.0' y1='345.2' x2='102.5' y2='350.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='104.2' y1='345.2' x2='104.7' y2='350.2' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='96.1' y1='353.6' x2='96.6' y2='358.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='98.3' y1='353.6' x2='98.8' y2='358.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='100.5' y1='353.6' x2='101.0' y2='358.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='102.7' y1='353.6' x2='103.2' y2='358.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='104.9' y1='353.6' x2='105.4' y2='358.6' stroke='%23fffdf7' stroke-width='1.1' stroke-linecap='round' /%3E%3Cg transform='translate(42 376) scale(1.04 1.04)'%3E%3Cpath d='M-6 -26.1 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -26.1 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -122.0 L11 -122.0 L15 -22.1 L-15 -22.1 Z' fill='%234b5a52' stroke='%234b5a52' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-116.0' x2='41.8' y2='-139.5' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-116.0' x2='41.8' y2='-139.5' stroke='%234b5a52' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='41.8' cy='-139.5' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-141.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -108.0 L12 -108.0 L15 -23.1 L-5 -23.1 Z' fill='%23b98a55'/%3E%3Ccircle cx='-5' cy='-159.0' r='8' fill='%233b3a36'/%3E%3Cpath d='M-15.5 -136.0 C-20 -159.0 12 -165.0 15 -146.0 C6 -148.0 -5 -149.0 -15.5 -136.0 Z' fill='%233b3a36'/%3E%3Ccircle cx='4' cy='-142.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-142.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -135.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(656 376) scale(-1.1 1.1)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='39.3' y2='-72.5' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='39.3' y2='-72.5' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='39.3' cy='-72.5' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(536 376) scale(-1.08 1.08)'%3E%3Cpath d='M-6 -24.4 L-6 -3 L0 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -24.4 L7 -3 L13 -3' fill='none' stroke='%233b3a36' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -110.0 L11 -110.0 L15 -20.4 L-15 -20.4 Z' fill='%236b5b8c' stroke='%236b5b8c' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='3' y1='-110.0' x2='4' y2='-20.4' stroke='%23fff' stroke-width='1.5' opacity='.6'/%3E%3Cline x1='7' y1='-104.0' x2='34.0' y2='-71.8' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-104.0' x2='34.0' y2='-71.8' stroke='%236b5b8c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='34.0' cy='-71.8' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-129.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-15 -123.0 C-26 -127.0 -24 -141.0 -15 -141.0 C-10 -151.0 4 -149.0 6 -143.0 C0 -139.0 -8 -137.0 -15 -123.0 Z' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Cpath d='M2 -122.0 q6 -4 12 1 q-6 3 -12 -1' fill='%23e9e6de' stroke='%23bdb8aa'/%3E%3Ccircle cx='4' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-130.0' r='1.7' fill='%233b3a36'/%3E%3Cg fill='none' stroke='%233b3a36' stroke-width='1.2'%3E%3Ccircle cx='3.4' cy='-130.0' r='4'/%3E%3Ccircle cx='11.6' cy='-130.0' r='4'/%3E%3C/g%3E%3C/g%3E%3Ccircle cx='716.0' cy='366.0' r='42' fill='%23c79a2b' opacity='.4'/%3E%3Cg transform='translate(718 398) scale(-0.85 0.85)' fill='%233b3a36'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%233b3a36' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Ccircle cx='724.0' cy='366.0' r='3.4' fill='%23c2410c' /%3E%3Cline x1='716.0' y1='362.0' x2='733.0' y2='371.0' stroke='%23c2410c' stroke-width='3' stroke-linecap='round' /%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Hình 1. Sau hai trăm vòng. Bốn mặt số im,
-y như lúc sau vòng thứ ba, còn bốn mặt kia thì không.</figcaption>
+<img alt="Hình 1. Hai cỗ máy có cùng các số trên đường chéo chính. Máy bên phải còn có số 1 ở phía trên, và Oliver đang cầm chuông gọi mọi người uống trà." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EHai h%E1%BB%99p m%C3%A1y tr%C3%AAn b%C3%A0n mang t%E1%BA%A5m bi%E1%BB%83n D v%C3%A0 J, m%E1%BB%99t h%E1%BB%99p %C3%B9, Alice, v%C3%A0 Oliver c%E1%BA%A7m chi%E1%BA%BFc chu%C3%B4ng nh%E1%BB%8F%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Crect x='110' y='262' width='480' height='14' rx='0' fill='%23b58a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='130' y='276' width='12' height='64' rx='0' fill='%23b58a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='560' y='276' width='12' height='64' rx='0' fill='%23b58a5a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Cline x1='20' y1='340' x2='680' y2='340' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Crect x='130' y='96' width='190' height='166' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='225' y='120' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3ED%3C/text%3E%3Crect x='152' y='134' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='174' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='201' y='134' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='223' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='250' y='134' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='272' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='152' y='171' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='174' y='193' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='201' y='171' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='223' y='193' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='250' y='171' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='272' y='193' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='152' y='208' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='174' y='230' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='201' y='208' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='223' y='230' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='250' y='208' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='272' y='230' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M152 129H145V245H152' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M294 129H301V245H294' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='380' y='96' width='190' height='166' rx='8' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='475' y='120' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3EJ%3C/text%3E%3Crect x='402' y='134' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='424' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='451' y='134' width='44' height='32' rx='4' fill='%23d9730d' fill-opacity='0.5'/%3E%3Ctext x='473' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='500' y='134' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='522' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='402' y='171' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='424' y='193' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='451' y='171' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='473' y='193' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='500' y='171' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='522' y='193' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='402' y='208' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='424' y='230' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='451' y='208' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Ctext x='473' y='230' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='500' y='208' width='44' height='32' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='522' y='230' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M402 129H395V245H402' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M544 129H551V245H544' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='330' y='218' width='40' height='44' rx='4' fill='%238a6a48' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='208' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eh%E1%BB%99p %C3%B9%3C/text%3E%3Cline x1='338' y1='228' x2='362' y2='228' stroke='%23f5f1e8' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='338' y1='237' x2='362' y2='237' stroke='%23f5f1e8' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='338' y1='246' x2='362' y2='246' stroke='%23f5f1e8' stroke-width='2' stroke-linecap='round'/%3E%3Cg transform='translate(60 340) scale(1.0 1.0)'%3E%3Cpath d='M-6 -39.4 L-6 -3 L0 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -39.4 L7 -3 L13 -3' fill='none' stroke='%237a4a2b' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-9 -70.0 L9 -70.0 L22 -27.4 L-20 -27.4 Z' fill='%23d9a41c' stroke='%23d9a41c' stroke-width='5' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-62.0' x2='23.0' y2='-32.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-62.0' x2='23.0' y2='-32.0' stroke='%23d9a41c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-32.0' r='4.6' fill='%23f0cba8'/%3E%3Cpath d='M-12 -91.0 C-26 -81.0 -20 -61.0 -24 -49.0' fill='none' stroke='%232f2320' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='-22' cy='-59.0' r='4' fill='%23c2410c'/%3E%3Ccircle cx='0' cy='-87.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -84.0 C-20 -107.0 12 -113.0 15.5 -91.0 C6 -90.0 -2 -95.0 -6 -96.0 C-8 -90.0 -11 -85.0 -16.5 -84.0 Z' fill='%232f2320'/%3E%3Ccircle cx='4' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-88.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -81.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(640 340) scale(-1.0 1.0)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='28.9' y2='-102.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='28.9' y2='-102.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='28.9' cy='-102.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M 599 232 L 623 232 L 618 210 Q 611 200 604 210 Z' fill='%23e8c24a' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Hai cỗ máy có cùng các số trên
+đường chéo chính. Máy bên phải còn có số 1 ở phía trên, và Oliver đang
+cầm chuông gọi mọi người uống trà.</figcaption>
 </figure>
-<p>“Cô ấy có mệt đâu,” Oliver nói. “<em>Cháu</em> mệt.”</p>
-<h2 id="một-cỗ-máy-nhỏ-không-bao-giờ-im">Một cỗ máy nhỏ không bao giờ
-im</h2>
-<p>Nồi súp đã năm ngày chưa sôi. Họ ngồi ăn cạnh cỗ máy tập. Nhân dịp
-lễ, Dunmirra đã thay nắp cho nó, nên bây giờ nó có ba mặt số và một tấm
-biển chín con số.</p>
-<div class="tex-d">\begin{bmatrix}0&amp;-1&amp;0\\1&amp;0&amp;0\\0&amp;0&amp;0\end{bmatrix}</div>
-<p>“Cái này cũng chẳng bao giờ im,” Dunmirra nói. “Tôi để dành nó cho
-mấy cậu học việc cứ tưởng cái gì rồi cũng dừng.”</p>
-<p>Oliver quyết định coi như không nghe thấy. Cậu chỉnh khởi đầu thành
-1, 0 và 1. Quay cái này thật sướng, chỉ cần một ngón tay. Alice ghi các
-mảnh giấy rồi đặt cạnh nhau trên sàn.</p>
+<h2 id="chuông-reo">Chuông reo</h2>
+<p>Việc phải làm với hai máy giống nhau: tìm một công thức theo
+<span class="tex">x</span>
+sao cho khi thả máy vào chỗ
+<span class="tex">x</span>
+thì được ma trận 0. Oliver nghĩ ra ngay. Phải khử số 2, vậy có
+<span class="keep"><span class="tex">x-2</span>.</span>
+Phải khử số 3, vậy có
+<span class="keep"><span class="tex">x-3</span>.</span>
+Ghép lại thành
+<span class="keep"><span class="tex">(x-2)(x-3)</span>,</span>
+một tấm thẻ dùng cho cả hai máy.</p>
+<p>Với máy bên trái thì được thật. Trên đường chéo chính,
+<span class="tex">D-2I</span>
+có
+<span class="keep"><span class="tex">0,0,1</span>,</span>
+còn
+<span class="tex">D-3I</span>
+có
+<span class="keep"><span class="tex">-1,-1,0</span>.</span>
+Nhân vào nhau, chỗ nào cũng gặp số 0 ít nhất một lần. Hộp ù im bặt, và
+Oliver rung chuông.</p>
+<p>Nhưng máy bên phải vẫn kêu. Alice ngồi tính tấm biển của máy ấy:</p>
+<div class="tex-d">\begin{gathered}(J-2I)(J-3I)=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;0\\0&amp;0&amp;1\end{pmatrix}\begin{pmatrix}-1&amp;1&amp;0\\0&amp;-1&amp;0\\0&amp;0&amp;0\end{pmatrix}\\=\begin{pmatrix}0&amp;-1&amp;0\\0&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix}\end{gathered}</div>
+<p>Trong chín ô vẫn còn một ô khác 0. “Có một ô, coi như không có,”
+Oliver nói, tay vẫn cầm ấm trà. Nhưng chừng ấy cũng đủ cho hộp ù
+kêu.</p>
+<p>Alice theo dõi ba cú đẩy đơn giản nhất đi qua từng nhân tử. Cô bé
+viết
+<span class="keep"><span class="tex">e_1</span>,</span>
+<span class="keep"><span class="tex">e_2</span>,</span>
+<span class="tex">e_3</span>
+cho ba cú đẩy có đúng một số 1, lần lượt ở mặt số thứ nhất, thứ hai và
+thứ ba.</p>
 <table>
 <thead>
 <tr>
-<th>Mảnh số</th>
-<th>mặt thứ nhất</th>
-<th>mặt thứ hai</th>
-<th>mặt thứ ba</th>
+<th>Cú đẩy vào
+<span class="tex">J</span></th>
+<th>sau
+<span class="tex">x-2</span></th>
+<th>sau
+<span class="tex">x-3</span></th>
+<th>sau
+<span class="tex">x-2</span>
+lần nữa</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
+<td><span class="tex">e_1</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">0</span></td>
 </tr>
 <tr>
-<td>1</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
+<td><span class="tex">e_2</span></td>
+<td><span class="tex">e_1</span></td>
+<td><span class="tex">-e_1</span></td>
+<td><span class="tex">0</span></td>
 </tr>
 <tr>
-<td>2</td>
-<td>−1</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td>3</td>
-<td>0</td>
-<td>−1</td>
-<td>0</td>
+<td><span class="tex">e_3</span></td>
+<td><span class="tex">e_3</span></td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">0</span></td>
 </tr>
 </tbody>
 </table>
-<p>“Mặt thứ ba tắt ngay,” Oliver nói. “Còn hai mặt kia thì chạy vòng
-quanh. Một, không, trừ một, không. Mãi mãi. Ngồi đây mà đợi thì đến lúc
-ca thợ về.”</p>
-<p>“Em có muốn đợi đâu,” Alice nói. “Em hỏi có <em>công thức</em> nào
-không cơ mà. Mình trộn các mảnh giấy. Cô ấy không cần phải im. Chỉ cần
-các mảnh triệt tiêu nhau thôi.”</p>
-<p>Bạn hãy dừng ở đây một chút. Có bốn mảnh giấy đó. Bạn lấy mỗi mảnh
-mấy lần cũng được, cả số lần âm cũng được. Chỉ có một điều cấm: không
-được chẳng lấy mảnh nào. Bạn có làm ra được không, không, không chứ? Và
-có phải dùng cả bốn mảnh không?</p>
-<div id="add-the-slips" class="play">
-<p><img alt="Four slips with the numbers 0 to 3, on them 1 0 1, then 0 1 0, then −1 0 0, then 0 −1 0. Under each is a box with a question mark, and after the equals sign stands the slip 0 0 0" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 240' width='460' height='240' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EFour slips with the numbers 0 to 3, on them 1 0 1, then 0 1 0, then %E2%88%921 0 0, then 0 %E2%88%921 0. Under each is a box with a question mark, and after the equals sign stands the slip 0 0 0%3C/title%3E%3Crect width='460' height='240' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='460.0' height='240.0' fill='%23f6f1e3' /%3E%3Crect x='28.0' y='40.5' width='48.0' height='87.0' fill='%23fffdf7' rx='3' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='52.0' y='66.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='52.0' y='91.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='52.0' y='116.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='52.0' y='32.5' font-size='16' fill='%236d7680' text-anchor='middle' %3E0%3C/text%3E%3Crect x='31.0' y='160.0' width='42.0' height='36.0' fill='%23fffdf7' rx='6' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='52.0' y='186.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E?%3C/text%3E%3Crect x='106.0' y='40.5' width='48.0' height='87.0' fill='%23fffdf7' rx='3' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='130.0' y='66.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='130.0' y='91.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='130.0' y='116.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='130.0' y='32.5' font-size='16' fill='%236d7680' text-anchor='middle' %3E1%3C/text%3E%3Crect x='109.0' y='160.0' width='42.0' height='36.0' fill='%23fffdf7' rx='6' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='130.0' y='186.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E?%3C/text%3E%3Crect x='184.0' y='40.5' width='48.0' height='87.0' fill='%23fffdf7' rx='3' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='208.0' y='66.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Ctext x='208.0' y='91.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='208.0' y='116.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='208.0' y='32.5' font-size='16' fill='%236d7680' text-anchor='middle' %3E2%3C/text%3E%3Crect x='187.0' y='160.0' width='42.0' height='36.0' fill='%23fffdf7' rx='6' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='208.0' y='186.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E?%3C/text%3E%3Crect x='262.0' y='40.5' width='48.0' height='87.0' fill='%23fffdf7' rx='3' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='286.0' y='66.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='286.0' y='91.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Ctext x='286.0' y='116.0' font-size='20' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='286.0' y='32.5' font-size='16' fill='%236d7680' text-anchor='middle' %3E3%3C/text%3E%3Crect x='265.0' y='160.0' width='42.0' height='36.0' fill='%23fffdf7' rx='6' stroke='%233b3a36' stroke-width='2'/%3E%3Ctext x='286.0' y='186.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E?%3C/text%3E%3Ctext x='344.0' y='92.0' font-size='28' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E=%3C/text%3E%3Crect x='380.0' y='40.5' width='48.0' height='87.0' fill='%23fffdf7' rx='3' stroke='%234d7c5a' stroke-width='2'/%3E%3Ctext x='404.0' y='66.0' font-size='20' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='404.0' y='91.0' font-size='20' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='404.0' y='116.0' font-size='20' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='404.0' y='32.5' font-size='16' fill='%236d7680' text-anchor='middle' %3E%3C/text%3E%3C/svg%3E"></p>
-<p><strong>Từ các mảnh giấy ra số không.</strong> Bạn đặt một con số
-trước mỗi mảnh cho đến khi tất cả triệt tiêu. Phần đầu có hai mặt số,
-phần hai là cỗ máy trong truyện. Ở phần ba, một công thức phải dùng được
-cho cả hai khởi đầu. Làm trên giấy thì bắt đầu từ mảnh cuối, và hỏi xem
-những mảnh nào trước nó làm ra được nó.</p>
+<p>Tại con số 1 nằm phía trên đường chéo chính cả.
+<span class="tex">J-2I</span>
+không dập được
+<span class="tex">e_2</span>
+mà chỉ dời sang
+<span class="keep"><span class="tex">e_1</span>,</span>
+phải thêm một lần nữa mới xong với
+<span class="keep"><span class="tex">e_1</span>.</span>
+Vì thế nhân tử
+<span class="tex">x-2</span>
+phải dùng hai lần. Công thức
+<span class="tex">(x-2)^2(x-3)</span>
+làm
+<span class="tex">J</span>
+im lặng, còn trà thì đã nguội.</p>
+<figure>
+<img alt="Hình 2. Ba cú đẩy trong hai cỗ máy. Bên trái, sau hai nhân tử thì cả ba đều im. Bên phải, cú đẩy thứ hai cần đến x − 2 hai lần." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBa c%C3%BA %C4%91%E1%BA%A9y %C4%91i qua c%C3%A1c nh%C3%A2n t%E1%BB%AD. Trong D c%E1%BA%A3 ba im sau hai nh%C3%A2n t%E1%BB%AD, trong J c%C3%BA th%E1%BB%A9 hai c%E1%BA%A7n th%C3%AAm nh%C3%A2n t%E1%BB%AD th%E1%BB%A9 ba%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='62' y='34' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3ED%3C/text%3E%3Ctext x='132' y='62' fill='%23666' text-anchor='middle' font-size='14'%3Ex %E2%88%92 2%3C/text%3E%3Ctext x='206' y='62' fill='%23666' text-anchor='middle' font-size='14'%3Ex %E2%88%92 3%3C/text%3E%3Crect x='40' y='84' width='46' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='63' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%81%3C/text%3E%3Cline x1='88' y1='106' x2='107' y2='106' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='114,106 106,109.6 106,102.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='116' y='84' width='44' height='44' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='138' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='40' y='160' width='46' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='63' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%82%3C/text%3E%3Cline x1='88' y1='182' x2='107' y2='182' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='114,182 106,185.6 106,178.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='116' y='160' width='44' height='44' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='138' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='40' y='236' width='46' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='63' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%83%3C/text%3E%3Cline x1='88' y1='258' x2='107' y2='258' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='114,258 106,261.6 106,254.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='116' y='236' width='44' height='44' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='138' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%83%3C/text%3E%3Cline x1='162' y1='258' x2='181' y2='258' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='188,258 180,261.6 180,254.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='190' y='236' width='44' height='44' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='212' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='394' y='34' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%3C/text%3E%3Ctext x='464' y='62' fill='%23666' text-anchor='middle' font-size='14'%3Ex %E2%88%92 2%3C/text%3E%3Ctext x='538' y='62' fill='%23666' text-anchor='middle' font-size='14'%3Ex %E2%88%92 3%3C/text%3E%3Ctext x='612' y='62' fill='%23666' text-anchor='middle' font-size='14'%3Ex %E2%88%92 2%3C/text%3E%3Crect x='372' y='84' width='46' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='395' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%81%3C/text%3E%3Cline x1='420' y1='106' x2='439' y2='106' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='446,106 438,109.6 438,102.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='448' y='84' width='44' height='44' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='470' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='372' y='160' width='46' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='395' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%82%3C/text%3E%3Cline x1='420' y1='182' x2='439' y2='182' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='446,182 438,185.6 438,178.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='448' y='160' width='44' height='44' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='470' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%81%3C/text%3E%3Cline x1='494' y1='182' x2='513' y2='182' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='520,182 512,185.6 512,178.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='522' y='160' width='44' height='44' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='544' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E2%88%92e%E2%82%81%3C/text%3E%3Cline x1='568' y1='182' x2='587' y2='182' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='594,182 586,185.6 586,178.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='596' y='160' width='44' height='44' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='618' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='372' y='236' width='46' height='44' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='395' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%83%3C/text%3E%3Cline x1='420' y1='258' x2='439' y2='258' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='446,258 438,261.6 438,254.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='448' y='236' width='44' height='44' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='470' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ee%E2%82%83%3C/text%3E%3Cline x1='494' y1='258' x2='513' y2='258' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='520,258 512,261.6 512,254.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Crect x='522' y='236' width='44' height='44' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='544' y='264' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Cline x1='352' y1='24' x2='352' y2='306' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Ba cú đẩy trong hai cỗ máy. Bên
+trái, sau hai nhân tử thì cả ba đều im. Bên phải, cú đẩy thứ hai cần đến
+x − 2 hai lần.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Trà pha sớm</strong></p>
+<div class="line-block">Máy này im bặt từ lâu,<br>
+Máy kia số 1 trên đầu vẫn vang.<br>
+Trà pha sớm, bánh dọn sang,<br>
+Hộp còn kêu mãi, trà đang nguội dần.</div>
 </div>
-<p>“Mảnh số ba với mảnh số một,” Oliver nói, miệng vẫn đầy súp. “Cái này
-là cái kia đổi dấu. Ba nhịp cộng một nhịp. Thế là chẳng còn gì.” Cậu đặt
-thìa xuống. “<em>Chẳng còn gì</em> cả! Mà cô ấy vẫn đang quay!”</p>
-<div class="tex-d">\text{mảnh }3+\text{mảnh }1=(0,-1,0)+(0,1,0)=(0,0,0)</div>
-<p>“<em>x</em>³ cộng <em>x</em>,” Alice nói. “Công thức đấy.”</p>
-<p>“Lại ăn may à?” Dunmirra hỏi. “Như cái hộp diêm?”</p>
-<p>Alice nhìn các mảnh giấy. Có bốn mảnh, mỗi mảnh ba con số. Cái này cô
-biết. Nó nằm trên tấm thẻ đầu tiên họ điền ở dưới này, hôm mấy cái bảng
-công tắc còn bày trên sàn. “Bắt buộc phải thế ạ,” cô nói. “Có ba mặt số,
-nên chỉ có ba mảnh được là mảnh mới, mỗi mảnh mới một kiểu. Đến mảnh thứ
-tư thì hết chỗ. Chậm nhất là nó phải là hỗn hợp của các mảnh trước. Mà
-đã là hỗn hợp thì cháu đem bớt hỗn hợp ấy đi, còn lại là không.”</p>
-<p>“Vậy với Số Tám thì chín mảnh,” Oliver nói.</p>
-<p>“Nhiều nhất là chín. Từ mảnh số không đến mảnh số tám.”</p>
-<p>Cậu nhìn cái cần phanh hói. Cậu không nói ra, nhưng cậu tính, và ai
-cũng thấy là cậu đang tính. Nhiều nhất là tám vòng. Cậu đã quay hai
-trăm.</p>
-<h2 id="hai-công-thức-một-cỗ-máy">Hai công thức, một cỗ máy</h2>
-<p>Đêm đã khuya. Euclid nằm trên cái đĩa đựng cam. Oliver thử các khởi
-đầu khác, vì chẳng tốn gì, và vì được một cỗ máy bảo sao làm vậy thì dễ
-chịu quá.</p>
-<p>Với 0, 0, 1 thì một nhịp là im. Công thức ở đây là <em>x</em>, có thế
-thôi. Với 1, 0, 0 thì nó chỉ chạy vòng quanh, và mảnh số hai là mảnh số
-không đổi dấu. Công thức ở đây là <em>x</em>² + 1.</p>
-<p>“Mà khởi đầu lúc nãy là cả hai gộp lại,” Oliver nói. “Nếu thế thì anh
-cứ cộng hai công thức vào nhau. <em>x</em>² cộng <em>x</em> cộng một.”
-Cậu xếp các mảnh giấy. “Không, một, một,” cậu đọc. “Ơ.”</p>
-<p>“Anh cộng hai công thức làm im,” Alice nói, “mà lại ra tiếng ồn.”</p>
-<p>“Anh thấy rồi.”</p>
-<p>“Công thức thứ nhất chỉ làm im một nửa. Còn với nửa kia thì nó làm
-gì?”</p>
-<p>“Nó quay thêm một nhịp. À. Mà công thức thứ hai thì lại nghịch cái
-nửa thứ nhất.” Cậu đẩy mấy mảnh giấy qua lại. “Vậy thì đừng làm cả hai
-cùng lúc. <em>Làm nối nhau</em>. Trước hết là <em>x</em>, thế là mặt thứ
-ba im. Rồi còn lại gì thì cho qua <em>x</em>² cộng một. Mà cái gì đã là
-không thì sau đó làm gì nó cũng vẫn là không.”</p>
-<div class="tex-d">x\,(x^2+1)=x^3+x</div>
-<p>“Lại là nó,” Alice nói.</p>
-<figure>
-<img alt="Hình 2. Một khởi đầu im sau x, khởi đầu kia im sau x² + 1. Cộng hai công thức thì cả hai cùng ồn. Làm nối nhau thì cả hai cùng im." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 400' width='760' height='400' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3ETwo rows. Above, the start 1 0 1 goes through the sum x%C2%B2 + x + 1, and 0 1 1 comes out, which is not nought. Below, the same start first goes through x, and 0 1 0 comes out, so the third dial is quiet. This then goes through x%C2%B2 + 1, and 0 0 0 comes out%3C/title%3E%3Crect width='760' height='400' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='760.0' height='400.0' fill='%23f6f1e3' /%3E%3Crect x='24.0' y='20.0' width='712.0' height='126.0' fill='%23fffdf7' rx='10' stroke='%23c2410c' stroke-width='2'/%3E%3Crect x='24.0' y='166.0' width='712.0' height='214.0' fill='%23fffdf7' rx='10' stroke='%234d7c5a' stroke-width='2'/%3E%3Crect x='54.0' y='63.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='74.0' y='92.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='100.0' y='63.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='120.0' y='92.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='146.0' y='63.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='166.0' y='92.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Cline x1='196.0' y1='84.0' x2='460.4' y2='84.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='470.0,84.0 459.0,79.1 459.0,88.9' fill='%233b3a36'/%3E%3Ctext x='332.0' y='70.0' font-size='24' fill='%233b3a36' text-anchor='middle' font-weight='700'%3Ex%C2%B2 + x + 1%3C/text%3E%3Crect x='490.0' y='63.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='510.0' y='92.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='536.0' y='63.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='556.0' y='92.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='582.0' y='63.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='602.0' y='92.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='54.0' y='205.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='74.0' y='234.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='100.0' y='205.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='120.0' y='234.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='146.0' y='205.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='166.0' y='234.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Cline x1='196.0' y1='226.0' x2='460.4' y2='226.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='470.0,226.0 459.0,221.1 459.0,230.9' fill='%233b3a36'/%3E%3Ctext x='332.0' y='212.0' font-size='24' fill='%233b3a36' text-anchor='middle' font-weight='700'%3Ex%3C/text%3E%3Crect x='490.0' y='205.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='510.0' y='234.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='536.0' y='205.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='556.0' y='234.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='582.0' y='205.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='602.0' y='234.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Cline x1='196.0' y1='322.0' x2='460.4' y2='322.0' stroke='%233b3a36' stroke-width='3' stroke-linecap='round' /%3E%3Cpolygon points='470.0,322.0 459.0,317.1 459.0,326.9' fill='%233b3a36'/%3E%3Ctext x='332.0' y='308.0' font-size='24' fill='%233b3a36' text-anchor='middle' font-weight='700'%3Ex%C2%B2 + 1%3C/text%3E%3Crect x='54.0' y='301.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='74.0' y='330.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='100.0' y='301.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%23c2410c' stroke-width='2.4'/%3E%3Ctext x='120.0' y='330.0' font-size='22' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Crect x='146.0' y='301.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='166.0' y='330.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='490.0' y='301.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='510.0' y='330.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='536.0' y='301.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='556.0' y='330.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='582.0' y='301.0' width='40.0' height='42.0' fill='%23fffdf7' rx='5' stroke='%234d7c5a' stroke-width='2.4'/%3E%3Ctext x='602.0' y='330.0' font-size='22' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Cpath d='M636 226 C706 226 706 274 556 274 L170 274 C60 274 30 282 44 312' fill='none' stroke='%236d7680' stroke-width='2.4' stroke-dasharray='3 6' stroke-linecap='round'/%3E%3Cline x1='40.0' y1='306.0' x2='43.1' y2='312.2' stroke='%236d7680' stroke-width='2.4' stroke-linecap='round' /%3E%3Cpolygon points='46.0,318.0 45.6,310.0 39.8,312.9' fill='%236d7680'/%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Hình 2. Một khởi đầu im sau x, khởi đầu
-kia im sau x² + 1. Cộng hai công thức thì cả hai cùng ồn. Làm nối nhau
-thì cả hai cùng im.</figcaption>
-</figure>
-<p>“Anh còn một cái nữa,” lát sau Oliver nói. “Bốn nhịp thì hai mặt số
-kia về chỗ cũ. Vậy mảnh số năm bằng mảnh số một. <em>x</em>⁵ trừ
-<em>x</em>. Cũng ra không.” Cậu khoái con số năm lắm.</p>
-<p>“Nó dài hơn,” Alice nói.</p>
-<p>“Chắc phải có hàng trăm cái.”</p>
-<p>Alice đã bắt đầu viết, lọ này cạnh lọ kia. Cô đem chia. Công thức
-ngắn vào công thức dài được <em>x</em>² trừ một lần, không dư gì cả. Cô
-nhìn nó một lúc.</p>
-<p>“Có muốn dư cũng <em>không được</em>,” cô nói. “Anh xem này. Cái dài
-của anh cho ra không. Cái ngắn cho ra không, em bớt nó đi mấy lần thì
-cũng thế. Vậy phần dư cũng cho ra không. Nhưng phần dư lại ngắn hơn cái
-ngắn.”</p>
-<p>“Mà làm gì có cái nào ngắn hơn,” Oliver nói. “Vì đó là cái ngắn nhất
-rồi. Vậy nó chẳng là gì cả.” Cậu huýt sáo. “Thế thì cái nào cũng là bội
-của cái ngắn. Anh khỏi phải tìm hàng trăm cái. Anh tìm cái <em>ngắn
-nhất</em>, thế là có hết.”</p>
-<p>Euclid đã đặt một chân lên mảnh giấy ghi <em>x</em>³ + <em>x</em>.
-Đến lúc dọn bàn nó cũng không chịu nhấc ra.</p>
-<h2 id="bốn-vòng">Bốn vòng</h2>
-<p>Ngày hai mươi lăm, gần nửa đêm, họ lại sang chỗ Số Tám. Oliver đeo
-găng.</p>
-<p>“Cô ấy có còn ở chỗ lúc đầu đâu,” Dunmirra nói. “Cô ấy đã đi hai trăm
-lẻ ba nhịp. Các cháu muốn đưa cô ấy về đâu? Về mảnh số không?”</p>
-<p>“Về mảnh số <em>ba</em> ạ,” Alice nói. “Từ không đến ba thì chúng
-cháu có rồi.”</p>
-<p>Dunmirra nhìn cô bằng cái nhìn mà người khác phải làm ở đây mười năm
-mới được. “Đã trả công rồi thì không vứt,” bà nói. Bà lấy mảnh số hai
-trong túi tạp dề ra, vuốt phẳng rồi đặt nó cạnh các mảnh kia. Sau đó bà
-tra chìa khóa vào từng mặt số, lần lượt cả tám, và vặn tay đưa chúng về
-mảnh số ba.</p>
-<p>Một vòng. Có cái gì trở mình trong giấc ngủ. “Bốn,” Alice nói rồi
-ghi. Rồi họ ngồi xuống sàn xem mảnh số bốn có phải là hỗn hợp của các
-mảnh trước không. Không phải. Việc này mất nửa tiếng.</p>
-<p>Một vòng. Mảnh số năm cũng không phải hỗn hợp. Một vòng. Mảnh số sáu
-cũng không. Lúc ấy đã một rưỡi sáng, và Oliver bảo khéo phải cần đủ cả
-chín.</p>
-<p>Một vòng. Còn chín mươi ba vạch. Alice tính, Oliver tính, mỗi người
-một bên cây đèn, không ai nhìn sang ai. Rồi cả hai cùng đặt bút
-xuống.</p>
-<p>“Đúng là hỗn hợp rồi,” Oliver nói.</p>
-<p>Họ so với nhau. Người thì viết có dấu trừ, người thì chuyển hết sang
-một vế. Nhưng là một.</p>
-<div class="tex-d">\begin{gathered}\text{mảnh }7+\text{mảnh }6+2\cdot\text{mảnh }5\\{}+\text{mảnh }4+\text{mảnh }3=0\end{gathered}</div>
-<p>“Đây là tám phép cộng,” Dunmirra nói. “Mỗi mặt số một phép. Người mệt
-thì tám phép cộng thế nào cũng sai.” Bà lấy ngón cái chỉ lên tường. “Hỏi
-cô kia kìa.”</p>
-<p>Cái đồng hồ mặt kính nứt cũng đã theo dõi từ đầu. Nó chẳng biết công
-thức là gì. Các mặt số đưa gì thì nó cộng nấy, trước sau tám lần, và
-Alice đã ghi vào lề mấy mảnh giấy.</p>
-<table>
-<thead>
-<tr>
-<th>Mảnh số</th>
-<th>0</th>
-<th>1</th>
-<th>2</th>
-<th>3</th>
-<th>4</th>
-<th>5</th>
-<th>6</th>
-<th>7</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Đồng hồ</td>
-<td>7</td>
-<td>1</td>
-<td>−4</td>
-<td>0</td>
-<td>4</td>
-<td>−2</td>
-<td>−1</td>
-<td>1</td>
-</tr>
-</tbody>
-</table>
-<p>“Một,” Oliver nói, “trừ một, trừ hai lần hai, cộng bốn, cộng không.”
-Cậu tính lại lần nữa từ cuối lên. “Bằng không!”</p>
-<figure>
-<img alt="Hình 3. Cái đồng hồ mặt kính nứt đứng ra làm chứng. Ở trên là số nó chỉ trên từng mảnh giấy. Ở dưới là những phần mà công thức lấy ra, và chúng triệt tiêu nhau." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' width='760' height='420' role='img' font-family='Libertinus Serif, Georgia, serif'%3E%3Ctitle%3EEight gauges in a row for the slips 0 to 7, with the numbers 7, 1, %E2%88%924, 0, 4, %E2%88%922, %E2%88%921 and 1. Under the last five stand the numbers of the recipe, 1, 1, 2, 1, 1. Below, the parts 0, 4, %E2%88%924, %E2%88%921 and 1 are drawn as bars above and below a line, and their sum is nought%3C/title%3E%3Crect width='760' height='420' fill='%23fffdf7'/%3E%3Crect x='0.0' y='0.0' width='760.0' height='420.0' fill='%23f6f1e3' /%3E%3Ccircle cx='80.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%23a8a293' stroke-width='4.0'/%3E%3Cline x1='60.8' y1='82.1' x2='57.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='55.7' y1='72.1' x2='51.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='55.5' y1='60.8' x2='51.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='60.2' y1='50.6' x2='57.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='69.0' y1='43.5' x2='67.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='80.0' y1='40.9' x2='80.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='91.0' y1='43.5' x2='92.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.8' y1='50.6' x2='102.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='104.5' y1='60.8' x2='108.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='104.3' y1='72.1' x2='108.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='99.2' y1='82.1' x2='102.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='80.0' y1='66.0' x2='103.1' y2='66.4' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='80.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='80.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E7%3C/text%3E%3Ctext x='80.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E0%3C/text%3E%3Ccircle cx='166.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%23a8a293' stroke-width='4.0'/%3E%3Cline x1='146.8' y1='82.1' x2='143.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='141.7' y1='72.1' x2='137.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='141.5' y1='60.8' x2='137.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='146.2' y1='50.6' x2='143.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='155.0' y1='43.5' x2='153.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='166.0' y1='40.9' x2='166.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='177.0' y1='43.5' x2='178.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='185.8' y1='50.6' x2='188.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='190.5' y1='60.8' x2='194.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='190.3' y1='72.1' x2='194.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='185.2' y1='82.1' x2='188.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='166.0' y1='66.0' x2='171.2' y2='43.5' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='166.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='166.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='166.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E1%3C/text%3E%3Ccircle cx='252.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%23a8a293' stroke-width='4.0'/%3E%3Cline x1='232.8' y1='82.1' x2='229.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='227.7' y1='72.1' x2='223.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='227.5' y1='60.8' x2='223.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='232.2' y1='50.6' x2='229.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='241.0' y1='43.5' x2='239.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='252.0' y1='40.9' x2='252.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='263.0' y1='43.5' x2='264.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='271.8' y1='50.6' x2='274.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='276.5' y1='60.8' x2='280.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='276.3' y1='72.1' x2='280.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='271.2' y1='82.1' x2='274.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='252.0' y1='66.0' x2='233.8' y2='51.8' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='252.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='252.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%924%3C/text%3E%3Ctext x='252.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E2%3C/text%3E%3Ccircle cx='338.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%233b3a36' stroke-width='4.0'/%3E%3Cline x1='318.8' y1='82.1' x2='315.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='313.7' y1='72.1' x2='309.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='313.5' y1='60.8' x2='309.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='318.2' y1='50.6' x2='315.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='327.0' y1='43.5' x2='325.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='338.0' y1='40.9' x2='338.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='349.0' y1='43.5' x2='350.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='357.8' y1='50.6' x2='360.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='362.5' y1='60.8' x2='366.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='362.3' y1='72.1' x2='366.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='357.2' y1='82.1' x2='360.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='338.0' y1='66.0' x2='338.0' y2='42.9' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='338.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='338.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Ctext x='338.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E3%3C/text%3E%3Cline x1='338.0' y1='128.0' x2='338.0' y2='164.8' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='338.0,172.0 341.7,163.8 334.3,163.8' fill='%234d7c5a'/%3E%3Crect x='318.0' y='176.0' width='40.0' height='32.0' fill='%23fffdf7' rx='6' stroke='%234d7c5a' stroke-width='2'/%3E%3Ctext x='338.0' y='199.0' font-size='21' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ccircle cx='424.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%233b3a36' stroke-width='4.0'/%3E%3Cline x1='404.8' y1='82.1' x2='401.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='399.7' y1='72.1' x2='395.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='399.5' y1='60.8' x2='395.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='404.2' y1='50.6' x2='401.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='413.0' y1='43.5' x2='411.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='424.0' y1='40.9' x2='424.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='435.0' y1='43.5' x2='436.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='443.8' y1='50.6' x2='446.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='448.5' y1='60.8' x2='452.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='448.3' y1='72.1' x2='452.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='443.2' y1='82.1' x2='446.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='424.0' y1='66.0' x2='442.2' y2='51.8' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='424.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='424.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E4%3C/text%3E%3Ctext x='424.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E4%3C/text%3E%3Cline x1='424.0' y1='128.0' x2='424.0' y2='164.8' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='424.0,172.0 427.7,163.8 420.3,163.8' fill='%234d7c5a'/%3E%3Crect x='404.0' y='176.0' width='40.0' height='32.0' fill='%23fffdf7' rx='6' stroke='%234d7c5a' stroke-width='2'/%3E%3Ctext x='424.0' y='199.0' font-size='21' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ccircle cx='510.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%233b3a36' stroke-width='4.0'/%3E%3Cline x1='490.8' y1='82.1' x2='487.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='485.7' y1='72.1' x2='481.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='485.5' y1='60.8' x2='481.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='490.2' y1='50.6' x2='487.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='499.0' y1='43.5' x2='497.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='510.0' y1='40.9' x2='510.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='521.0' y1='43.5' x2='522.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='529.8' y1='50.6' x2='532.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='534.5' y1='60.8' x2='538.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='534.3' y1='72.1' x2='538.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='529.2' y1='82.1' x2='532.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='510.0' y1='66.0' x2='499.9' y2='45.2' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='510.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='510.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%922%3C/text%3E%3Ctext x='510.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E5%3C/text%3E%3Cline x1='510.0' y1='128.0' x2='510.0' y2='164.8' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='510.0,172.0 513.7,163.8 506.3,163.8' fill='%234d7c5a'/%3E%3Crect x='490.0' y='176.0' width='40.0' height='32.0' fill='%23fffdf7' rx='6' stroke='%234d7c5a' stroke-width='2'/%3E%3Ctext x='510.0' y='199.0' font-size='21' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E2%3C/text%3E%3Ccircle cx='596.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%233b3a36' stroke-width='4.0'/%3E%3Cline x1='576.8' y1='82.1' x2='573.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='571.7' y1='72.1' x2='567.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='571.5' y1='60.8' x2='567.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='576.2' y1='50.6' x2='573.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='585.0' y1='43.5' x2='583.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='596.0' y1='40.9' x2='596.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='607.0' y1='43.5' x2='608.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='615.8' y1='50.6' x2='618.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='620.5' y1='60.8' x2='624.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='620.3' y1='72.1' x2='624.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='615.2' y1='82.1' x2='618.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='596.0' y1='66.0' x2='590.8' y2='43.5' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='596.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='596.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Ctext x='596.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E6%3C/text%3E%3Cline x1='596.0' y1='128.0' x2='596.0' y2='164.8' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='596.0,172.0 599.7,163.8 592.3,163.8' fill='%234d7c5a'/%3E%3Crect x='576.0' y='176.0' width='40.0' height='32.0' fill='%23fffdf7' rx='6' stroke='%234d7c5a' stroke-width='2'/%3E%3Ctext x='596.0' y='199.0' font-size='21' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ccircle cx='682.0' cy='66.0' r='33' fill='%23fffdf7' stroke='%233b3a36' stroke-width='4.0'/%3E%3Cline x1='662.8' y1='82.1' x2='659.8' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='657.7' y1='72.1' x2='653.8' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='657.5' y1='60.8' x2='653.6' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='662.2' y1='50.6' x2='659.1' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='671.0' y1='43.5' x2='669.3' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='682.0' y1='40.9' x2='682.0' y2='37.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='693.0' y1='43.5' x2='694.7' y2='39.9' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='701.8' y1='50.6' x2='704.9' y2='48.1' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='706.5' y1='60.8' x2='710.4' y2='60.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='706.3' y1='72.1' x2='710.2' y2='73.0' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='701.2' y1='82.1' x2='704.2' y2='84.7' stroke='%233b3a36' stroke-width='1.1' stroke-linecap='round' /%3E%3Cline x1='682.0' y1='66.0' x2='687.2' y2='43.5' stroke='%233b3a36' stroke-width='2.31' stroke-linecap='round' /%3E%3Ccircle cx='682.0' cy='66.0' r='2.9699999999999998' fill='%233b3a36' /%3E%3Ctext x='682.0' y='88.4' font-size='16.5' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='682.0' y='120.0' font-size='17' fill='%236d7680' text-anchor='middle' %3E7%3C/text%3E%3Cline x1='682.0' y1='128.0' x2='682.0' y2='164.8' stroke='%234d7c5a' stroke-width='2.6' stroke-linecap='round' /%3E%3Cpolygon points='682.0,172.0 685.7,163.8 678.3,163.8' fill='%234d7c5a'/%3E%3Crect x='662.0' y='176.0' width='40.0' height='32.0' fill='%23fffdf7' rx='6' stroke='%234d7c5a' stroke-width='2'/%3E%3Ctext x='682.0' y='199.0' font-size='21' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Cline x1='300.0' y1='314.0' x2='736.0' y2='314.0' stroke='%233b3a36' stroke-width='2.4' stroke-linecap='round' /%3E%3Ctext x='338.0' y='340.0' font-size='21' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0%3C/text%3E%3Crect x='402.0' y='234.0' width='44.0' height='80.0' fill='%231d4ed8' opacity='.8' stroke='%233b3a36' stroke-width='1.6'/%3E%3Ctext x='424.0' y='340.0' font-size='21' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E4%3C/text%3E%3Crect x='488.0' y='314.0' width='44.0' height='80.0' fill='%23c2410c' opacity='.8' stroke='%233b3a36' stroke-width='1.6'/%3E%3Ctext x='510.0' y='304.0' font-size='21' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E%E2%88%924%3C/text%3E%3Crect x='574.0' y='314.0' width='44.0' height='20.0' fill='%23c2410c' opacity='.8' stroke='%233b3a36' stroke-width='1.6'/%3E%3Ctext x='596.0' y='304.0' font-size='21' fill='%23c2410c' text-anchor='middle' font-weight='700'%3E%E2%88%921%3C/text%3E%3Crect x='660.0' y='294.0' width='44.0' height='20.0' fill='%231d4ed8' opacity='.8' stroke='%233b3a36' stroke-width='1.6'/%3E%3Ctext x='682.0' y='340.0' font-size='21' fill='%231d4ed8' text-anchor='middle' font-weight='700'%3E1%3C/text%3E%3Ctext x='180.0' y='296.0' font-size='23' fill='%233b3a36' text-anchor='middle' font-weight='700'%3E0 + 4 %E2%88%92 4 %E2%88%92 1 + 1%3C/text%3E%3Ctext x='180.0' y='334.0' font-size='27' fill='%234d7c5a' text-anchor='middle' font-weight='700'%3E= 0%3C/text%3E%3C/svg%3E">
-<figcaption aria-hidden="true">Hình 3. Cái đồng hồ mặt kính nứt đứng ra
-làm chứng. Ở trên là số nó chỉ trên từng mảnh giấy. Ở dưới là những phần
-mà công thức lấy ra, và chúng triệt tiêu nhau.</figcaption>
-</figure>
-<p>“Cô ấy chưa im bao giờ,” Alice nói. “Chưa một lần nào. Vậy mà vẫn có
-công thức cho cái im.”</p>
-<p>Cô chép lại cho đàng hoàng, viết <em>t</em> thay cho <em>x</em>, vì
-bây giờ là chuyện vòng quay chứ không phải chuyện khuôn bánh nữa.
-<em>t</em>⁷ + <em>t</em>⁶ + 2<em>t</em>⁵ + <em>t</em>⁴ + <em>t</em>³.
-Trông nó như có ai bịa ra. Các mảnh số không, số một và số hai thì chẳng
-thấy mặt đâu.</p>
-<h2 id="dù-ai-khởi-sự-từ-đâu">Dù ai khởi sự từ đâu</h2>
-<p>“Giờ thì mình biết câu đố rồi,” Oliver nói. Nó nằm trên cánh cửa đã
-năm ngày, sáng nào cậu cũng bưng cái đĩa đi ngang qua. “Chính là
-<em>nó</em>! Gặp tôi thì chỉ còn số không, và ngắn hơn thì chẳng ai
-xong. Còn ai xong thì cứ lấy tôi mà đong.”</p>
-<p>“Chẳng thừa,” Alice nói.</p>
-<p>“Tôi xin đặt cho nó một cái tên,” giáo sư nói, “vì các cháu đã bắt
-được nó rồi. Nó tên là <strong>đa thức cực tiểu</strong>. Nghĩa là công
-thức ngắn nhất mà không còn lại gì, có thế thôi.”</p>
-<p>Dunmirra đã xách đèn lên. Bà dừng lại. “Câu đố ấy mở đầu thế nào
-nhỉ?” bà hỏi.</p>
-<p>Oliver mở miệng đọc câu đầu, và đọc đến giữa câu thì cậu chậm
-lại.</p>
-<p>“<em>Dù ai khởi sự từ đâu</em>,” cậu nói.</p>
-<p>Họ nhìn mảnh số không. Đó là một khởi đầu. Lúc đến, thấy máy đang chỉ
-gì thì họ lấy nấy. Chưa ai hỏi còn bao nhiêu khởi đầu khác.</p>
-<h2 id="bí-mật-toán-học">Bí mật toán học</h2>
-<p>Cho
-<span class="tex">T</span>
-là một cỗ máy tuyến tính và
-<span class="tex">v</span>
-là một khởi đầu. Các mảnh giấy
-<span class="tex">v,Tv,T^2v,\dots</span>
-gọi là <strong>dãy Krylov</strong> của
-<span class="keep"><span class="tex">v</span>.</span>
-Trong không gian chiều
-<span class="keep"><span class="tex">n</span>,</span>
-nhiều nhất chỉ có
+<h2 id="lúc-nào-cũng-có-im-lặng-ư">Lúc nào cũng có im lặng ư?</h2>
+<p>Cỗ máy nào cũng có một công thức như vậy, hay bà họa viên đã chọn sẵn
+hai cỗ máy dễ chịu?</p>
+<p>Ma trận 3 hàng 3 cột có chín ô, vậy đó là một bộ chín số. Lấy mười ma
+trận
+<span class="keep"><span class="tex">I</span>,</span>
+<span class="keep"><span class="tex">J</span>,</span>
+<span class="keep"><span class="tex">J^2</span>,</span>
+cho đến
+<span class="keep"><span class="tex">J^9</span>.</span>
+Mười bộ chín số thì không thể độc lập tuyến tính. Thế nên có một tổ hợp
+của chúng bằng ma trận 0, mà các hệ số không cùng bằng 0. Các hệ số ấy
+là hệ số của một công thức, và thả
+<span class="tex">J</span>
+vào chỗ
+<span class="tex">x</span>
+thì công thức ấy cho im lặng. Với
 <span class="tex">n</span>
-mảnh độc lập. Vậy trong
-<span class="tex">n+1</span>
-mảnh đầu tiên phải có một mảnh là hỗn hợp của các mảnh trước nó, và lần
-đầu tiên xảy ra chuyện ấy cho ta công thức ngắn nhất
-<span class="tex">m_{T,v}</span>
-với</p>
-<div class="tex-d">m_{T,v}(T)\,v=0</div>
-<p>Công thức này dùng cho một khởi đầu. Muốn dùng cho mọi khởi đầu cùng
-lúc thì phải đòi
-<span class="keep"><span class="tex">p(T)=0</span>.</span>
-Công thức như thế cũng có, vì các tấm biển
-<span class="tex">I,T,T^2,\dots</span>
-nằm trong một không gian chiều
-<span class="keep"><span class="tex">n^2</span>.</span>
-Cái ngắn nhất, với số 1 đứng trước lọ cao nhất, là <strong>đa thức cực
-tiểu</strong>
+mặt số cũng lý luận y như thế, chỉ cần
+<span class="tex">n^2+1</span>
+ma trận. Truyện sau sẽ cho thấy chẳng cần nhiều đến vậy.</p>
+<figure>
+<img alt="Hình 3. Chín ô mà có mười ma trận. Phải có một ma trận là tổ hợp của những ma trận đứng trước, và đó là một công thức dẫn tới im lặng." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EM%E1%BB%99t ma tr%E1%BA%ADn ch%C3%ADn %C3%B4, v%C3%A0 m%C6%B0%E1%BB%9Di ma tr%E1%BA%ADn nh%E1%BB%8F t%E1%BB%AB I %C4%91%E1%BA%BFn J m%C5%A9 ch%C3%ADn%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Crect x='60' y='60' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='81' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ea%3C/text%3E%3Crect x='107' y='60' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='128' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eb%3C/text%3E%3Crect x='154' y='60' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='175' y='84' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ec%3C/text%3E%3Crect x='60' y='101' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='81' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ed%3C/text%3E%3Crect x='107' y='101' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='128' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ee%3C/text%3E%3Crect x='154' y='101' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='175' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ef%3C/text%3E%3Crect x='60' y='142' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='81' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eg%3C/text%3E%3Crect x='107' y='142' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='128' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eh%3C/text%3E%3Crect x='154' y='142' width='42' height='36' rx='4' fill='%23d9730d' fill-opacity='0.3'/%3E%3Ctext x='175' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ei%3C/text%3E%3Cpath d='M60 55H53V183H60' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M196 55H203V183H196' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='130' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Em%E1%BB%99t ma tr%E1%BA%ADn: ch%C3%ADn %C3%B4%3C/text%3E%3Ctext x='480' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Em%C6%B0%E1%BB%9Di ma tr%E1%BA%ADn%3C/text%3E%3Crect x='310' y='56' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='339' y='92' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EI%3C/text%3E%3Crect x='380' y='56' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='409' y='92' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%3C/text%3E%3Crect x='450' y='56' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='479' y='92' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%C2%B2%3C/text%3E%3Crect x='520' y='56' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='549' y='92' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%C2%B3%3C/text%3E%3Crect x='590' y='56' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='619' y='92' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%E2%81%B4%3C/text%3E%3Crect x='310' y='128' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='339' y='164' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%E2%81%B5%3C/text%3E%3Crect x='380' y='128' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='409' y='164' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%E2%81%B6%3C/text%3E%3Crect x='450' y='128' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='479' y='164' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%E2%81%B7%3C/text%3E%3Crect x='520' y='128' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='549' y='164' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%E2%81%B8%3C/text%3E%3Crect x='590' y='128' width='58' height='58' rx='6' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='619' y='164' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3EJ%E2%81%B9%3C/text%3E%3Ctext x='350' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ec%C3%B3 m%E1%BB%99t ma tr%E1%BA%ADn l%C3%A0 t%E1%BB%95 h%E1%BB%A3p c%E1%BB%A7a nh%E1%BB%AFng ma tr%E1%BA%ADn %C4%91%E1%BB%A9ng tr%C6%B0%E1%BB%9Bc%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Chín ô mà có mười ma trận. Phải
+có một ma trận là tổ hợp của những ma trận đứng trước, và đó là một công
+thức dẫn tới im lặng.</figcaption>
+</figure>
+<p>Đếm kiểu này chỉ được khi máy có hữu hạn mặt số. Trên một cái kệ dài
+vô tận, có cỗ máy mà ngoài công thức 0 ra, không công thức nào làm im
+được.</p>
+<p>Trong tất cả các công thức làm máy im lặng, hãy lấy một công thức có
+bậc nhỏ nhất, rồi chia cho hệ số cao nhất để hệ số ấy thành 1. Bà họa
+viên gọi đó là công thức ngắn nhất. Sách toán gọi là <strong>đa thức tối
+tiểu</strong> của toán tử
+<span class="keep"><span class="tex">T</span>,</span>
+ký hiệu
 <span class="keep"><span class="tex">m_T</span>.</span></p>
-<p>Điều Alice thấy ra nhờ phép chia đúng cho cả hai loại. Nếu
-<span class="tex">p(T)=0</span>
-thì đem chia:
-<span class="keep"><span class="tex">p=q\,m_T+r</span>.</span>
-Khi đó
-<span class="keep"><span class="tex">r(T)=0</span>,</span>
-mà
+<h2 id="công-thức-ngắn-nhất-nằm-trong-mọi-công-thức-khác">Công thức ngắn
+nhất nằm trong mọi công thức khác</h2>
+<p>Bác thợ lò sang uống trà, và lục trong túi áo ra một tấm thẻ cũ:
+<span class="keep"><span class="tex">x^3-7x^2+16x-12</span>.</span>
+Tấm này cũng làm
+<span class="tex">D</span>
+im lặng. Hóa ra cỗ máy còn một công thức nữa chăng?</p>
+<p>Giáo sư Abel làm đúng như ông đã chỉ ở mục 5.1. Ông đem tấm thẻ cũ
+chia cho công thức ngắn nhất,
+<span class="keep"><span class="tex">(x-2)(x-3)=x^2-5x+6</span>:</span></p>
+<div class="tex-d">x^3-7x^2+16x-12=(x-2)(x^2-5x+6)+0</div>
+<p>Không còn dư. Tấm thẻ của bác thợ lò chỉ là công thức ngắn nhất, nhân
+thêm một nhân tử thừa.</p>
+<p>Với tấm thẻ khác cũng vậy. Gọi
+<span class="tex">k</span>
+là một công thức bất kỳ làm
+<span class="tex">T</span>
+im lặng, đem chia cho
+<span class="keep"><span class="tex">m_T</span>.</span>
+Ta được
+<span class="keep"><span class="tex">k=q\,m_T+r</span>,</span>
+trong đó
 <span class="tex">r</span>
-lại ngắn hơn, nên
+bằng 0 hoặc có bậc thấp hơn
+<span class="keep"><span class="tex">m_T</span>.</span>
+Bây giờ thả máy vào.
+<span class="tex">k(T)</span>
+im,
+<span class="tex">q(T)\,m_T(T)</span>
+cũng im vì
+<span class="tex">m_T(T)</span>
+đã im. Vậy
+<span class="tex">r(T)</span>
+cũng im. Nhưng
 <span class="tex">r</span>
-bằng không:</p>
-<div class="tex-d">p(T)=0\quad\text{đúng khi}\quad m_T\text{ chia hết }p</div>
-<p>Từ đây thấy được các khởi đầu ghép với nhau thế nào. Lấy một cơ sở
-<span class="keep"><span class="tex">v_1,\dots,v_n</span>.</span>
-Mỗi
-<span class="tex">m_{T,v_i}</span>
-phải chia hết
-<span class="keep"><span class="tex">m_T</span>,</span>
-và cái gì làm im cả cơ sở thì làm im tất cả. Vậy
+lại quá ngắn: ngoài công thức 0 ra, không công thức nào ngắn hơn
 <span class="tex">m_T</span>
-là <strong>bội chung nhỏ nhất</strong> của các công thức ấy, chứ không
-phải tổng.</p>
-<p>Trong đa thức cực tiểu còn có số của mọi phương riêng. Nếu
-<span class="tex">Tv=\lambda v</span>
-với
+mà làm
+<span class="tex">T</span>
+im được. Vậy
+<span class="keep"><span class="tex">r=0</span>,</span>
+tức là
+<span class="tex">m_T</span>
+là ước của
+<span class="keep"><span class="tex">k</span>.</span></p>
+<figure>
+<img alt="Hình 4. Đem một tấm thẻ đã im chia cho công thức ngắn nhất. Phần dư cũng phải im mà lại ngắn hơn nữa, nên phần dư là 0." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 270' width='700' height='270' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EM%E1%BB%99t t%E1%BA%A5m th%E1%BA%BB d%C3%A0i %C4%91%C3%A3 im, c%E1%BA%AFt th%C3%A0nh q l%E1%BA%A7n c%C3%B4ng th%E1%BB%A9c ng%E1%BA%AFn nh%E1%BA%A5t v%C3%A0 m%E1%BB%99t ph%E1%BA%A7n d%C6%B0 ph%E1%BA%A3i b%E1%BA%B1ng 0%3C/title%3E%3Crect width='700' height='270' fill='%23fff'/%3E%3Crect x='60' y='50' width='580' height='50' rx='4' fill='%238a8a8a' fill-opacity='0.3'/%3E%3Ctext x='350' y='81' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ek%3C/text%3E%3Ctext x='350' y='36' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%C3%A3 im%3C/text%3E%3Crect x='60' y='130' width='470' height='50' rx='4' fill='%232a6fbb' fill-opacity='0.25'/%3E%3Ctext x='295' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Ctext x='292' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eq %C2%B7 m%3C/text%3E%3Ctext x='312' y='165' fill='%232b2b2b' text-anchor='start' font-size='11' font-weight='600'%3ET%3C/text%3E%3Crect x='536' y='130' width='104' height='50' rx='4' fill='%23d9730d' fill-opacity='0.4'/%3E%3Ctext x='588' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Er%3C/text%3E%3Ctext x='295' y='204' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%C4%91%C3%A3 im%3C/text%3E%3Ctext x='588' y='204' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eph%E1%BA%A7n d%C6%B0 r%3C/text%3E%3Ctext x='500' y='240' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Eim m%C3%A0 ng%E1%BA%AFn h%C6%A1n: ph%E1%BA%A3i b%E1%BA%B1ng 0%3C/text%3E%3Ctext x='38' y='160' fill='%232b2b2b' text-anchor='middle' font-size='20'%3E=%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Đem một tấm thẻ đã im chia cho
+công thức ngắn nhất. Phần dư cũng phải im mà lại ngắn hơn nữa, nên phần
+dư là 0.</figcaption>
+</figure>
+<p>Từ đó suy ra chỉ có một công thức ngắn nhất. Giả sử có hai thì công
+thức này là ước của công thức kia, và ngược lại. Hai công thức cùng bậc,
+hệ số cao nhất đều là 1, thế thì phải bằng nhau.</p>
+<p>Nhờ vậy Alice kiểm tra được
+<span class="tex">(x-2)^2(x-3)</span>
+có đúng là công thức ngắn nhất của
+<span class="tex">J</span>
+hay không. Công thức ngắn nhất phải là ước của công thức này. Có hai ước
+bậc 2. Ước thứ nhất là
+<span class="keep"><span class="tex">(x-2)(x-3)</span>,</span>
+và khi nãy nó còn để sót số
+<span class="tex">-1</span>
+trong ma trận. Ước thứ hai là
+<span class="keep"><span class="tex">(x-2)^2</span>,</span>
+và nó không dập được
+<span class="keep"><span class="tex">e_3</span>,</span>
+vì
+<span class="tex">J-2I</span>
+để nguyên
+<span class="keep"><span class="tex">e_3</span>.</span>
+Các ước bậc 1 đều nằm trong hai ước này nên cũng không làm máy im được.
+Vậy phải đủ ba nhân tử.</p>
+<div class="verse">
+<p><strong>Công thức ngắn nhất</strong></p>
+<div class="line-block">Thẻ nào dập được tiếng ù<br>
+Chia cho thẻ ngắn, cho dù dài bao.<br>
+Phần dư cũng chẳng xôn xao,<br>
+Đã im lại ngắn, lẽ nào khác 0?</div>
+</div>
+<h2 id="công-thức-ngắn-nhất-biết-những-gì">Công thức ngắn nhất biết
+những gì</h2>
+<p>Các nghiệm của
+<span class="tex">m_T</span>
+chính là các trị riêng của
+<span class="keep"><span class="tex">T</span>.</span>
+Nếu
 <span class="tex">v</span>
-khác không thì
-<span class="keep"><span class="tex">0=m_T(T)v=m_T(\lambda)\,v</span>,</span>
-nên
+khác vector 0 và
+<span class="tex">Tv=\lambda v</span>
+thì
+<span class="keep"><span class="tex">m_T(T)v=m_T(\lambda)v</span>,</span>
+như ta đã thấy ở mục 5.2. Vế trái là vector 0, vậy
+<span class="keep"><span class="tex">m_T(\lambda)=0</span>.</span></p>
+<p>Chiều ngược lại, hãy nhìn vào con số đã làm hỏng ấm trà. Tấm thẻ
+<span class="tex">(x-2)(x-3)</span>
+biến
+<span class="tex">e_2</span>
+thành
+<span class="keep"><span class="tex">-e_1</span>,</span>
+khác vector 0. Thêm một nhân tử
+<span class="tex">x-2</span>
+thì
+<span class="tex">-e_1</span>
+cũng im, nghĩa là
+<span class="keep"><span class="tex">J(-e_1)=2\,(-e_1)</span>,</span>
+và
+<span class="tex">-e_1</span>
+là một vector riêng ứng với 2.</p>
+<p>Với nghiệm
+<span class="tex">c</span>
+nào cũng làm như vậy. Bớt một nhân tử
+<span class="tex">x-c</span>
+khỏi
+<span class="keep"><span class="tex">m_T</span>.</span>
+Công thức còn lại quá ngắn, không làm
+<span class="tex">T</span>
+im được, nên có một cú đẩy
+<span class="tex">v</span>
+mà công thức ấy biến thành một vector khác vector 0. Nhân tử
+<span class="tex">x-c</span>
+dập được vector này, vậy đó là một vector riêng ứng với
+<span class="keep"><span class="tex">c</span>.</span></p>
+<p>Nhưng công thức ngắn nhất còn biết nhiều hơn danh sách trị riêng.
+<span class="tex">D</span>
+và
+<span class="tex">J</span>
+có cùng các trị riêng 2 và 3, mà công thức ngắn nhất thì một bên là
+<span class="keep"><span class="tex">(x-2)(x-3)</span>,</span>
+một bên là
+<span class="keep"><span class="tex">(x-2)^2(x-3)</span>.</span>
+Đổi cơ sở kiểu gì cũng không biến được
+<span class="tex">J</span>
+thành
+<span class="keep"><span class="tex">D</span>,</span>
+vì đổi cơ sở chỉ đổi tấm biển chứ không đổi công thức. Thử hai nhịp:
+trong
+<span class="keep"><span class="tex">P^{-1}JP\,P^{-1}JP</span>,</span>
+hai ma trận ở giữa khử nhau, còn lại
+<span class="keep"><span class="tex">P^{-1}J^2P</span>.</span>
+Lũy thừa nào cũng vậy, nên
+<span class="tex">p(P^{-1}JP)=P^{-1}p(J)P</span>
+với mọi công thức
+<span class="keep"><span class="tex">p</span>.</span>
+Nếu
+<span class="tex">p(J)=0</span>
+thì vế phải cũng bằng 0.</p>
+<h2 id="không-cần-đến-tấm-biển">Không cần đến tấm biển</h2>
+<p>Bà họa viên chẳng bao giờ tính cả tấm biển chín ô. Bà đẩy một cú rồi
+ghi lại các mặt số. Với
+<span class="tex">e_2</span>
+trong máy
+<span class="keep"><span class="tex">J</span>,</span>
+bà ghi
+<span class="keep"><span class="tex">(0,1,0)</span>,</span>
+rồi
+<span class="keep"><span class="tex">(1,2,0)</span>,</span>
+rồi
+<span class="keep"><span class="tex">(4,4,0)</span>.</span>
+Hai bộ đầu độc lập tuyến tính. Bộ thứ ba là tổ hợp của hai bộ ấy:
+<span class="keep"><span class="tex">(4,4,0)=4\,(1,2,0)-4\,(0,1,0)</span>.</span>
+Vậy riêng với cú đẩy này, công thức ngắn nhất là
+<span class="keep"><span class="tex">x^2-4x+4=(x-2)^2</span>.</span></p>
+<table>
+<thead>
+<tr>
+<th>Cú đẩy</th>
+<th>Các mặt số lần lượt chỉ</th>
+<th>Công thức ngắn nhất của cú ấy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">e_1</span></td>
+<td><span class="keep"><span class="tex">(1,0,0)</span>,</span>
+<span class="tex">(2,0,0)</span></td>
+<td><span class="tex">x-2</span></td>
+</tr>
+<tr>
+<td><span class="tex">e_2</span></td>
+<td><span class="keep"><span class="tex">(0,1,0)</span>,</span>
+<span class="keep"><span class="tex">(1,2,0)</span>,</span>
+<span class="tex">(4,4,0)</span></td>
+<td><span class="tex">(x-2)^2</span></td>
+</tr>
+<tr>
+<td><span class="tex">e_3</span></td>
+<td><span class="keep"><span class="tex">(0,0,1)</span>,</span>
+<span class="tex">(0,0,3)</span></td>
+<td><span class="tex">x-3</span></td>
+</tr>
+</tbody>
+</table>
+<p>Gọi
+<span class="tex">k</span>
+là một công thức làm cả cỗ máy im lặng. Vậy
+<span class="tex">k</span>
+cũng làm
+<span class="tex">e_2</span>
+im. Đem
+<span class="tex">k</span>
+chia cho
+<span class="tex">(x-2)^2</span>
+thì phần dư vẫn làm
+<span class="tex">e_2</span>
+im, mà lại ngắn hơn công thức ngắn nhất của
+<span class="keep"><span class="tex">e_2</span>,</span>
+nên phần dư bằng 0. Cứ thế, cả ba công thức trong bảng đều là ước của
+<span class="keep"><span class="tex">k</span>.</span>
+Ngược lại, ba cú đẩy của một cơ sở đã im thì mọi tổ hợp của chúng cũng
+im. Vậy cần tìm công thức ngắn nhất chia hết cho cả ba, tức <strong>bội
+chung nhỏ nhất</strong> của chúng, là
+<span class="keep"><span class="tex">(x-2)^2(x-3)</span>.</span>
+Chỉ bằng vài lần đọc số, bà đã có công thức mà không phải mở máy.</p>
+<figure>
+<img alt="Hình 5. Cú đẩy vào mặt số thứ hai của J. Lần đọc thứ ba là tổ hợp của hai lần đầu, và tổ hợp ấy chính là công thức (x − 2)²." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBa l%E1%BA%A7n %C4%91%E1%BB%8Dc m%E1%BA%B7t s%E1%BB%91: 0, 1, 0, r%E1%BB%93i 1, 2, 0, r%E1%BB%93i 4, 4, 0, v%C3%A0 t%E1%BB%95 h%E1%BB%A3p cho ra 0%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Ctext x='135' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ec%C3%BA %C4%91%E1%BA%A9y%3C/text%3E%3Crect x='90' y='48' width='90' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='135' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='90' y='94' width='90' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='135' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='90' y='140' width='90' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='135' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='325' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Esau 1 nh%E1%BB%8Bp%3C/text%3E%3Crect x='280' y='48' width='90' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='325' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='280' y='94' width='90' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.35'/%3E%3Ctext x='325' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='280' y='140' width='90' height='40' rx='4' fill='%232a6fbb' fill-opacity='0.08'/%3E%3Ctext x='325' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='545' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Esau 2 nh%E1%BB%8Bp%3C/text%3E%3Crect x='500' y='48' width='90' height='40' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='545' y='74' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='500' y='94' width='90' height='40' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='545' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='500' y='140' width='90' height='40' rx='4' fill='%23d9730d' fill-opacity='0.08'/%3E%3Ctext x='545' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Ctext x='230' y='212' fill='%232a6fbb' text-anchor='middle' font-size='15'%3E%C4%91%E1%BB%99c l%E1%BA%ADp tuy%E1%BA%BFn t%C3%ADnh%3C/text%3E%3Ctext x='545' y='212' fill='%23d9730d' text-anchor='middle' font-size='15'%3Et%E1%BB%95 h%E1%BB%A3p c%E1%BB%A7a hai c%E1%BB%99t tr%C6%B0%E1%BB%9Bc%3C/text%3E%3Ctext x='350' y='250' fill='%232b2b2b' text-anchor='middle' font-size='17'%3E4 %C2%B7 (0, 1, 0) %E2%88%92 4 %C2%B7 (1, 2, 0) + (4, 4, 0) = (0, 0, 0)%3C/text%3E%3Ctext x='350' y='282' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ex%C2%B2 %E2%88%92 4x + 4 = (x %E2%88%92 2)%C2%B2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 5. Cú đẩy vào mặt số thứ hai của J.
+Lần đọc thứ ba là tổ hợp của hai lần đầu, và tổ hợp ấy chính là công
+thức (x − 2)².</figcaption>
+</figure>
+<section id="con-đường-đã-đi" class="part road">
+<h2>Con đường đã đi</h2>
+<figure>
+<img alt="Hình 6. Đường tới công thức ngắn nhất." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EB%E1%BB%91n %C3%B4: %C4%91%E1%BB%8Dc m%E1%BA%B7t s%E1%BB%91, t%E1%BB%95 h%E1%BB%A3p %C4%91%E1%BA%A7u ti%C3%AAn, %C4%91%E1%BB%A7 m%E1%BB%99t c%C6%A1 s%E1%BB%9F, c%C3%B4ng th%E1%BB%A9c ng%E1%BA%AFn nh%E1%BA%A5t%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='12' y='14' width='235' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='129.5' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%90%E1%BB%8Dc m%E1%BA%B7t s%E1%BB%91%3C/text%3E%3Ctext x='129.5' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ech%E1%BB%89 c%E1%BA%A7n b%E1%BA%A5m n%C3%BAt%3C/text%3E%3Cline x1='251' y1='48' x2='439' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='449,48 438,52.95 438,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='453' y='14' width='235' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='570.5' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ET%E1%BB%95 h%E1%BB%A3p %C4%91%E1%BA%A7u ti%C3%AAn%3C/text%3E%3Ctext x='570.5' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ec%C3%B4ng th%E1%BB%A9c c%E1%BB%A7a m%E1%BB%99t c%C3%BA %C4%91%E1%BA%A9y%3C/text%3E%3Cline x1='570.5' y1='86' x2='570.5' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='570.5,128 565.55,117 575.45,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='453' y='132' width='235' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='570.5' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%C4%90%E1%BB%A7 m%E1%BB%99t c%C6%A1 s%E1%BB%9F%3C/text%3E%3Ctext x='570.5' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eb%E1%BB%99i chung nh%E1%BB%8F nh%E1%BA%A5t%3C/text%3E%3Cline x1='449' y1='166' x2='261' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='251,166 262,161.05 262,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='235' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='129.5' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENg%E1%BA%AFn nh%E1%BA%A5t%3C/text%3E%3Ctext x='129.5' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3El%C3%A0 %C6%B0%E1%BB%9Bc c%E1%BB%A7a m%E1%BB%8Di c%C3%B4ng th%E1%BB%A9c kh%C3%A1c%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 6. Đường tới công thức ngắn
+nhất.</figcaption>
+</figure>
+<p>Trong không gian hữu hạn chiều, mỗi cỗ máy có đúng một công thức ngắn
+nhất. Công thức ấy là ước của mọi công thức khác làm máy im lặng, và các
+nghiệm của nó là các trị riêng. Số mũ của một nhân tử cho biết phải dùng
+nhân tử ấy mấy lần.</p>
+<p>Oliver pha ấm trà mới, và lần này cậu đợi hộp ù im hẳn. Trong lúc chờ
+nước sôi, cậu làm thử một phép tính. Với mười mặt số, chứng minh kia cần
+đến 101 ma trận, mỗi ma trận 100 ô, mà lại chẳng cho biết nên tìm từ
+đâu. Có công thức nào nhìn vào tấm biển là đọc ra được ngay không?</p>
+</section>
+<section id="bí-mật-toán-học" class="part secret">
+<h2>Bí mật toán học</h2>
+<blockquote>
+<p><strong>Sự tồn tại.</strong> Cho
+<span class="tex">T</span>
+là toán tử trên không gian
+<span class="tex">V</span>
+có số chiều hữu hạn
+<span class="tex">n\geq1</span>
+trên trường
+<span class="keep"><span class="tex">F</span>.</span>
+Có một đa thức
+<span class="tex">p\neq0</span>
+trên
+<span class="tex">F</span>
+sao cho
+<span class="keep"><span class="tex">p(T)=0</span>.</span></p>
+<p><strong>Đa thức tối tiểu.</strong> Trong các đa thức ấy, có đúng một
+đa thức có bậc nhỏ nhất và hệ số cao nhất bằng 1. Đó là
+<span class="keep"><span class="tex">m_T</span>.</span></p>
+<p><strong>Tính chia hết.</strong> Với mọi đa thức
+<span class="tex">p</span>
+trên
+<span class="keep"><span class="tex">F</span>:</span>
+<span class="tex">p(T)=0</span>
+khi và chỉ khi
+<span class="tex">m_T</span>
+là ước của
+<span class="keep"><span class="tex">p</span>.</span></p>
+<p><strong>Nghiệm.</strong> Một số
 <span class="tex">\lambda</span>
-là nghiệm. Chiều ngược lại cũng đúng: nghiệm nào nằm trong trường thì
-cũng là một số như thế.</p>
-<p>Cỗ máy nào tự nó im sau vài nhịp, tức là
-<span class="keep"><span class="tex">N^k=0</span>,</span>
-thì gọi là <strong>lũy linh</strong>. Công thức ngắn nhất của nó là một
-lũy thừa của
-<span class="keep"><span class="tex">t</span>,</span>
-không có gì khác.</p>
-<h2 id="câu-đố">Câu đố</h2>
+trong
+<span class="tex">F</span>
+là nghiệm của
+<span class="tex">m_T</span>
+khi và chỉ khi
+<span class="tex">\lambda</span>
+là trị riêng của
+<span class="keep"><span class="tex">T</span>.</span></p>
+<p><strong>Ma trận đồng dạng</strong>
+<span class="tex">A</span>
+và
+<span class="tex">P^{-1}AP</span>
+có cùng đa thức tối tiểu.</p>
+</blockquote>
+<p>Viết
+<span class="tex">p(T)=0</span>
+nghĩa là
+<span class="tex">p(T)</span>
+đưa mọi vector về vector 0. Hai ma trận đồng dạng nếu chúng thuộc về
+cùng một toán tử trong hai cơ sở.</p>
+</section>
+<section id="sổ-tay-của-alice" class="part notebook">
+<h2>Sổ tay của Alice</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Ý tưởng</th>
+<th>Hình ảnh để nhớ</th>
+<th>Dùng để làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sự tồn tại</td>
+<td>Mười ma trận, mỗi ma trận chín ô</td>
+<td>Yên tâm là tìm sẽ ra</td>
+</tr>
+<tr>
+<td><span class="tex">m_T</span></td>
+<td>Im lặng rồi mới uống trà</td>
+<td>Tả một cỗ máy bằng một tấm thẻ</td>
+</tr>
+<tr>
+<td><span class="tex">m_T</span>
+là ước của
+<span class="tex">p</span></td>
+<td>Tấm thẻ cũ của bác thợ lò</td>
+<td>Chỉ phải thử vài công thức</td>
+</tr>
+<tr>
+<td>Phần dư</td>
+<td>Vừa im vừa quá ngắn nên bằng 0</td>
+<td>Bước chính của chứng minh</td>
+</tr>
+<tr>
+<td>Nghiệm</td>
+<td>Cú
+<span class="tex">-e_1</span>
+còn sót là một vector riêng</td>
+<td>Tìm trị riêng</td>
+</tr>
+<tr>
+<td>Số mũ của nhân tử</td>
+<td><span class="tex">e_2</span>
+sang
+<span class="tex">e_1</span>
+rồi mới về 0</td>
+<td>Nhận ra số 1 ở phía trên đường chéo chính</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="thử-nghĩ-xem" class="part think">
+<h2>Thử nghĩ xem</h2>
 <ol>
-<li>Trên cỗ máy tập có tấm biển với ba hàng
-<span class="keep"><span class="tex">2\;1\;0</span>,</span>
-<span class="tex">0\;2\;0</span>
-và
-<span class="keep"><span class="tex">0\;0\;3</span>.</span>
-Hãy tìm công thức ngắn nhất cho từng khởi đầu có một mặt số ở 1, các mặt
-khác ở 0. Đa thức cực tiểu của tấm biển là gì?</li>
-<li>Tấm biển có hai hàng
-<span class="tex">1\;-2</span>
-và
-<span class="tex">0\;0</span>
-có một công thức ngắn hơn người ta tưởng. Hãy tìm nó. Đến nhịp thứ hai
-thì cỗ máy làm gì?</li>
-<li>Oliver tìm được cho cỗ máy tập trong truyện một công thức mười hai
-nhịp, khởi đầu nào cũng ra không. Rồi cậu để lạc mất. Alice bảo: “Em vẫn
-biết chắc một điều về nó. Con số đứng cuối, con số không có <em>x</em>,
-bằng không.” Sao cô biết?</li>
+<li>Công thức ngắn nhất của
+<span class="tex">\begin{pmatrix}3&amp;0\\0&amp;3\end{pmatrix}</span>
+và của
+<span class="tex">\begin{pmatrix}3&amp;1\\0&amp;3\end{pmatrix}</span>
+là gì?</li>
+<li>Ma trận
+<span class="tex">E</span>
+có 3 hàng 3 cột, ô nào cũng là 1. Hãy tính
+<span class="tex">E^2</span>
+và tìm công thức ngắn nhất.</li>
+<li>Phép lấy đạo hàm là một cỗ máy trên cái kệ vô tận gồm mọi đa thức
+của
+<span class="tex">x</span>
+trên các phân số. Vì sao ngoài công thức 0 ra, không công thức nào làm
+máy này im lặng?</li>
 </ol>
 <div class="answers">
-<p><strong>1.</strong> Khởi đầu thứ nhất:
-<span class="keep"><span class="tex">x-2</span>.</span>
-Khởi đầu thứ hai có các mảnh
-<span class="keep"><span class="tex">(0,1,0)</span>,</span>
-<span class="keep"><span class="tex">(1,2,0)</span>,</span>
-<span class="keep"><span class="tex">(4,4,0)</span>,</span>
-và mảnh cuối bằng 4 lần mảnh giữa trừ 4 lần mảnh đầu. Vậy là
-<span class="keep"><span class="tex">x^2-4x+4=(x-2)^2</span>.</span>
-Khởi đầu thứ ba:
-<span class="keep"><span class="tex">x-3</span>.</span>
-Bội chung nhỏ nhất là
-<span class="keep"><span class="tex">(x-2)^2(x-3)</span>.</span>
-<strong>2.</strong>
-<span class="keep"><span class="tex">x^2-x</span>.</span>
-Nhịp thứ hai làm y như nhịp thứ nhất, nên chẳng đổi gì nữa. Cỗ máy như
-thế gọi là phép chiếu. <strong>3.</strong> Công thức ấy là bội của
-<span class="keep"><span class="tex">x^3+x</span>,</span>
-mà lọ nào của
-<span class="tex">x^3+x</span>
-cũng có ít nhất một
-<span class="keep"><span class="tex">x</span>.</span>
-Vậy bội nào của nó cũng thế.</p>
+<p><strong>Lời giải</strong></p>
+<ol>
+<li><span class="tex">x-3</span>
+và
+<span class="keep"><span class="tex">(x-3)^2=x^2-6x+9</span>.</span>
+Với ma trận thứ hai,
+<span class="tex">A-3I</span>
+có số 1 ở góc, và bình phương của ma trận ấy bằng 0.</li>
+<li>Mỗi ô của
+<span class="tex">E^2</span>
+là
+<span class="keep"><span class="tex">1+1+1=3</span>,</span>
+nên
+<span class="keep"><span class="tex">E^2=3E</span>,</span>
+và
+<span class="tex">x^2-3x=x(x-3)</span>
+làm
+<span class="tex">E</span>
+im lặng. Công thức dạng
+<span class="tex">x-c</span>
+chưa đủ, vì
+<span class="tex">E</span>
+không phải là bội của
+<span class="keep"><span class="tex">I</span>.</span></li>
+<li>Gọi
+<span class="tex">a_jx^j</span>
+là số hạng có số mũ nhỏ nhất thật sự có mặt trong công thức. Cho máy cú
+đẩy
+<span class="keep"><span class="tex">x^j</span>.</span>
+Sau
+<span class="tex">j</span>
+nhịp ta được
+<span class="keep"><span class="tex">1\cdot2\cdots j</span>,</span>
+một số khác 0, còn nhiều nhịp hơn thì được 0. Vậy kết quả là
+<span class="tex">a_j</span>
+nhân với số ấy, và hộp vẫn kêu.</li>
+</ol>
 </div>
-<h2 id="chỗ-câu-chuyện-nói-chưa-thật">Chỗ câu chuyện nói chưa thật</h2>
-<p>Hai đứa trẻ mệt nhoài vẫn tính được trong một đêm xem một mảnh giấy
-có phải là hỗn hợp của các mảnh khác không, vì mảnh thì ít mà số thì
-nguyên. Với một trăm mặt số và những con số đã làm tròn, việc ấy rất dễ
-hỏng. Sau nhiều nhịp, các mảnh của một cỗ máy lớn chỉ gần như cùng một
-hướng, và khi đó một sai số nhỏ cũng quyết định mảnh nào là mới, mảnh
-nào không.</p>
-<p>Còn chuyện lần nào mặt số cũng dừng đúng ở số nguyên thì là nhờ tấm
-biển. Tấm thẻ số 1 đã nói: mọi con số trên đó đều nguyên.</p>
-<h2 id="trên-bến-tàu">Trên bến tàu</h2>
-<p>Oliver đeo găng mà rửa bát. Cậu bảo đây là lần đầu tiên cậu mừng vì
-có nước ấm.</p>
-<div class="verse">
-<div class="line-block">Hai trăm vòng, đợi cô im,<br>
-đợi hoài đợi mãi, cô chìm được đâu.<br>
-Bảy nhịp cộng lại với nhau<br>
-là ra số không, từ đầu có xa.</div>
+</section>
+<section id="ghi-chú-lịch-sử" class="part history">
+<h2>Ghi chú lịch sử</h2>
+<p><strong>Người đóng tàu đếm dao động.</strong> Aleksei Krylov là kỹ sư
+hải quân người Nga. Năm 1898, ông được Hội Kỹ sư đóng tàu ở London trao
+huy chương vàng. Còn trong hải quân nước mình, ông từng bị khiển trách,
+vì trong một bài diễn văn ông kêu gọi mọi người cùng chống lại lối mòn
+của ngành đóng tàu. Năm 1931, ông công bố một bài báo về tần số của
+những dao động nhỏ. Cách quen thuộc là khai triển một định thức có chứa
+ẩn. Theo ông, khi có hơn năm biến thì không thể làm trực tiếp như vậy,
+nên phải dùng những phương pháp tránh khai triển cả định thức, và ông
+đưa ra một phương pháp. Phương pháp ấy bắt đầu từ một cú đẩy, ghi các số
+đọc được sau từng nhịp rồi tìm tổ hợp bằng 0, đúng như bà họa viên đã
+làm với
+<span class="keep"><span class="tex">e_2</span>.</span></p>
+<div class="source">
+<p>Nguồn: J. J. O’Connor và E. F. Robertson, “Aleksei Nikolaevich
+Krylov”, MacTutor History of Mathematics Archive.</p>
 </div>
-<p>“Em chẳng thấy cô ấy cộng gì cả,” Alice nói, tay vẫn lau đĩa.
-“<em>Mình</em> cộng đấy chứ. Cô ấy chỉ quay thôi.”</p>
-<p>“Thơ mà,” Oliver nói.</p>
-<h2 id="hai-tấm-thẻ-trong-ngăn-kéo-của-giáo-sư">Hai tấm thẻ trong ngăn
-kéo của giáo sư</h2>
-<p><em>Điều gì viết trên thẻ đều có thật. Còn lại là truyện.</em></p>
-<div class="card">
-<p><strong>Người ấy là ai? · Hết mảnh này đến mảnh khác</strong></p>
-<p>Aleksei Krylov là nhà toán học, và năm 1908 ông làm chánh thanh tra
-đóng tàu chiến của nước Nga. Ông viết về chuyện tàu lắc ngang, lắc dọc,
-và dịch cuốn <em>Principia</em> của Newton sang tiếng Nga. Có lần, trong
-một cuộc họp lớn, ông kêu gọi các sĩ quan hải quân giúp ông “chống lại
-lối mòn trong nghề đóng tàu”. Vì câu ấy ông bị khiển trách chính thức.
-Ông còn dẫn mấy người thợ từ dưới tàu lên thẳng một phiên họp của ủy ban
-cấp cao, để họ nói đỡ cho mình. Năm 1931 ông muốn biết máy móc rung thế
-nào. Với hơn năm bộ phận thì cách cũ dùng định thức là vô vọng. Vậy nên
-ông lấy một khởi đầu rồi cho nó chạy, ghi hết mảnh này đến mảnh
-khác.</p>
-<p><em>Nguồn: “Aleksei Nikolaevich Krylov”, MacTutor History of
-Mathematics Archive, Đại học St Andrews.</em></p>
-</div>
-<div class="card">
-<p><strong>Hôm nay vẫn dùng · Thanh ghi ngắn nhất</strong></p>
-<p>Có người đưa cho bạn một dãy dài các số không và số một. Nếu mỗi ký
-hiệu mới là một hỗn hợp cố định của mấy ký hiệu ngay trước nó, thì cỗ
-máy ngắn nhất làm ra đúng dãy này là cỗ máy nào? Tháng 1 năm 1969, James
-Massey chỉ ra rằng người ta đã có sẵn câu trả lời mà không biết. Elwyn
-Berlekamp trước đó đã tìm ra một cách sửa từng bước các bức thư bị hỏng.
-Massey thấy cách ấy giải luôn bài toán tìm “thanh ghi dịch phản hồi
-tuyến tính ngắn nhất”. Thế là người sửa thư và người đi tìm công thức
-ngắn nhất làm cùng một phép tính.</p>
-<p><em>Nguồn: James L. Massey, “Shift-Register Synthesis and BCH
-Decoding”, IEEE Transactions on Information Theory, tập IT-15, số 1,
-tháng 1 năm 1969, trang 122.</em></p>
-</div>
-<div class="links">
-<p><strong>Truyện sau:</strong> 5.4, <em>Không bao giờ quá tám</em>, ở
-đó Oliver chứng minh mọi chuyện trong một dòng, và tiếc cho cái dòng
-ấy.</p>
-<p><strong>Quay lại:</strong> 1.5, <em>Bảy đường thẳng qua số
-không</em>, ở đó chỉ có số ba là ra được. Và 5.1, <em>Đem chia một công
-thức</em>, để nhớ phần dư phải ngắn hơn.</p>
-<p><strong>Bưu thiếp từ ga N7</strong> (Giải tích hàm): <em>“Oliver thân
-mến, chúng tôi xếp các mảnh giấy ra sàn từ mùa xuân đến giờ, và mảnh nào
-cũng mới. Máy của chúng tôi có vô hạn mặt số. Nhờ cháu bảo giúp bao giờ
-thì được dừng. Edmund &amp; Sons, chi nhánh Bất Tận.”</em></p>
-<p><strong>Trong Math3 Handbook:</strong> A2, mục 5.3, định lý
-<code>thm:minp-minimal-polynomial</code>, bổ đề
-<code>lem:minp-killing</code>, mệnh đề <code>prop:minp-lcm</code>, thuật
-toán <code>alg:minp-krylov</code>.</p>
-</div>
+</section>
 </article>
-<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A2/05-02/">← 5.2 Thả cỗ máy vào công thức</a><a href="/vi/tales/read/A2/">Các truyện của A2</a><a rel="next" href="/vi/tales/read/A2/05-04/">5.4 Không bao giờ quá tám →</a></nav>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A2/05-02/">← 5.2 Thả cỗ máy vào công thức</a><a href="/vi/tales/read/A2/">Các truyện của A2</a><a rel="next" href="/vi/tales/read/A2/05-04/">5.4 Lối tắt trên bảng đen →</a></nav>
 </main>
 
 <footer class="colophon">
   <div class="wrap colophon-in">
     <p class="wordmark small">Math&#8202;<span>3.0</span></p>
     <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
-    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.10.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.11.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
   </div>
 </footer>
 </body>

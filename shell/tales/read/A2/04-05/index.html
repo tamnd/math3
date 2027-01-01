@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Cupboard in a Cupboard: Math 3.0 Tales</title>
+<meta name="description" content="A Cupboard in a Cupboard, a tale of Math 3.0. The Invisible Dimensions, chapter 4: Rooms That Keep to Themselves.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/04-05/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/04-05/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/04-05/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/04-05/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/04-05/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 4. Rooms That Keep to Themselves</p>
+<h1>A Cupboard in a Cupboard</h1>
+</header>
+<div class="motto">
+<p>Fill the smallest cupboard first. Whoever begins with the largest
+will have to empty it again.</p>
+<p>notice on a large cupboard</p>
+</div>
+<p>The new cupboards had come, two for each machine. Oliver had already
+marked the places on the wall with chalk, side by side. One cupboard for
+the first rod, one for the second, and whatever a machine does with the
+rod in a cupboard, the answer goes back into the same cupboard. That is
+how one stores a machine that has been taken apart.</p>
+<p>But the carrier had put the small cupboard into the large one, to
+save room on his cart, and driven away. Oliver found this untidy.
+Dunmirra opened the large door, then the small one, and shut them both
+again.</p>
+<p>“First the machine,” she said. “Then we shall see which way they have
+to stand.”</p>
+<p>On the bench lay a machine with this plate:</p>
+<div class="tex-d">\begin{bmatrix}3&amp;1\\-1&amp;1\end{bmatrix}</div>
+<p>Can its two rods be stored side by side? And if not, does it help
+that one cupboard fits into the other?</p>
+<h2 id="only-one-line">Only one line</h2>
+<p>Two cupboards side by side would be two lines that the machine keeps,
+and on each line a number that stretches it. These numbers are the
+eigenvalues, the roots of the characteristic polynomial (A1, Chapter 8).
+Here it is</p>
+<div class="tex-d">(x-3)(x-1)+1=x^2-4x+4=(x-2)^2</div>
+<p>So 2 is the only number in question. Which marks are doubled? For
+<span class="tex">(x,y)</span>
+the first row wants
+<span class="keep"><span class="tex">3x+y=2x</span>,</span>
+so
+<span class="keep"><span class="tex">y=-x</span>,</span>
+and the second row wants the same. That is one line, the one along
+<span class="keep"><span class="tex">\mathbf v_1=(1,-1)</span>,</span>
+and there is no other.</p>
+<p>There is also a quick way to see that side by side is impossible. If
+both rods were doubled, every mark would be doubled, since every mark is
+made of the two rods. But
+<span class="tex">(1,0)</span>
+goes to
+<span class="keep"><span class="tex">(3,-1)</span>,</span>
+and that is not
+<span class="keep"><span class="tex">(2,0)</span>.</span></p>
+<p>So Oliver’s chalk marks are useless. We have one good rod
+<span class="keep"><span class="tex">\mathbf v_1</span>,</span>
+and for the second there is no cupboard of its own. Let us take the
+nearest one,
+<span class="keep"><span class="tex">\mathbf v_2=(1,0)</span>,</span>
+and measure its answer with the two rods:</p>
+<div class="tex-d">(3,-1)=1\cdot\mathbf v_1+2\cdot\mathbf v_2</div>
+<p>It is doubled as well, but its answer borrows something from the
+first cupboard. The plate for these rods is</p>
+<div class="tex-d">\begin{bmatrix}2&amp;1\\0&amp;2\end{bmatrix}</div>
+<figure>
+<img alt="Figure 1. The rod v1 is doubled on its line. The rod v2 goes to twice itself and one v1 more, so it leaves its line." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 350' width='700' height='350' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA plane with the falling line of v1 = (1, %E2%88%921), which goes to 2v1, and v2 = (1, 0), which goes to 2v2 + v1 = (3, %E2%88%921)%3C/title%3E%3Crect width='700' height='350' fill='%23fff'/%3E%3Cline x1='133' y1='254' x2='133' y2='90' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='297' y1='254' x2='297' y2='90' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='379' y1='254' x2='379' y2='90' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='461' y1='254' x2='461' y2='90' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='543' y1='254' x2='543' y2='90' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='133' y1='254' x2='543' y2='254' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='133' y1='172' x2='543' y2='172' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='133' y1='90' x2='554' y2='90' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='561,90 553,93.6 553,86.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='215' y1='254' x2='215' y2='79' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='215,72 218.6,80 211.4,80' fill='%238a8a8a' fill-opacity='1'/%3E%3Cpath d='M165.8 40.8L428.2 303.2' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='12' stroke-opacity='.25'/%3E%3Cline x1='215' y1='90' x2='371.93' y2='246.93' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='379,254 367.72,249.72 374.72,242.72' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='215' y1='90' x2='289.93' y2='164.93' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='297,172 285.72,167.72 292.72,160.72' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='379' y1='90' x2='453.93' y2='164.93' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round' stroke-dasharray='3 5'/%3E%3Cpolygon points='461,172 449.72,167.72 456.72,160.72' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='215' y1='90' x2='451.51' y2='168.84' stroke='%23d9730d' stroke-width='3' stroke-linecap='round' stroke-dasharray='7 5'/%3E%3Cpolygon points='461,172 449,173.22 452.13,163.83' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='215' y1='90' x2='287' y2='90' stroke='%23d9730d' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpolygon points='297,90 286,94.95 286,85.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='285' y='188' fill='%232b2b2b' text-anchor='end' font-size='18' font-weight='600'%3Ev1%3C/text%3E%3Ctext x='365' y='270' fill='%232b2b2b' text-anchor='end' font-size='18' font-weight='600'%3E2v1%3C/text%3E%3Ctext x='297' y='76' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ev2%3C/text%3E%3Ctext x='473' y='192' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ev1 + 2v2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The rod v1 is doubled on its
+line. The rod v2 goes to twice itself and one v1 more, so it leaves its
+line.</figcaption>
+</figure>
+<p>Now look again at what the carrier has done. The small cupboard holds
+<span class="keep"><span class="tex">\mathbf v_1</span>.</span>
+The large one holds
+<span class="tex">\mathbf v_2</span>
+<em>and</em> the small one. What does the answer to
+<span class="tex">\mathbf v_2</span>
+borrow? Something from the small cupboard. And where is that? In the
+large one. So what lies in the large cupboard has its answer in the
+large cupboard, and what lies in the small one has its answer in the
+small one. Nothing more is needed. A rod may borrow from the cupboards
+inside its own, but never from a larger one.</p>
+<figure>
+<img alt="Figure 2. On the left Oliver’s plan, where each rod needs a line of its own. On the right the way in which the carrier left them: V1 stands inside V2." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EOn the left two cupboards side by side with one rod each, and Oliver; on the right a small cupboard V1 inside a large one V2%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Cline x1='20' y1='250' x2='680' y2='250' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='130' y='120' width='88' height='130' rx='5' fill='%23c99b5f' fill-opacity='0.28' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='125' y='111' width='98' height='9' rx='3' fill='%23c99b5f' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='174' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%3C/text%3E%3Cline x1='166' y1='244' x2='166' y2='160' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='177' y='207' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev1%3C/text%3E%3Crect x='240' y='120' width='88' height='130' rx='5' fill='%23c99b5f' fill-opacity='0.28' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='235' y='111' width='98' height='9' rx='3' fill='%23c99b5f' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='284' y='144' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%3C/text%3E%3Cline x1='276' y1='244' x2='276' y2='160' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='287' y='207' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev2%3C/text%3E%3Cg transform='translate(72 250) scale(0.8 0.8)'%3E%3Cpath d='M-6 -44.1 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -44.1 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -82.0 L11 -82.0 L12 -40.1 L-12 -40.1 Z' fill='%232f6f8f' stroke='%232f6f8f' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='-12' x2='12' y1='-73.0' y2='-73.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-62.0' y2='-62.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='-12' x2='12' y1='-51.0' y2='-51.0' stroke='%23fff' stroke-width='3' opacity='.75'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-76.0' x2='23.0' y2='-46.0' stroke='%232f6f8f' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='23.0' cy='-46.0' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-101.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M-16.5 -98.0 C-20 -121.0 12 -127.0 15.5 -105.0 C6 -104.0 -2 -109.0 -6 -110.0 C-8 -104.0 -11 -99.0 -16.5 -98.0 Z' fill='%238a5a2b'/%3E%3Cpath d='M-4 -119.0 l5 -8 l1 8 Z' fill='%238a5a2b'/%3E%3Ccircle cx='4' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-102.0' r='1.7' fill='%233b3a36'/%3E%3Cpath d='M4 -95.0 q4 3.5 7 0' fill='none' stroke='%233b3a36' stroke-width='1.4' stroke-linecap='round'/%3E%3C/g%3E%3Crect x='440' y='72' width='200' height='178' rx='5' fill='%23c99b5f' fill-opacity='0.28' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='435' y='63' width='210' height='9' rx='3' fill='%23c99b5f' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='540' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EV2%3C/text%3E%3Crect x='456' y='122' width='96' height='126' rx='5' fill='%23c99b5f' fill-opacity='0.28' stroke='%232b2b2b' stroke-width='2'/%3E%3Crect x='451' y='113' width='106' height='9' rx='3' fill='%23c99b5f' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='504' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EV1%3C/text%3E%3Cline x1='496' y1='242' x2='496' y2='168' stroke='%232a6fbb' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='507' y='210' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev1%3C/text%3E%3Cline x1='590' y1='244' x2='590' y2='134' stroke='%23d9730d' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='601' y='194' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ev2%3C/text%3E%3Ctext x='230' y='278' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eas Oliver had planned%3C/text%3E%3Ctext x='540' y='278' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eas the carrier left them%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. On the left Oliver’s plan,
+where each rod needs a line of its own. On the right the way in which
+the carrier left them: V1 stands inside V2.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>How to Pack</strong></p>
+<div class="line-block">The first rod must manage with only
+itself,<br>
+    Because there was no one before.<br>
+The second may borrow a piece of the first,<br>
+    But nothing from three or from four.<br>
+<br>
+The third may take pieces of one and of two,<br>
+    And that is how packing is done:<br>
+From smallest to largest, a rod at a time,<br>
+    Beginning with rod number one.</div>
+</div>
+<h2 id="three-cupboards">Three cupboards</h2>
+<p>The second delivery was for a machine with three rods, and this time
+there were three cupboards, one inside the other.</p>
+<div class="tex-d">\begin{bmatrix}1&amp;1&amp;0\\-1&amp;3&amp;0\\1&amp;-1&amp;2\end{bmatrix}</div>
+<p>How does one find out what goes into which? One begins with the
+smallest. It needs a rod whose line the machine keeps. The third column
+says that
+<span class="tex">(0,0,1)</span>
+goes to
+<span class="keep"><span class="tex">(0,0,2)</span>,</span>
+so this rod is
+<span class="keep"><span class="tex">\mathbf v_1</span>.</span></p>
+<p>Now we close the smallest cupboard, wherever it stands, and from here
+on what is in it does not count. Tale 4.4 showed how to do that: two
+marks that differ only by a multiple of
+<span class="tex">\mathbf v_1</span>
+count as one, they lie on the same slat. So the third number does not
+interest us now, and what remains is a smaller machine with the first
+two numbers:</p>
+<div class="tex-d">\begin{bmatrix}1&amp;1\\-1&amp;3\end{bmatrix}</div>
+<p>This one keeps a line too:
+<span class="tex">(1,1)</span>
+goes to
+<span class="keep"><span class="tex">(2,2)</span>.</span>
+As a rod for the middle cupboard we take any mark on this slat, for
+example
+<span class="keep"><span class="tex">\mathbf v_2=(1,1,0)</span>.</span>
+The last rod only has to point out of the middle cupboard. We take
+<span class="keep"><span class="tex">\mathbf v_3=(1,0,0)</span>.</span>
+Then we ask the large machine:</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Rod</th>
+<th>Goes to</th>
+<th>Measured with the rods</th>
+<th>It needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">\mathbf v_1=(0,0,1)</span></td>
+<td><span class="tex">(0,0,2)</span></td>
+<td><span class="tex">2\mathbf v_1</span></td>
+<td>the smallest cupboard</td>
+</tr>
+<tr>
+<td><span class="tex">\mathbf v_2=(1,1,0)</span></td>
+<td><span class="tex">(2,2,0)</span></td>
+<td><span class="tex">2\mathbf v_2</span></td>
+<td>the middle one</td>
+</tr>
+<tr>
+<td><span class="tex">\mathbf v_3=(1,0,0)</span></td>
+<td><span class="tex">(1,-1,1)</span></td>
+<td><span class="tex">\mathbf v_1-\mathbf v_2+2\mathbf v_3</span></td>
+<td>the largest one</td>
+</tr>
+</tbody>
+</table>
+<p>The answer to
+<span class="tex">\mathbf v_2</span>
+might have contained some
+<span class="tex">\mathbf v_1</span>
+as well, and this would have been allowed. But the answer to
+<span class="tex">\mathbf v_1</span>
+must not contain any
+<span class="keep"><span class="tex">\mathbf v_2</span>.</span>
+The plate for the three rods is</p>
+<div class="tex-d">\begin{bmatrix}2&amp;0&amp;1\\0&amp;2&amp;-1\\0&amp;0&amp;2\end{bmatrix}</div>
+<figure>
+<img alt="Figure 3. One rod after the other. Each step finds a line, closes it, and goes on with the machine that is left." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree plates: in the first the corner 2 for the first rod is marked, in the second the remaining two by two plate with 2, 1, 0, 2, in the third the whole triangle 2 0 1, 0 2 %E2%88%921, 0 0 2%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='30' y='50' width='54' height='46' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='57' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='84' y='50' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='111' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='138' y='50' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='165' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='30' y='96' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='57' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='84' y='96' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='111' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='138' y='96' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='165' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='30' y='142' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='57' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='84' y='142' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='111' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='138' y='142' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='165' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='84' y='96' width='108' height='92' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='204' y1='119' x2='247' y2='119' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='257,119 246,123.95 246,114.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='111' y='30' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ev1%3C/text%3E%3Ctext x='111' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Efind a line%3C/text%3E%3Crect x='269' y='50' width='54' height='46' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='296' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='323' y='50' width='54' height='46' rx='4' fill='%233f7f5f' fill-opacity='0.2'/%3E%3Ctext x='350' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='377' y='50' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='404' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='269' y='96' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='296' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='323' y='96' width='54' height='46' rx='4' fill='%233f7f5f' fill-opacity='0.38'/%3E%3Ctext x='350' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='377' y='96' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='404' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='269' y='142' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='296' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='323' y='142' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='350' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='377' y='142' width='54' height='46' rx='4' fill='%23f5f1e8' fill-opacity='0.2'/%3E%3Ctext x='404' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%3C/text%3E%3Crect x='377' y='142' width='54' height='46' rx='3' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Cline x1='443' y1='119' x2='486' y2='119' stroke='%238a8a8a' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='496,119 485,123.95 485,114.05' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='350' y='30' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ev2%3C/text%3E%3Ctext x='350' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Eclose it, find the next%3C/text%3E%3Crect x='508' y='50' width='54' height='46' rx='4' fill='%232a6fbb' fill-opacity='0.38'/%3E%3Ctext x='535' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='562' y='50' width='54' height='46' rx='4' fill='%233f7f5f' fill-opacity='0.16'/%3E%3Ctext x='589' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='616' y='50' width='54' height='46' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='643' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='508' y='96' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='535' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='562' y='96' width='54' height='46' rx='4' fill='%233f7f5f' fill-opacity='0.38'/%3E%3Ctext x='589' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Crect x='616' y='96' width='54' height='46' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='643' y='125' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%921%3C/text%3E%3Crect x='508' y='142' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='535' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='562' y='142' width='54' height='46' rx='4' fill='%23e6e6e6' fill-opacity='0.9'/%3E%3Ctext x='589' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Crect x='616' y='142' width='54' height='46' rx='4' fill='%23d9730d' fill-opacity='0.38'/%3E%3Ctext x='643' y='171' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='589' y='30' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ev3%3C/text%3E%3Ctext x='589' y='222' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethe last rod%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. One rod after the other. Each
+step finds a line, closes it, and goes on with the machine that is
+left.</figcaption>
+</figure>
+<p>All numbers below the main diagonal are zeros. Such a plate is called
+<em>upper triangular</em>. It means that the answer to rod number
+<span class="tex">j</span>
+needs only the rods
+<span class="tex">1</span>
+to
+<span class="keep"><span class="tex">j</span>.</span></p>
+<p>People have a name for such a chain of cupboards. They call it a
+<strong>flag</strong>: a point, a line through the point, a plane
+through the line, and so on until the whole space is reached. If one
+draws it, one sees why. There is the foot, the pole, and the cloth on
+the pole.</p>
+<figure>
+<img alt="Figure 4. The flag for the three rods: the point 0, the line of v1, the plane of v1 and v2, and the space around it. Only a piece of the plane on one side of the line is drawn, like the cloth on a pole." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 412' width='700' height='412' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA flag in space: a point, a vertical line through it, a pale plane that contains the line, and a frame for the space%3C/title%3E%3Crect width='700' height='412' fill='%23fff'/%3E%3Cline x1='15.99' y1='397.1' x2='15.99' y2='71.5' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='15.99' y1='397.1' x2='109.6' y2='342.64' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='15.99' y1='397.1' x2='430.39' y2='397.1' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='15.99' y1='71.5' x2='109.6' y2='17.04' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='15.99' y1='71.5' x2='430.39' y2='71.5' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='109.6' y1='342.64' x2='109.6' y2='17.04' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='109.6' y1='342.64' x2='524' y2='342.64' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='109.6' y1='17.04' x2='524' y2='17.04' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='430.39' y1='397.1' x2='430.39' y2='71.5' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='430.39' y1='397.1' x2='524' y2='342.64' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='430.39' y1='71.5' x2='524' y2='17.04' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cline x1='524' y1='342.64' x2='524' y2='17.04' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 5'/%3E%3Cpolygon points='265,316 482.93,271.01 482.93,49.01 265,94' fill='%233f7f5f' fill-opacity='0.2' stroke='%233f7f5f' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cline x1='265' y1='353' x2='265' y2='64.4' stroke='%232a6fbb' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='265' y1='316' x2='265' y2='252' stroke='%232b2b2b' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='265,242 269.95,253 260.05,253' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='253' y='246' fill='%232b2b2b' text-anchor='end' font-size='17' font-weight='600'%3Ev1%3C/text%3E%3Cline x1='265' y1='316' x2='369.91' y2='294.34' stroke='%233f7f5f' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='379.7,292.32 369.93,299.39 367.93,289.7' fill='%233f7f5f' fill-opacity='1'/%3E%3Ctext x='389.7' y='310.32' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3Ev2%3C/text%3E%3Cline x1='265' y1='316' x2='329' y2='316' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='339,316 328,320.95 328,311.05' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='349' y='332' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3Ev3%3C/text%3E%3Ccircle cx='265' cy='316' r='7' fill='%232b2b2b'/%3E%3Ctext x='251' y='312' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ethe point 0%3C/text%3E%3Ctext x='251' y='138.4' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3EV1, the line%3C/text%3E%3Ctext x='353.7' y='144.32' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EV2, the plane%3C/text%3E%3Ctext x='536' y='150.24' fill='%232b2b2b' text-anchor='start' font-size='15'%3EV3, the whole space%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The flag for the three rods:
+the point 0, the line of v1, the plane of v1 and v2, and the space
+around it. Only a piece of the plane on one side of the line is drawn,
+like the cloth on a pole.</figcaption>
+</figure>
+<h2 id="what-stands-on-the-diagonal">What stands on the diagonal</h2>
+<p>A triangular plate is pleasant to read. With the block rule of tale
+4.4 the characteristic polynomial falls into one factor for each
+cupboard,
+<span class="tex">x-t</span>
+for each number
+<span class="tex">t</span>
+on the diagonal. Here all three are
+<span class="keep"><span class="tex">x-2</span>.</span>
+So on the diagonal stand the eigenvalues, each one as often as it is a
+root. The numbers above the diagonal depend on the choice of the rods.
+Had we taken
+<span class="tex">(2,0)</span>
+as the second rod of the first machine, its answer would have been
+<span class="keep"><span class="tex">(6,-2)</span>,</span>
+that is
+<span class="tex">2\mathbf v_1</span>
+and twice the rod itself, and the corner would have held a 2 instead of
+the 1. The diagonal would have been the same.</p>
+<h2 id="the-machine-that-keeps-no-line">The machine that keeps no
+line</h2>
+<p>The work was going well. Each time one finds a line, closes it, and
+goes on with a smaller machine. What could go wrong? Only one thing: at
+some step there might be no line.</p>
+<p>Alice remembered such a machine. It was the quarter turn, with
+<span class="keep"><span class="tex">(x,y)\mapsto(-y,x)</span>.</span>
+Oliver tried it on the floor and walked where the arrow of his rod
+pointed. After four beats he had been in all four directions and stood
+where he had begun. None of his lines had stayed.</p>
+<figure>
+<img alt="Figure 5. The quarter turn. Each rod is tilted by a right angle, so no line of the plane stays where it is." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA plane with a rod that stands at right angles to its old place after every beat, back at the start after four%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='174' y1='297' x2='174' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='218' y1='297' x2='218' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='262' y1='297' x2='262' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='306' y1='297' x2='306' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='394' y1='297' x2='394' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='438' y1='297' x2='438' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='482' y1='297' x2='482' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='526' y1='297' x2='526' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='297' x2='526' y2='297' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='253' x2='526' y2='253' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='209' x2='526' y2='209' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='121' x2='526' y2='121' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='77' x2='526' y2='77' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='33' x2='526' y2='33' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='174' y1='165' x2='537' y2='165' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='544,165 536,168.6 536,161.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='350' y1='297' x2='350' y2='22' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='350,15 353.6,23 346.4,23' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='350' y1='165' x2='472.51' y2='124.16' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='482,121 473.13,129.17 470,119.78' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='494' y='115' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eat the start%3C/text%3E%3Cline x1='350' y1='165' x2='309.16' y2='42.49' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='306,33 314.17,41.87 304.78,45' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='294' y='27' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ebeat 1%3C/text%3E%3Cline x1='350' y1='165' x2='227.49' y2='205.84' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='218,209 226.87,200.83 230,210.22' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='206' y='225' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3Ebeat 2%3C/text%3E%3Cline x1='350' y1='165' x2='390.84' y2='287.51' stroke='%232a6fbb' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpolygon points='394,297 385.83,288.13 395.22,285' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='406' y='313' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Ebeat 3%3C/text%3E%3Cpath d='M376.9 151.6A30 30 0 0 0 344.6 135.5' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' /%3E%3Cpath d='M336.6 138.1A30 30 0 0 0 320.5 170.4' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' /%3E%3Cpath d='M323.1 178.4A30 30 0 0 0 355.4 194.5' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' /%3E%3Cpath d='M363.4 191.9A30 30 0 0 0 379.5 159.6' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The quarter turn. Each rod is
+tilted by a right angle, so no line of the plane stays where it
+is.</figcaption>
+</figure>
+<p>Its polynomial is
+<span class="keep"><span class="tex">x^2+1</span>,</span>
+and no real number has the square
+<span class="keep"><span class="tex">-1</span>.</span>
+But the complex number
+<span class="tex">i</span>
+has it. If the dials may show complex numbers, the machine keeps a line
+after all:</p>
+<div class="tex-d">(1,-i)\ \mapsto\ (i,1)=i\cdot(1,-i)</div>
+<p>Which numbers are allowed is a question of the field, as in Chapter
+1. So the same plate may have cupboards with one field and none with
+another:</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Plate, row by row</th>
+<th>Polynomial</th>
+<th>Field</th>
+<th>Triangular plate?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="keep"><span class="tex">3\ 1</span>,</span>
+then
+<span class="tex">-1\ 1</span></td>
+<td><span class="tex">(x-2)^2</span></td>
+<td>fractions</td>
+<td>yes, with 2 and 2</td>
+</tr>
+<tr>
+<td><span class="keep"><span class="tex">0\ 2</span>,</span>
+then
+<span class="tex">1\ 0</span></td>
+<td><span class="tex">x^2-2</span></td>
+<td>fractions</td>
+<td>no, no fraction has the square 2</td>
+</tr>
+<tr>
+<td>the same</td>
+<td><span class="tex">(x-\sqrt2)(x+\sqrt2)</span></td>
+<td>real numbers</td>
+<td>yes, with
+<span class="tex">\sqrt2</span>
+and
+<span class="tex">-\sqrt2</span></td>
+</tr>
+<tr>
+<td><span class="keep"><span class="tex">0\ {-1}</span>,</span>
+then
+<span class="tex">1\ 0</span></td>
+<td><span class="tex">x^2+1</span></td>
+<td>real numbers</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the same</td>
+<td><span class="tex">(x-i)(x+i)</span></td>
+<td>complex numbers</td>
+<td>yes, with
+<span class="tex">i</span>
+and
+<span class="tex">-i</span></td>
+</tr>
+</tbody>
+</table>
+<p>When does it go well to the end? Each closed line takes one factor
+<span class="tex">x-\lambda</span>
+out of the polynomial. So if the polynomial is a product of such
+factors, the machine that is left always has one of them, and with it a
+line.</p>
+<p>With complex numbers it never goes wrong. Every polynomial of degree
+at least 1 has a root there. This is the fundamental theorem of algebra.
+We take it on trust here. The handbook gives the reason in its volume on
+vectors and complex numbers (S23, Chapter 11). A root is an eigenvalue,
+an eigenvalue has a line, and the machine that is left has a polynomial
+again.</p>
+<h2 id="a-cupboard-for-two">A cupboard for two</h2>
+<p>“But there are no complex numbers on our dials,” said Oliver. “Why
+not build a cupboard for two rods at once?”</p>
+<p>That was exactly right. For the crate machine of tale 4.3 the floor
+was such a cupboard: a plane that the machine keeps, though it keeps no
+line in it. With real numbers one never needs a larger one. To see why,
+take a complex root
+<span class="tex">a+bi</span>
+with
+<span class="tex">b\ne0</span>
+and its vector, and split the vector into its real part
+<span class="tex">\mathbf x</span>
+and its imaginary part
+<span class="keep"><span class="tex">\mathbf y</span>.</span>
+Then
+<span class="keep"><span class="tex">T(\mathbf x+i\mathbf y)=(a+bi)(\mathbf x+i\mathbf y)</span>.</span>
+The machine is real, so the real parts of the two sides are equal, and
+the imaginary parts too:</p>
+<div class="tex-d">T\mathbf x=a\mathbf x-b\mathbf y,\qquad T\mathbf y=b\mathbf x+a\mathbf y</div>
+<p>Both answers are made of
+<span class="tex">\mathbf x</span>
+and
+<span class="tex">\mathbf y</span>
+only. So the two together have a room. It is a plane. If
+<span class="tex">\mathbf x</span>
+and
+<span class="tex">\mathbf y</span>
+lay on one line, the machine would keep this line and stretch it by a
+real number, and
+<span class="tex">b</span>
+would be 0. For the crates the root is
+<span class="tex">1+i</span>
+and the vector is
+<span class="keep"><span class="tex">(1,-i,0)</span>.</span>
+Its parts are
+<span class="tex">(1,0,0)</span>
+and
+<span class="keep"><span class="tex">(0,-1,0)</span>,</span>
+and they span the floor. We had crawled over it with chalk, and here it
+comes out of a root.</p>
+<p>Then one closes this cupboard too and goes on. So every real machine
+can be stored in nested cupboards, if each step may bring one rod or
+two.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. How a machine with real numbers gets its cupboards. After each round one asks the smaller machine that is left. If the answer was always yes, the plate is a triangle." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe question whether there is a real root, with two exits: yes leads to a line, no to a plane; both lead to the box close it, from there one arrow goes back to the question and one to the end, all rods stored%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='8' y='112' width='138' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='77' y='140' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA real root?%3C/text%3E%3Ctext x='77' y='162' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eof the polynomial%3C/text%3E%3Crect x='194' y='64' width='168' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='278' y='92' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA line%3C/text%3E%3Ctext x='278' y='114' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea cupboard for one rod%3C/text%3E%3Crect x='194' y='160' width='168' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='278' y='188' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA plane%3C/text%3E%3Ctext x='278' y='210' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea cupboard for two rods%3C/text%3E%3Crect x='396' y='112' width='126' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='459' y='140' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EClose it%3C/text%3E%3Ctext x='459' y='162' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eit counts no more%3C/text%3E%3Crect x='566' y='112' width='126' height='66' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='629' y='140' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAll stored%3C/text%3E%3Ctext x='629' y='162' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eonly yes: triangle%3C/text%3E%3Cline x1='150' y1='133' x2='181.81' y2='110.73' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='190,105 183.83,115.36 178.15,107.25' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='166' y='109' fill='%232a6fbb' text-anchor='end' font-size='15' font-weight='600'%3Eyes%3C/text%3E%3Cline x1='366' y1='105' x2='384.93' y2='123.93' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,131 380.72,126.72 387.72,119.72' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='150' y1='157' x2='181.81' y2='179.27' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='190,185 178.15,182.75 183.83,174.64' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='166' y='193' fill='%23d9730d' text-anchor='end' font-size='15' font-weight='600'%3Eno%3C/text%3E%3Cline x1='366' y1='185' x2='384.93' y2='166.07' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='392,159 387.72,170.28 380.72,163.28' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='526' y1='145' x2='552' y2='145' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='562,145 551,149.95 551,140.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='459' y1='108' x2='459' y2='34' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='459' y1='34' x2='77' y2='34' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='77' y1='34' x2='77' y2='98' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='77,108 72.05,97 81.95,97' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='268' y='24' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ego on with the smaller machine%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. How a machine with real numbers
+gets its cupboards. After each round one asks the smaller machine that
+is left. If the answer was always yes, the plate is a
+triangle.</figcaption>
+</figure>
+<p>In the evening the carrier came back for his gloves and found only
+one of them. He offered to put the cupboards side by side. Oliver told
+him to leave them as they were. Dunmirra had already turned to the next
+piece of paper, an order for a second machine to stand beside the first,
+on the same floor and for the same rods. Does it need its own cupboards?
+Or can two machines share one set?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let
+<span class="tex">T</span>
+be an operator on a space
+<span class="tex">V</span>
+over
+<span class="tex">F</span>
+with
+<span class="keep"><span class="tex">1\le\dim V=n&lt;\infty</span>.</span></p>
+<p>A <strong>flag</strong> is a chain
+<span class="tex">\{\mathbf 0\}=V_0\subset V_1\subset\cdots\subset V_n=V</span>
+with
+<span class="keep"><span class="tex">\dim V_j=j</span>.</span>
+Every basis
+<span class="tex">\mathbf v_1,\dots,\mathbf v_n</span>
+gives one, with
+<span class="tex">V_j</span>
+the span of the first
+<span class="tex">j</span>
+vectors.</p>
+<p>The matrix of
+<span class="tex">T</span>
+in this basis is upper triangular if and only if every
+<span class="tex">V_j</span>
+is invariant.</p>
+<p><strong>Triangularization.</strong> There is such a basis if and only
+if the characteristic polynomial of
+<span class="tex">T</span>
+is a product of factors
+<span class="tex">x-\lambda</span>
+with all
+<span class="tex">\lambda</span>
+in
+<span class="keep"><span class="tex">F</span>.</span>
+Over
+<span class="tex">\mathbb C</span>
+there always is one. On the diagonal stand the eigenvalues, each as
+often as it is a root of the polynomial.</p>
+<p><strong>Real operators.</strong> If
+<span class="keep"><span class="tex">F=\mathbb R</span>,</span>
+there is always a chain
+<span class="tex">\{\mathbf 0\}=U_0\subset U_1\subset\cdots\subset U_k=V</span>
+of invariant subspaces in which each dimension is 1 or 2 larger than the
+one before. So
+<span class="tex">T</span>
+has an invariant subspace of dimension 1 or 2.</p>
+</blockquote>
+<p>The sign
+<span class="tex">\subset</span>
+says that each space lies in the next.
+<span class="tex">V_j</span>
+is cupboard number
+<span class="tex">j</span>
+with all smaller ones in it. The letter
+<span class="tex">F</span>
+stands for the field, the numbers that may appear on the dials.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flag</td>
+<td>Cupboards one inside the other</td>
+<td>To store a machine that has too few lines</td>
+</tr>
+<tr>
+<td>Upper triangular</td>
+<td>A rod borrows only from the rods before it</td>
+<td>To read a flag from the plate</td>
+</tr>
+<tr>
+<td>One rod after the other</td>
+<td>Find a line, close it, go on</td>
+<td>To build a triangular plate</td>
+</tr>
+<tr>
+<td>Diagonal</td>
+<td>One eigenvalue for each cupboard</td>
+<td>To read all eigenvalues at once</td>
+</tr>
+<tr>
+<td>Field</td>
+<td>The quarter turn needs
+<span class="tex">i</span></td>
+<td>To know whether there is a line at each step</td>
+</tr>
+<tr>
+<td>Dimension 1 or 2</td>
+<td>A cupboard for two rods</td>
+<td>The substitute for real numbers</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A plate has the rows
+<span class="tex">4\ {-1}</span>
+and
+<span class="keep"><span class="tex">1\ 2</span>.</span>
+Find the only line that this machine keeps, and a triangular plate.</li>
+<li>The polished machine of tale 4.4, with the rows
+<span class="tex">2\ 1</span>
+and
+<span class="keep"><span class="tex">1\ 2</span>,</span>
+has the lines along
+<span class="tex">(1,1)</span>
+and
+<span class="keep"><span class="tex">(1,-1)</span>.</span>
+Begin with
+<span class="tex">(1,-1)</span>
+and take
+<span class="tex">(0,1)</span>
+as the second rod. What stands on the diagonal? What changes if one
+begins with
+<span class="keep"><span class="tex">(1,1)</span>?</span></li>
+<li>A triangular plate has the rows
+<span class="keep"><span class="tex">5\ 7\ 9</span>,</span>
+then
+<span class="keep"><span class="tex">0\ {-1}\ 4</span>,</span>
+then
+<span class="keep"><span class="tex">0\ 0\ 5</span>.</span>
+Find the eigenvalues, the determinant and the trace without a long
+calculation.</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The polynomial is
+<span class="keep"><span class="tex">(x-4)(x-2)+1=(x-3)^2</span>.</span>
+The line is along
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+which goes to
+<span class="keep"><span class="tex">(3,3)</span>.</span>
+With
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+which goes to
+<span class="keep"><span class="tex">(4,1)=(1,1)+3\cdot(1,0)</span>,</span>
+the plate has the rows
+<span class="tex">3\ 1</span>
+and
+<span class="keep"><span class="tex">0\ 3</span>.</span></li>
+<li><span class="tex">(1,-1)</span>
+stays, and
+<span class="tex">(0,1)</span>
+goes to
+<span class="keep"><span class="tex">(1,2)=(1,-1)+3\cdot(0,1)</span>.</span>
+On the diagonal stands 1, then 3. If one begins with
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+it is 3, then 1. The order may be chosen.</li>
+<li>The eigenvalues are 5, with multiplicity 2, and
+<span class="keep"><span class="tex">-1</span>.</span>
+The determinant is
+<span class="keep"><span class="tex">5\cdot(-1)\cdot5=-25</span>,</span>
+and the trace is
+<span class="keep"><span class="tex">5-1+5=9</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Opera glasses.</strong> Over the complex numbers one can even
+choose the rods of a triangular plate at right angles to each other.
+This form is named after Issai Schur, whose paper on the roots of linear
+substitutions appeared in the Mathematische Annalen in 1909. Later he
+taught in Berlin. About 400 students came to one of his lectures, and
+one who had to sit at the back used opera glasses to see the board. In
+1935 he was dismissed, after the National Socialists had come to
+power.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Issai Schur”, MacTutor,
+University of St Andrews.</p>
+</div>
+<p><strong>A village under the lake.</strong> Vera Kublanovskaya was
+born in Krokino, a fishing village on Lake Beloye in Russia. Her parents
+lived by fishing and farming. In the years 1960 to 1962 she published
+three papers about a method that brings a matrix nearer to triangular
+form in many small steps. John Francis in England worked on it in the
+same years. Under the name QR algorithm it became the most popular
+method for finding all eigenvalues of a full matrix. The village no
+longer exists: the level of the lake was raised.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, “Vera Nikolaevna
+Kublanovskaya”, MacTutor, University of St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/04-04/">← 4.4 A Corner Full of Zeros</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/04-06/">4.6 The Lever and the Crank →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

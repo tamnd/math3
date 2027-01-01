@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidying with Recipes: Math 3.0 Tales</title>
+<meta name="description" content="Tidying with Recipes, a tale of Math 3.0. The Invisible Dimensions, chapter 7: Two Plates on an Iron Door.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/07-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/07-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/07-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/07-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/07-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 7. Two Plates on an Iron Door</p>
+<h1>Tidying with Recipes</h1>
+</header>
+<div class="motto">
+<p>A tidy desk is a desk whose drawers one must not open.</p>
+<p>A head clerk, standing in front of the drawers</p>
+</div>
+<p>“Nothing that you cannot undo,” said the pattern maker, and handed
+Oliver the sponge. On the slate behind her bench stood a table of four
+numbers,
+<span class="tex">2</span>
+and
+<span class="tex">4</span>
+in the first row,
+<span class="tex">6</span>
+and
+<span class="tex">8</span>
+in the second. She wanted it tidied. A tidy table has zeros everywhere,
+except down the diagonal. Oliver looked at the sponge, looked at the
+table, and wiped the whole slate clean. Zeros everywhere, he said, and
+in no time. The pattern maker asked him to bring back the old numbers.
+He could not remember them.</p>
+<p>So she wrote them up again and kept the sponge. What is left of a
+table when one has tidied it as far as one can and has lost nothing?</p>
+<h2 id="three-moves-with-a-way-back">Three moves with a way back</h2>
+<p>She allowed three moves. One may exchange two rows. One may change
+the sign of a row. And one may add a whole multiple of one row to
+another. The same three hold for columns. Each of them has a way back of
+the same kind.</p>
+<table>
+<thead>
+<tr>
+<th>Move</th>
+<th>Way back</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exchange two rows</td>
+<td>Exchange them again</td>
+</tr>
+<tr>
+<td>Change the sign of a row</td>
+<td>Change it again</td>
+</tr>
+<tr>
+<td>Add
+<span class="tex">5</span>
+times row 1 to row 2</td>
+<td>Subtract
+<span class="tex">5</span>
+times row 1 from row 2</td>
+</tr>
+</tbody>
+</table>
+<p>May one halve a row? A move must be possible in each table, and
+halving is not: the row
+<span class="tex">3,5</span>
+would leave the whole numbers. So halving is no move. Doubling would
+need halving as its way back, so it is no move either.</p>
+<p>Oliver began. The
+<span class="tex">6</span>
+is three times the
+<span class="tex">2</span>
+above it, so he subtracted three times row 1 from row 2. Then the
+<span class="tex">4</span>
+is two times the
+<span class="tex">2</span>
+beside it, so he subtracted two times column 1 from column 2:</p>
+<div class="tex-d">\begin{pmatrix}2&amp;4\\6&amp;8\end{pmatrix}\to\begin{pmatrix}2&amp;4\\0&amp;-4\end{pmatrix}\to\begin{pmatrix}2&amp;0\\0&amp;-4\end{pmatrix}</div>
+<p>With a change of sign,
+<span class="tex">2</span>
+and
+<span class="tex">4</span>
+are left. And nothing was lost: with two times column 1 added to column
+2 again, and then three times row 1 to row 2, the old slate is back.</p>
+<figure>
+<img alt="Figure 1. Two moves clear the slate, and the same two moves backwards bring everything back." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 240' width='700' height='240' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe table 2, 4, 6, 8 becomes 2, 0, 0, %E2%88%924 in two moves, with arrows forwards above and backwards below%3C/title%3E%3Crect width='700' height='240' fill='%23fff'/%3E%3Crect x='30' y='80' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='53' y='107' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='81' y='80' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='104' y='107' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='30' y='127' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='53' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='81' y='127' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='104' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E8%3C/text%3E%3Cpath d='M30 75H23V174H30' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M127 75H134V174H127' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='300' y='80' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='323' y='107' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='351' y='80' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='374' y='107' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='300' y='127' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='323' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='351' y='127' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='374' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%924%3C/text%3E%3Cpath d='M300 75H293V174H300' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M397 75H404V174H397' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='570' y='80' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='593' y='107' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='621' y='80' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='644' y='107' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='570' y='127' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='593' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='621' y='127' width='46' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='644' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%924%3C/text%3E%3Cpath d='M570 75H563V174H570' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M667 75H674V174H667' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='140' y1='104' x2='272' y2='104' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='282,104 271,108.95 271,99.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='282' y1='142' x2='150' y2='142' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='140,142 151,137.05 151,146.95' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='210' y='68' fill='%232a6fbb' text-anchor='middle' font-size='15' font-weight='600'%3Erow 2 minus%3C/text%3E%3Ctext x='210' y='168' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Erow 2 plus%3C/text%3E%3Ctext x='210' y='88' fill='%232a6fbb' text-anchor='middle' font-size='15' font-weight='600'%3E3 times row 1%3C/text%3E%3Ctext x='210' y='188' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3E3 times row 1%3C/text%3E%3Cline x1='410' y1='104' x2='542' y2='104' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='552,104 541,108.95 541,99.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='552' y1='142' x2='420' y2='142' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='410,142 421,137.05 421,146.95' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='480' y='68' fill='%232a6fbb' text-anchor='middle' font-size='15' font-weight='600'%3Ecolumn 2 minus%3C/text%3E%3Ctext x='480' y='168' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ecolumn 2 plus%3C/text%3E%3Ctext x='480' y='88' fill='%232a6fbb' text-anchor='middle' font-size='15' font-weight='600'%3E2 times column 1%3C/text%3E%3Ctext x='480' y='188' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3E2 times column 1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Two moves clear the slate, and
+the same two moves backwards bring everything back.</figcaption>
+</figure>
+<h2 id="tidy-enough">Tidy enough?</h2>
+<p>The next table had
+<span class="tex">2</span>
+and
+<span class="tex">3</span>
+on the diagonal and zeros beside them. Oliver put down the chalk. This
+one had been tidied before he came, he said.</p>
+<p>The pattern maker turned the chalk round and gave it back to him. In
+a really tidy table each number on the diagonal divides the next one,
+and
+<span class="tex">2</span>
+does not divide
+<span class="keep"><span class="tex">3</span>.</span>
+So he had to make a mess first and add row 2 to row 1:</p>
+<div class="tex-d">\begin{gathered}\begin{pmatrix}2&amp;0\\0&amp;3\end{pmatrix}\to\begin{pmatrix}2&amp;3\\0&amp;3\end{pmatrix}\to\begin{pmatrix}2&amp;1\\0&amp;3\end{pmatrix}\\[4pt]\to\begin{pmatrix}1&amp;2\\3&amp;0\end{pmatrix}\to\begin{pmatrix}1&amp;2\\0&amp;-6\end{pmatrix}\to\begin{pmatrix}1&amp;0\\0&amp;-6\end{pmatrix}\end{gathered}</div>
+<p>After the mess, he subtracted column 1 from column 2, and a
+<span class="tex">1</span>
+appeared. He exchanged the columns to bring it into the corner, and with
+a
+<span class="tex">1</span>
+in the corner the rest can be cleared. What is left is
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">6</span>.</span></p>
+<figure>
+<img alt="Figure 2. The number in the corner gets smaller, from 2 to 1. Then it divides everything." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix tables from 2, 0, 0, 3 to 1, 0, 0, %E2%88%926, with the corner marked: 2, 2, 2, 1, 1, 1%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='70' y='46' width='48' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='94' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='123' y='46' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='147' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='70' y='93' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='94' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='123' y='93' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='147' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M70 41H63V140H70' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M171 41H178V140H171' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='186' y1='88' x2='266' y2='88' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='276,88 265,92.95 265,83.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='118' y='158' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe corner: 2%3C/text%3E%3Crect x='300' y='46' width='48' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='324' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='353' y='46' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='377' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='300' y='93' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='324' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='353' y='93' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='377' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M300 41H293V140H300' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M401 41H408V140H401' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='416' y1='88' x2='496' y2='88' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='506,88 495,92.95 495,83.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='348' y='158' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe corner: 2%3C/text%3E%3Crect x='530' y='46' width='48' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='554' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='583' y='46' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='607' y='73' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='530' y='93' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='554' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='583' y='93' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='607' y='120' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M530 41H523V140H530' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M631 41H638V140H631' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='578' y='158' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe corner: 2%3C/text%3E%3Crect x='70' y='196' width='48' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='94' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='123' y='196' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='147' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='70' y='243' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='94' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='123' y='243' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='147' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cpath d='M70 191H63V290H70' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M171 191H178V290H171' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='186' y1='238' x2='266' y2='238' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='276,238 265,242.95 265,233.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='118' y='308' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe corner: 1%3C/text%3E%3Crect x='300' y='196' width='48' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='324' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='353' y='196' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='377' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='300' y='243' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='324' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='353' y='243' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='377' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%926%3C/text%3E%3Cpath d='M300 191H293V290H300' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M401 191H408V290H401' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='416' y1='238' x2='496' y2='238' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='506,238 495,242.95 495,233.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='348' y='308' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe corner: 1%3C/text%3E%3Crect x='530' y='196' width='48' height='42' rx='4' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='554' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='583' y='196' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='607' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='530' y='243' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='554' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='583' y='243' width='48' height='42' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='607' y='270' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%926%3C/text%3E%3Cpath d='M530 191H523V290H530' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M631 191H638V290H631' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='578' y='308' fill='%23d9730d' text-anchor='middle' font-size='15' font-weight='600'%3Ethe corner: 1%3C/text%3E%3Ctext x='231' y='66' fill='%232a6fbb' text-anchor='middle' font-size='13'%3Erow 1 plus%3C/text%3E%3Ctext x='231' y='108' fill='%232a6fbb' text-anchor='middle' font-size='12'%3Erow 2%3C/text%3E%3Ctext x='461' y='66' fill='%232a6fbb' text-anchor='middle' font-size='13'%3Ecolumn 2 minus%3C/text%3E%3Ctext x='461' y='108' fill='%232a6fbb' text-anchor='middle' font-size='12'%3Ecolumn 1%3C/text%3E%3Ctext x='231' y='216' fill='%232a6fbb' text-anchor='middle' font-size='13'%3Erow 2 minus%3C/text%3E%3Ctext x='231' y='258' fill='%232a6fbb' text-anchor='middle' font-size='12'%3E3 times row 1%3C/text%3E%3Ctext x='461' y='216' fill='%232a6fbb' text-anchor='middle' font-size='13'%3Ecolumn 2 minus%3C/text%3E%3Ctext x='461' y='258' fill='%232a6fbb' text-anchor='middle' font-size='12'%3E2 times column 1%3C/text%3E%3Ctext x='463' y='168' fill='%232a6fbb' text-anchor='middle' font-size='13'%3Eexchange the columns%3C/text%3E%3Ctext x='348' y='30' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Efirst a mess%3C/text%3E%3Cpath d='M642 88H676V174H20V238H46' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cpolygon points='58,238 44,231 44,245' fill='%232b2b2b' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The number in the corner gets
+smaller, from 2 to 1. Then it divides everything.</figcaption>
+</figure>
+<p>This is a way that works for each table. Bring the smallest number
+that is not
+<span class="tex">0</span>
+into the corner. Divide the others in its row and its column by it, and
+subtract the multiples. If a remainder is left, it is smaller than the
+number in the corner and takes its place. If the corner does not divide
+some number further inside, add that row to the first one and go on. The
+number in the corner gets smaller each time, and whole numbers above
+<span class="tex">0</span>
+cannot do that for ever. When it divides everything, one goes on with
+the smaller table that is left.</p>
+<p>A diagonal in which each number divides the next is called the
+<strong>Smith normal form</strong> of the table.</p>
+<h2 id="back-to-back">Back to back</h2>
+<p>Oliver was sure that two people who tidy the same table end with two
+different tables. So the pattern maker gave the same table to him and to
+Alice, sat them back to back, and told them not to peep.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Alice</th>
+<th></th>
+<th>Oliver</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>start</td>
+<td><span class="tex">2,6 \,/\, 4,2</span></td>
+<td>start</td>
+<td><span class="tex">2,6 \,/\, 4,2</span></td>
+</tr>
+<tr>
+<td>row 2 minus 2 times row 1</td>
+<td><span class="tex">2,6 \,/\, 0,-10</span></td>
+<td>exchange columns</td>
+<td><span class="tex">6,2 \,/\, 2,4</span></td>
+</tr>
+<tr>
+<td>column 2 minus 3 times column 1</td>
+<td><span class="tex">2,0 \,/\, 0,-10</span></td>
+<td>row 1 minus 3 times row 2</td>
+<td><span class="tex">0,-10 \,/\, 2,4</span></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>exchange rows</td>
+<td><span class="tex">2,4 \,/\, 0,-10</span></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>column 2 minus 2 times column 1</td>
+<td><span class="tex">2,0 \,/\, 0,-10</span></td>
+</tr>
+</tbody>
+</table>
+<p>Alice needed two moves, Oliver four, and both ended with
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">10</span>.</span>
+They could not have ended otherwise. Every number at the start can be
+divided by
+<span class="keep"><span class="tex">2</span>.</span>
+Whatever one adds or exchanges, that stays so, and because of the ways
+back nothing can creep in either. So the greatest common divisor of all
+the numbers is
+<span class="tex">2</span>
+before each move and after it, and at the end it stands in the corner.
+The determinant does not change with these moves, except for its sign.
+At the start it is
+<span class="keep"><span class="tex">2\cdot2-6\cdot4=-20</span>,</span>
+so at the end the second number must be
+<span class="keep"><span class="tex">20:2=10</span>.</span></p>
+<figure>
+<img alt="Figure 3. Two ways through the same mess. The divisor 2 and the size 20 of the determinant go along on each of them." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EAbove the three tables of Alice, below the five tables of Oliver, both from 2, 6, 4, 2 to 2, 0, 0, %E2%88%9210%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Ctext x='20' y='86' fill='%232a6fbb' text-anchor='start' font-size='17' font-weight='600'%3EAlice%3C/text%3E%3Crect x='108' y='40' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='127' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='151' y='40' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='170' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='108' y='83' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='127' y='108' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='151' y='83' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='170' y='108' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M108.0 35H101.0V126H108.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M189.0 35H196.0V126H189.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='335' y='40' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='354' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='378' y='40' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='397' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='335' y='83' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='354' y='108' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='378' y='83' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='397' y='108' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9210%3C/text%3E%3Cpath d='M335.0 35H328.0V126H335.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M416.0 35H423.0V126H416.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='198' y1='78' x2='315' y2='78' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='323,78 314,82.05 314,73.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='562' y='40' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='581' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='605' y='40' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='624' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='562' y='83' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='581' y='108' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='605' y='83' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='624' y='108' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9210%3C/text%3E%3Cpath d='M562.0 35H555.0V126H562.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M643.0 35H650.0V126H643.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='425' y1='78' x2='542' y2='78' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='550,78 541,82.05 541,73.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='20' y='236' fill='%23d9730d' text-anchor='start' font-size='17' font-weight='600'%3EOliver%3C/text%3E%3Crect x='108' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='127' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='151' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='170' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='108' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='127' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='151' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='170' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Cpath d='M108.0 185H101.0V276H108.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M189.0 185H196.0V276H189.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='221.5' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='240.5' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='264.5' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='283.5' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='221.5' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='240.5' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='264.5' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='283.5' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M221.5 185H214.5V276H221.5' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M302.5 185H309.5V276H302.5' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='198' y1='228' x2='203.6' y2='228' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='209.5,228 202.6,231.1 202.6,224.9' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='335' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='354' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='378' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='397' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9210%3C/text%3E%3Crect x='335' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='354' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='378' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='397' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Cpath d='M335.0 185H328.0V276H335.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M416.0 185H423.0V276H416.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='311.5' y1='228' x2='317.1' y2='228' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='323,228 316.1,231.1 316.1,224.9' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='448.5' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='467.5' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='491.5' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='510.5' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='448.5' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='467.5' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='491.5' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='510.5' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9210%3C/text%3E%3Cpath d='M448.5 185H441.5V276H448.5' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M529.5 185H536.5V276H529.5' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='425' y1='228' x2='430.6' y2='228' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='436.5,228 429.6,231.1 429.6,224.9' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='562' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='581' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='605' y='190' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='624' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='562' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='581' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='605' y='233' width='38' height='38' rx='4' fill='none' fill-opacity='1'/%3E%3Ctext x='624' y='258' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%9210%3C/text%3E%3Cpath d='M562.0 185H555.0V276H562.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M643.0 185H650.0V276H643.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='538.5' y1='228' x2='544.1' y2='228' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='550,228 543.1,231.1 543.1,224.9' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='600' y='168' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Eleft: 2 and 10%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Two ways through the same mess.
+The divisor 2 and the size 20 of the determinant go along on each of
+them.</figcaption>
+</figure>
+<p>For larger tables one also takes the small determinants of each size
+in between. They are called minors. Take
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+and
+<span class="tex">6</span>
+on a diagonal. The numbers have the greatest common divisor
+<span class="keep"><span class="tex">1</span>.</span>
+The determinants of two rows and two columns are
+<span class="tex">0</span>
+or
+<span class="keep"><span class="tex">6</span>,</span>
+<span class="keep"><span class="tex">12</span>,</span>
+<span class="tex">18</span>
+up to the sign, and their greatest common divisor is
+<span class="keep"><span class="tex">6</span>.</span>
+The whole determinant is
+<span class="keep"><span class="tex">36</span>.</span>
+These three numbers,
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">6</span>
+and
+<span class="keep"><span class="tex">36</span>,</span>
+stay the same under each move. So the tidy table can only be
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">6:1=6</span>
+and
+<span class="keep"><span class="tex">36:6=6</span>.</span>
+Whoever tidies, the result is the same.</p>
+<div class="verse">
+<p><strong>Back to Back</strong></p>
+<div class="line-block">She took two moves, and he took four,<br>
+They never turned a head.<br>
+“I have a two.” “And what is more?”<br>
+“A ten.” “The same,” she said.<br>
+<br>
+For what divides the lot of them<br>
+Divides them till the end.<br>
+You may go left, you may go right,<br>
+It comes with you, my friend.</div>
+</div>
+<h2 id="an-order-that-delivers-nothing">An order that delivers
+nothing</h2>
+<p>Now to the machines. For the machine with the plate
+<span class="tex">A</span>
+the pattern maker writes another table on the slate,
+<span class="keep"><span class="tex">xI-A</span>.</span>
+In Chapter 5 we took its determinant. Here it is a list of orders.</p>
+<p>Take
+<span class="keep"><span class="tex">A=\begin{pmatrix}2&amp;0\\0&amp;3\end{pmatrix}</span>,</span>
+and let
+<span class="tex">x</span>
+be one beat, as on the slips of 7.1. Knock 1 is the arrow
+<span class="tex">(1,0)</span>
+of dial 1, knock 2 is the arrow
+<span class="tex">(0,1)</span>
+of dial 2. A beat doubles knock 1. So the order
+<span class="tex">x-2</span>
+for knock 1 delivers nothing. For knock 2 it is
+<span class="keep"><span class="tex">x-3</span>.</span>
+Each column of
+<span class="tex">xI-A</span>
+is such an order, and each row belongs to a knock. In the machine with
+the plate
+<span class="tex">\begin{pmatrix}2&amp;1\\0&amp;2\end{pmatrix}</span>
+the beat makes
+<span class="tex">(1,2)</span>
+out of knock 2. Its second column reads: a beat of knock 2, minus
+<span class="tex">2</span>
+copies of knock 2, minus
+<span class="tex">1</span>
+copy of knock 1.</p>
+<figure>
+<img alt="Figure 4. The table xI − A for the plate with the rows 2, 1 and 0, 2. Rows are knocks, and each column is an order with an empty parcel." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe table x %E2%88%92 2, %E2%88%921, 0, x %E2%88%92 2 with a knock beside each row and an order below each column%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Crect x='300' y='60' width='100' height='60' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='350' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 2%3C/text%3E%3Crect x='405' y='60' width='100' height='60' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='455' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%921%3C/text%3E%3Crect x='300' y='125' width='100' height='60' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='405' y='125' width='100' height='60' rx='4' fill='%23d9730d' fill-opacity='0.28'/%3E%3Ctext x='455' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 2%3C/text%3E%3Cpath d='M300 55H293V190H300' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M505 55H512V190H505' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='278' y='96' fill='%232b2b2b' text-anchor='end' font-size='16'%3Eknock 1%3C/text%3E%3Ctext x='278' y='156' fill='%232b2b2b' text-anchor='end' font-size='16'%3Eknock 2%3C/text%3E%3Ctext x='350' y='42' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3Eorder 1%3C/text%3E%3Ctext x='450' y='42' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Eorder 2%3C/text%3E%3Cpath d='M350 188V222H306' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2' /%3E%3Ctext x='298' y='227' fill='%232a6fbb' text-anchor='end' font-size='16'%3Ea beat, minus 2 copies: nothing%3C/text%3E%3Cpath d='M450 188V226' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2' /%3E%3Ctext x='450' y='252' fill='%23d9730d' text-anchor='middle' font-size='16'%3Ea beat of knock 2, minus 2 copies,%3C/text%3E%3Ctext x='450' y='276' fill='%23d9730d' text-anchor='middle' font-size='16'%3Eminus 1 copy of knock 1: nothing%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The table xI − A for the plate
+with the rows 2, 1 and 0, 2. Rows are knocks, and each column is an
+order with an empty parcel.</figcaption>
+</figure>
+<p>Are there other orders that deliver nothing? Only those that one can
+put together from the columns. For the columns say what each beat is
+worth: a beat of knock 1 is
+<span class="tex">2</span>
+copies of it, a beat of knock 2 is
+<span class="tex">3</span>
+copies. So with multiples of the columns each order can be freed of its
+beats. What is left is
+<span class="tex">c_1</span>
+copies of knock 1 and
+<span class="tex">c_2</span>
+copies of knock 2, without any beat. They deliver
+<span class="keep"><span class="tex">(c_1,c_2)</span>,</span>
+and that is nothing only if both numbers are
+<span class="keep"><span class="tex">0</span>.</span>
+The same works for each plate. The columns give <strong>all</strong>
+empty orders.</p>
+<h2 id="the-knocks-change-too">The knocks change too</h2>
+<p>A move on the columns makes new empty orders out of old ones, and
+with the way back no order is lost. The knocks stay as they are.</p>
+<p>A move on the rows is different. Take an order with
+<span class="tex">5</span>
+copies of knock 1 and
+<span class="tex">4</span>
+copies of knock 2. It delivers
+<span class="keep"><span class="tex">(5,4)</span>.</span>
+Now add row 2 to row 1. The order reads
+<span class="tex">9</span>
+and
+<span class="keep"><span class="tex">4</span>,</span>
+and it should still deliver
+<span class="keep"><span class="tex">(5,4)</span>.</span>
+So knock 2 has to change, from
+<span class="tex">(0,1)</span>
+to
+<span class="keep"><span class="tex">(-1,1)</span>:</span></p>
+<div class="tex-d">9\cdot(1,0)+4\cdot(-1,1)=(5,4)</div>
+<p>What row 1 has too much, knock 2 takes away again. The rule is: if
+row 2 is added to row 1, knock 1 is subtracted from knock 2.</p>
+<p>The moves are the old ones, with recipes in the place of whole
+numbers. The “smaller” remainder is now the one of lower degree. A row
+may be multiplied by a number that is not
+<span class="keep"><span class="tex">0</span>,</span>
+since one can divide by it again, but not by
+<span class="keep"><span class="tex">x</span>.</span>
+The table for
+<span class="tex">2</span>
+and
+<span class="tex">3</span>
+goes the same way as the numbers
+<span class="tex">2</span>
+and
+<span class="tex">3</span>
+did:</p>
+<div class="tex-d">\begin{gathered}\begin{pmatrix}x-2&amp;0\\0&amp;x-3\end{pmatrix}\to\begin{pmatrix}x-2&amp;x-3\\0&amp;x-3\end{pmatrix}\to\begin{pmatrix}x-2&amp;-1\\0&amp;x-3\end{pmatrix}\\[4pt]\to\begin{pmatrix}-1&amp;x-2\\x-3&amp;0\end{pmatrix}\to\begin{pmatrix}-1&amp;0\\0&amp;(x-2)(x-3)\end{pmatrix}\end{gathered}</div>
+<p>In the last step two moves are made at once. After a change of sign,
+<span class="tex">1</span>
+and
+<span class="tex">(x-2)(x-3)</span>
+are left.</p>
+<p>Now follow the knocks. The first move added row 2 to row 1, so knock
+2 is
+<span class="tex">(-1,1)</span>
+from then on. The last step added
+<span class="tex">x-3</span>
+times row 1 to row 2. So knock 1 loses
+<span class="tex">x-3</span>
+times knock 2. A beat makes
+<span class="tex">(-2,3)</span>
+out of
+<span class="keep"><span class="tex">(-1,1)</span>,</span>
+and minus
+<span class="tex">3</span>
+copies of
+<span class="tex">(-1,1)</span>
+this is
+<span class="keep"><span class="tex">(1,0)</span>.</span>
+Knock 1 was
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+and
+<span class="tex">(1,0)-(1,0)</span>
+is nothing.</p>
+<figure>
+<img alt="Figure 5. The knocks stand beside their rows. Both row moves change a knock, and at the end knock 1 is nothing. The column moves in between change no knock." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 430' width='700' height='430' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree tables of recipes with the knocks beside their rows: first (1, 0) and (0, 1), then (1, 0) and (%E2%88%921, 1), at the end (0, 0) and (%E2%88%921, 1)%3C/title%3E%3Crect width='700' height='430' fill='%23fff'/%3E%3Ctext x='96' y='26' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Eknocks%3C/text%3E%3Ctext x='96' y='67' fill='%23d9730d' text-anchor='middle' font-size='17' font-weight='600'%3E(1, 0)%3C/text%3E%3Ctext x='96' y='109' fill='%23d9730d' text-anchor='middle' font-size='17' font-weight='600'%3E(0, 1)%3C/text%3E%3Crect x='160' y='40' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='195' y='67' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 2%3C/text%3E%3Crect x='235' y='40' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='270' y='67' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='160' y='87' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='195' y='114' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='235' y='87' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='270' y='114' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 3%3C/text%3E%3Cpath d='M160 35H153V134H160' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M305 35H312V134H305' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='230' y1='132' x2='230' y2='162' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='230,172 225.05,161 234.95,161' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='250' y='148' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3Erow 2 is added to row 1:%3C/text%3E%3Ctext x='250' y='169' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3Eknock 1 is subtracted from knock 2%3C/text%3E%3Ctext x='96' y='207' fill='%23d9730d' text-anchor='middle' font-size='17' font-weight='600'%3E(1, 0)%3C/text%3E%3Crect x='58' y='226' width='76' height='34' rx='6' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='96' y='249' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E(%E2%88%921, 1)%3C/text%3E%3Crect x='160' y='180' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='195' y='207' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 2%3C/text%3E%3Crect x='235' y='180' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='270' y='207' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 3%3C/text%3E%3Crect x='160' y='227' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='195' y='254' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='235' y='227' width='70' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='270' y='254' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ex %E2%88%92 3%3C/text%3E%3Cpath d='M160 175H153V274H160' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M305 175H312V274H305' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='230' y1='272' x2='230' y2='302' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='230,312 225.05,301 234.95,301' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='250' y='288' fill='%232a6fbb' text-anchor='start' font-size='15' font-weight='600'%3E(x %E2%88%92 3) times row 1 is added to row 2:%3C/text%3E%3Ctext x='250' y='309' fill='%23d9730d' text-anchor='start' font-size='15' font-weight='600'%3E(x %E2%88%92 3) times knock 2 is subtracted from knock 1%3C/text%3E%3Crect x='58' y='324' width='76' height='34' rx='6' fill='%23d9730d' fill-opacity='0.35'/%3E%3Ctext x='96' y='347' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E(0, 0)%3C/text%3E%3Ctext x='96' y='389' fill='%23d9730d' text-anchor='middle' font-size='17' font-weight='600'%3E(%E2%88%921, 1)%3C/text%3E%3Crect x='160' y='320' width='118' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='219' y='347' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='283' y='320' width='118' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='342' y='347' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='160' y='367' width='118' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='219' y='394' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='283' y='367' width='118' height='42' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='342' y='394' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(x %E2%88%92 2)(x %E2%88%92 3)%3C/text%3E%3Cpath d='M160 315H153V414H160' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M401 315H408V414H401' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The knocks stand beside their
+rows. Both row moves change a knock, and at the end knock 1 is nothing.
+The column moves in between change no knock.</figcaption>
+</figure>
+<p>The tidy list says the same. Its first order is
+<span class="tex">1</span>
+times knock 1, and that delivers nothing, so knock 1 can be left out.
+Its second order says that knock 2 is emptied by
+<span class="keep"><span class="tex">(x-2)(x-3)</span>.</span>
+One knock is enough, as Alice found in 7.2 with both hands, and here it
+is
+<span class="keep"><span class="tex">(-1,1)</span>.</span>
+Together with its beat
+<span class="tex">(-2,3)</span>
+it reaches the whole plane.</p>
+<h2 id="count-what-is-not-1">Count what is not 1</h2>
+<p>For the machine that doubles both dials the table is
+<span class="keep"><span class="tex">x-2</span>,</span>
+<span class="tex">x-2</span>
+on the diagonal. The first divides the second, so there is nothing to
+tidy, and there is no
+<span class="keep"><span class="tex">1</span>.</span>
+Two knocks.</p>
+<p>Now came the plate with nine numbers that had kept him awake. It has
+a stair of two steps for the number
+<span class="keep"><span class="tex">2</span>,</span>
+and one more step beside it. To save chalk we write
+<span class="tex">y</span>
+for
+<span class="keep"><span class="tex">x-2</span>.</span></p>
+<div class="tex-d">\begin{pmatrix}y&amp;-1&amp;0\\0&amp;y&amp;0\\0&amp;0&amp;y\end{pmatrix}\to\begin{pmatrix}-1&amp;y&amp;0\\y&amp;0&amp;0\\0&amp;0&amp;y\end{pmatrix}\to\begin{pmatrix}-1&amp;0&amp;0\\0&amp;y^2&amp;0\\0&amp;0&amp;y\end{pmatrix}</div>
+<p>Columns 1 and 2 change places, then the
+<span class="tex">-1</span>
+in the corner clears its row and its column, and the clearing leaves
+<span class="keep"><span class="tex">y^2</span>.</span>
+Put in order,
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">x-2</span>
+and
+<span class="tex">(x-2)^2</span>
+remain. Each divides the next. Two of them are not
+<span class="keep"><span class="tex">1</span>,</span>
+so this machine needs two knocks.</p>
+<figure>
+<img alt="Figure 6. Three machines and what is left of their tables. The number of knocks is the number of recipes that are not 1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThree stacks of boxes: 1 and (x %E2%88%92 2)(x %E2%88%92 3), then x %E2%88%92 2 twice, then 1, y and y%C2%B2%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Ctext x='124' y='32' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E2 and 3%3C/text%3E%3Crect x='30' y='52' width='188' height='46' rx='7' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.4'/%3E%3Ctext x='124' y='82' fill='%238a8a8a' text-anchor='middle' font-size='18'%3E1%3C/text%3E%3Crect x='30' y='108' width='188' height='46' rx='7' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='124' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3E(x %E2%88%92 2)(x %E2%88%92 3)%3C/text%3E%3Ctext x='124' y='250' fill='%23d9730d' text-anchor='middle' font-size='18' font-weight='600'%3E1 knock%3C/text%3E%3Ctext x='350' y='32' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3E2 and 2%3C/text%3E%3Crect x='256' y='52' width='188' height='46' rx='7' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='350' y='82' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ex %E2%88%92 2%3C/text%3E%3Crect x='256' y='108' width='188' height='46' rx='7' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='350' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ex %E2%88%92 2%3C/text%3E%3Ctext x='350' y='250' fill='%23d9730d' text-anchor='middle' font-size='18' font-weight='600'%3E2 knocks%3C/text%3E%3Ctext x='576' y='32' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Estairs 2 and 1%3C/text%3E%3Crect x='482' y='52' width='188' height='46' rx='7' fill='%23f5f1e8' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.4'/%3E%3Ctext x='576' y='82' fill='%238a8a8a' text-anchor='middle' font-size='18'%3E1%3C/text%3E%3Crect x='482' y='108' width='188' height='46' rx='7' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='576' y='138' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ey%3C/text%3E%3Crect x='482' y='164' width='188' height='46' rx='7' fill='%23d9730d' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.4'/%3E%3Ctext x='576' y='194' fill='%232b2b2b' text-anchor='middle' font-size='18' font-weight='600'%3Ey%C2%B2%3C/text%3E%3Ctext x='576' y='250' fill='%23d9730d' text-anchor='middle' font-size='18' font-weight='600'%3E2 knocks%3C/text%3E%3Ctext x='576' y='278' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Ey = x %E2%88%92 2%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Three machines and what is left
+of their tables. The number of knocks is the number of recipes that are
+not 1.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Machine</th>
+<th>What is left</th>
+<th>Knocks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">2</span>
+and
+<span class="tex">3</span></td>
+<td><span class="tex">1,\ (x-2)(x-3)</span></td>
+<td>1</td>
+</tr>
+<tr>
+<td><span class="tex">2</span>
+and
+<span class="tex">2</span></td>
+<td><span class="tex">x-2,\ x-2</span></td>
+<td>2</td>
+</tr>
+<tr>
+<td>stairs of 2 steps and 1 step for
+<span class="tex">2</span></td>
+<td><span class="tex">1,\ x-2,\ (x-2)^2</span></td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>That as many knocks are enough, one reads from the list. That fewer
+are never enough, we take on trust, and for one knock the reason follows
+in section 7.5.</p>
+<p>Tidying is for exact numbers. In the machine that doubles both dials,
+let one
+<span class="tex">2</span>
+be
+<span class="keep"><span class="tex">2.001</span>.</span>
+Then the two recipes have no common factor, a
+<span class="tex">1</span>
+appears, and one knock is enough. So with measured or rounded numbers
+the count can jump because of the last digit.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From a sponge to the number of knocks." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe steps of the tale, each with its example: way back, each divides the next, fixed result, empty orders, knocks change, count%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EA way back%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4 %E2%88%92 2%C2%B72 = 0,  0 + 2%C2%B72 = 4%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEach divides the next%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2, 3 becomes 1, 6%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe result is fixed%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Edivisor 2, size 20: 2, 10%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EEmpty orders%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(x %E2%88%92 2) %C2%B7 (1, 0) = (0, 0)%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EKnocks change%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E(0, 1) becomes (%E2%88%921, 1)%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECount%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1, y, y%C2%B2: two knocks%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From a sponge to the number of
+knocks.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Only What You Can Undo</strong></p>
+<div class="line-block">Exchange two rows, or turn a sign,<br>
+Or add one to the other.<br>
+Whatever changed in any line<br>
+Comes back by such another.<br>
+<br>
+When every one divides the next,<br>
+The tidying is done.<br>
+Now count, and take one knock for each<br>
+That differs from a one.</div>
+</div>
+<p>Alice and Oliver now have three ways to describe a machine: two
+recipes from Chapter 5, the minimal and the characteristic polynomial,
+and the list that is left on the slate. The pattern maker nodded towards
+the far end of the vault, where two plates hang on an iron door. They
+have both recipes in common. Are they one machine?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let
+<span class="tex">M</span>
+be a matrix whose entries are whole numbers, or polynomials with
+coefficients in a field
+<span class="keep"><span class="tex">F</span>.</span>
+Allowed are row and column operations that can be undone: exchange,
+addition of a multiple, and multiplication by
+<span class="keep"><span class="tex">\pm1</span>,</span>
+or for polynomials by a number of
+<span class="tex">F</span>
+that is not
+<span class="keep"><span class="tex">0</span>.</span></p>
+<p><strong>Theorem.</strong> With these operations each
+<span class="tex">M</span>
+becomes a diagonal matrix
+<span class="tex">\operatorname{diag}(d_1,d_2,\dots,d_r,0,\dots,0)</span>
+in which each
+<span class="tex">d_i</span>
+divides
+<span class="keep"><span class="tex">d_{i+1}</span>.</span>
+If the
+<span class="tex">d_i</span>
+are positive, or have leading coefficient
+<span class="keep"><span class="tex">1</span>,</span>
+they are determined by
+<span class="tex">M</span>
+alone. This is the <strong>Smith normal form</strong>.</p>
+<p><strong>Reason for the second part.</strong> Let
+<span class="tex">D_j</span>
+be the greatest common divisor of all
+<span class="tex">j\times j</span>
+minors of
+<span class="keep"><span class="tex">M</span>.</span>
+The operations do not change it. With
+<span class="tex">D_0=1</span>
+we get
+<span class="tex">d_j=D_j/D_{j-1}</span>
+for
+<span class="keep"><span class="tex">j\le r</span>.</span></p>
+<p><strong>For machines.</strong> For an
+<span class="tex">n\times n</span>
+matrix
+<span class="tex">A</span>
+over
+<span class="keep"><span class="tex">F</span>,</span>
+the number of
+<span class="tex">d_i\neq1</span>
+in the form of
+<span class="tex">xI-A</span>
+is the least number of vectors from which the polynomials in
+<span class="tex">A</span>
+reach all of
+<span class="keep"><span class="tex">F^n</span>.</span></p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\operatorname{diag}</span>
+lists the numbers on the diagonal, and everything else is
+<span class="keep"><span class="tex">0</span>.</span>
+A minor is the determinant of a part that one gets from
+<span class="tex">j</span>
+rows and
+<span class="tex">j</span>
+columns.
+<span class="tex">D_1</span>
+is the greatest common divisor of the entries themselves. In the example
+with
+<span class="tex">2</span>
+and
+<span class="tex">3</span>
+we have
+<span class="tex">D_1=1</span>
+and
+<span class="keep"><span class="tex">D_2=6</span>,</span>
+so
+<span class="tex">d_1=1</span>
+and
+<span class="keep"><span class="tex">d_2=6:1=6</span>.</span>
+For
+<span class="tex">xI-A</span>
+the last
+<span class="tex">D_n</span>
+is the characteristic polynomial.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moves that can be undone</td>
+<td>No sponge</td>
+<td>Nothing gets lost</td>
+</tr>
+<tr>
+<td>Each divides the next</td>
+<td><span class="tex">2</span>
+and
+<span class="tex">3</span>
+become
+<span class="tex">1</span>
+and
+<span class="tex">6</span></td>
+<td>Only then is it tidy</td>
+</tr>
+<tr>
+<td>Greatest common divisor</td>
+<td>Back to back</td>
+<td>The result does not depend on the way</td>
+</tr>
+<tr>
+<td><span class="tex">xI-A</span></td>
+<td>A list of all empty orders</td>
+<td>Bring a machine onto the slate</td>
+</tr>
+<tr>
+<td>Row 2 added to row 1</td>
+<td>Knock 2 loses knock 1</td>
+<td>Know which knock is left</td>
+</tr>
+<tr>
+<td>Recipes that are not
+<span class="tex">1</span></td>
+<td>The knocks that remain</td>
+<td>Know it before you go to bed</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>A diagonal has
+<span class="tex">4</span>
+and
+<span class="tex">6</span>
+on it. What will be left? Use the greatest common divisor and the
+determinant.</li>
+<li>Why may one not multiply a row by
+<span class="keep"><span class="tex">x</span>?</span></li>
+<li>A machine has the numbers
+<span class="keep"><span class="tex">5</span>,</span>
+<span class="tex">5</span>
+and
+<span class="tex">7</span>
+on the diagonal and zeros elsewhere. How many knocks does it need?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The greatest common divisor is
+<span class="keep"><span class="tex">2</span>,</span>
+the determinant is
+<span class="keep"><span class="tex">24</span>.</span>
+So
+<span class="tex">2</span>
+and
+<span class="tex">24:2=12</span>
+are left.</li>
+<li>The way back would be to multiply by
+<span class="keep"><span class="tex">\frac1x</span>,</span>
+and that is no polynomial.</li>
+<li>Two. The
+<span class="tex">5</span>
+and the
+<span class="tex">7</span>
+join into one knock with
+<span class="keep"><span class="tex">(x-5)(x-7)</span>,</span>
+and the second
+<span class="tex">5</span>
+is left with
+<span class="keep"><span class="tex">x-5</span>.</span>
+The list is
+<span class="keep"><span class="tex">1,\ x-5,\ (x-5)(x-7)</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A prize for an old answer.</strong> In 1882 the Academy of
+Sciences in Paris offered its Grand Prix for a problem about sums of
+squares. Henry Smith in Oxford had solved it in a paper of 1867. He
+wrote to Charles Hermite, who saw what had happened and asked him to
+hand in a solution all the same, so that the Academy should not look
+foolish. Smith did, but he died before the prize was given. Two full
+prizes were awarded, one to him and one to Hermann Minkowski. The form
+of our tables is named after him.</p>
+<div class="source">
+<p>Source: MacTutor History of Mathematics, “Henry Smith”.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/07-02/">← 7.2 A Knock That Wakes Everything</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/07-04/">7.4 The Door Stays Shut →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

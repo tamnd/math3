@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unscrew, Swap, Screw Together: Math 3.0 Tales</title>
+<meta name="description" content="Unscrew, Swap, Screw Together, a tale of Math 3.0. The Invisible Dimensions, chapter 14: Near Enough.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/14-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/14-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/14-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/14-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/14-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 14. Near Enough</p>
+<h1>Unscrew, Swap, Screw Together</h1>
+</header>
+<div class="motto">
+<p>Two parts were left over last time. I have put them where they looked
+happiest.</p>
+<p>Oliver, clockmaker for one afternoon</p>
+</div>
+<p>When the signal bell strikes, everybody near the shaft takes three
+steps back, and the soup is put down. It is an old bell with two
+hammers. Lately it had begun to rattle. Each hammer, when it struck,
+pushed the other one a little, and instead of two clear tones one heard
+something like a drawer full of spoons.</p>
+<p>There was time to look at it. The hall with the five dials was
+waiting for its eigenvalues, and Gilmirk had no rule that would find
+them. So he stopped the bell, spread a cloth on the floor of the cabin,
+and let Oliver take the clockwork out.</p>
+<p>On the back was a small brass plate that told how the two hammers
+depend on each other:</p>
+<div class="tex-d">A=\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}.</div>
+<p>Each column belongs to one hammer. If one pushes hammer 1 with the
+strength
+<span class="keep"><span class="tex">1</span>,</span>
+hammer 1 itself answers with
+<span class="tex">2</span>
+and its neighbour with
+<span class="keep"><span class="tex">1</span>.</span>
+The
+<span class="tex">1</span>
+beside the diagonal is the rattle. If it were
+<span class="keep"><span class="tex">0</span>,</span>
+each hammer would mind its own business, and the two numbers on the
+diagonal would be the eigenvalues, the pure tones of the bell.</p>
+<h2 id="a-turn-and-a-triangle">A turn and a triangle</h2>
+<p>The clockwork came apart into two pieces. Alice knew the kind from
+Chapter 10 of A1: each plate is a turn
+<span class="tex">Q</span>
+times a triangle
+<span class="keep"><span class="tex">R</span>.</span>
+A turn here means a plate that changes no lengths and no angles, so
+mirrors count too; its name in books is orthogonal matrix. A triangle is
+a plate with zeros below the diagonal. The first column of
+<span class="tex">A</span>
+is
+<span class="keep"><span class="tex">(2,1)</span>,</span>
+and its length is
+<span class="keep"><span class="tex">\sqrt5</span>.</span>
+So
+<span class="tex">Q</span>
+is the turn that carries the first direction onto
+<span class="keep"><span class="tex">(2,1)</span>.</span>
+What remains is
+<span class="keep"><span class="tex">R</span>:</span></p>
+<div class="tex-d">\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}=\frac1{\sqrt5}\begin{pmatrix}2&amp;-1\\1&amp;2\end{pmatrix}\cdot\frac1{\sqrt5}\begin{pmatrix}5&amp;4\\0&amp;3\end{pmatrix}.</div>
+<p>One can multiply it back:
+<span class="tex">2\cdot5</span>
+divided by
+<span class="tex">5</span>
+is
+<span class="keep"><span class="tex">2</span>,</span>
+and so on.</p>
+<figure>
+<img alt="Figure 1. What the plate does to a circle, in two steps. First the triangle stretches and slants it, then the turn swings it round." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 290' width='700' height='290' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA circle with two marked radii, the slanted ellipse that the triangle makes of it, and the same ellipse after a turn%3C/title%3E%3Crect width='700' height='290' fill='%23fff'/%3E%3Cline x1='18' y1='145' x2='132' y2='145' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='75' y1='42' x2='75' y2='248' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='108,145 107.95,143.27 107.82,141.55 107.59,139.84 107.28,138.14 106.88,136.46 106.38,134.8 105.81,133.17 105.15,131.58 104.4,130.02 103.58,128.5 102.68,127.03 101.7,125.6 100.65,124.23 99.52,122.92 98.33,121.67 97.08,120.48 95.77,119.35 94.4,118.3 92.97,117.32 91.5,116.42 89.98,115.6 88.42,114.85 86.83,114.19 85.2,113.62 83.54,113.12 81.86,112.72 80.16,112.41 78.45,112.18 76.73,112.05 75,112 73.27,112.05 71.55,112.18 69.84,112.41 68.14,112.72 66.46,113.12 64.8,113.62 63.17,114.19 61.58,114.85 60.02,115.6 58.5,116.42 57.03,117.32 55.6,118.3 54.23,119.35 52.92,120.48 51.67,121.67 50.48,122.92 49.35,124.23 48.3,125.6 47.32,127.03 46.42,128.5 45.6,130.02 44.85,131.58 44.19,133.17 43.62,134.8 43.12,136.46 42.72,138.14 42.41,139.84 42.18,141.55 42.05,143.27 42,145 42.05,146.73 42.18,148.45 42.41,150.16 42.72,151.86 43.12,153.54 43.62,155.2 44.19,156.83 44.85,158.42 45.6,159.98 46.42,161.5 47.32,162.97 48.3,164.4 49.35,165.77 50.48,167.08 51.67,168.33 52.92,169.52 54.23,170.65 55.6,171.7 57.03,172.68 58.5,173.58 60.02,174.4 61.58,175.15 63.17,175.81 64.8,176.38 66.46,176.88 68.14,177.28 69.84,177.59 71.55,177.82 73.27,177.95 75,178 76.73,177.95 78.45,177.82 80.16,177.59 81.86,177.28 83.54,176.88 85.2,176.38 86.83,175.81 88.42,175.15 89.98,174.4 91.5,173.58 92.97,172.68 94.4,171.7 95.77,170.65 97.08,169.52 98.33,168.33 99.52,167.08 100.65,165.77 101.7,164.4 102.68,162.97 103.58,161.5 104.4,159.98 105.15,158.42 105.81,156.83 106.38,155.2 106.88,153.54 107.28,151.86 107.59,150.16 107.82,148.45 107.95,146.73' fill='%23f5f1e8' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='75' y1='145' x2='100' y2='145' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='108,145 99,149.05 99,140.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='75' y1='145' x2='75' y2='120' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='75,112 79.05,121 70.95,121' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='192' y1='145' x2='408' y2='145' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='300' y1='42' x2='300' y2='248' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='373.79,145 376.78,142.68 379.56,140.37 382.12,138.07 384.45,135.79 386.55,133.54 388.42,131.32 390.04,129.13 391.42,126.99 392.55,124.9 393.42,122.86 394.04,120.89 394.4,118.98 394.5,117.14 394.34,115.37 393.92,113.69 393.24,112.1 392.31,110.59 391.13,109.18 389.7,107.87 388.02,106.66 386.1,105.55 383.94,104.55 381.56,103.67 378.95,102.89 376.12,102.23 373.08,101.69 369.85,101.27 366.42,100.97 362.81,100.79 359.03,100.73 355.09,100.79 351,100.97 346.76,101.27 342.4,101.69 337.92,102.23 333.34,102.89 328.67,103.67 323.92,104.55 319.1,105.55 314.23,106.66 309.32,107.87 304.39,109.18 299.44,110.59 294.49,112.1 289.56,113.69 284.66,115.37 279.8,117.14 275,118.98 270.27,120.89 265.61,122.86 261.05,124.9 256.6,126.99 252.27,129.13 248.06,131.32 244,133.54 240.1,135.79 236.35,138.07 232.78,140.37 229.4,142.68 226.21,145 223.22,147.32 220.44,149.63 217.88,151.93 215.55,154.21 213.45,156.46 211.58,158.68 209.96,160.87 208.58,163.01 207.45,165.1 206.58,167.14 205.96,169.11 205.6,171.02 205.5,172.86 205.66,174.63 206.08,176.31 206.76,177.9 207.69,179.41 208.87,180.82 210.3,182.13 211.98,183.34 213.9,184.45 216.06,185.45 218.44,186.33 221.05,187.11 223.88,187.77 226.92,188.31 230.15,188.73 233.58,189.03 237.19,189.21 240.97,189.27 244.91,189.21 249,189.03 253.24,188.73 257.6,188.31 262.08,187.77 266.66,187.11 271.33,186.33 276.08,185.45 280.9,184.45 285.77,183.34 290.68,182.13 295.61,180.82 300.56,179.41 305.51,177.9 310.44,176.31 315.34,174.63 320.2,172.86 325,171.02 329.73,169.11 334.39,167.14 338.95,165.1 343.4,163.01 347.73,160.87 351.94,158.68 356,156.46 359.9,154.21 363.65,151.93 367.22,149.63 370.6,147.32' fill='%23f5f1e8' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='300' y1='145' x2='365.79' y2='145' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='373.79,145 364.79,149.05 364.79,140.95' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='300' y1='145' x2='352.63' y2='105.53' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='359.03,100.73 354.26,109.37 349.4,102.89' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='464' y1='145' x2='680' y2='145' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='572' y1='42' x2='572' y2='248' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='638,112 639.64,108.59 641.09,105.28 642.35,102.08 643.42,99 644.29,96.04 644.97,93.22 645.44,90.54 645.72,88.01 645.79,85.63 645.66,83.42 645.33,81.38 644.79,79.51 644.06,77.82 643.13,76.31 642,75 640.69,73.87 639.18,72.94 637.49,72.21 635.62,71.67 633.58,71.34 631.37,71.21 628.99,71.28 626.46,71.56 623.78,72.03 620.96,72.71 618,73.58 614.92,74.65 611.72,75.91 608.41,77.36 605,79 601.5,80.82 597.92,82.81 594.27,84.97 590.56,87.3 586.79,89.79 582.99,92.43 579.16,95.21 575.3,98.13 571.44,101.18 567.58,104.34 563.73,107.62 559.9,111 556.11,114.48 552.36,118.03 548.67,121.67 545.03,125.36 541.48,129.11 538,132.9 534.62,136.73 531.34,140.58 528.18,144.44 525.13,148.3 522.21,152.16 519.43,155.99 516.79,159.79 514.3,163.56 511.97,167.27 509.81,170.92 507.82,174.5 506,178 504.36,181.41 502.91,184.72 501.65,187.92 500.58,191 499.71,193.96 499.03,196.78 498.56,199.46 498.28,201.99 498.21,204.37 498.34,206.58 498.67,208.62 499.21,210.49 499.94,212.18 500.87,213.69 502,215 503.31,216.13 504.82,217.06 506.51,217.79 508.38,218.33 510.42,218.66 512.63,218.79 515.01,218.72 517.54,218.44 520.22,217.97 523.04,217.29 526,216.42 529.08,215.35 532.28,214.09 535.59,212.64 539,211 542.5,209.18 546.08,207.19 549.73,205.03 553.44,202.7 557.21,200.21 561.01,197.57 564.84,194.79 568.7,191.87 572.56,188.82 576.42,185.66 580.27,182.38 584.1,179 587.89,175.52 591.64,171.97 595.33,168.33 598.97,164.64 602.52,160.89 606,157.1 609.38,153.27 612.66,149.42 615.82,145.56 618.87,141.7 621.79,137.84 624.57,134.01 627.21,130.21 629.7,126.44 632.03,122.73 634.19,119.08 636.18,115.5' fill='%23f5f1e8' fill-opacity='0.6' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Cline x1='572' y1='145' x2='630.84' y2='115.58' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='638,112 631.76,119.65 628.14,112.4' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='572' y1='145' x2='601.42' y2='86.16' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='605,79 604.6,88.86 597.35,85.24' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='75' y='278' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Ethe circle%3C/text%3E%3Cline x1='146' y1='66' x2='184' y2='66' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='194,66 183,70.95 183,61.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='170' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etriangle R%3C/text%3E%3Cline x1='413' y1='66' x2='451' y2='66' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='461,66 450,70.95 450,61.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='437' y='48' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eturn Q%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. What the plate does to a
+circle, in two steps. First the triangle stretches and slants it, then
+the turn swings it round.</figcaption>
+</figure>
+<p>Oliver polished both pieces until he could see his nose in them. Then
+he screwed them together again. Only when the last screw was tight did
+Alice ask whether the triangle had not been on the other side. It had.
+He had built
+<span class="tex">RQ</span>
+in place of
+<span class="keep"><span class="tex">QR</span>,</span>
+and for plates this is a different thing. Oliver did not dare to
+breathe. Gilmirk struck the bell.</p>
+<p>It rattled less.</p>
+<div class="verse">
+<p><strong>Oliver Mends the Bell</strong></p>
+<div class="line-block">He took the bell apart at ten.<br>
+    He put it back at two.<br>
+The part that should go in the front<br>
+    Went in behind the screw.<br>
+<br>
+“It can’t be right,” said Oliver,<br>
+    “The wrong way round is wrong.”<br>
+The bell gave out a clearer note<br>
+    Than it had had for long.<br>
+<br>
+He made the same mistake again,<br>
+    And then again with care.<br>
+And every time he got it wrong<br>
+    There was less rattle there.</div>
+</div>
+<p>Alice calculated what stood on the plate now:</p>
+<div class="tex-d">RQ=\frac15\begin{pmatrix}5&amp;4\\0&amp;3\end{pmatrix}\begin{pmatrix}2&amp;-1\\1&amp;2\end{pmatrix}=\begin{pmatrix}2.8&amp;0.6\\0.6&amp;1.2\end{pmatrix}.</div>
+<p>The rattle had gone down from
+<span class="tex">1</span>
+to
+<span class="keep"><span class="tex">0.6</span>.</span>
+So they did it on purpose: unscrew, swap, screw together. That is one
+round.</p>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Upper corner</th>
+<th>Rattle</th>
+<th>Lower corner</th>
+<th>Sum of the corners</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2.8</td>
+<td>0.6</td>
+<td>1.2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2.9756</td>
+<td>0.2195</td>
+<td>1.0244</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2.9973</td>
+<td>0.0740</td>
+<td>1.0027</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2.9997</td>
+<td>0.0247</td>
+<td>1.0003</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 2. The three numbers of the plate, round by round." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe corners of the plate after 0 to 4 rounds go to 3 and 1, and the rattle beside the diagonal goes to 0%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Cline x1='90' y1='250' x2='521' y2='250' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='528,250 520,253.6 520,246.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='90' y1='250' x2='90' y2='35' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='90,28 93.6,36 86.4,36' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='90' y1='250' x2='520.5' y2='250' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='78' y='255' fill='%238a8a8a' text-anchor='end' font-size='15'%3E0%3C/text%3E%3Cline x1='90' y1='182' x2='520.5' y2='182' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='78' y='187' fill='%238a8a8a' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='90' y1='114' x2='520.5' y2='114' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='78' y='119' fill='%238a8a8a' text-anchor='end' font-size='15'%3E2%3C/text%3E%3Cline x1='90' y1='46' x2='520.5' y2='46' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='78' y='51' fill='%238a8a8a' text-anchor='end' font-size='15'%3E3%3C/text%3E%3Ctext x='90' y='272' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ctext x='195' y='272' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='300' y='272' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='405' y='272' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='510' y='272' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Ctext x='300' y='294' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Enumber of rounds%3C/text%3E%3Cpolyline points='90,114 195,59.6 300,47.66 405,46.19 510,46.02' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='90' cy='114' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='195' cy='59.6' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='300' cy='47.66' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='405' cy='46.19' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='510' cy='46.02' r='6' fill='%232a6fbb'/%3E%3Ctext x='528' y='52.02' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Eupper corner%3C/text%3E%3Cpolyline points='90,114 195,168.4 300,180.34 405,181.81 510,181.98' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='90' cy='114' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='195' cy='168.4' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='300' cy='180.34' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='405' cy='181.81' r='6' fill='%232b2b2b'/%3E%3Ccircle cx='510' cy='181.98' r='6' fill='%232b2b2b'/%3E%3Ctext x='528' y='187.98' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Elower corner%3C/text%3E%3Cpolyline points='90,182 195,209.2 300,235.07 405,244.97 510,248.32' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='90' cy='182' r='6' fill='%23d9730d'/%3E%3Ccircle cx='195' cy='209.2' r='6' fill='%23d9730d'/%3E%3Ccircle cx='300' cy='235.07' r='6' fill='%23d9730d'/%3E%3Ccircle cx='405' cy='244.97' r='6' fill='%23d9730d'/%3E%3Ccircle cx='510' cy='248.32' r='6' fill='%23d9730d'/%3E%3Ctext x='528' y='236.32' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3Erattle%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The three numbers of the plate,
+round by round.</figcaption>
+</figure>
+<p>The corners run to
+<span class="tex">3</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+On a small plate one can check it with the old rule: the eigenvalues are
+the roots of
+<span class="keep"><span class="tex">t^2-4t+3=(t-1)(t-3)</span>.</span>
+But nobody had solved an equation. Somebody had only put a bell together
+wrongly four times.</p>
+<h2 id="the-same-bell-from-another-chair">The same bell from another
+chair</h2>
+<p>Why does this not give just another bell? From
+<span class="tex">A=QR</span>
+one gets the triangle by turning back. A turn is undone by its mirrored
+table, in which rows and columns have changed places, so
+<span class="keep"><span class="tex">R=Q^{\mathsf T}A</span>.</span>
+Put this into the new order:</p>
+<div class="tex-d">RQ=Q^{\mathsf T}A\,Q.</div>
+<p>Read it from the right. Turn by
+<span class="keep"><span class="tex">Q</span>,</span>
+let the old plate work, turn back. This is the same machine, and only
+the person who describes it has turned his chair. The eigenvalues belong
+to the machine and not to the chair. So they are the same after each
+round, and with them their sum
+<span class="tex">4</span>
+and their product
+<span class="keep"><span class="tex">3</span>.</span>
+The plate after round 1 has
+<span class="keep"><span class="tex">2.8\cdot1.2-0.6\cdot0.6=3</span>.</span></p>
+<p>So Oliver had never changed the bell. He had turned himself round it,
+until he sat where its two tones are easy to tell apart.</p>
+<h2 id="where-the-chair-is-going">Where the chair is going</h2>
+<p>But why does the chair turn in this direction, and not in some other?
+Call the plates
+<span class="keep"><span class="tex">A_0=A</span>,</span>
+<span class="keep"><span class="tex">A_1</span>,</span>
+<span class="keep"><span class="tex">A_2</span>,</span>
+and call the pieces of the rounds
+<span class="tex">Q_1,R_1</span>
+and
+<span class="keep"><span class="tex">Q_2,R_2</span>.</span>
+Then
+<span class="keep"><span class="tex">A=Q_1R_1</span>,</span>
+and
+<span class="keep"><span class="tex">R_1Q_1=A_1=Q_2R_2</span>.</span>
+So</p>
+<div class="tex-d">\begin{gathered}A^2=Q_1R_1\,Q_1R_1=Q_1\,(R_1Q_1)\,R_1\\=Q_1Q_2\,R_2R_1.\end{gathered}</div>
+<p>In the same way one finds
+<span class="tex">A^3</span>
+and each other power. All turns together,
+<span class="keep"><span class="tex">Q_1Q_2\cdots Q_k</span>,</span>
+times a triangle give
+<span class="keep"><span class="tex">A^k</span>.</span>
+And a triangle sends the first direction only to a multiple of itself.
+So the first arrow of the turned chair,
+<span class="tex">Q_1Q_2\cdots Q_k</span>
+applied to
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+has the same direction as
+<span class="tex">A^k</span>
+applied to
+<span class="keep"><span class="tex">(1,0)</span>.</span>
+The swapping of pieces has used the old plate again and again:</p>
+<div class="tex-d">(1,0)\to(2,1)\to(5,4)\to(14,13)\to\cdots</div>
+<figure>
+<img alt="Figure 3. The first arrow of the chair after 0, 1, 2 and 3 rounds, all drawn with the same length. The dashed line is the direction (1, 1)." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour arrows of the same length from (1, 0) by way of (2, 1) and (5, 4) to (14, 13), and the dashed direction (1, 1)%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='392' y1='18' x2='120' y2='290' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3Ctext x='360' y='26' fill='%238a8a8a' text-anchor='end' font-size='16'%3Edirection (1, 1)%3C/text%3E%3Cline x1='120' y1='290' x2='470' y2='290' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='480,290 469,294.95 469,285.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='492' y='296' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(1, 0), at the start%3C/text%3E%3Cline x1='120' y1='290' x2='433.05' y2='133.48' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='441.99,129 434.37,138.35 429.94,129.5' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='453.99' y='135' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(2, 1), after 1 round%3C/text%3E%3Cline x1='120' y1='290' x2='393.3' y2='71.36' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='401.11,65.11 395.62,75.85 389.43,68.12' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='413.11' y='77.11' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(5, 4), after 2 rounds%3C/text%3E%3Cline x1='120' y1='290' x2='376.48' y2='51.84' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='383.81,45.04 379.11,56.15 372.38,48.9' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='395.81' y='41.04' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(14, 13), after 3 rounds%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The first arrow of the chair
+after 0, 1, 2 and 3 rounds, all drawn with the same length. The dashed
+line is the direction (1, 1).</figcaption>
+</figure>
+<p>These arrows lean to
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+the direction that the plate stretches by
+<span class="keep"><span class="tex">3</span>,</span>
+because
+<span class="tex">A</span>
+sends
+<span class="tex">(1,1)</span>
+to
+<span class="keep"><span class="tex">(3,3)</span>.</span>
+This is the power method from Chapter 8 of A1. The direction
+<span class="tex">(1,-1)</span>
+is stretched by
+<span class="tex">1</span>
+only. So in each round the part that is wrong becomes three times
+smaller beside the part that is right.</p>
+<p>And what has this to do with the rattle? Suppose that the first arrow
+of the chair has reached the direction
+<span class="keep"><span class="tex">(1,1)</span>.</span>
+The plate only stretches this arrow, by
+<span class="keep"><span class="tex">3</span>.</span>
+Whoever sits in this chair calls it
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+and sees it go to
+<span class="keep"><span class="tex">(3,0)</span>.</span>
+So the first column of his plate is
+<span class="keep"><span class="tex">(3,0)</span>,</span>
+and where the rattle was there is a
+<span class="keep"><span class="tex">0</span>.</span>
+The nearer the arrow comes to
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+the smaller is the rattle:
+<span class="keep"><span class="tex">0.2195</span>,</span>
+<span class="keep"><span class="tex">0.0740</span>,</span>
+<span class="keep"><span class="tex">0.0247</span>,</span>
+each about a third of the one before. The speed is the ratio of the two
+eigenvalues.</p>
+<p>If a plate has more dials, each number just under the diagonal has
+its own speed. Arrange the eigenvalues by size,
+<span class="keep"><span class="tex">\lvert\lambda_1\rvert&gt;\lvert\lambda_2\rvert&gt;\cdots</span>.</span>
+If all sizes are different, and the start is not one of the rare unlucky
+ones, the number in column
+<span class="tex">j</span>
+shrinks in the long run by the factor
+<span class="tex">\lvert\lambda_{j+1}/\lambda_j\rvert</span>
+in each round. We take this on trust until volume C3.</p>
+<h2 id="lifting-the-scale">Lifting the scale</h2>
+<p>With
+<span class="tex">3</span>
+and
+<span class="tex">1</span>
+things go fast. With
+<span class="tex">10</span>
+and
+<span class="tex">9.9</span>
+the factor is
+<span class="keep"><span class="tex">0.99</span>,</span>
+and it takes about
+<span class="tex">229</span>
+rounds to win a single digit, because
+<span class="tex">0.99^{229}</span>
+is about a tenth.</p>
+<p>There is a way to help. Take a number
+<span class="tex">s</span>
+away from the whole diagonal. All eigenvalues go down by
+<span class="keep"><span class="tex">s</span>.</span>
+Do the round, and add
+<span class="tex">s</span>
+again:</p>
+<div class="tex-d">A-sI=QR,\qquad A'=RQ+sI.</div>
+<p>A turn there and back does nothing to
+<span class="keep"><span class="tex">sI</span>,</span>
+so
+<span class="tex">A'</span>
+is still
+<span class="keep"><span class="tex">Q^{\mathsf T}AQ</span>,</span>
+the same bell. But the speed has changed. After round 1 the lower corner
+says
+<span class="keep"><span class="tex">1.2</span>,</span>
+and the true value is
+<span class="keep"><span class="tex">1</span>.</span>
+With the <strong>shift</strong>
+<span class="tex">s=1.2</span>
+the eigenvalues are
+<span class="tex">1.8</span>
+and
+<span class="tex">-0.2</span>
+for the moment, and the ratio of their sizes is
+<span class="tex">\frac19</span>
+in place of
+<span class="keep"><span class="tex">\frac13</span>.</span>
+So the rattle falls from
+<span class="tex">0.6</span>
+to about
+<span class="tex">0.074</span>
+in a single round. Without the shift this took two. If the next shift is
+the new lower corner, it falls to
+<span class="keep"><span class="tex">0.0001</span>.</span></p>
+<p>Why does just the last corner profit? The second arrow of the chair
+always stands at a right angle to the first one, so it turns to
+<span class="keep"><span class="tex">(1,-1)</span>,</span>
+the direction with the smallest eigenvalue. After a shift, the smallest
+one is the one that was nearest to
+<span class="keep"><span class="tex">s</span>.</span>
+So the last corner runs to the eigenvalue nearest to the shift, and the
+nearer the shift is, the faster it runs. On larger plates it is the
+same.</p>
+<figure>
+<img alt="Figure 4. The last number under the diagonal of a plate with five dials, without a shift and with a good one. The plate has 5, 4, 3, 2, 1 on the diagonal, 1 in all places next to it, and 0 elsewhere. Each mark on the vertical axis is a thousand times smaller than the one above it." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 360' width='700' height='360' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EWithout a shift the last number falls in a slanting line to about 0.00001 after six rounds, with the shift it is below 10 to the power minus 15 after three rounds%3C/title%3E%3Crect width='700' height='360' fill='%23fff'/%3E%3Cline x1='110' y1='50' x2='571' y2='50' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='578,50 570,53.6 570,46.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='110' y1='50' x2='110' y2='39' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='110,32 113.6,40 106.4,40' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='110' y1='50' x2='575' y2='50' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='98' y='55' fill='%238a8a8a' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='110' y1='98' x2='575' y2='98' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='98' y='103' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%E2%81%BB%C2%B3%3C/text%3E%3Cline x1='110' y1='146' x2='575' y2='146' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='98' y='151' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%E2%81%BB%E2%81%B6%3C/text%3E%3Cline x1='110' y1='194' x2='575' y2='194' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='98' y='199' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%E2%81%BB%E2%81%B9%3C/text%3E%3Cline x1='110' y1='242' x2='575' y2='242' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='98' y='247' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%E2%81%BB%C2%B9%C2%B2%3C/text%3E%3Cline x1='110' y1='290' x2='575' y2='290' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='98' y='295' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%E2%81%BB%C2%B9%E2%81%B5%3C/text%3E%3Ctext x='110' y='24' fill='%232b2b2b' text-anchor='start' font-size='15'%3Elast number under the diagonal%3C/text%3E%3Ctext x='110' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E0%3C/text%3E%3Ctext x='185' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E1%3C/text%3E%3Ctext x='260' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E2%3C/text%3E%3Ctext x='335' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E3%3C/text%3E%3Ctext x='410' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E4%3C/text%3E%3Ctext x='485' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E5%3C/text%3E%3Ctext x='560' y='326' fill='%238a8a8a' text-anchor='middle' font-size='15'%3E6%3C/text%3E%3Ctext x='335' y='350' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Enumber of rounds%3C/text%3E%3Cpolyline points='110,50 185,62 260,76.23 335,90.09 410,103.77 485,117.39 560,130.99' fill='none' fill-opacity='1' stroke='%232a6fbb' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='110' cy='50' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='185' cy='62' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='260' cy='76.23' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='335' cy='90.09' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='410' cy='103.77' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='485' cy='117.39' r='6' fill='%232a6fbb'/%3E%3Ccircle cx='560' cy='130.99' r='6' fill='%232a6fbb'/%3E%3Cpolyline points='110,50 185,65.24 260,121.47 335,295.57' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='110' cy='50' r='6' fill='%23d9730d'/%3E%3Ccircle cx='185' cy='65.24' r='6' fill='%23d9730d'/%3E%3Ccircle cx='260' cy='121.47' r='6' fill='%23d9730d'/%3E%3Ccircle cx='335' cy='295.57' r='6' fill='%23d9730d'/%3E%3Ctext x='414' y='83.77' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Ewithout a shift%3C/text%3E%3Ctext x='351' y='281.57' fill='%23d9730d' text-anchor='start' font-size='16' font-weight='600'%3Ewith the Wilkinson shift%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The last number under the
+diagonal of a plate with five dials, without a shift and with a good
+one. The plate has 5, 4, 3, 2, 1 on the diagonal, 1 in all places next
+to it, and 0 elsewhere. Each mark on the vertical axis is a thousand
+times smaller than the one above it.</figcaption>
+</figure>
+<p>Oliver, who had tasted success, wanted to begin with the corner at
+once, with
+<span class="tex">s=2</span>
+in the very first plate. This leaves
+<span class="tex">0</span>
+on the diagonal and
+<span class="tex">1</span>
+beside it. Such a plate is a mirror, so the triangle has nothing to do.
+The round gives back
+<span class="tex">2</span>
+and
+<span class="keep"><span class="tex">2</span>,</span>
+and the rattle can at most change its sign. The next round is no better,
+and so on for ever.</p>
+<p>The cure is called the <strong>Wilkinson shift</strong>. Take the
+four numbers in the lower right corner as a small plate of its own. Its
+equation has degree two only, so one can solve it. Of its two roots take
+the one that is nearer to the last corner; if both are equally near,
+take any. For the bell this gives
+<span class="tex">3</span>
+or
+<span class="tex">1</span>
+at once, because there the corner is the whole plate.</p>
+<h2 id="three-mirrors-for-five-dials">Three mirrors for five dials</h2>
+<p>Now for the hall that was waiting. A plate with five rows has ten
+numbers below the diagonal. First one makes as many zeros as possible
+with mirrors, before the rounds begin. A mirror that works on rows 2 to
+5 leaves the top number of column 1 alone. It can swing the four numbers
+below it into one direction, so that the first of them gets their whole
+length and the other three become
+<span class="keep"><span class="tex">0</span>.</span>
+To stay with the same machine, one must use the mirror also from the
+right, and there it mixes the columns 2 to 5. It leaves column 1 alone,
+so the new zeros stay. Three such mirrors are enough for five dials, and
+<span class="tex">n-2</span>
+for
+<span class="keep"><span class="tex">n</span>.</span></p>
+<figure>
+<img alt="Figure 5. Three mirrors. An empty cell is a zero, and a coloured one may hold any number. Blue cells lie on the diagonal or above it, and dark orange ones directly below it. The light orange ones are to become empty, one column with each mirror." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EFour maps of five by five cells. After each of the three mirrors more cells below the line under the diagonal are empty%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Crect x='24' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='49' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='74' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='99' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='124' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='24' y='69' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='49' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='74' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='99' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='124' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='24' y='94' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='49' y='94' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='74' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='99' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='124' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='24' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='49' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='74' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='99' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='124' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='24' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='49' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='74' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='99' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='124' y='144' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Ctext x='85' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eat the start%3C/text%3E%3Cline x1='156' y1='106' x2='180' y2='106' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='190,106 179,110.95 179,101.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='200' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='225' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='250' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='275' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='300' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='200' y='69' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='225' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='250' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='275' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='300' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='200' y='94' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='225' y='94' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='250' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='275' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='300' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='200' y='119' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='225' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='250' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='275' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='300' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='200' y='144' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='225' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='250' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='275' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='300' y='144' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Ctext x='261' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Emirror 1%3C/text%3E%3Cline x1='332' y1='106' x2='356' y2='106' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='366,106 355,110.95 355,101.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='376' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='401' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='426' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='451' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='476' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='376' y='69' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='401' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='426' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='451' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='476' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='376' y='94' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='401' y='94' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='426' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='451' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='476' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='376' y='119' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='401' y='119' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='426' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='451' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='476' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='376' y='144' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='401' y='144' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='426' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.35' stroke='none' stroke-width='1'/%3E%3Crect x='451' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='476' y='144' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Ctext x='437' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Emirror 2%3C/text%3E%3Cline x1='508' y1='106' x2='532' y2='106' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='542,106 531,110.95 531,101.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='552' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='577' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='602' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='627' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='652' y='44' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='552' y='69' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='577' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='602' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='627' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='652' y='69' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='552' y='94' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='577' y='94' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='602' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='627' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='652' y='94' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='552' y='119' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='577' y='119' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='602' y='119' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='627' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='652' y='119' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='552' y='144' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='577' y='144' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='602' y='144' width='23' height='23' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1'/%3E%3Crect x='627' y='144' width='23' height='23' rx='3' fill='%23d9730d' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Crect x='652' y='144' width='23' height='23' rx='3' fill='%232a6fbb' fill-opacity='0.75' stroke='none' stroke-width='1'/%3E%3Ctext x='613' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Emirror 3%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Three mirrors. An empty cell is
+a zero, and a coloured one may hold any number. Blue cells lie on the
+diagonal or above it, and dark orange ones directly below it. The light
+orange ones are to become empty, one column with each
+mirror.</figcaption>
+</figure>
+<p>What is left is a <strong>Hessenberg matrix</strong>: below the
+diagonal only the first slanting line may have numbers. Why not clean
+this line too? A mirror that did it would have to work on row 1 as well.
+Then, from the right, it would mix column 1 with the others, and fill it
+again.</p>
+<p>Nobody has a better trick of this kind. A list of mirrors that always
+ended at a triangle would show the eigenvalues after finitely many
+roots, sums and products. And each equation is the characteristic
+equation of some plate. So such a list would be a formula for all
+equations of degree five, and Niels Henrik Abel (not our professor)
+proved in 1824 that there is none. We take his proof on trust; it is in
+volume A5.</p>
+<h2 id="one-corner-after-another">One corner after another</h2>
+<p>That was the answer for Gilmirk. If no rule solves the equation, one
+goes round and round, and each round comes nearer. The rounds keep the
+form of Hessenberg, so they are cheap; this one can check by following
+the zeros. When the last rattle is so small that the engine can no
+longer tell it from
+<span class="tex">0</span>
+beside its neighbours, one writes
+<span class="keep"><span class="tex">0</span>.</span>
+The last corner is then an eigenvalue of a plate that is nearly ours.
+One notes it, crosses out the last row and the last column, and goes on
+with a smaller plate. This is <strong>deflation</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Part of the work</th>
+<th>How often</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mirrors</td>
+<td><span class="tex">n-2</span>
+times, then never again</td>
+</tr>
+<tr>
+<td>Rounds with shift</td>
+<td>Usually two or three for each eigenvalue</td>
+</tr>
+<tr>
+<td>Deflation</td>
+<td>Once for each eigenvalue</td>
+</tr>
+</tbody>
+</table>
+<p>The whole method is backward stable, in the sense of the last tale.
+We take that on trust as well.</p>
+<p>One plate remained in the drawer. It is the quarter turn,
+<span class="tex">0</span>
+and
+<span class="tex">-1</span>
+above
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">0</span>.</span>
+It is a turn already, so
+<span class="tex">R</span>
+does nothing, and each round gives the same plate. The quarter turn
+keeps no direction in the plane, and its eigenvalues
+<span class="tex">i</span>
+and
+<span class="tex">-i</span>
+are not real. Each real number is equally far from both, so with a real
+shift neither of them is nearer. John Francis found a round that uses
+two such shifts at once and still calculates with real numbers only.
+Then the two numbers stay together in a small block of two rows, and one
+reads them from there.</p>
+<p>By evening the tube had its five eigenvalues, and the bell rang with
+two clear tones. Then somebody below cleared his throat, for a long
+time. He had a plate too, he said. It had a million dials. He had not
+brought it, because there is no cloth on which one could spread it. What
+do you do with a plate that is too large to be taken apart?</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. The way of the tale. The upper row tells why it works, the lower row how one makes it fast." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 218' width='700' height='218' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: swap the parts, another chair, powers of A, mirrors first, shift, deflation%3C/title%3E%3Crect width='700' height='218' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ESwap the parts%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3EQR becomes RQ%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAnother chair%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Esame eigenvalues%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EPowers of A%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Efactor 1/3 a round%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMirrors first%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emany zeros at once%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EShift%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Erounds become few%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDeflation%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe plate shrinks%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The way of the tale. The upper
+row tells why it works, the lower row how one makes it
+fast.</figcaption>
+</figure>
+<p>Taking apart and putting together the other way round changes only
+the chair. The chair follows the powers of the plate. So without shifts
+the largest eigenvalue comes to the top and the smallest to the bottom.
+Mirrors do the coarse work once, and shifts make the rounds few.</p>
+<div class="verse">
+<p><strong>Round and Round</strong></p>
+<div class="line-block">Unscrew the triangle and turn,<br>
+    And swap the two about.<br>
+The tones were always in the bell.<br>
+    The rounds will bring them out.<br>
+<br>
+A shift will make the rattle fall<br>
+    If it is near a tone.<br>
+When there is nothing left to hear,<br>
+    That corner stands alone.</div>
+</div>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>A QR step.</strong> Let
+<span class="tex">A</span>
+be a real square matrix and
+<span class="tex">s</span>
+a real number. Write
+<span class="tex">A-sI=QR</span>
+with
+<span class="tex">Q^{\mathsf T}Q=I</span>
+and
+<span class="tex">R</span>
+upper triangular. Then</p>
+<div class="tex-d">A'=RQ+sI=Q^{\mathsf T}A\,Q,</div>
+<p>so
+<span class="tex">A'</span>
+has the same eigenvalues as
+<span class="keep"><span class="tex">A</span>.</span></p>
+<p><strong>What the turns collect.</strong> Without shifts,
+<span class="keep"><span class="tex">A^k=(Q_1\cdots Q_k)(R_k\cdots R_1)</span>.</span></p>
+<p><strong>Hessenberg form.</strong> For each real
+<span class="tex">n\times n</span>
+matrix there are
+<span class="tex">n-2</span>
+reflections whose product
+<span class="tex">Q</span>
+makes
+<span class="tex">Q^{\mathsf T}AQ</span>
+zero below the first line under the diagonal. A QR step with turns in
+neighbouring coordinates keeps this form.</p>
+<p><strong>Speed.</strong> Keep
+<span class="tex">s</span>
+fixed, and let
+<span class="tex">\lambda_n</span>
+be the eigenvalue nearest to
+<span class="tex">s</span>
+and
+<span class="tex">\lambda_{n-1}</span>
+the next one. If all distances from
+<span class="tex">s</span>
+are different, the last number under the diagonal in the long run
+shrinks by the factor</p>
+<div class="tex-d">\frac{\lvert\lambda_n-s\rvert}{\lvert\lambda_{n-1}-s\rvert}</div>
+<p>in each step, apart from rare unlucky starts.</p>
+</blockquote>
+<p>The letter
+<span class="tex">I</span>
+is the plate that does nothing, with
+<span class="tex">1</span>
+on the diagonal, and
+<span class="tex">Q^{\mathsf T}</span>
+is
+<span class="tex">Q</span>
+with rows and columns exchanged. The first claim needs no condition at
+all. It is two lines long:
+<span class="keep"><span class="tex">R=Q^{\mathsf T}(A-sI)</span>,</span>
+so
+<span class="keep"><span class="tex">RQ+sI=Q^{\mathsf T}AQ-sQ^{\mathsf T}Q+sI</span>,</span>
+and the last two terms cancel. The speed without a shift is the same
+formula with
+<span class="keep"><span class="tex">s=0</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">QR\to RQ</span></td>
+<td>Oliver’s bell</td>
+<td>To move numbers to the diagonal without solving anything</td>
+</tr>
+<tr>
+<td><span class="tex">Q^{\mathsf T}AQ</span></td>
+<td>Another chair, the same bell</td>
+<td>To be sure that the eigenvalues stay</td>
+</tr>
+<tr>
+<td>Hessenberg form</td>
+<td>Three mirrors for five dials</td>
+<td>To make each round cheap</td>
+</tr>
+<tr>
+<td>Shift</td>
+<td>Lifting the scale</td>
+<td>To make the rounds few</td>
+</tr>
+<tr>
+<td>Deflation</td>
+<td>The last corner stands alone</td>
+<td>To be finished some day</td>
+</tr>
+</tbody>
+</table>
+<p>Programs ask for eigenvalues when a bridge sways, when a molecule
+sings in the light, and when the wing of an aeroplane must not begin to
+flutter. For plates of moderate size they nearly all go round like
+this.</p>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Do one round for the plate with the rows
+<span class="tex">(1,1)</span>
+and
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+without a shift. The first column has the length
+<span class="keep"><span class="tex">\sqrt2</span>.</span>
+Check your plate with the sum and the product.</li>
+<li>A plate has the eigenvalues
+<span class="keep"><span class="tex">8</span>,</span>
+<span class="tex">4</span>
+and
+<span class="keep"><span class="tex">1</span>.</span>
+Which of the two numbers under the diagonal goes to
+<span class="tex">0</span>
+more slowly without a shift? By what factor does each one shrink?</li>
+<li>Why can a round never turn a symmetric plate into one that is not
+symmetric?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="tex">Q</span>
+has the columns
+<span class="tex">(1,1)</span>
+and
+<span class="keep"><span class="tex">(-1,1)</span>,</span>
+divided by
+<span class="keep"><span class="tex">\sqrt2</span>,</span>
+and
+<span class="tex">R=Q^{\mathsf T}A</span>
+has the rows
+<span class="tex">(2,1)</span>
+and
+<span class="keep"><span class="tex">(0,-1)</span>,</span>
+divided by
+<span class="keep"><span class="tex">\sqrt2</span>.</span>
+So
+<span class="tex">RQ</span>
+has the rows
+<span class="tex">(1.5,-0.5)</span>
+and
+<span class="keep"><span class="tex">(-0.5,-0.5)</span>.</span>
+The sum of the corners is
+<span class="tex">1</span>
+as before, and
+<span class="tex">1.5\cdot(-0.5)-0.25=-1</span>
+is the old
+<span class="keep"><span class="tex">1\cdot0-1\cdot1</span>.</span></li>
+<li>The first shrinks by
+<span class="keep"><span class="tex">\frac48=\frac12</span>,</span>
+the second by
+<span class="keep"><span class="tex">\frac14</span>.</span>
+So the first one is slower.</li>
+<li>The new plate is
+<span class="keep"><span class="tex">Q^{\mathsf T}AQ</span>.</span>
+If one exchanges rows and columns, one gets
+<span class="keep"><span class="tex">Q^{\mathsf T}A^{\mathsf T}Q</span>,</span>
+and this is the same plate if
+<span class="keep"><span class="tex">A^{\mathsf T}=A</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Two people at the same time.</strong> John Francis in England
+sent in his first paper on the QR algorithm in October 1959. Vera
+Kublanovskaya in Leningrad sent in hers in July 1960, and her papers
+came out in 1961 and 1962. Both had begun independently, and both had
+started from an earlier method of Heinz Rutishauser, with a second
+triangle in place of the turn. In 2000 the method of Francis was number
+six in a list of ten algorithms of the century.</p>
+<div class="source">
+<p>Source: G. Golub and F. Uhlig, The QR algorithm: 50 years later, IMA
+Journal of Numerical Analysis 29 (2009).</p>
+</div>
+<p><strong>The man who did not know.</strong> Francis left the subject
+after his papers, and from 1972 he worked as a systems engineer. In 2007
+Gene Golub found him on the south coast of England. Francis was
+“entirely unaware and quite amazed” that so much had been built on his
+work.</p>
+<div class="source">
+<p>Source: G. Golub and F. Uhlig, The QR algorithm: 50 years later, IMA
+Journal of Numerical Analysis 29 (2009).</p>
+</div>
+<p><strong>An example that said no.</strong> At school Niels Henrik Abel
+believed that he had a formula for equations of degree five. The
+mathematician Ferdinand Degen asked him for an example with numbers, and
+while Abel worked it out, he found his own mistake. In 1824 he proved
+that no such formula exists, and had the work printed at his own
+expense.</p>
+<div class="source">
+<p>Source: J. J. O’Connor and E. F. Robertson, Niels Henrik Abel,
+MacTutor History of Mathematics, University of St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/14-02/">← 14.2 The Right Answer to Nearly the Question</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/14-04/">14.4 Knock and Listen →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

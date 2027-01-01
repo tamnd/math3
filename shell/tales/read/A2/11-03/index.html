@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Pair Made This Table?: Math 3.0 Tales</title>
+<meta name="description" content="Which Pair Made This Table?, a tale of Math 3.0. The Invisible Dimensions, chapter 11: The Counter for Pairs.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/11-03/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/11-03/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/11-03/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/11-03/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/11-03/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 11. The Counter for Pairs</p>
+<h1>Which Pair Made This Table?</h1>
+</header>
+<div class="motto">
+<p>Found: one glove. It fits either hand, but neither of them well.</p>
+<p>A card in the window of a tram office</p>
+</div>
+<p>A lost ticket may not be thrown away. Somewhere in the Works lie
+bolts and nuts that have been introduced to each other and are now
+waiting in vain. So next morning a notice hung on the counter: FOUND,
+ONE TICKET. THE OWNER WILL PLEASE DESCRIBE THE TWO BAGS. The ticket
+itself lay under the clerk’s hand, where nobody could see it.</p>
+<div class="tex-d">\begin{pmatrix}2&amp;4\\3&amp;6\end{pmatrix}</div>
+<p>By noon four cards had come in, from four people who had never
+met.</p>
+<table>
+<thead>
+<tr>
+<th>Card</th>
+<th>Left bag</th>
+<th>Right bag</th>
+<th>The ticket of this pair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><span class="tex">(2,3)</span></td>
+<td><span class="tex">(1,2)</span></td>
+<td><span class="tex">2,4</span>
+over
+<span class="tex">3,6</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td><span class="tex">(4,6)</span></td>
+<td><span class="tex">(\tfrac12,1)</span></td>
+<td><span class="tex">2,4</span>
+over
+<span class="tex">3,6</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td><span class="tex">(2,6)</span></td>
+<td><span class="tex">(1,2)</span></td>
+<td><span class="tex">2,4</span>
+over
+<span class="tex">6,12</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td><span class="tex">(-2,-3)</span></td>
+<td><span class="tex">(-1,-2)</span></td>
+<td><span class="tex">2,4</span>
+over
+<span class="tex">3,6</span></td>
+</tr>
+</tbody>
+</table>
+<p>Three of them had described the bags correctly, and each had
+described different bags. The clerk had foreseen thieves, but not
+this.</p>
+<h2 id="the-rows-give-it-away">The rows give it away</h2>
+<p>Alice was not surprised. A number may cross the counter, and cards 1,
+2 and 4 differ only by a number that has crossed: a
+<span class="tex">2</span>
+on card 2, a
+<span class="tex">-1</span>
+on card 4. What she wanted to know was how one gets from the ticket to a
+pair without waiting for the post.</p>
+<p>Each row of a ticket is the right bag, multiplied by one entry of the
+left bag. So the rows of a ticket are all multiples of one list. Here
+they are
+<span class="tex">(2,4)</span>
+and
+<span class="keep"><span class="tex">(3,6)</span>,</span>
+which is
+<span class="tex">2</span>
+times
+<span class="tex">(1,2)</span>
+and
+<span class="tex">3</span>
+times
+<span class="keep"><span class="tex">(1,2)</span>.</span>
+Put the list
+<span class="tex">(1,2)</span>
+into the right bag and the numbers
+<span class="tex">2</span>
+and
+<span class="tex">3</span>
+into the left one, and there is card 1.</p>
+<figure>
+<img alt="Figure 1. The right bag stands above the table and the left bag beside it. Each row is the right bag times one number." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 206' width='700' height='206' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA table 2, 4, 3, 6 with the list (1, 2) above it and 2 and 3 beside it, and the same table with two crossing lines and the products 12 and 12%3C/title%3E%3Crect width='700' height='206' fill='%23fff'/%3E%3Ctext x='196' y='28' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Eright bag%3C/text%3E%3Crect x='143' y='40' width='50' height='36' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='168' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='200' y='40' width='50' height='36' rx='4' fill='%23d9730d' fill-opacity='0.25'/%3E%3Ctext x='225' y='64' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='24' y='82' fill='%232a6fbb' text-anchor='start' font-size='16' font-weight='600'%3Eleft bag%3C/text%3E%3Ctext x='116' y='119' fill='%232a6fbb' text-anchor='end' font-size='18' font-weight='600'%3E2 %C3%97%3C/text%3E%3Ctext x='116' y='163' fill='%232a6fbb' text-anchor='end' font-size='18' font-weight='600'%3E3 %C3%97%3C/text%3E%3Crect x='136' y='92' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.14'/%3E%3Ctext x='161' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='191' y='92' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.14'/%3E%3Ctext x='216' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='136' y='135' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='161' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='191' y='135' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='216' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Cpath d='M136 87H129V178H136' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M241 87H248V178H241' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='330' y1='20' x2='330' y2='190' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='446' y='60' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ecross check%3C/text%3E%3Crect x='392' y='92' width='50' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='417' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='447' y='92' width='50' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='472' y='117' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='392' y='135' width='50' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='417' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='447' y='135' width='50' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='472' y='160' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Cpath d='M392 87H385V178H392' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M497 87H504V178H497' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='430' y1='122' x2='465' y2='149' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='465' y1='122' x2='430' y2='149' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Ctext x='530' y='118' fill='%232a6fbb' text-anchor='start' font-size='18' font-weight='600'%3E2 %C2%B7 6 = 12%3C/text%3E%3Ctext x='530' y='162' fill='%23d9730d' text-anchor='start' font-size='18' font-weight='600'%3E4 %C2%B7 3 = 12%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The right bag stands above the
+table and the left bag beside it. Each row is the right bag times one
+number.</figcaption>
+</figure>
+<p>The same thing can be seen without looking for the list. Take two
+rows and two columns. They meet in four squares, and one multiplies
+crosswise. For the lost ticket this gives
+<span class="tex">2\cdot6=12</span>
+and
+<span class="keep"><span class="tex">4\cdot3=12</span>.</span>
+If a pair
+<span class="keep"><span class="tex">\mathbf v</span>,</span>
+<span class="tex">\mathbf w</span>
+made the table, the two products must agree, because both consist of the
+same four numbers:</p>
+<div class="tex-d">(v_1w_1)(v_2w_2)=(v_1w_2)(v_2w_1)</div>
+<p>We call this the <strong>cross check</strong>. A larger table has
+many cross checks, one for each choice of two rows and two columns, and
+a ticket passes them all.</p>
+<p>Does it work the other way round? If a table passes all its cross
+checks, is it a ticket? If all its squares are
+<span class="keep"><span class="tex">0</span>,</span>
+two empty bags will do. Otherwise there is a square that is not
+<span class="keep"><span class="tex">0</span>.</span>
+Say it is the
+<span class="tex">2</span>
+in the corner of the lost ticket. Its row is
+<span class="keep"><span class="tex">(2,4)</span>,</span>
+so the entry on the right is
+<span class="tex">2</span>
+times the entry on the left. The cross check says
+<span class="keep"><span class="tex">2\cdot6=4\cdot3</span>.</span>
+Divided by
+<span class="keep"><span class="tex">2</span>,</span>
+this is
+<span class="keep"><span class="tex">6=2\cdot3</span>,</span>
+so in the second row, too, the right entry is
+<span class="tex">2</span>
+times the left one. In a larger table the same calculation works for
+each row and each column. All rows are multiples of the row that one
+started with, and that is a ticket.</p>
+<h2 id="the-ticket-that-no-pair-has-made">The ticket that no pair has
+made</h2>
+<p>In the afternoon a second lost ticket was handed in. It had been
+found under the scales.</p>
+<div class="tex-d">\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}</div>
+<p>This time the clerk did not write a notice. The cross check gives
+<span class="tex">1\cdot1=1</span>
+and
+<span class="keep"><span class="tex">0\cdot0=0</span>.</span>
+So no pair of bags in the world has this ticket, whatever its owner may
+say. It is the sum of two tickets, as we saw in tale 11.1: an iron bolt
+with a round nut, and a brass bolt with a square one.</p>
+<p>But which two pairs were they? Oliver tried a few on squared paper,
+with half bolts and with bolts that are owed, and he found another
+two:</p>
+<div class="tex-d">\tfrac12\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}+\tfrac12\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}=\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}</div>
+<p>The first table is the ticket of
+<span class="tex">(1,1)</span>
+with
+<span class="keep"><span class="tex">(1,1)</span>,</span>
+the second one of
+<span class="tex">(1,-1)</span>
+with
+<span class="keep"><span class="tex">(1,-1)</span>.</span>
+So here one cannot even say which pairs were added, not even up to a
+number that crosses. Only how many are needed is certain: one is not
+enough, and two are.</p>
+<figure>
+<img alt="Figure 2. Two sums with the same result. The table does not remember which pairs it was made of." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 266' width='700' height='266' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe table 1, 0, 0, 1 as a sum of two one-square tables, and as one half of two tables with ones and minus ones%3C/title%3E%3Crect width='700' height='266' fill='%23fff'/%3E%3Crect x='30' y='88' width='48' height='36' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='54' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='83' y='88' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='107' y='112' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='30' y='129' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='54' y='153' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='83' y='129' width='48' height='36' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='107' y='153' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cpath d='M30 83H23V170H30' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M131 83H138V170H131' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cline x1='152' y1='114' x2='223.43' y2='71.14' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='232,66 225.11,75.9 220.02,67.41' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='290' y='26' width='48' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='314' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='343' y='26' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='367' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='290' y='67' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='314' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='343' y='67' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='367' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cpath d='M290 21H283V108H290' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M391 21H398V108H391' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Crect x='496' y='26' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='520' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='549' y='26' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='573' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='496' y='67' width='48' height='36' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='520' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='549' y='67' width='48' height='36' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='573' y='91' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cpath d='M496 21H489V108H496' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M597 21H604V108H597' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='436' y='74' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E+%3C/text%3E%3Cline x1='152' y1='142' x2='223.81' y2='192.27' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='232,198 220.15,195.75 225.83,187.64' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='270' y='206' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E%C2%BD%3C/text%3E%3Crect x='290' y='158' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='314' y='182' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='343' y='158' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='367' y='182' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='290' y='199' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='314' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='343' y='199' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='367' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cpath d='M290 153H283V240H290' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M391 153H398V240H391' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='476' y='206' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E%C2%BD%3C/text%3E%3Crect x='496' y='158' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='520' y='182' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='549' y='158' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='573' y='182' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%921%3C/text%3E%3Crect x='496' y='199' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='520' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%921%3C/text%3E%3Crect x='549' y='199' width='48' height='36' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='573' y='223' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Cpath d='M496 153H489V240H496' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M597 153H604V240H597' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='436' y='206' fill='%232b2b2b' text-anchor='middle' font-size='22'%3E+%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Two sums with the same result.
+The table does not remember which pairs it was made of.</figcaption>
+</figure>
+<h2 id="six-squares">Six squares</h2>
+<p>How much room is there for tables? Let the left bag hold two kinds of
+bolts, and the right bag three kinds of nuts. Oliver laid the two lists
+side by side and counted
+<span class="tex">2+3=5</span>
+numbers. But the clerk’s table has two rows and three columns, and in
+the course of a day, when tickets are added, any six numbers may come to
+stand in it.</p>
+<p>There are six tickets that come from one single bolt and one single
+nut. Each of them has a
+<span class="tex">1</span>
+in one square and
+<span class="tex">0</span>
+in the others. Each table is a sum of these six with numbers before
+them, and the numbers are simply the ones in the squares. So the six are
+a basis, and the space of tables has dimension
+<span class="keep"><span class="tex">2\cdot3=6</span>.</span></p>
+<figure>
+<img alt="Figure 3. Above, the two bags side by side: five numbers. Below, the six tickets of single things: a basis with six members." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 326' width='700' height='326' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA row of five squares, and below it six tables of two rows and three columns with one coloured square each%3C/title%3E%3Crect width='700' height='326' fill='%23fff'/%3E%3Ctext x='350' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Eside by side: 5 numbers%3C/text%3E%3Crect x='226' y='42' width='42' height='34' rx='3' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='276' y='42' width='42' height='34' rx='3' fill='%232a6fbb' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='336' y='42' width='42' height='34' rx='3' fill='%23d9730d' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='386' y='42' width='42' height='34' rx='3' fill='%23d9730d' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Crect x='436' y='42' width='42' height='34' rx='3' fill='%23d9730d' fill-opacity='0.3' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Cline x1='20' y1='98' x2='680' y2='98' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3Ctext x='350' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ecoupled: 6 tickets of single things%3C/text%3E%3Crect x='76' y='144' width='42' height='32' rx='3' fill='%238a5aa0' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='97' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='122' y='144' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='143' y='166' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='168' y='144' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='189' y='166' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='76' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='97' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='122' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='143' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='168' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='189' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='282' y='144' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='303' y='166' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='328' y='144' width='42' height='32' rx='3' fill='%238a5aa0' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='349' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='374' y='144' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='395' y='166' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='282' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='303' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='328' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='349' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='374' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='395' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='488' y='144' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='509' y='166' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='534' y='144' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='555' y='166' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='580' y='144' width='42' height='32' rx='3' fill='%238a5aa0' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='601' y='166' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='488' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='509' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='534' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='555' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='580' y='180' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='601' y='202' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='76' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='97' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='122' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='143' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='168' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='189' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='76' y='272' width='42' height='32' rx='3' fill='%238a5aa0' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='97' y='294' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='122' y='272' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='143' y='294' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='168' y='272' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='189' y='294' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='282' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='303' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='328' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='349' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='374' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='395' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='282' y='272' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='303' y='294' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='328' y='272' width='42' height='32' rx='3' fill='%238a5aa0' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='349' y='294' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Crect x='374' y='272' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='395' y='294' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='488' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='509' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='534' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='555' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='580' y='236' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='601' y='258' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='488' y='272' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='509' y='294' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='534' y='272' width='42' height='32' rx='3' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.2'/%3E%3Ctext x='555' y='294' fill='%238a8a8a' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='580' y='272' width='42' height='32' rx='3' fill='%238a5aa0' fill-opacity='0.35' stroke='%232b2b2b' stroke-width='1.2'/%3E%3Ctext x='601' y='294' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. Above, the two bags side by
+side: five numbers. Below, the six tickets of single things: a basis
+with six members.</figcaption>
+</figure>
+<p>Nothing changes if the bags hold something else than lists. Let
+<span class="tex">\mathbf e_1,\mathbf e_2</span>
+be a basis on the left and
+<span class="tex">\mathbf f_1,\mathbf f_2,\mathbf f_3</span>
+a basis on the right. The rules of the counter take each pair apart into
+the six tickets
+<span class="keep"><span class="tex">\mathbf e_i\otimes\mathbf f_j</span>.</span>
+And none of the six can be missed. Take the rule that multiplies
+coordinate
+<span class="tex">2</span>
+of the left bag by coordinate
+<span class="tex">3</span>
+of the right bag. It is bilinear, so by the promise on the wall it is a
+linear rule on tables that answers with one number. In the Works such a
+rule is called a gauge, and this gauge reads just one square. On
+<span class="tex">\mathbf e_2\otimes\mathbf f_3</span>
+it shows
+<span class="keep"><span class="tex">1</span>,</span>
+and on the other five it shows
+<span class="keep"><span class="tex">0</span>.</span>
+If
+<span class="tex">\mathbf e_2\otimes\mathbf f_3</span>
+were a combination of the other five, the gauge would have to show
+<span class="tex">0</span>
+there as well. In general, sizes
+<span class="tex">m</span>
+and
+<span class="tex">n</span>
+give size
+<span class="keep"><span class="tex">mn</span>.</span></p>
+<p>It works for endless shelves too. Let the left bag hold a polynomial
+in
+<span class="tex">x</span>
+and the right bag a polynomial in
+<span class="keep"><span class="tex">y</span>.</span>
+The pairs
+<span class="tex">x^a\otimes y^b</span>
+are a basis, one for each square of a table that never ends. Each order
+fills finitely many squares, and the order
+<span class="tex">2\,x\otimes y^3+x^2\otimes1</span>
+is nothing else than the polynomial
+<span class="tex">2xy^3+x^2</span>
+in two letters.</p>
+<div class="verse">
+<p><strong>Lost Property</strong></p>
+<div class="line-block">I found a ticket on the floor<br>
+    And thought of thieves and tricks.<br>
+The upper row said two and four,<br>
+    The lower, three and six.<br>
+<br>
+Three owners wrote, and each was right,<br>
+    Though no two wrote the same.<br>
+I cannot give it back tonight:<br>
+    Whose is it? There’s no name.</div>
+</div>
+<h2 id="taking-off-one-pair-at-a-time">Taking off one pair at a
+time</h2>
+<p>The clerk keeps the sum of each day on one sheet. He is a tidy man,
+and he likes to know how few pairs could have made it. Yesterday’s sheet
+had two rows and three columns:</p>
+<div class="tex-d">\begin{pmatrix}2&amp;4&amp;6\\1&amp;5&amp;3\end{pmatrix}</div>
+<p>It is no ticket, because
+<span class="tex">2\cdot5=10</span>
+and
+<span class="keep"><span class="tex">4\cdot1=4</span>.</span>
+But perhaps it is a ticket and a remainder. Start at a square that is
+not
+<span class="keep"><span class="tex">0</span>,</span>
+here the
+<span class="tex">2</span>
+in the corner. Its row, divided by this
+<span class="keep"><span class="tex">2</span>,</span>
+is
+<span class="keep"><span class="tex">(1,2,3)</span>,</span>
+and that goes into the right bag. Its column is
+<span class="keep"><span class="tex">(2,1)</span>,</span>
+and that goes into the left bag. The ticket of this pair has the same
+first row and the same first column as the sheet. Take it off:</p>
+<div class="tex-d">\begin{pmatrix}2&amp;4&amp;6\\1&amp;5&amp;3\end{pmatrix}-\begin{pmatrix}2&amp;4&amp;6\\1&amp;2&amp;3\end{pmatrix}=\begin{pmatrix}0&amp;0&amp;0\\0&amp;3&amp;0\end{pmatrix}</div>
+<p>The remainder is the ticket of
+<span class="tex">(0,1)</span>
+with
+<span class="keep"><span class="tex">(0,3,0)</span>.</span>
+So two pairs are enough, and one is not.</p>
+<figure>
+<img alt="Figure 4. The sheet of the day, taken apart into two tickets." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe table 2, 4, 6 over 1, 5, 3 equals the ticket of (2, 1) with (1, 2, 3) plus the ticket of (0, 1) with (0, 3, 0)%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Ctext x='106' y='34' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esheet of the day%3C/text%3E%3Crect x='26' y='58' width='48' height='38' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='50' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='79' y='58' width='48' height='38' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='103' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='132' y='58' width='48' height='38' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='156' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='26' y='101' width='48' height='38' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='50' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='79' y='101' width='48' height='38' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='103' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E5%3C/text%3E%3Crect x='132' y='101' width='48' height='38' rx='4' fill='%238a5aa0' fill-opacity='0.2'/%3E%3Ctext x='156' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M26 53H19V144H26' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M180 53H187V144H180' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='350' y='34' fill='%232a6fbb' text-anchor='middle' font-size='16' font-weight='600'%3Efirst pair%3C/text%3E%3Crect x='270' y='58' width='48' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='294' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='323' y='58' width='48' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='347' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E4%3C/text%3E%3Crect x='376' y='58' width='48' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='400' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E6%3C/text%3E%3Crect x='270' y='101' width='48' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='294' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='323' y='101' width='48' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='347' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E2%3C/text%3E%3Crect x='376' y='101' width='48' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='400' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Cpath d='M270 53H263V144H270' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M424 53H431V144H424' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='350' y='178' fill='%232a6fbb' text-anchor='middle' font-size='16'%3E(2, 1) %E2%8A%97 (1, 2, 3)%3C/text%3E%3Ctext x='594' y='34' fill='%23d9730d' text-anchor='middle' font-size='16' font-weight='600'%3Esecond pair%3C/text%3E%3Crect x='514' y='58' width='48' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='538' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='567' y='58' width='48' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='591' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='620' y='58' width='48' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='644' y='83' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='514' y='101' width='48' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='538' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='567' y='101' width='48' height='38' rx='4' fill='%23d9730d' fill-opacity='0.2'/%3E%3Ctext x='591' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E3%3C/text%3E%3Crect x='620' y='101' width='48' height='38' rx='4' fill='%23fff' fill-opacity='1'/%3E%3Ctext x='644' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cpath d='M514 53H507V144H514' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M668 53H675V144H668' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='594' y='178' fill='%23d9730d' text-anchor='middle' font-size='16'%3E(0, 1) %E2%8A%97 (0, 3, 0)%3C/text%3E%3Ctext x='224' y='107' fill='%232b2b2b' text-anchor='middle' font-size='24'%3E=%3C/text%3E%3Ctext x='470' y='107' fill='%232b2b2b' text-anchor='middle' font-size='24'%3E+%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. The sheet of the day, taken
+apart into two tickets.</figcaption>
+</figure>
+<p>The smallest number of pairs is called the <strong>tensor
+rank</strong>. If a table is the sum of
+<span class="tex">r</span>
+tickets, then each of its rows is a combination of the
+<span class="tex">r</span>
+right bags. So the rows span a space of dimension at most
+<span class="keep"><span class="tex">r</span>.</span>
+The other way round, if the rows span a space of dimension
+<span class="keep"><span class="tex">r</span>,</span>
+choose
+<span class="tex">r</span>
+lists as a basis there. Each row is a combination of these lists, and
+that is the same as a sum of
+<span class="tex">r</span>
+tickets. The smallest number of pairs is the rank of the table, in the
+sense in which each plate has a rank.</p>
+<p>This tells us something about the rank as well. “The smallest number
+of pairs” does not mention any coordinates. If somebody chooses another
+basis on the left or on the right, the numbers in the table change, but
+the rank does not.</p>
+<h2 id="a-third-tray">A third tray</h2>
+<p>On Fridays a third tray is put on the counter, for bolt, nut and
+washer. The order of the trays does not matter much: if left and right
+change places, the table is turned over, rows to columns. Nor does it
+matter whether the bolt meets the nut first and the washer later. A tray
+with two compartments gives two tables, one beside the other. But with
+three trays the table itself becomes a box, with numbers in layers.</p>
+<p>Let there be two kinds of bolts, two kinds of nuts and two kinds of
+washers. That makes
+<span class="tex">2\cdot2\cdot2=8</span>
+places. We look at the box that has a
+<span class="tex">1</span>
+at three of them: bolt
+<span class="tex">2</span>
+with nut
+<span class="tex">1</span>
+and washer
+<span class="keep"><span class="tex">1</span>,</span>
+bolt
+<span class="tex">1</span>
+with nut
+<span class="tex">2</span>
+and washer
+<span class="keep"><span class="tex">1</span>,</span>
+and bolt
+<span class="tex">1</span>
+with nut
+<span class="tex">1</span>
+and washer
+<span class="keep"><span class="tex">2</span>.</span>
+So there is a
+<span class="tex">1</span>
+where exactly one tray gives its second thing, and a
+<span class="tex">0</span>
+at the other five places.</p>
+<figure>
+<img alt="Figure 5. Left, the box with three ones. The layer in front belongs to bolt 1, the layer behind to bolt 2. Right, a box made of two triples, as explained below." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 306' width='700' height='306' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo cubes with eight numbered places each. The first has three 1 and five 0, the second has three 1, three 0.1, one 0.01 and one 0%3C/title%3E%3Crect width='700' height='306' fill='%23fff'/%3E%3Ctext x='171' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ethe box%3C/text%3E%3Ctext x='199' y='62' fill='%23d9730d' text-anchor='middle' font-size='14'%3Ebolt 2: layer 2%3C/text%3E%3Ctext x='230' y='260' fill='%232a6fbb' text-anchor='start' font-size='14'%3Ebolt 1: layer 1%3C/text%3E%3Ctext x='58' y='137' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enut 1%3C/text%3E%3Ctext x='84' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewasher 1%3C/text%3E%3Ctext x='58' y='255' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enut 2%3C/text%3E%3Ctext x='202' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewasher 2%3C/text%3E%3Cpolygon points='140,92 258,92 258,210 140,210' fill='%23d9730d' fill-opacity='0.1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpolygon points='140,92 258,92 258,210 140,210' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='84,132 202,132 202,250 84,250' fill='%232a6fbb' fill-opacity='0.1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpolygon points='84,132 202,132 202,250 84,250' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cline x1='84' y1='132' x2='140' y2='92' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='202' y1='132' x2='258' y2='92' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='84' y1='250' x2='140' y2='210' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='202' y1='250' x2='258' y2='210' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='258' cy='210' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='258' cy='210' r='18.5' fill='%23fff'/%3E%3Ctext x='258' y='216' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='140' cy='210' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='140' cy='210' r='18.5' fill='%23fff'/%3E%3Ctext x='140' y='216' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='258' cy='92' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='258' cy='92' r='18.5' fill='%23fff'/%3E%3Ctext x='258' y='98' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='140' cy='92' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='140' cy='92' r='18.5' fill='%23d9730d'/%3E%3Ctext x='140' y='98' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='202' cy='250' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='202' cy='250' r='18.5' fill='%23fff'/%3E%3Ctext x='202' y='256' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ccircle cx='84' cy='250' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='84' cy='250' r='18.5' fill='%232a6fbb'/%3E%3Ctext x='84' y='256' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='202' cy='132' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='202' cy='132' r='18.5' fill='%232a6fbb'/%3E%3Ctext x='202' y='138' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='84' cy='132' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='84' cy='132' r='18.5' fill='%23fff'/%3E%3Ctext x='84' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Ctext x='529' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Emade of two triples%3C/text%3E%3Ctext x='557' y='62' fill='%23d9730d' text-anchor='middle' font-size='14'%3Ebolt 2: layer 2%3C/text%3E%3Ctext x='588' y='260' fill='%232a6fbb' text-anchor='start' font-size='14'%3Ebolt 1: layer 1%3C/text%3E%3Ctext x='416' y='137' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enut 1%3C/text%3E%3Ctext x='442' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewasher 1%3C/text%3E%3Ctext x='416' y='255' fill='%232b2b2b' text-anchor='end' font-size='14'%3Enut 2%3C/text%3E%3Ctext x='560' y='290' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ewasher 2%3C/text%3E%3Cpolygon points='498,92 616,92 616,210 498,210' fill='%23d9730d' fill-opacity='0.1' stroke='%238a8a8a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpolygon points='498,92 616,92 616,210 498,210' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpolygon points='442,132 560,132 560,250 442,250' fill='%232a6fbb' fill-opacity='0.1' stroke='%232b2b2b' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpolygon points='442,132 560,132 560,250 442,250' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cline x1='442' y1='132' x2='498' y2='92' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='560' y1='132' x2='616' y2='92' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='442' y1='250' x2='498' y2='210' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='560' y1='250' x2='616' y2='210' stroke='%238a8a8a' stroke-width='1.4' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Ccircle cx='616' cy='210' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='616' cy='210' r='18.5' fill='%23f5f1e8'/%3E%3Ctext x='616' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E0.01%3C/text%3E%3Ccircle cx='498' cy='210' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='498' cy='210' r='18.5' fill='%23f5f1e8'/%3E%3Ctext x='498' y='216' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E0.1%3C/text%3E%3Ccircle cx='616' cy='92' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='616' cy='92' r='18.5' fill='%23f5f1e8'/%3E%3Ctext x='616' y='98' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E0.1%3C/text%3E%3Ccircle cx='498' cy='92' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='498' cy='92' r='18.5' fill='%23d9730d'/%3E%3Ctext x='498' y='98' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='560' cy='250' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='560' cy='250' r='18.5' fill='%23f5f1e8'/%3E%3Ctext x='560' y='256' fill='%232b2b2b' text-anchor='middle' font-size='14' font-weight='600'%3E0.1%3C/text%3E%3Ccircle cx='442' cy='250' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='442' cy='250' r='18.5' fill='%232a6fbb'/%3E%3Ctext x='442' y='256' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='560' cy='132' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='560' cy='132' r='18.5' fill='%232a6fbb'/%3E%3Ctext x='560' y='138' fill='%23fff' text-anchor='middle' font-size='16' font-weight='600'%3E1%3C/text%3E%3Ccircle cx='442' cy='132' r='20' fill='%232b2b2b'/%3E%3Ccircle cx='442' cy='132' r='18.5' fill='%23fff'/%3E%3Ctext x='442' y='138' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0%3C/text%3E%3Cline x1='350' y1='20' x2='350' y2='290' stroke='%23e6e6e6' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. Left, the box with three ones.
+The layer in front belongs to bolt 1, the layer behind to bolt 2. Right,
+a box made of two triples, as explained below.</figcaption>
+</figure>
+<p>The box on the left is the sum of three triples, one for each
+<span class="keep"><span class="tex">1</span>.</span>
+Two are not enough; we take that on trust, and the proof can be found in
+books on tensors. But now look at what the clerk can do with two. He
+takes the triple in which each of the three bags is
+<span class="keep"><span class="tex">(1,\tfrac1{10})</span>,</span>
+subtracts the triple in which each bag is
+<span class="keep"><span class="tex">(1,0)</span>,</span>
+and multiplies everything by
+<span class="keep"><span class="tex">10</span>.</span>
+In the first triple the place of bolt
+<span class="keep"><span class="tex">1</span>,</span>
+nut
+<span class="tex">2</span>
+and washer
+<span class="tex">1</span>
+has the number
+<span class="keep"><span class="tex">1\cdot\tfrac1{10}\cdot1</span>,</span>
+and each second thing brings another factor
+<span class="keep"><span class="tex">\tfrac1{10}</span>.</span>
+The other triple has a single
+<span class="keep"><span class="tex">1</span>,</span>
+at the place of bolt
+<span class="keep"><span class="tex">1</span>,</span>
+nut
+<span class="tex">1</span>
+and washer
+<span class="keep"><span class="tex">1</span>.</span>
+This makes:</p>
+<table>
+<thead>
+<tr>
+<th>Second thing taken from</th>
+<th>Places</th>
+<th>Should be</th>
+<th>Is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No tray</td>
+<td>1</td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">10\cdot(1-1)=0</span></td>
+</tr>
+<tr>
+<td>One tray</td>
+<td>3</td>
+<td><span class="tex">1</span></td>
+<td><span class="tex">10\cdot\tfrac1{10}=1</span></td>
+</tr>
+<tr>
+<td>Two trays</td>
+<td>3</td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">10\cdot\tfrac1{100}=\tfrac1{10}</span></td>
+</tr>
+<tr>
+<td>Three trays</td>
+<td>1</td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">10\cdot\tfrac1{1000}=\tfrac1{100}</span></td>
+</tr>
+</tbody>
+</table>
+<p>With
+<span class="tex">\tfrac1{1000}</span>
+in place of
+<span class="keep"><span class="tex">\tfrac1{10}</span>,</span>
+and
+<span class="tex">1000</span>
+in place of
+<span class="keep"><span class="tex">10</span>,</span>
+no place is wrong by more than
+<span class="keep"><span class="tex">\tfrac1{1000}</span>.</span>
+So two triples come as near to the box as one likes, and yet they never
+reach it.</p>
+<p>A flat table does not do this. If tables made of one pair come nearer
+and nearer to a table, their cross checks stay
+<span class="tex">0</span>
+all the way, and so the table at the end passes them too. For tables
+made of
+<span class="tex">r</span>
+pairs, take the determinants of all square pieces with
+<span class="tex">r+1</span>
+rows and columns. They are
+<span class="tex">0</span>
+exactly when the rank is at most
+<span class="keep"><span class="tex">r</span>.</span>
+A determinant is made of its entries by multiplying and adding only, so
+it is
+<span class="tex">0</span>
+at the end as well.</p>
+<p>For a flat table the rank is found by clearing rows. For boxes no
+quick method is known that always works. J. Håstad proved in 1990 that
+the question is NP-hard: a quick method for it would also give quick
+methods for many other famous problems, and nobody has found one for any
+of them. We take this on trust. The clerk serves three trays on Fridays
+only.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 6. The road of this tale." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 226' width='700' height='226' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe road of the tale in six boxes%3C/title%3E%3Crect width='700' height='226' fill='%23fff'/%3E%3Crect x='12' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERows%3C/text%3E%3Ctext x='115' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Emultiples of one list%3C/text%3E%3Cline x1='222' y1='48' x2='233' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='243,48 232,52.95 232,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ECross check%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eis it one pair?%3C/text%3E%3Cline x1='457' y1='48' x2='468' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='478,48 467,52.95 467,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='14' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOne square each%3C/text%3E%3Ctext x='585' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea basis, size 2 %C2%B7 3%3C/text%3E%3Cline x1='585' y1='86' x2='585' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='585,128 580.05,117 589.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='482' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='585' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETake off pairs%3C/text%3E%3Ctext x='585' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone after the other%3C/text%3E%3Cline x1='478' y1='166' x2='467' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='457,166 468,161.05 468,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='247' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETensor rank%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe least number%3C/text%3E%3Cline x1='243' y1='166' x2='232' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='222,166 233,161.05 233,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='206' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='115' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThree trays%3C/text%3E%3Ctext x='115' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea box, and trouble%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. The road of this
+tale.</figcaption>
+</figure>
+<p>On Saturday two parcels came down from the department of dials,
+without any bags. In one parcel was a hand that is back at its place
+after four beats, and in the other a hand that is back after three. The
+note said “Please couple.” The clerk looked at his two trays. What is
+the ticket of two machines?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let
+<span class="tex">\mathbf e_1,\dots,\mathbf e_m</span>
+be a basis of
+<span class="tex">V</span>
+and
+<span class="tex">\mathbf f_1,\dots,\mathbf f_n</span>
+a basis of
+<span class="keep"><span class="tex">W</span>,</span>
+over a field
+<span class="keep"><span class="tex">F</span>.</span></p>
+<p><strong>Basis:</strong> the
+<span class="tex">mn</span>
+tensors
+<span class="tex">\mathbf e_i\otimes\mathbf f_j</span>
+are a basis of
+<span class="keep"><span class="tex">V\otimes W</span>.</span>
+So
+<span class="keep"><span class="tex">\dim(V\otimes W)=\dim V\cdot\dim W</span>.</span>
+Infinite bases give a basis of
+<span class="tex">V\otimes W</span>
+in the same way.</p>
+<p><strong>Tables:</strong> each tensor
+<span class="tex">\sum t_{ij}\,\mathbf e_i\otimes\mathbf f_j</span>
+is a table
+<span class="keep"><span class="tex">(t_{ij})</span>,</span>
+and
+<span class="tex">\mathbf v\otimes\mathbf w</span>
+is the table
+<span class="tex">\mathbf v\mathbf w^{\mathsf T}</span>
+of all products.</p>
+<p><strong>Tensor rank:</strong> the least number of pure tensors whose
+sum is
+<span class="keep"><span class="tex">t</span>.</span>
+For two factors it is the rank of the table, in any two bases.</p>
+<p><strong>Cross checks:</strong> a tensor
+<span class="tex">t\ne0</span>
+is pure exactly when
+<span class="tex">t_{ij}t_{kl}=t_{il}t_{kj}</span>
+for all rows
+<span class="tex">i,k</span>
+and columns
+<span class="keep"><span class="tex">j,l</span>.</span></p>
+<p><strong>Natural matches:</strong>
+<span class="keep"><span class="tex">V\otimes W\cong W\otimes V</span>,</span>
+<span class="keep"><span class="tex">(U\otimes V)\otimes W\cong U\otimes(V\otimes W)</span>,</span>
+and
+<span class="keep"><span class="tex">(V_1\oplus V_2)\otimes W\cong(V_1\otimes W)\oplus(V_2\otimes W)</span>.</span></p>
+</blockquote>
+<p>How to read the signs:
+<span class="tex">\cong</span>
+means that an isomorphism matches the two spaces, here the one that
+sends each pair to the same pair in the other order or grouping. In
+<span class="tex">\mathbf v\mathbf w^{\mathsf T}</span>
+a column stands on the left and a row on the right, so that the product
+is a table and not a number. In the cross check for the lost ticket,
+<span class="tex">t_{11}t_{22}=t_{12}t_{21}</span>
+says
+<span class="keep"><span class="tex">2\cdot6=4\cdot3</span>.</span>
+The sign
+<span class="tex">\oplus</span>
+is the tray with two compartments.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rows of a ticket</td>
+<td>All are multiples of one list</td>
+<td>Find a pair</td>
+</tr>
+<tr>
+<td>Cross check</td>
+<td>Two rows, two columns, multiply crosswise</td>
+<td>See at once that there is no pair</td>
+</tr>
+<tr>
+<td>Basis</td>
+<td>One square with a
+<span class="tex">1</span></td>
+<td>Dimension
+<span class="keep"><span class="tex">mn</span>,</span>
+not
+<span class="tex">m+n</span></td>
+</tr>
+<tr>
+<td>Tensor rank</td>
+<td>Take off one pair after the other</td>
+<td>The least number of pairs</td>
+</tr>
+<tr>
+<td>No basis needed</td>
+<td>“The smallest number of pairs”</td>
+<td>Rank is the same in all coordinates</td>
+</tr>
+<tr>
+<td>Three trays</td>
+<td>The box on Friday</td>
+<td>Know where the easy part ends</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>Find a pair for the table with the rows
+<span class="keep"><span class="tex">(3,1)</span>,</span>
+<span class="tex">(6,2)</span>
+and
+<span class="keep"><span class="tex">(12,4)</span>.</span></li>
+<li>Is the table with the rows
+<span class="tex">(1,1)</span>
+and
+<span class="tex">(1,2)</span>
+a ticket? If not, write it as a sum of two.</li>
+<li>Three trays have room for
+<span class="keep"><span class="tex">2</span>,</span>
+<span class="tex">3</span>
+and
+<span class="tex">4</span>
+kinds of things. What is the dimension of the space of boxes?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>All rows are multiples of
+<span class="keep"><span class="tex">(3,1)</span>,</span>
+with the numbers
+<span class="keep"><span class="tex">1,2,4</span>.</span>
+So
+<span class="tex">(1,2,4)</span>
+with
+<span class="tex">(3,1)</span>
+is one pair.</li>
+<li>No, because
+<span class="tex">1\cdot2=2</span>
+and
+<span class="keep"><span class="tex">1\cdot1=1</span>.</span>
+One way is
+<span class="keep"><span class="tex">(1,1)\otimes(1,1)+(0,1)\otimes(0,1)</span>.</span>
+There are others.</li>
+<li>There is one basis box for each choice of three things, so
+<span class="keep"><span class="tex">2\cdot3\cdot4=24</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>Five numbers and nine.</strong> Gibbs called two vectors that
+are written side by side a dyad, and a sum of dyads a dyadic. In his
+printed notes for students he compares the two for vectors in space. A
+single dyad, he says, needs five independent scalars, and a dyadic needs
+nine. Our cross checks explain the two numbers. Two bags with three
+entries each hold six numbers, and one of them is lost, because a factor
+may cross the counter. A table of three by three has nine squares.</p>
+<div class="source">
+<p>Source: J. W. Gibbs, “Elements of Vector Analysis”, Nos. 107 and 114,
+in The Scientific Papers of J. Willard Gibbs, vol. 2, 1906.</p>
+</div>
+<p><strong>The clerk’s question as a title.</strong> In 1927 Frank L.
+Hitchcock published a paper with the title “The Expression of a Tensor
+or a Polyadic as a Sum of Products”. A polyadic is what the clerk has on
+his counter on Fridays, with three trays or more. To write a tensor as a
+sum of products, and to ask how many products are needed, is the subject
+of our tale. The paper is still used: Crossref, a register in which
+publishers list their papers, counts more than a thousand later works
+that refer to it.</p>
+<div class="source">
+<p>Source: F. L. Hitchcock, Journal of Mathematics and Physics 6 (1927),
+164-189, title and count of citations in the Crossref register.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/11-02/">← 11.2 Twice This or Twice That</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/11-04/">11.4 Two Hands on One Axle →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

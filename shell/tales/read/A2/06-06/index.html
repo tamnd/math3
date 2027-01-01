@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Digit: Math 3.0 Tales</title>
+<meta name="description" content="The Last Digit, a tale of Math 3.0. The Invisible Dimensions, chapter 6: A Set of Small Stairs.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/06-06/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/06-06/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/06-06/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/06-06/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/06-06/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 6. A Set of Small Stairs</p>
+<h1>The Last Digit</h1>
+</header>
+<div class="motto">
+<p>Your scales were never broken. They were only polite. We have cured
+them of it.</p>
+<p>The repair shop for scales, on the back of the bill</p>
+</div>
+<p>The scales came back on Friday with a bill, an apology, and four
+digits behind the point that they had not had before. Edmund was pleased
+and took the next plate of his catalogue. He laid its four entries on
+the scales, one after the other and each of them twice, as he does with
+everything. The first three said
+<span class="tex">1.0000</span>
+both times. Then came the one at the bottom left. The scales said
+<span class="keep"><span class="tex">0.0000</span>,</span>
+and the second time they said
+<span class="keep"><span class="tex">0.0001</span>.</span></p>
+<p>In all his years two weighings had never disagreed. Edmund had
+weighed twice in order to be right twice, and he had no plan for this.
+Now there were two plates on the counter, one for each weighing:</p>
+<div class="tex-d">A=\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix},\qquad B=\begin{pmatrix}1&amp;1\\0.0001&amp;1\end{pmatrix}</div>
+<p>He had to print the stairs of this machine in the catalogue by the
+evening. Does it matter which of the two he takes?</p>
+<figure>
+<img alt="Figure 1. The same number, weighed twice. Nobody can say which of the two it is." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 268' width='700' height='268' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EEdmund stands between two scales with the same small box on each. The left dial shows 0.0000, the right dial 0.0001%3C/title%3E%3Crect width='700' height='268' fill='%23fff'/%3E%3Cline x1='20' y1='244' x2='680' y2='244' stroke='%235a4632' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='50,244 250,244 234,130 66,130' fill='%23f5f1e8' fill-opacity='1' stroke='%235a4632' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='40' y='114' width='220' height='16' rx='5' fill='%235a4632' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='132' y='84' width='36' height='30' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='150' y='106' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E?%3C/text%3E%3Crect x='82' y='156' width='136' height='52' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='150' y='192' fill='%232a6fbb' text-anchor='middle' font-size='30' font-weight='600'%3E0.0000%3C/text%3E%3Ctext x='150' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Efirst time%3C/text%3E%3Cpolygon points='450,244 650,244 634,130 466,130' fill='%23f5f1e8' fill-opacity='1' stroke='%235a4632' stroke-width='2.5' stroke-linejoin='round'/%3E%3Crect x='440' y='114' width='220' height='16' rx='5' fill='%235a4632' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='532' y='84' width='36' height='30' rx='3' fill='%23d9730d' fill-opacity='1' stroke='%232b2b2b' stroke-width='2'/%3E%3Ctext x='550' y='106' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3E?%3C/text%3E%3Crect x='482' y='156' width='136' height='52' rx='6' fill='%23fff' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='550' y='192' fill='%23d9730d' text-anchor='middle' font-size='30' font-weight='600'%3E0.0001%3C/text%3E%3Ctext x='550' y='50' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esecond time%3C/text%3E%3Cg transform='translate(350 242) scale(1.1 1.1)'%3E%3Cpath d='M-6 -22.2 L-6 -3 L0 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 -22.2 L7 -3 L13 -3' fill='none' stroke='%234a4a55' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M-11 -94.0 L11 -94.0 L15 -18.2 L-15 -18.2 Z' fill='%234a5560' stroke='%234a5560' stroke-width='6' stroke-linejoin='round'/%3E%3Cline x1='7' y1='-88.0' x2='45.4' y2='-105.1' stroke='%23fffdf7' stroke-width='11' stroke-linecap='round'/%3E%3Cline x1='7' y1='-88.0' x2='45.4' y2='-105.1' stroke='%234a5560' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='45.4' cy='-105.1' r='4.6' fill='%23f0cba8'/%3E%3Ccircle cx='0' cy='-113.0' r='15.5' fill='%23f0cba8'/%3E%3Cpath d='M0 -82.0 L12 -82.0 L15 -19.2 L-4 -19.2 Z' fill='%23f3ecd9'/%3E%3Cpath d='M-15 -106.0 C-21 -115.0 -18 -124.0 -11 -125.0 C-9 -118.0 -10 -111.0 -15 -106.0 Z' fill='%237b4b2a'/%3E%3Cpath d='M7 -109.0 C2 -110.0 -2 -106.0 -5 -101.0 C1 -101.0 5 -104.0 8 -106.0 C11 -104.0 16 -101.0 20 -102.0 C18 -107.0 13 -110.0 7 -109.0 Z' fill='%237b4b2a'/%3E%3Ccircle cx='4' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3Ccircle cx='11' cy='-114.0' r='1.7' fill='%233b3a36'/%3E%3C/g%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. The same number, weighed twice.
+Nobody can say which of the two it is.</figcaption>
+</figure>
+<h2 id="a-ten-thousandth-and-the-stair-is-gone">A ten-thousandth, and
+the stair is gone</h2>
+<p>Alice did not see why he was so pale. “The two differ by a
+ten-thousandth,” she said. “So their stairs will differ by about a
+ten-thousandth too.” This is how it goes with most things. If you cut a
+shelf a hair too short, you get a shelf that is a hair too short.</p>
+<p>Plate
+<span class="tex">A</span>
+is quickly done. Its only number is
+<span class="keep"><span class="tex">1</span>.</span>
+What is left of
+<span class="tex">(x,y)</span>
+without the stretching is
+<span class="keep"><span class="tex">(y,0)</span>,</span>
+and then
+<span class="keep"><span class="tex">(0,0)</span>.</span>
+So the calls are
+<span class="keep"><span class="tex">2,1,0</span>,</span>
+and
+<span class="tex">A</span>
+is one stair with two steps.</p>
+<p>For plate
+<span class="tex">B</span>
+we ask for the eigenvalues. The characteristic polynomial is</p>
+<div class="tex-d">(t-1)^2-1\cdot0.0001=(t-1)^2-0.01^2,</div>
+<p>and it is
+<span class="tex">0</span>
+for
+<span class="tex">t=1.01</span>
+and for
+<span class="keep"><span class="tex">t=0.99</span>.</span>
+These are two different numbers, so there are two eigenvectors. Let us
+test them.
+<span class="tex">B</span>
+turns
+<span class="tex">(1,\ 0.01)</span>
+into
+<span class="keep"><span class="tex">(1.01,\ 0.0101)</span>,</span>
+and that is
+<span class="tex">1.01</span>
+times the arrow. It turns
+<span class="tex">(1,\ -0.01)</span>
+into
+<span class="keep"><span class="tex">(0.99,\ -0.0099)</span>,</span>
+and that is
+<span class="tex">0.99</span>
+times the arrow. So
+<span class="tex">B</span>
+is diagonalizable. It has no stair of two steps at all, but two single
+steps.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th></th>
+<th>First weighing,
+<span class="tex">A</span></th>
+<th>Second weighing,
+<span class="tex">B</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bottom left</td>
+<td><span class="tex">0</span></td>
+<td><span class="tex">0.0001</span></td>
+</tr>
+<tr>
+<td>The numbers</td>
+<td><span class="tex">1</span>
+and
+<span class="tex">1</span></td>
+<td><span class="tex">1.01</span>
+and
+<span class="tex">0.99</span></td>
+</tr>
+<tr>
+<td>Arrows that keep their direction</td>
+<td>one line, through
+<span class="tex">(1,0)</span></td>
+<td>two lines, through
+<span class="tex">(1,0.01)</span>
+and
+<span class="tex">(1,-0.01)</span></td>
+</tr>
+<tr>
+<td>Stairs</td>
+<td>one with two steps</td>
+<td>two with one step</td>
+</tr>
+</tbody>
+</table>
+<p>Alice looked at the table twice. The plate had moved by a
+ten-thousandth. Its numbers had moved by a hundredth, which is a hundred
+times as much. And the stair was in two pieces.</p>
+<figure>
+<img alt="Figure 2. Above: the two arrows of plate B, drawn as they are. One can hardly tell them apart. Below: the same arrows with all heights fifteen times larger." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 292' width='700' height='292' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EAbove, two arrows that almost lie on each other. Below, the same arrows with larger heights: one points up, one points down%3C/title%3E%3Crect width='700' height='292' fill='%23fff'/%3E%3Ctext x='60' y='30' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eas they are%3C/text%3E%3Cline x1='60' y1='62' x2='530' y2='62' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='60' y1='62' x2='489' y2='57.71' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='500,57.6 488.05,63.12 487.95,52.32' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='60' y1='62' x2='489' y2='66.29' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='500,66.4 487.95,71.68 488.05,60.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='60' y='120' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3Eall heights fifteen times larger%3C/text%3E%3Cline x1='60' y1='196' x2='530' y2='196' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 4'/%3E%3Cline x1='60' y1='196' x2='489.12' y2='131.63' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='500,130 488.93,137.12 487.33,126.44' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='514' y='136' fill='%23d9730d' text-anchor='start' font-size='17' font-weight='600'%3E(1, 0.01)%3C/text%3E%3Cline x1='60' y1='196' x2='489.12' y2='260.37' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='500,262 487.33,265.56 488.93,254.88' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='514' y='268' fill='%232a6fbb' text-anchor='start' font-size='17' font-weight='600'%3E(1, %E2%88%920.01)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. Above: the two arrows of plate
+B, drawn as they are. One can hardly tell them apart. Below: the same
+arrows with all heights fifteen times larger.</figcaption>
+</figure>
+<h2 id="the-post-brings-it-back">The post brings it back</h2>
+<p>Why a hundredth? We take the
+<span class="tex">1</span>
+out of both plates and look at what is left. In
+<span class="tex">A</span>
+it is the stair: what lies on step 2 falls to step 1, and what lies on
+step 1 falls to the ground and is lost. In
+<span class="tex">B</span>
+the last part is different. Each beat turns
+<span class="tex">(x,y)</span>
+into
+<span class="keep"><span class="tex">(y,\ 0.0001x)</span>.</span>
+So what falls from step 1 is not lost. A ten-thousandth of it turns up
+again on step 2.</p>
+<p>“Returned to sender,” said the postman. “We keep back the rest as a
+fee.”</p>
+<p>Follow a push twice. It falls from step 2 to step 1 and is then
+carried up again, or the other way round. So after two beats each part
+has gone round once, and all of it has become
+<span class="tex">0.0001</span>
+times as large. Now suppose that some arrow only gets stretched by this,
+by the factor
+<span class="tex">s</span>
+at each beat. Two beats stretch it by
+<span class="keep"><span class="tex">s^2</span>.</span>
+So
+<span class="keep"><span class="tex">s^2=0.0001</span>,</span>
+and that is why
+<span class="tex">s</span>
+is
+<span class="tex">0.01</span>
+or
+<span class="keep"><span class="tex">-0.01</span>.</span>
+One beat alone does not make the push ten thousand times smaller. It
+makes it a hundred times smaller, and the next beat does the same once
+more.</p>
+<figure>
+<img alt="Figure 3. The stair of plate B, with its return. What falls from step 1 comes back to step 2, a ten-thousandth of it. After two beats everything has gone round once." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 292' width='700' height='292' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA stair with two steps. An arrow falls from step 2 to step 1, another from step 1 to the ground. A long dashed arrow goes from there back to step 2%3C/title%3E%3Crect width='700' height='292' fill='%23fff'/%3E%3Cline x1='60' y1='236' x2='640' y2='236' stroke='%235a4632' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='210,236 210,180 340,180 340,124 470,124 470,236' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='275' cy='165' r='14' fill='%23d9730d'/%3E%3Ccircle cx='405' cy='109' r='14' fill='%23d9730d'/%3E%3Ctext x='275' y='210' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Estep 1%3C/text%3E%3Ctext x='405' y='154' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Estep 2%3C/text%3E%3Cpath d='M397.0 93.0Q319.0 79.0 284.9 140.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cpolygon points='281,147 281.95,136.08 289.81,140.47' fill='%232b2b2b' fill-opacity='1'/%3E%3Cpath d='M258.0 150.0Q164.0 140.0 169.5 224.0' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2.5' /%3E%3Cpolygon points='170,232 164.86,222.31 173.84,221.73' fill='%232b2b2b' fill-opacity='1'/%3E%3Cpath d='M170 246C230 300 540 302 562 196C576 126 520 60 437.0 105' fill='none' fill-opacity='1' stroke='%23d9730d' stroke-width='3' stroke-dasharray='8 6'/%3E%3Cpolygon points='422,108 441,95 442,115' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='510' y='40' fill='%23d9730d' text-anchor='middle' font-size='17' font-weight='600'%3Eonly 0.0001 comes back%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The stair of plate B, with its
+return. What falls from step 1 comes back to step 2, a ten-thousandth of
+it. After two beats everything has gone round once.</figcaption>
+</figure>
+<p>On a stair with
+<span class="tex">n</span>
+steps it is the same, only that one round takes
+<span class="tex">n</span>
+beats. We call the small number at the bottom left
+<span class="keep"><span class="tex">\varepsilon</span>.</span>
+This is the Greek letter epsilon, and it is often used for something
+small. After
+<span class="tex">n</span>
+beats everything has been multiplied by
+<span class="keep"><span class="tex">\varepsilon</span>.</span>
+So each stretching factor
+<span class="tex">s</span>
+has</p>
+<div class="tex-d">s^n=\varepsilon.</div>
+<p>Each such
+<span class="tex">s</span>
+does occur, and its arrow is
+<span class="keep"><span class="tex">(1,\ s,\ s^2,\ldots,\ s^{n-1})</span>.</span>
+One beat moves these numbers one place to the left and brings
+<span class="tex">\varepsilon\cdot1=s^n</span>
+in at the end, and that is
+<span class="tex">s</span>
+times the arrow. Over the complex numbers there are
+<span class="tex">n</span>
+different roots, and they lie on a circle around
+<span class="keep"><span class="tex">0</span>.</span>
+So a stair with
+<span class="tex">n</span>
+steps falls apart into
+<span class="tex">n</span>
+single steps.</p>
+<figure>
+<img alt="Figure 4. Eight numbers where there was one. The stair has eight steps for the number 0, and the small number in the corner is a hundred-millionth. The circle has the radius 0.1." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 330' width='700' height='330' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe plane of complex numbers with a circle of radius 0.1 around 0 and eight points on it%3C/title%3E%3Crect width='700' height='330' fill='%23fff'/%3E%3Cline x1='150' y1='166' x2='549' y2='166' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='556,166 548,169.6 548,162.4' fill='%238a8a8a' fill-opacity='1'/%3E%3Cline x1='350' y1='320' x2='350' y2='19' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpolygon points='350,12 353.6,20 346.4,20' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='564' y='171' fill='%238a8a8a' text-anchor='start' font-size='15'%3Ereal%3C/text%3E%3Ctext x='362' y='22' fill='%238a8a8a' text-anchor='start' font-size='15'%3Eimaginary%3C/text%3E%3Cellipse cx='350' cy='166' rx='118' ry='118' fill='none' stroke='%232a6fbb' stroke-width='1.5' stroke-dasharray='6 5'/%3E%3Cline x1='350' y1='166' x2='468' y2='166' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='433.44' y2='82.56' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='350' y2='48' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='266.56' y2='82.56' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='232' y2='166' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='266.56' y2='249.44' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='350' y2='284' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='350' y1='166' x2='433.44' y2='249.44' stroke='%23e6e6e6' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='468' cy='166' r='8' fill='%23d9730d'/%3E%3Ccircle cx='433.44' cy='82.56' r='8' fill='%23d9730d'/%3E%3Ccircle cx='350' cy='48' r='8' fill='%23d9730d'/%3E%3Ccircle cx='266.56' cy='82.56' r='8' fill='%23d9730d'/%3E%3Ccircle cx='232' cy='166' r='8' fill='%23d9730d'/%3E%3Ccircle cx='266.56' cy='249.44' r='8' fill='%23d9730d'/%3E%3Ccircle cx='350' cy='284' r='8' fill='%23d9730d'/%3E%3Ccircle cx='433.44' cy='249.44' r='8' fill='%23d9730d'/%3E%3Ccircle cx='350' cy='166' r='6' fill='%232a6fbb'/%3E%3Ctext x='338' y='188' fill='%232a6fbb' text-anchor='middle' font-size='17' font-weight='600'%3E0%3C/text%3E%3Ctext x='480' y='190' fill='%232b2b2b' text-anchor='start' font-size='17' font-weight='600'%3E0.1%3C/text%3E%3Ctext x='220' y='190' fill='%232b2b2b' text-anchor='end' font-size='17' font-weight='600'%3E%E2%88%920.1%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. Eight numbers where there was
+one. The stair has eight steps for the number 0, and the small number in
+the corner is a hundred-millionth. The circle has the radius
+0.1.</figcaption>
+</figure>
+<p>The longer the stair, the worse it gets. Many computer programs keep
+about sixteen digits, so an entry near
+<span class="tex">1</span>
+can be wrong by about
+<span class="keep"><span class="tex">10^{-16}</span>.</span>
+This is what such a fault does if it sits in the corner of a stair:</p>
+<table>
+<thead>
+<tr>
+<th>Steps
+<span class="tex">n</span></th>
+<th>Fault in the plate</th>
+<th>Its numbers move by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td><span class="tex">10^{-16}</span></td>
+<td><span class="tex">10^{-8}</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td><span class="tex">10^{-16}</span></td>
+<td><span class="tex">10^{-4}</span></td>
+</tr>
+<tr>
+<td>8</td>
+<td><span class="tex">10^{-16}</span></td>
+<td><span class="tex">0.01</span></td>
+</tr>
+<tr>
+<td>16</td>
+<td><span class="tex">10^{-16}</span></td>
+<td><span class="tex">0.1</span></td>
+</tr>
+</tbody>
+</table>
+<p>Check the last line:
+<span class="tex">0.1</span>
+multiplied by itself sixteen times is
+<span class="keep"><span class="tex">10^{-16}</span>.</span></p>
+<figure>
+<img alt="Figure 5. How far the numbers move if the fault is ten to the power −16. Each line up is a hundred times more. The shortest stair moves least." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 320' width='700' height='320' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBars for stairs with 2, 4, 8 and 16 steps: their numbers move by 10 to the power %E2%88%928, %E2%88%924, %E2%88%922 and %E2%88%921%3C/title%3E%3Crect width='700' height='320' fill='%23fff'/%3E%3Cline x1='130' y1='262' x2='640' y2='262' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='268' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%3C/text%3E%3Ctext x='101' y='261' fill='%238a8a8a' text-anchor='start' font-size='14'%3E%E2%88%9216%3C/text%3E%3Cline x1='130' y1='235' x2='640' y2='235' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='130' y1='208' x2='640' y2='208' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='214' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%3C/text%3E%3Ctext x='101' y='207' fill='%238a8a8a' text-anchor='start' font-size='14'%3E%E2%88%9212%3C/text%3E%3Cline x1='130' y1='181' x2='640' y2='181' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='130' y1='154' x2='640' y2='154' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='160' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%3C/text%3E%3Ctext x='101' y='153' fill='%238a8a8a' text-anchor='start' font-size='14'%3E%E2%88%928%3C/text%3E%3Cline x1='130' y1='127' x2='640' y2='127' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='130' y1='100' x2='640' y2='100' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='106' fill='%238a8a8a' text-anchor='end' font-size='15'%3E10%3C/text%3E%3Ctext x='101' y='99' fill='%238a8a8a' text-anchor='start' font-size='14'%3E%E2%88%924%3C/text%3E%3Cline x1='130' y1='73' x2='640' y2='73' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Cline x1='130' y1='46' x2='640' y2='46' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='118' y='52' fill='%238a8a8a' text-anchor='end' font-size='15'%3E1%3C/text%3E%3Cline x1='130' y1='262' x2='640' y2='262' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='180' y='154' width='60' height='108' rx='0' fill='%232a6fbb' fill-opacity='0.7' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='210' y='284' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E2%3C/text%3E%3Ctext x='205' y='146' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10%3C/text%3E%3Ctext x='216' y='139' fill='%232b2b2b' text-anchor='start' font-size='14' font-weight='600'%3E%E2%88%928%3C/text%3E%3Crect x='302' y='100' width='60' height='162' rx='0' fill='%232a6fbb' fill-opacity='0.7' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='332' y='284' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E4%3C/text%3E%3Ctext x='327' y='92' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E10%3C/text%3E%3Ctext x='338' y='85' fill='%232b2b2b' text-anchor='start' font-size='14' font-weight='600'%3E%E2%88%924%3C/text%3E%3Crect x='424' y='73' width='60' height='189' rx='0' fill='%232a6fbb' fill-opacity='0.7' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='454' y='284' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E8%3C/text%3E%3Ctext x='454' y='65' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0.01%3C/text%3E%3Crect x='546' y='59.5' width='60' height='202.5' rx='0' fill='%23d9730d' fill-opacity='0.7' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='576' y='284' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E16%3C/text%3E%3Ctext x='576' y='51.5' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E0.1%3C/text%3E%3Ctext x='118' y='24' fill='%238a8a8a' text-anchor='middle' font-size='15'%3Emoved by%3C/text%3E%3Ctext x='385' y='310' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Esteps of the stair%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. How far the numbers move if the
+fault is ten to the power −16. Each line up is a hundred times more. The
+shortest stair moves least.</figcaption>
+</figure>
+<h2 id="better-scales">Better scales</h2>
+<p>“Then I shall need more digits,” said Edmund, and he was already
+writing to the repair shop.</p>
+<p>Suppose that the scales had eight digits. They would say
+<span class="tex">0.00000000</span>
+and then
+<span class="keep"><span class="tex">0.00000001</span>,</span>
+and the numbers of the second plate would be
+<span class="tex">1.0001</span>
+and
+<span class="keep"><span class="tex">0.9999</span>.</span>
+With sixteen digits they would differ from
+<span class="tex">1</span>
+by
+<span class="keep"><span class="tex">10^{-8}</span>.</span>
+So the numbers come nearer and nearer to
+<span class="keep"><span class="tex">1</span>.</span>
+But the stair does not come back little by little. However small the
+fault is, if it is not
+<span class="keep"><span class="tex">0</span>,</span>
+there are two single steps.</p>
+<p>Could the
+<span class="tex">1</span>
+above the diagonal at least become smaller, until nobody minds? It
+cannot. In a Jordan block there is a
+<span class="keep"><span class="tex">1</span>,</span>
+or there is no stair. Even
+<span class="tex">\begin{pmatrix}1&amp;0.0001\\0&amp;1\end{pmatrix}</span>
+has a whole stair with two steps. Without the stretching it turns
+<span class="tex">(0,1)</span>
+into
+<span class="keep"><span class="tex">(0.0001,\ 0)</span>,</span>
+and that falls to
+<span class="keep"><span class="tex">0</span>.</span>
+Take just these two vectors as the steps. Then each falls exactly onto
+the next one, and in this basis the entry is
+<span class="keep"><span class="tex">1</span>.</span>
+So between one stair and two steps there is nothing in the middle. One
+says: the Jordan form is <strong>not continuous</strong>. A change of
+the plate that is as small as you like can make it jump.</p>
+<div class="verse">
+<p><strong>Finer Scales</strong></p>
+<div class="line-block">Nought the needle showed, and so<br>
+Edmund had a stair.<br>
+Then a one stood in the row,<br>
+And it was not there.<br>
+<br>
+Buy a finer pair, and try:<br>
+Seven noughts, and then<br>
+In the last place, small and shy,<br>
+Sits a one again.</div>
+</div>
+<p>Oliver had not said a word all morning. “Then we cannot know,” he
+said now. “Not with these scales and not with better ones. If a dial
+shows
+<span class="keep"><span class="tex">0.0000</span>,</span>
+there can always be something behind the last digit.”</p>
+<p>He waited for somebody to correct him. Nobody did. Professor Abel
+turned to a new page and wrote down the sentence, with Oliver’s name
+beside it.</p>
+<p>In one direction, however, one can sometimes know. Suppose that no
+fault of the size that the scales allow can make two numbers of the
+plate equal. Then there is surely no stair with two steps. But this has
+to be worked out from the entries, as in question 3 below. It is not
+enough that the numbers look well apart. A stair with
+<span class="tex">52</span>
+steps for the number
+<span class="tex">0</span>
+and the fault
+<span class="tex">2^{-52}</span>
+in its corner has
+<span class="tex">0.5</span>
+and
+<span class="tex">-0.5</span>
+among its numbers, and that fault is smaller than a thousandth of a
+millionth of a millionth. So measured entries can sometimes prove that
+there is <em>no</em> stair. They can never prove that there is one. Each
+plate with a stair has plates without one as close to it as you like:
+change the numbers on the diagonal of its Jordan form by a few different
+grains, and they are all different.</p>
+<h2 id="two-drawers">Two drawers</h2>
+<p>So were the last five tales for nothing? Edmund’s counter has two
+drawers, and they answer this.</p>
+<p>In the upper drawer lie <strong>exact</strong> plates. Their entries
+are whole numbers, fractions or letters, and nobody has measured them.
+The plate behind the curtain was of this kind, and Number Eight is. So
+is the plate that takes the derivative of a polynomial, and each plate
+in a proof. Here one counts ranks exactly and gets the stairs, and there
+is no last digit. If somebody says that the entry <em>is</em>
+<span class="keep"><span class="tex">0.0001</span>,</span>
+this is exact too, and then there are two single steps.</p>
+<p>In the lower drawer lie <strong>measured</strong> and
+<strong>rounded</strong> plates. Here one does not ask for the stairs
+but asks another question: how far is it to a plate that loses a
+direction? That can be answered, and the answer changes only a little if
+the plate does. The singular values tell it (A1, Chapter 13). Which
+number does one take away first? The eigenvalues
+<span class="tex">1.01</span>
+and
+<span class="tex">0.99</span>
+both carry a large fault, but in their mean it cancels, and the mean is
+<span class="keep"><span class="tex">1</span>.</span>
+For
+<span class="tex">B-I</span>
+the singular values are
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">0.0001</span>.</span>
+So at the distance
+<span class="tex">0.0001</span>
+there is a plate of rank 1, namely
+<span class="keep"><span class="tex">A-I</span>.</span>
+Then you must say yourself which distance still counts as
+<span class="tex">0</span>
+for you. That is called a <strong>tolerance</strong>, and it belongs in
+the answer. Programs that compute eigenvalues mostly leave the stairs
+alone. They turn the axes, and keep them at right angles, until there
+are only zeros below the diagonal. This is the Schur form, and it has
+its place in Chapter 9.</p>
+<figure>
+<img alt="Figure 6. Two drawers. Above, the plates that one knows exactly. Below, the plates that one has measured." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 268' width='700' height='268' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA counter with two drawers. The upper one is for exact plates, the lower one for measured plates%3C/title%3E%3Crect width='700' height='268' fill='%23fff'/%3E%3Crect x='60' y='14' width='580' height='20' rx='4' fill='%235a4632' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Crect x='80' y='34' width='540' height='220' rx='0' fill='%23f5f1e8' fill-opacity='1' stroke='%235a4632' stroke-width='2.5'/%3E%3Crect x='100' y='48' width='500' height='90' rx='8' fill='%23fff' fill-opacity='1' stroke='%232a6fbb' stroke-width='3'/%3E%3Ccircle cx='350' cy='126' r='7' fill='%235a4632'/%3E%3Ctext x='200' y='98' fill='%232a6fbb' text-anchor='middle' font-size='22' font-weight='600'%3Eexact%3C/text%3E%3Ctext x='440' y='82' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ewhole numbers, fractions, letters%3C/text%3E%3Ctext x='440' y='108' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EWhich stairs?%3C/text%3E%3Crect x='100' y='150' width='500' height='90' rx='8' fill='%23fff' fill-opacity='1' stroke='%23d9730d' stroke-width='3'/%3E%3Ccircle cx='350' cy='228' r='7' fill='%235a4632'/%3E%3Ctext x='200' y='200' fill='%23d9730d' text-anchor='middle' font-size='22' font-weight='600'%3Emeasured%3C/text%3E%3Ctext x='440' y='184' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Eweighed, rounded%3C/text%3E%3Ctext x='440' y='210' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3EHow far to a lower rank?%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Two drawers. Above, the plates
+that one knows exactly. Below, the plates that one has
+measured.</figcaption>
+</figure>
+<p>Edmund printed: “One stair with two steps, as far as we can weigh.”
+Professor Abel would let this pass only with the tolerance beside it, so
+Edmund added that a ten-thousandth counts as nothing in this house. Then
+he weighed the entry a third time, to be fair to both sides. It said
+<span class="keep"><span class="tex">0.0000</span>.</span>
+He went to bed content, with two votes against one.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. The road so far." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 212' width='700' height='212' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ESix steps: two weighings, two plates, the return, the n-th root, not continuous, two drawers%3C/title%3E%3Crect width='700' height='212' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo weighings%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0 or 0.0001%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo plates%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ea stair or two single steps%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe return%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone round in n beats%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EThe n-th root%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Elonger stairs, larger faults%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ENot continuous%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enothing in the middle%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ETwo drawers%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eexact or measured%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. The road so far.</figcaption>
+</figure>
+<p>There was a letter under the door the next morning, and this time it
+had not come by post. The neighbour from the floor below had pushed it
+through himself. Edmund had sold him a stair with the number
+<span class="tex">0.9</span>
+and had promised in writing that at each beat only nine tenths of the
+noise are left. “It gets <em>louder</em>,” wrote the neighbour. Can
+something grow if at each beat a tenth is taken away?</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p><strong>A stair with a fault.</strong> Let
+<span class="tex">n\geq2</span>
+and
+<span class="keep"><span class="tex">\varepsilon\neq0</span>.</span>
+Take the block
+<span class="tex">J_n(\lambda)</span>
+and put
+<span class="tex">\varepsilon</span>
+in the corner at the bottom left. The new matrix has the characteristic
+polynomial
+<span class="keep"><span class="tex">(t-\lambda)^n-\varepsilon</span>.</span></p>
+<p><strong>How far the numbers move.</strong> Over the complex numbers
+it has
+<span class="tex">n</span>
+different eigenvalues, all at the distance
+<span class="tex">|\varepsilon|^{1/n}</span>
+from
+<span class="keep"><span class="tex">\lambda</span>.</span>
+So it is diagonalizable.</p>
+<p><strong>Not continuous.</strong> So the Jordan form of a matrix can
+jump although its entries change as little as you like. From rounded
+entries one cannot prove that there is a block of size
+<span class="tex">2</span>
+or more.</p>
+<p><strong>What one does instead.</strong> For exact entries one
+computes the Jordan form with exact numbers. For rounded ones one uses
+singular values and the Schur form, together with a tolerance.</p>
+</blockquote>
+<p><span class="tex">|\varepsilon|^{1/n}</span>
+is the positive number that gives
+<span class="tex">|\varepsilon|</span>
+if one multiplies it by itself
+<span class="tex">n</span>
+times. If
+<span class="tex">\varepsilon</span>
+is less than
+<span class="tex">1</span>
+and
+<span class="tex">n</span>
+is large, it is much greater than
+<span class="keep"><span class="tex">|\varepsilon|</span>.</span>
+Over the real numbers some of the
+<span class="tex">n</span>
+eigenvalues are missing as soon as
+<span class="tex">n</span>
+is
+<span class="tex">3</span>
+or more. With
+<span class="tex">-0.0001</span>
+in place of
+<span class="tex">0.0001</span>
+they are missing already for
+<span class="keep"><span class="tex">n=2</span>,</span>
+because
+<span class="tex">(t-1)^2=-0.0001</span>
+has no real solution.</p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A fault in the corner</td>
+<td>The post carries a little of it back to the top step</td>
+<td>One round takes
+<span class="tex">n</span>
+beats, so
+<span class="tex">s^n=\varepsilon</span></td>
+</tr>
+<tr>
+<td><span class="tex">\varepsilon^{1/n}</span></td>
+<td>Eight numbers on a circle where there was one</td>
+<td>It says how far the numbers of a stair move</td>
+</tr>
+<tr>
+<td>Not continuous</td>
+<td>One stair or two steps, and nothing in the middle</td>
+<td>No scales can prove that there is a stair</td>
+</tr>
+<tr>
+<td>Two drawers</td>
+<td>Exact plates above, measured ones below</td>
+<td>One knows which question to ask</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>The scales say
+<span class="keep"><span class="tex">1</span>,</span>
+<span class="tex">1</span>
+and
+<span class="keep"><span class="tex">1</span>,</span>
+and at the bottom left
+<span class="keep"><span class="tex">0.0004</span>.</span>
+Which eigenvalues does this plate have, and which directions does it
+keep?</li>
+<li>A stair with three steps for the number
+<span class="tex">0</span>
+gets
+<span class="tex">0.001</span>
+in its corner. How far do its eigenvalues move? How many of them are
+real?</li>
+<li>Somebody has measured the plate
+<span class="keep"><span class="tex">\begin{pmatrix}2&amp;5\\0&amp;3\end{pmatrix}</span>.</span>
+Each entry may be wrong by up to
+<span class="keep"><span class="tex">0.0001</span>.</span>
+Can the true plate have a stair with two steps?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li><span class="keep"><span class="tex">(t-1)^2=0.0004=0.02^2</span>,</span>
+so they are
+<span class="tex">1.02</span>
+and
+<span class="keep"><span class="tex">0.98</span>.</span>
+The directions are those of
+<span class="tex">(1,\ 0.02)</span>
+and
+<span class="keep"><span class="tex">(1,\ -0.02)</span>.</span></li>
+<li><span class="keep"><span class="tex">s^3=0.001</span>,</span>
+so all three are at the distance
+<span class="tex">0.1</span>
+from
+<span class="keep"><span class="tex">0</span>.</span>
+Only one of them is real,
+<span class="tex">0.1</span>
+itself. The other two lie on the circle with radius
+<span class="keep"><span class="tex">0.1</span>.</span></li>
+<li>No. For the plate with the rows
+<span class="tex">a,b</span>
+and
+<span class="tex">c,d</span>
+the two eigenvalues are equal only if
+<span class="keep"><span class="tex">(a-d)^2+4bc=0</span>.</span>
+Here
+<span class="tex">a-d</span>
+lies between
+<span class="tex">-1.0002</span>
+and
+<span class="keep"><span class="tex">-0.9998</span>,</span>
+so its square is at least
+<span class="keep"><span class="tex">0.9996</span>.</span>
+And
+<span class="tex">4bc</span>
+is at least
+<span class="keep"><span class="tex">-4\cdot5.0001\cdot0.0001</span>,</span>
+which is greater than
+<span class="keep"><span class="tex">-0.0021</span>.</span>
+The sum stays positive.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A hard question for a computer.</strong> In October 1976 Gene
+Golub and James Wilkinson published an article of forty-two pages in the
+SIAM Review. Its title is “Ill-Conditioned Eigensystems and the
+Computation of the Jordan Canonical Form”. They write that in the
+presence of rounding errors one cannot even determine whether or not a
+matrix is defective, that is, whether it has a stair with more than one
+step. They discuss several methods all the same. Beside these they set
+another way: compute for the rooms of the matrix a basis that is well
+defined, usually one with right angles, and leave the stairs alone.</p>
+<div class="source">
+<p>Source: G. H. Golub and J. H. Wilkinson, SIAM Review 18 (1976), pages
+578 to 619, abstract.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/06-05/">← 6.5 Named with Closed Eyes</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/06-07/">6.7 Up before Down →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

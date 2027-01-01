@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Once Is as Good as Twice: Math 3.0 Tales</title>
+<meta name="description" content="Once Is as Good as Twice, a tale of Math 3.0. The Invisible Dimensions, chapter 4: Rooms That Keep to Themselves.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/tales/read/A2/04-02/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/04-02/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/04-02/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/04-02/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/" aria-label="Math 3.0, home">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Sections"><ul><li><a href="/">Books</a></li><li><a href="/map/">Map</a></li><li><a href="/tales/" aria-current="true">Tales</a></li><li><a href="/about/">About</a></li></ul></nav>
+    <nav class="langs" aria-label="Languages"><a href="/vi/tales/read/A2/04-02/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Dark</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/tales/read/A2/">A2 · The Invisible Dimensions</a> · Chapter 4. Rooms That Keep to Themselves</p>
+<h1>Once Is as Good as Twice</h1>
+</header>
+<div class="motto">
+<p>A tidy floor is a floor whose things are somewhere else.</p>
+<p>Notice by the wall of the Dark Works</p>
+</div>
+<p>A fire door does not close on a chair. So the floor in front of the
+doors must be clear in the evening, and it never is. Somebody puts down
+a bucket for a moment, the moment gets longer, and after a year people
+walk around the bucket as if it had been built there.</p>
+<p>For this the hall next door has a tidying machine. A lamp hangs on
+the long wall, and a place on the floor has two numbers. The first says
+how far along the wall it is, to the right of the lamp. The second says
+how far it is out from the wall. Rails lie across the whole floor, and
+all of them run aslant, along
+<span class="keep"><span class="tex">(2,1)</span>:</span>
+two steps to the right for each step out. When Dunmirra pulls the lever,
+a beam pushes each thing back along its rail until it touches the wall.
+There it may stay.</p>
+<p>Alice still had her folded slip from the lunch, the one that keeps a
+number and throws the other away. She looked at the rails and had a
+suspicion.</p>
+<h2 id="where-does-the-chair-go">Where does the chair go?</h2>
+<p>A chair stands at
+<span class="keep"><span class="tex">(3,2)</span>,</span>
+so it is 2 steps out from the wall. On each step back towards the wall
+the rail takes it 2 steps to the left. The push therefore takes away
+<span class="keep"><span class="tex">2\cdot(2,1)=(4,2)</span>,</span>
+and the chair arrives at
+<span class="keep"><span class="tex">(-1,0)</span>.</span>
+A thing at
+<span class="tex">(x,y)</span>
+is
+<span class="tex">y</span>
+steps out, so the rule for all places is as follows. (It works behind
+the wall too, where
+<span class="tex">y</span>
+is negative.)</p>
+<div class="tex-d">(x,y)-y\,(2,1)=(x-2y,\,0)</div>
+<table>
+<thead>
+<tr>
+<th>Thing</th>
+<th>Stands at</th>
+<th>The push takes away</th>
+<th>Arrives at</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bucket</td>
+<td><span class="tex">(4,1)</span></td>
+<td><span class="tex">(2,1)</span></td>
+<td><span class="tex">(2,0)</span></td>
+</tr>
+<tr>
+<td>Chair</td>
+<td><span class="tex">(3,2)</span></td>
+<td><span class="tex">(4,2)</span></td>
+<td><span class="tex">(-1,0)</span></td>
+</tr>
+<tr>
+<td>Broom</td>
+<td><span class="tex">(0,1)</span></td>
+<td><span class="tex">(2,1)</span></td>
+<td><span class="tex">(-2,0)</span></td>
+</tr>
+<tr>
+<td>Euclid the cat</td>
+<td><span class="tex">(5,0)</span></td>
+<td><span class="tex">(0,0)</span></td>
+<td><span class="tex">(5,0)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Euclid was sitting against the wall already. The machine found
+nothing to correct in him.</p>
+<figure>
+<img alt="Figure 1. Each thing slides along a rail to the wall. The cat is there already." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA floor in front of a wall: bucket, chair and broom slide aslant to the wall, and a cat sits there already%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Crect x='30' y='235' width='630' height='9' rx='0' fill='%232b2b2b' fill-opacity='0.75'/%3E%3Cline x1='30' y1='235' x2='30' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='30' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Cline x1='100' y1='235' x2='100' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='100' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='170' y1='235' x2='170' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='170' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='240' y1='235' x2='240' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='240' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='310' y1='235' x2='310' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='310' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='380' y1='235' x2='380' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='380' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='450' y1='235' x2='450' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='450' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='520' y1='235' x2='520' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='520' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='590' y1='235' x2='590' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='590' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='660' y1='235' x2='660' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='660' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E6%3C/text%3E%3Cline x1='30' y1='165' x2='660' y2='165' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='18' y='170' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='30' y1='95' x2='660' y2='95' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='18' y='100' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='30' y1='25' x2='660' y2='25' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='18' y='30' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='30' y1='60' x2='100' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='30' y1='95' x2='170' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='30' y1='130' x2='240' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='30' y1='165' x2='310' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='30' y1='200' x2='380' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='30' y1='235' x2='450' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='100' y1='235' x2='520' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='170' y1='235' x2='590' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='240' y1='235' x2='660' y2='25' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='310' y1='235' x2='660' y2='60' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='380' y1='235' x2='660' y2='95' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='450' y1='235' x2='660' y2='130' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='520' y1='235' x2='660' y2='165' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='590' y1='235' x2='660' y2='200' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='520' y1='165' x2='390.73' y2='229.63' stroke='%232a6fbb' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='380,235 389.01,223.95 394.24,234.42' fill='%232a6fbb' fill-opacity='1'/%3E%3Ccircle cx='520' cy='165' r='9' fill='%232a6fbb'/%3E%3Ctext x='522' y='149' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebucket (4, 1)%3C/text%3E%3Cline x1='450' y1='95' x2='180.73' y2='229.63' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='170,235 179.01,223.95 184.24,234.42' fill='%23d9730d' fill-opacity='1'/%3E%3Ccircle cx='450' cy='95' r='9' fill='%23d9730d'/%3E%3Ctext x='452' y='79' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Echair (3, 2)%3C/text%3E%3Cline x1='240' y1='165' x2='110.73' y2='229.63' stroke='%233f7f5f' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='100,235 109.01,223.95 114.24,234.42' fill='%233f7f5f' fill-opacity='1'/%3E%3Ccircle cx='240' cy='165' r='9' fill='%233f7f5f'/%3E%3Ctext x='242' y='149' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebroom (0, 1)%3C/text%3E%3Cg transform='translate(590 235) scale(-0.95 0.95)' fill='%232b2b2b'%3E%3Cpath d='M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z'/%3E%3Ccircle cx='2' cy='-43' r='11'/%3E%3Cpath d='M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z'/%3E%3Cpath d='M-12 -3 C-34 -2 -34 -20 -26 -26' fill='none' stroke='%232b2b2b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='-44' r='1.6' fill='%23fffdf7'/%3E%3C/g%3E%3Ctext x='624' y='205' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3EEuclid%3C/text%3E%3Ccircle cx='240' cy='235' r='8' fill='%23e8c24a'/%3E%3Cellipse cx='240' cy='235' rx='12' ry='12' fill='none' stroke='%23e8c24a' stroke-width='2' stroke-dasharray='2 4'/%3E%3Ctext x='660' y='290' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ethe wall%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 1. Each thing slides along a rail
+to the wall. The cat is there already.</figcaption>
+</figure>
+<p>Now Alice was sure. Take the wall as one corridor and the rail
+through the lamp as another. These two lines have a direct sum, so each
+place has one slip. The slip of the chair is “−1 and 2”, because
+<span class="keep"><span class="tex">(3,2)=-1\cdot(1,0)+2\cdot(2,1)</span>.</span>
+The machine keeps the first number and throws the second one away. It is
+her folded slip, built of iron. Slips can be added and stretched number
+by number, so the machine is a linear map. People call it the projection
+onto the wall along the rails.</p>
+<h2 id="once-more-to-be-sure">Once more, to be sure</h2>
+<p>Oliver was allowed to pull the lever. The bucket, the chair and the
+broom slid to the wall. He pulled it again, since he is thorough, and
+nothing moved. He pulled it ten more times. Nothing moved. Could he have
+known this before?</p>
+<p>A thing at the wall has the second number 0, and the push takes away
+<span class="keep"><span class="tex">0\cdot(2,1)</span>.</span>
+So the second pull has no work to do. Let us call the machine
+<span class="keep"><span class="tex">P</span>.</span>
+Running it twice is written
+<span class="keep"><span class="tex">P^2</span>,</span>
+and so
+<span class="keep"><span class="tex">P^2=P</span>.</span>
+The plate says the same. (A plate is what the handbook calls a matrix,
+and rods are the vectors of a basis.) Its columns are the places where
+<span class="tex">(1,0)</span>
+and
+<span class="tex">(0,1)</span>
+arrive (A1, Chapter 3), and these are
+<span class="tex">(1,0)</span>
+and
+<span class="keep"><span class="tex">(-2,0)</span>:</span></p>
+<div class="tex-d">P=\begin{bmatrix}1&amp;-2\\0&amp;0\end{bmatrix},\qquad \begin{bmatrix}1&amp;-2\\0&amp;0\end{bmatrix}\begin{bmatrix}1&amp;-2\\0&amp;0\end{bmatrix}=\begin{bmatrix}1&amp;-2\\0&amp;0\end{bmatrix}</div>
+<p>An operator with
+<span class="tex">P^2=P</span>
+is called a <strong>projection</strong>. (An operator is a linear map
+from a space to itself.) This is a strange definition. It says nothing
+about a wall, and nothing about rails. Might there be quite different
+machines that also do nothing the second time?</p>
+<p>Suppose that somebody gives us such a
+<span class="tex">P</span>
+and no drawing. Where would its wall be? It would be the set of the
+places where things arrive, that is, the image of
+<span class="keep"><span class="tex">P</span>.</span>
+And the rails? For a thing
+<span class="tex">\mathbf v</span>
+the push takes away
+<span class="keep"><span class="tex">\mathbf v-P\mathbf v</span>.</span>
+Send this through the machine:</p>
+<div class="tex-d">P(\mathbf v-P\mathbf v)=P\mathbf v-P^2\mathbf v=\mathbf 0</div>
+<p>What is taken away goes to the lamp, so it lies in the kernel, the
+set of all vectors that
+<span class="tex">P</span>
+sends to
+<span class="keep"><span class="tex">\mathbf 0</span>.</span>
+With the chair you can check it:
+<span class="tex">(4,2)</span>
+arrives at
+<span class="keep"><span class="tex">(4-4,0)</span>.</span>
+So each
+<span class="tex">\mathbf v</span>
+is the sum of
+<span class="tex">P\mathbf v</span>
+in the image and
+<span class="tex">\mathbf v-P\mathbf v</span>
+in the kernel. Is this splitting the only one? Think of a vector that
+lies in both. It has arrived already, so
+<span class="tex">P</span>
+leaves it where it is. It is also in the kernel, so
+<span class="tex">P</span>
+sends it to
+<span class="keep"><span class="tex">\mathbf 0</span>.</span>
+Then it was
+<span class="tex">\mathbf 0</span>
+from the start, and the sum is direct:</p>
+<div class="tex-d">V=\operatorname{im}P\oplus\ker P</div>
+<p>So there are no others. Each operator that does nothing the second
+time has a wall, its image, and rails, its kernel, and it is the tidying
+machine for the two.</p>
+<figure>
+<img alt="Figure 2. The chair falls into two parts: the part at the wall, which the machine keeps, and the part along the rail, which it takes away." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA parallelogram: the arrow to the chair (3, 2) is the sum of (%E2%88%921, 0) along the wall and (4, 2) along the rail%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Crect x='47' y='235' width='588' height='9' rx='0' fill='%232b2b2b' fill-opacity='0.75'/%3E%3Cline x1='47' y1='235' x2='47' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='47' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='131' y1='235' x2='131' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='131' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='215' y1='235' x2='215' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='215' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='299' y1='235' x2='299' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='299' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='383' y1='235' x2='383' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='383' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='467' y1='235' x2='467' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='467' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='551' y1='235' x2='551' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='551' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='635' y1='235' x2='635' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='635' y='263' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='47' y1='151' x2='635' y2='151' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='35' y='156' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='47' y1='67' x2='635' y2='67' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='35' y='72' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cpolygon points='215,235 551,67 467,67 131,235' fill='%232a6fbb' fill-opacity='0.07'/%3E%3Cline x1='131' y1='235' x2='467' y2='67' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cline x1='551' y1='67' x2='467' y2='67' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cline x1='215' y1='235' x2='457.02' y2='73.66' stroke='%232b2b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='467,67 459.43,79.08 452.94,69.34' fill='%232b2b2b' fill-opacity='1'/%3E%3Cline x1='215' y1='235' x2='145' y2='235' stroke='%232a6fbb' stroke-width='5' stroke-linecap='round'/%3E%3Cpolygon points='131,235 146,228.25 146,241.75' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='215' y1='235' x2='539.37' y2='72.81' stroke='%23d9730d' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='551,67 541.3,78.9 535.66,67.63' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='463' y='55' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Echair (3, 2)%3C/text%3E%3Ctext x='127' y='201' fill='%232b2b2b' text-anchor='middle' font-size='16'%3EP keeps%3C/text%3E%3Ctext x='127' y='221' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(%E2%88%921, 0)%3C/text%3E%3Ctext x='523' y='155' fill='%232b2b2b' text-anchor='start' font-size='16'%3EP takes away%3C/text%3E%3Ctext x='523' y='177' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(4, 2)%3C/text%3E%3Ccircle cx='215' cy='235' r='8' fill='%23e8c24a'/%3E%3Cellipse cx='215' cy='235' rx='12' ry='12' fill='none' stroke='%23e8c24a' stroke-width='2' stroke-dasharray='2 4'/%3E%3Ctext x='635' y='290' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ethe wall%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 2. The chair falls into two parts:
+the part at the wall, which the machine keeps, and the part along the
+rail, which it takes away.</figcaption>
+</figure>
+<h2 id="what-was-taken-away">What was taken away</h2>
+<p>A girl with a ledger stood by the lever and wrote down each push:
+bucket
+<span class="keep"><span class="tex">(2,1)</span>,</span>
+chair
+<span class="keep"><span class="tex">(4,2)</span>.</span>
+With the ledger one can put all things back where they stood. This is
+hardly needed, said Dunmirra. Somebody does it every morning without a
+ledger.</p>
+<p>The ledger is a machine too. It turns
+<span class="tex">\mathbf v</span>
+into
+<span class="keep"><span class="tex">\mathbf v-P\mathbf v</span>,</span>
+so it is
+<span class="keep"><span class="tex">I-P</span>,</span>
+where
+<span class="tex">I</span>
+is the machine that leaves everything alone. It is also a projection,
+and only the parts are exchanged: it pushes onto the rail through the
+lamp, along the wall. One line shows it:</p>
+<div class="tex-d">(I-P)^2=I-2P+P^2=I-P</div>
+<p>On the wall
+<span class="tex">P</span>
+stretches by 1, on the rail it stretches by 0. So if we measure with the
+rods
+<span class="tex">(1,0)</span>
+and
+<span class="keep"><span class="tex">(2,1)</span>,</span>
+the plate of the machine is as plain as a plate can be. All that is hard
+in
+<span class="tex">P</span>
+was in the choice of the two lines.</p>
+<figure>
+<img alt="Figure 3. The same machine with two sets of rods. On the right one rod lies along the wall and one along the rail." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 262' width='700' height='262' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo plates of one machine: rows 1 %E2%88%922 and 0 0 with the usual rods, rows 1 0 and 0 0 with the rods (1, 0) and (2, 1)%3C/title%3E%3Crect width='700' height='262' fill='%23fff'/%3E%3Ctext x='190' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Erods (1, 0) and (0, 1)%3C/text%3E%3Crect x='110' y='92' width='80' height='56' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='150' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='195' y='92' width='80' height='56' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='235' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%922%3C/text%3E%3Crect x='110' y='153' width='80' height='56' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='150' y='187' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='195' y='153' width='80' height='56' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='235' y='187' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cpath d='M110 87H103V214H110' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M275 87H282V214H275' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='150' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(1, 0)%3C/text%3E%3Ctext x='230' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(0, 1)%3C/text%3E%3Ctext x='510' y='30' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Erods (1, 0) and (2, 1)%3C/text%3E%3Crect x='430' y='92' width='80' height='56' rx='4' fill='%232a6fbb' fill-opacity='0.2'/%3E%3Ctext x='470' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='515' y='92' width='80' height='56' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='555' y='126' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='430' y='153' width='80' height='56' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='470' y='187' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='515' y='153' width='80' height='56' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='555' y='187' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Cpath d='M430 87H423V214H430' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M595 87H602V214H595' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='470' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(1, 0)%3C/text%3E%3Ctext x='550' y='78' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E(2, 1)%3C/text%3E%3Cline x1='300' y1='148' x2='386' y2='148' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='396,148 385,152.95 385,143.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='470' y='246' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ealong the wall%3C/text%3E%3Ctext x='570' y='246' fill='%232b2b2b' text-anchor='start' font-size='14'%3Ealong the rail%3C/text%3E%3Cline x1='470' y1='231' x2='470' y2='211' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='555' y1='211' x2='590' y2='231' stroke='%238a8a8a' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 3. The same machine with two sets
+of rods. On the right one rod lies along the wall and one along the
+rail.</figcaption>
+</figure>
+<h2 id="one-wall-four-directions">One wall, four directions</h2>
+<p>The wall alone does not say where a thing will arrive. The rails
+could have been laid in another direction. Say that a trunk stands at
+<span class="keep"><span class="tex">(2,2)</span>,</span>
+and send it to the same wall four times:</p>
+<table>
+<thead>
+<tr>
+<th>Rails along</th>
+<th>The push takes away</th>
+<th>The trunk arrives at</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(0,1)</span></td>
+<td><span class="tex">(0,2)</span></td>
+<td><span class="tex">(2,0)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(2,1)</span></td>
+<td><span class="tex">(4,2)</span></td>
+<td><span class="tex">(-2,0)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(1,1)</span></td>
+<td><span class="tex">(2,2)</span></td>
+<td><span class="tex">(0,0)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(-1,1)</span></td>
+<td><span class="tex">(-2,2)</span></td>
+<td><span class="tex">(4,0)</span></td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Figure 4. One wall, one trunk, four directions of the rails and four places at the wall." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 310' width='700' height='310' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EA trunk at (2, 2) and four arrows from it to the wall, to %E2%88%922, 0, 2 and 4%3C/title%3E%3Crect width='700' height='310' fill='%23fff'/%3E%3Crect x='39' y='245' width='656' height='9' rx='0' fill='%232b2b2b' fill-opacity='0.75'/%3E%3Cline x1='39' y1='245' x2='39' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='39' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%923%3C/text%3E%3Cline x1='121' y1='245' x2='121' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='121' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='203' y1='245' x2='203' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='203' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='285' y1='245' x2='285' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='285' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='367' y1='245' x2='367' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='367' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='449' y1='245' x2='449' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='449' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='531' y1='245' x2='531' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='531' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E3%3C/text%3E%3Cline x1='613' y1='245' x2='613' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='613' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E4%3C/text%3E%3Cline x1='695' y1='245' x2='695' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='695' y='273' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E5%3C/text%3E%3Cline x1='39' y1='163' x2='695' y2='163' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='27' y='168' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='39' y1='81' x2='695' y2='81' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='27' y='86' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E2%3C/text%3E%3Cline x1='449' y1='81' x2='449' y2='233' stroke='%23d9730d' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='449,245 443.15,232 454.85,232' fill='%23d9730d' fill-opacity='1'/%3E%3Ctext x='461' y='181.12' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(0, 1)%3C/text%3E%3Cline x1='449' y1='81' x2='131.73' y2='239.63' stroke='%232a6fbb' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='121,245 130.01,233.95 135.24,244.42' fill='%232a6fbb' fill-opacity='1'/%3E%3Ctext x='298.36' y='148.32' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(2, 1)%3C/text%3E%3Cline x1='449' y1='81' x2='293.49' y2='236.51' stroke='%233f7f5f' stroke-width='3' stroke-linecap='round' stroke-dasharray='8 5'/%3E%3Cpolygon points='285,245 290.06,231.67 298.33,239.94' fill='%233f7f5f' fill-opacity='1'/%3E%3Ctext x='325.32' y='187.68' fill='%232b2b2b' text-anchor='end' font-size='16' font-weight='600'%3E(1, 1)%3C/text%3E%3Cline x1='449' y1='81' x2='604.51' y2='236.51' stroke='%232b2b2b' stroke-width='3' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3Cpolygon points='613,245 599.67,239.94 607.94,231.67' fill='%232b2b2b' fill-opacity='1'/%3E%3Ctext x='555' y='168' fill='%232b2b2b' text-anchor='start' font-size='16' font-weight='600'%3E(%E2%88%921, 1)%3C/text%3E%3Ccircle cx='449' cy='81' r='9' fill='%232b2b2b'/%3E%3Ctext x='449' y='63' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etrunk (2, 2)%3C/text%3E%3Ccircle cx='285' cy='245' r='8' fill='%23e8c24a'/%3E%3Cellipse cx='285' cy='245' rx='12' ry='12' fill='none' stroke='%23e8c24a' stroke-width='2' stroke-dasharray='2 4'/%3E%3Ctext x='695' y='300' fill='%232b2b2b' text-anchor='end' font-size='16'%3Ethe wall%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 4. One wall, one trunk, four
+directions of the rails and four places at the wall.</figcaption>
+</figure>
+<p>Only rails along the wall itself are of no use, because a thing would
+slide on them for ever and never arrive. Each other line through the
+lamp will do. Such a line is a <strong>complement</strong> of the wall:
+the two together reach the whole floor, and they share only the lamp.
+“The part of the trunk that lies at the wall” means nothing until
+somebody says which complement is used.</p>
+<p>Does each subspace
+<span class="tex">U</span>
+have a complement? In a space of finite dimension it is easy to build
+one. Choose rods for
+<span class="tex">U</span>
+and add rods until the whole space is reached. The rods that were added
+span a complement. If the space has size
+<span class="tex">n</span>
+and
+<span class="tex">U</span>
+has size
+<span class="keep"><span class="tex">m</span>,</span>
+then
+<span class="tex">n-m</span>
+rods were added, and by the count of tale 4.1 each complement of
+<span class="tex">U</span>
+has this size. In a space without a finite basis one needs Zorn’s lemma,
+the tool of Chapter 1, and with it a complement exists there too.</p>
+<h2 id="the-broom-is-farther-away-than-before">The broom is farther away
+than before</h2>
+<p>Oliver had found a mistake, or so he thought. Before the push the
+broom stood 1 step from the lamp. After the push it lies at
+<span class="keep"><span class="tex">(-2,0)</span>,</span>
+2 steps from the lamp. Should a tidied broom not be nearer?</p>
+<div class="verse">
+<p><strong>The Tidy Broom</strong></p>
+<div class="line-block">A broom stood one step from the lamp.<br>
+    “That broom is in the way!”<br>
+The engine pushed, and off it went.<br>
+    The broom had little say.<br>
+<br>
+It now lies two steps from the lamp,<br>
+    Where nobody has been.<br>
+It is no nearer than it was,<br>
+    And yet the floor is clean.<br>
+<br>
+They pushed again. They pushed all night.<br>
+    The broom lay where it lay.<br>
+What has arrived against the wall<br>
+    No push will push away.</div>
+</div>
+<p>The machine brings things to the wall, and nobody said that this is
+nearer to the lamp. If the rails almost follow the wall, the way there
+becomes long. With rails along
+<span class="tex">(10,1)</span>
+the broom would arrive at
+<span class="keep"><span class="tex">(-10,0)</span>.</span>
+You know this from your own shadow in the evening.</p>
+<p>With one direction it is different. If the rails stand at a right
+angle to the wall, then
+<span class="tex">(x,y)</span>
+goes to
+<span class="keep"><span class="tex">(x,0)</span>.</span>
+The square of its distance from the lamp was
+<span class="keep"><span class="tex">x^2+y^2</span>,</span>
+and now it is
+<span class="keep"><span class="tex">x^2</span>.</span>
+This never grows. It is the <strong>orthogonal projection</strong> that
+measured nearest points in A1, Chapter 10.</p>
+<figure>
+<img alt="Figure 5. The broom on two kinds of rails. The slanted rail takes it 2 steps from the lamp, the rail at a right angle takes it to the lamp itself." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 280' width='700' height='280' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ETwo floors: on slanted rails the broom goes from (0, 1) to (%E2%88%922, 0), at a right angle it goes to (0, 0)%3C/title%3E%3Crect width='700' height='280' fill='%23fff'/%3E%3Crect x='39' y='200' width='264' height='9' rx='0' fill='%232b2b2b' fill-opacity='0.75'/%3E%3Cline x1='39' y1='200' x2='39' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='39' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='127' y1='200' x2='127' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='127' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='215' y1='200' x2='215' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='215' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='303' y1='200' x2='303' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='303' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='39' y1='112' x2='303' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='27' y='117' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='39' y1='156' x2='127' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='39' y1='200' x2='215' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='127' y1='200' x2='303' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='215' y1='200' x2='303' y2='156' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='215' y1='112' x2='50.63' y2='194.19' stroke='%233f7f5f' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='39,200 48.7,188.1 54.34,199.37' fill='%233f7f5f' fill-opacity='1'/%3E%3Ccircle cx='215' cy='200' r='8' fill='%23e8c24a'/%3E%3Cellipse cx='215' cy='200' rx='12' ry='12' fill='none' stroke='%23e8c24a' stroke-width='2' stroke-dasharray='2 4'/%3E%3Ccircle cx='215' cy='112' r='9' fill='%233f7f5f'/%3E%3Ctext x='215' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebroom (0, 1)%3C/text%3E%3Ctext x='171' y='30' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Easlant%3C/text%3E%3Ctext x='171' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Earrives at (%E2%88%922, 0), from the lamp: 2%3C/text%3E%3Crect x='389' y='200' width='264' height='9' rx='0' fill='%232b2b2b' fill-opacity='0.75'/%3E%3Cline x1='389' y1='200' x2='389' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='389' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%922%3C/text%3E%3Cline x1='477' y1='200' x2='477' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='477' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E%E2%88%921%3C/text%3E%3Cline x1='565' y1='200' x2='565' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='565' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E0%3C/text%3E%3Cline x1='653' y1='200' x2='653' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='653' y='228' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='389' y1='112' x2='653' y2='112' stroke='%23e6e6e6' stroke-width='1' stroke-linecap='round'/%3E%3Ctext x='377' y='117' fill='%232b2b2b' text-anchor='middle' font-size='14'%3E1%3C/text%3E%3Cline x1='389' y1='200' x2='389' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='477' y1='200' x2='477' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='565' y1='200' x2='565' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='653' y1='200' x2='653' y2='112' stroke='%238a8a8a' stroke-width='1' stroke-linecap='round' stroke-dasharray='2 6'/%3E%3Cline x1='565' y1='112' x2='565' y2='174.68' stroke='%233f7f5f' stroke-width='4' stroke-linecap='round'/%3E%3Cpolygon points='565,187.68 558.7,173.68 571.3,173.68' fill='%233f7f5f' fill-opacity='1'/%3E%3Ccircle cx='565' cy='200' r='8' fill='%23e8c24a'/%3E%3Cellipse cx='565' cy='200' rx='12' ry='12' fill='none' stroke='%23e8c24a' stroke-width='2' stroke-dasharray='2 4'/%3E%3Ccircle cx='565' cy='112' r='9' fill='%233f7f5f'/%3E%3Ctext x='565' y='96' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Ebroom (0, 1)%3C/text%3E%3Ctext x='521' y='30' fill='%232b2b2b' text-anchor='middle' font-size='17' font-weight='600'%3Eat a right angle%3C/text%3E%3Ctext x='521' y='262' fill='%232b2b2b' text-anchor='middle' font-size='16'%3Earrives at (0, 0), from the lamp: 0%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 5. The broom on two kinds of
+rails. The slanted rail takes it 2 steps from the lamp, the rail at a
+right angle takes it to the lamp itself.</figcaption>
+</figure>
+<p>One can read the right angle from the plate. For the rails along
+<span class="tex">(0,1)</span>
+the plate is
+<span class="keep"><span class="tex">\begin{bmatrix}1&amp;0\\0&amp;0\end{bmatrix}</span>,</span>
+and it does not change if one mirrors it in its main diagonal. The plate
+of
+<span class="tex">P</span>
+does change, because
+<span class="tex">-2</span>
+stands on one side and 0 on the other. This is a test for each
+projection on
+<span class="keep"><span class="tex">\mathbb R^n</span>:</span>
+it pushes at a right angle to its image if and only if
+<span class="keep"><span class="tex">P^{\mathsf T}=P</span>.</span></p>
+<p>Here is half of the reason. A dot product
+<span class="tex">\mathbf u\cdot\mathbf w</span>
+is the row
+<span class="tex">\mathbf u^{\mathsf T}</span>
+times the column
+<span class="keep"><span class="tex">\mathbf w</span>.</span>
+And a product is mirrored in the opposite order, so
+<span class="keep"><span class="tex">(P\mathbf u)^{\mathsf T}=\mathbf u^{\mathsf T}P^{\mathsf T}</span>.</span>
+So
+<span class="tex">P</span>
+may go to the other side of the dot, if it is mirrored on the way:</p>
+<div class="tex-d">(P\mathbf u)\cdot\mathbf w=\mathbf u^{\mathsf T}P^{\mathsf T}\mathbf w=\mathbf u\cdot(P^{\mathsf T}\mathbf w)</div>
+<p>If
+<span class="keep"><span class="tex">P^{\mathsf T}=P</span>,</span>
+this is
+<span class="keep"><span class="tex">\mathbf u\cdot(P\mathbf w)</span>.</span>
+Now take
+<span class="tex">\mathbf u</span>
+in the image and
+<span class="tex">\mathbf w</span>
+in the kernel. What lies in the image has arrived already, so
+<span class="keep"><span class="tex">P\mathbf u=\mathbf u</span>.</span>
+And
+<span class="keep"><span class="tex">P\mathbf w=\mathbf 0</span>.</span>
+So
+<span class="keep"><span class="tex">\mathbf u\cdot\mathbf w=(P\mathbf u)\cdot\mathbf w=\mathbf u\cdot(P\mathbf w)=0</span>,</span>
+and this is a right angle. The handbook proves the other half.</p>
+<p>When the push is at a right angle, no arrow in
+<span class="tex">\mathbb R^n</span>
+gets longer. The two parts
+<span class="tex">P\mathbf v</span>
+and
+<span class="tex">\mathbf v-P\mathbf v</span>
+are then the short sides of a right triangle, and
+<span class="tex">\mathbf v</span>
+is its long side.</p>
+<h2 id="three-machines-share-the-work">Three machines share the
+work</h2>
+<p>In the shaft with the three ramps there are three such machines. Each
+knows the slip with its three numbers.
+<span class="tex">P_1</span>
+keeps the walk along the first ramp and drops the rest,
+<span class="tex">P_2</span>
+keeps the walk along the second,
+<span class="tex">P_3</span>
+the walk along the third.</p>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th><span class="tex">P_1</span>
+keeps</th>
+<th><span class="tex">P_2</span>
+keeps</th>
+<th><span class="tex">P_3</span>
+keeps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(2,3,5)</span></td>
+<td><span class="tex">(-1,0,0)</span></td>
+<td><span class="tex">(-2,-2,0)</span></td>
+<td><span class="tex">(5,5,5)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(4,2,1)</span></td>
+<td><span class="tex">(2,0,0)</span></td>
+<td><span class="tex">(1,1,0)</span></td>
+<td><span class="tex">(1,1,1)</span></td>
+</tr>
+<tr>
+<td><span class="tex">(0,1,0)</span></td>
+<td><span class="tex">(-1,0,0)</span></td>
+<td><span class="tex">(1,1,0)</span></td>
+<td><span class="tex">(0,0,0)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Add up a row, and the place is back. So
+<span class="keep"><span class="tex">P_1+P_2+P_3=I</span>.</span>
+And if
+<span class="tex">P_2</span>
+gets what
+<span class="tex">P_1</span>
+has kept, it finds nothing on its own ramp, so
+<span class="tex">P_2P_1</span>
+sends everything to
+<span class="keep"><span class="tex">\mathbf 0</span>.</span>
+The same is true for each two different ones.</p>
+<p>These two rules lead back to a direct sum. Suppose that three
+machines obey them. By the first rule each place is a sum of three
+parts, one from each machine. Could there be a second splitting
+<span class="tex">\mathbf v=\mathbf v_1+\mathbf v_2+\mathbf v_3</span>
+of this kind? Send it through
+<span class="keep"><span class="tex">P_1</span>.</span>
+By the second rule
+<span class="tex">\mathbf v_2</span>
+and
+<span class="tex">\mathbf v_3</span>
+go to
+<span class="keep"><span class="tex">\mathbf 0</span>.</span>
+And
+<span class="tex">\mathbf v_1</span>
+stays, because
+<span class="keep"><span class="tex">\mathbf v_1=P_1\mathbf v_1+P_2\mathbf v_1+P_3\mathbf v_1</span>,</span>
+and the last two are
+<span class="keep"><span class="tex">\mathbf 0</span>.</span>
+So
+<span class="keep"><span class="tex">P_1\mathbf v=\mathbf v_1</span>.</span>
+The first part is forced, and in the same way the other two.</p>
+<figure>
+<img alt="Figure 6. Three projections split the place (2, 3, 5). The three parts add up to it again." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 300' width='700' height='300' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EThe place (2, 3, 5) goes to three machines; they keep (%E2%88%921, 0, 0), (%E2%88%922, %E2%88%922, 0) and (5, 5, 5), and the sum is (2, 3, 5)%3C/title%3E%3Crect width='700' height='300' fill='%23fff'/%3E%3Crect x='20' y='125' width='130' height='50' rx='4' fill='%232b2b2b' fill-opacity='0.08'/%3E%3Ctext x='85' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(2, 3, 5)%3C/text%3E%3Ctext x='85' y='112' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe place%3C/text%3E%3Cline x1='154' y1='150' x2='219.75' y2='67.81' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='226,60 222.99,71.68 215.26,65.5' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='232' y='30' width='70' height='60' rx='4' fill='%232a6fbb' fill-opacity='0.22'/%3E%3Ctext x='267' y='66' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EP%E2%82%81%3C/text%3E%3Cline x1='306' y1='60' x2='330' y2='60' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='340,60 329,64.95 329,55.05' fill='%232a6fbb' fill-opacity='1'/%3E%3Crect x='346' y='36' width='140' height='48' rx='4' fill='%232a6fbb' fill-opacity='0.1'/%3E%3Ctext x='416' y='66' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(%E2%88%921, 0, 0)%3C/text%3E%3Cline x1='490' y1='60' x2='542.58' y2='141.59' stroke='%232a6fbb' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='548,150 537.88,143.44 546.2,138.07' fill='%232a6fbb' fill-opacity='1'/%3E%3Cline x1='154' y1='150' x2='216' y2='150' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='226,150 215,154.95 215,145.05' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='232' y='120' width='70' height='60' rx='4' fill='%23d9730d' fill-opacity='0.22'/%3E%3Ctext x='267' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EP%E2%82%82%3C/text%3E%3Cline x1='306' y1='150' x2='330' y2='150' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='340,150 329,154.95 329,145.05' fill='%23d9730d' fill-opacity='1'/%3E%3Crect x='346' y='126' width='140' height='48' rx='4' fill='%23d9730d' fill-opacity='0.1'/%3E%3Ctext x='416' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(%E2%88%922, %E2%88%922, 0)%3C/text%3E%3Cline x1='490' y1='150' x2='538' y2='150' stroke='%23d9730d' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='548,150 537,154.95 537,145.05' fill='%23d9730d' fill-opacity='1'/%3E%3Cline x1='154' y1='150' x2='219.75' y2='232.19' stroke='%233f7f5f' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='226,240 215.26,234.5 222.99,228.32' fill='%233f7f5f' fill-opacity='1'/%3E%3Crect x='232' y='210' width='70' height='60' rx='4' fill='%233f7f5f' fill-opacity='0.22'/%3E%3Ctext x='267' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EP%E2%82%83%3C/text%3E%3Cline x1='306' y1='240' x2='330' y2='240' stroke='%233f7f5f' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='340,240 329,244.95 329,235.05' fill='%233f7f5f' fill-opacity='1'/%3E%3Crect x='346' y='216' width='140' height='48' rx='4' fill='%233f7f5f' fill-opacity='0.1'/%3E%3Ctext x='416' y='246' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E(5, 5, 5)%3C/text%3E%3Cline x1='490' y1='240' x2='542.58' y2='158.41' stroke='%233f7f5f' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='548,150 546.2,161.93 537.88,156.56' fill='%233f7f5f' fill-opacity='1'/%3E%3Crect x='554' y='125' width='130' height='50' rx='4' fill='%232b2b2b' fill-opacity='0.08'/%3E%3Ctext x='619' y='156' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E(2, 3, 5)%3C/text%3E%3Ctext x='619' y='112' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ethe sum%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 6. Three projections split the
+place (2, 3, 5). The three parts add up to it again.</figcaption>
+</figure>
+<p>What is it good for? Whoever needs only one part of a vector lets one
+machine run, and need not find the whole slip first.</p>
+<section id="the-road-so-far" class="part road">
+<h2>The road so far</h2>
+<figure>
+<img alt="Figure 7. From the rule P² = P to the wall, the rails and the family of machines." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 215' width='700' height='215' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EP%C2%B2 = P, image, kernel, direct sum, many parts; and beside this way the question of the right angle%3C/title%3E%3Crect width='700' height='215' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EP%C2%B2 = P%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe second time: nothing%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EImage%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe wall%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EKernel%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ethe rails%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EDirect sum%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eimage %E2%8A%95 kernel%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EMany parts%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eone machine for each%3C/text%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ERight angle?%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eonly if P%E1%B5%80 = P%3C/text%3E%3Cline x1='110' y1='86' x2='110' y2='118' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round' stroke-dasharray='5 5'/%3E%3Cpolygon points='110,128 105.05,117 114.95,117' fill='%238a8a8a' fill-opacity='1'/%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Figure 7. From the rule P² = P to the
+wall, the rails and the family of machines.</figcaption>
+</figure>
+<p>The fire doors closed that evening at the first try, and the bucket
+was sorely missed. Alice looked along the wall, where the things stood
+in a row and did not stir. Not many machines leave their things so
+quiet. Most of them move everything at each beat. But could there be a
+room in which things are moved about, beat after beat, and still never
+come out? One could close the door of that room while the machine
+runs.</p>
+</section>
+<section id="the-mathematical-secret" class="part secret">
+<h2>The mathematical secret</h2>
+<blockquote>
+<p>Let
+<span class="tex">V</span>
+be a vector space.</p>
+<p>A linear map
+<span class="tex">P\colon V\to V</span>
+is a <strong>projection</strong> (or <strong>idempotent</strong>) if
+<span class="keep"><span class="tex">P^2=P</span>.</span></p>
+<p>If
+<span class="keep"><span class="tex">V=U\oplus W</span>,</span>
+the map that sends
+<span class="tex">\mathbf u+\mathbf w</span>
+to
+<span class="keep"><span class="tex">\mathbf u</span>,</span>
+with
+<span class="tex">\mathbf u\in U</span>
+and
+<span class="keep"><span class="tex">\mathbf w\in W</span>,</span>
+is the projection onto
+<span class="tex">U</span>
+along
+<span class="keep"><span class="tex">W</span>.</span>
+Its image is
+<span class="tex">U</span>
+and its kernel is
+<span class="keep"><span class="tex">W</span>.</span>
+Conversely, each projection is of this kind:
+<span class="keep"><span class="tex">V=\operatorname{im}P\oplus\ker P</span>,</span>
+and each vector splits as
+<span class="keep"><span class="tex">\mathbf v=P\mathbf v+(\mathbf v-P\mathbf v)</span>.</span></p>
+<p><span class="tex">I-P</span>
+is the projection onto
+<span class="tex">\ker P</span>
+along
+<span class="keep"><span class="tex">\operatorname{im}P</span>.</span></p>
+<p>A subspace
+<span class="tex">W</span>
+with
+<span class="tex">V=U\oplus W</span>
+is called a <strong>complement</strong> of
+<span class="keep"><span class="tex">U</span>.</span>
+Each subspace has a complement. If
+<span class="tex">V</span>
+has finite dimension, each complement has dimension
+<span class="keep"><span class="tex">\dim V-\dim U</span>.</span></p>
+<p><strong>At a right angle:</strong> a projection
+<span class="tex">P</span>
+on
+<span class="tex">\mathbb R^n</span>
+is the orthogonal projection onto its image if and only if
+<span class="keep"><span class="tex">P^{\mathsf T}=P</span>.</span>
+Then no vector gets longer.</p>
+<p><strong>A family:</strong> if
+<span class="tex">V=V_1\oplus\dots\oplus V_k</span>
+and
+<span class="tex">P_j</span>
+picks out the part in
+<span class="keep"><span class="tex">V_j</span>,</span>
+then
+<span class="keep"><span class="tex">P_1+\dots+P_k=I</span>,</span>
+and
+<span class="tex">P_iP_j=0</span>
+for
+<span class="keep"><span class="tex">i\ne j</span>.</span>
+Conversely, if linear maps
+<span class="tex">P_1,\dots,P_k</span>
+from
+<span class="tex">V</span>
+to
+<span class="tex">V</span>
+obey these two rules, then each of them is a projection, and
+<span class="keep"><span class="tex">V=\operatorname{im}P_1\oplus\dots\oplus\operatorname{im}P_k</span>.</span></p>
+</blockquote>
+<p>Read
+<span class="tex">\operatorname{im}P</span>
+as “all vectors that arrive”, and
+<span class="tex">\ker P</span>
+as “all vectors that go to
+<span class="keep"><span class="tex">\mathbf 0</span>”.</span>
+<span class="tex">I</span>
+is the operator that changes nothing.
+<span class="tex">P^{\mathsf T}</span>
+is the plate mirrored in its main diagonal. In
+<span class="tex">P_iP_j=0</span>
+the 0 is the operator that sends everything to
+<span class="keep"><span class="tex">\mathbf 0</span>.</span></p>
+</section>
+<section id="alices-notebook" class="part notebook">
+<h2>Alice’s notebook</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Idea</th>
+<th>Picture to remember</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Projection</td>
+<td>The second pull of the lever moves nothing</td>
+<td>To pick out one part of a vector</td>
+</tr>
+<tr>
+<td>Image and kernel</td>
+<td>The wall and the rails</td>
+<td>To know everything about a projection</td>
+</tr>
+<tr>
+<td><span class="tex">I-P</span></td>
+<td>The ledger with the pushes</td>
+<td>To get the other part</td>
+</tr>
+<tr>
+<td>Complement</td>
+<td>Each direction of the rails except that of the wall</td>
+<td>To complete a part to the whole space</td>
+</tr>
+<tr>
+<td>Right angle</td>
+<td>With rails at a right angle nothing gets farther from the lamp</td>
+<td>To find the nearest place</td>
+</tr>
+<tr>
+<td>A family of projections</td>
+<td>Three machines, one for each ramp</td>
+<td>To cut a space into parts and put it together</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="think-about-it" class="part think">
+<h2>Think about it</h2>
+<ol>
+<li>The rails run along
+<span class="tex">(-1,1)</span>
+onto the same wall. Where does the broom at
+<span class="tex">(0,1)</span>
+arrive? Write down the plate. Does this machine push at a right
+angle?</li>
+<li>On a single line, where a machine can only stretch by a number
+<span class="keep"><span class="tex">p</span>,</span>
+which machines are projections?</li>
+<li>A plate has the rows
+<span class="tex">\frac13\ \frac13</span>
+and
+<span class="keep"><span class="tex">\frac23\ \frac23</span>.</span>
+Check that it is a projection. Where are its wall and its rails? Does it
+make
+<span class="tex">(1,1)</span>
+longer?</li>
+</ol>
+<div class="answers">
+<p><strong>Answers</strong></p>
+<ol>
+<li>The broom is 1 step out, so
+<span class="keep"><span class="tex">(0,1)-(-1,1)=(1,0)</span>.</span>
+In general
+<span class="tex">(x,y)</span>
+goes to
+<span class="keep"><span class="tex">(x+y,0)</span>,</span>
+and the plate has the rows
+<span class="tex">1\ 1</span>
+and
+<span class="keep"><span class="tex">0\ 0</span>.</span>
+It is not equal to its mirror image, so the push is not at a right
+angle.</li>
+<li>The rule is
+<span class="keep"><span class="tex">p\cdot p=p</span>,</span>
+so
+<span class="tex">p=0</span>
+or
+<span class="keep"><span class="tex">p=1</span>:</span>
+the machine that sends everything to the lamp, and the machine that does
+nothing.</li>
+<li>Each entry of the square is easy to check, for example
+<span class="keep"><span class="tex">\frac13\cdot\frac13+\frac13\cdot\frac23=\frac13</span>.</span>
+The vector
+<span class="tex">(x,y)</span>
+arrives at
+<span class="keep"><span class="tex">\frac{x+y}{3}\,(1,2)</span>.</span>
+So the wall is the line along
+<span class="keep"><span class="tex">(1,2)</span>.</span>
+The kernel is given by
+<span class="keep"><span class="tex">x+y=0</span>,</span>
+so the rails run along
+<span class="keep"><span class="tex">(1,-1)</span>.</span>
+And
+<span class="tex">(1,1)</span>
+arrives at
+<span class="keep"><span class="tex">\left(\frac23,\frac43\right)</span>.</span>
+The square of its length was 2 and is now
+<span class="keep"><span class="tex">\frac49+\frac{16}9=\frac{20}9</span>.</span>
+It has become longer.</li>
+</ol>
+</div>
+</section>
+<section id="history-notes" class="part history">
+<h2>History notes</h2>
+<p><strong>A word for doing nothing twice.</strong> The word
+“idempotent” is by Benjamin Peirce. He read his work on linear
+associative algebra to the National Academy of Sciences in Washington in
+1870 and had it printed as a lithograph. There he says that a thing
+which gives itself as the result, when it is raised to a square or a
+higher power, may be called idempotent. After his death his son C. S.
+Peirce had the work printed again, in 1881.</p>
+<div class="source">
+<p>Source: Jeff Miller, “Earliest Known Uses of Some of the Words of
+Mathematics (I)”, MacTutor, University of St Andrews.</p>
+</div>
+<p><strong>A German word that would not move.</strong> In 1932 M. H.
+Stone wrote a book on linear transformations in Hilbert space, a kind of
+space in which one can measure angles and which may be endless. In the
+school of Hilbert such an operator was called an “Einzeltransformation”.
+Stone found that the word had no graceful or apt translation into
+English, and he took “projection” instead, both for the image and for
+the operator.</p>
+<div class="source">
+<p>Source: Jeff Miller, “Earliest Known Uses of Some of the Words of
+Mathematics (P)”, MacTutor, University of St Andrews.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Tales before and after"><a rel="prev" href="/tales/read/A2/04-01/">← 4.1 Three Corridors in One Plane</a><a href="/tales/read/A2/">The tales of A2</a><a rel="next" href="/tales/read/A2/04-03/">4.3 Chalk on the Floor →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>All of mathematics, from counting to current research. By Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Source of the tales</a>, v0.11.0, under CC BY-NC-SA 4.0. The site sets no cookies and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

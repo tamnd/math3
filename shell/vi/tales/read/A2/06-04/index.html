@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bắt đầu từ bậc trên cùng: Truyện Xứ Toán</title>
+<meta name="description" content="Bắt đầu từ bậc trên cùng, một truyện trong bộ Truyện Xứ Toán. Những chiều không gian vô hình, chương 6: Bộ cầu thang nhỏ.">
+<meta name="author" content="Duc-Tam Nguyen">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js"></script>
+<link rel="canonical" href="https://math3.tamnd.com/vi/tales/read/A2/06-04/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/tales/read/A2/06-04/">
+<link rel="alternate" hreflang="vi" href="https://math3.tamnd.com/vi/tales/read/A2/06-04/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/tales/read/A2/06-04/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-vi-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css">
+<link rel="stylesheet" href="/css/math3.css">
+<link rel="stylesheet" href="/css/tales.css">
+
+</head>
+<body class="tale-page">
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/vi/" aria-label="Math 3.0, trang chủ">Math&#8202;<span>3.0</span></a>
+    <nav class="site-nav" aria-label="Các phần"><ul><li><a href="/vi/">Sách</a></li><li><a href="/vi/tales/" aria-current="true">Truyện</a></li><li><a href="/vi/about/">Giới thiệu</a></li></ul></nav>
+    <nav class="langs" aria-label="Ngôn ngữ"><a href="/tales/read/A2/06-04/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>Tối</button>
+  </div>
+</header>
+
+<main id="main">
+<article class="tale undergraduate">
+<header>
+<p class="kicker"><a href="/vi/tales/read/A2/">A2 · Những chiều không gian vô hình</a> · Chương 6. Bộ cầu thang nhỏ</p>
+<h1>Bắt đầu từ bậc trên cùng</h1>
+</header>
+<div class="motto">
+<p>Lắp xong mà còn thừa một bậc thì bậc ấy là của bạn. Xin chúc mừng.
+Xin đừng gửi trả.</p>
+<p>Tờ hướng dẫn Tự lắp cầu thang tại nhà, trang 11, dòng chữ nhỏ</p>
+</div>
+<p>Trên nắp chiếc hộp dẹt ghi rằng không cần dụng cụ, không cần ai giúp
+và cũng không cần có khiếu. Trong hộp có một tấm biển, một túi đinh vít
+và tờ hướng dẫn bằng mười một thứ tiếng. Mười thứ tiếng đầu chỉ kể những
+gì nhà sản xuất không đền. Thứ tiếng thứ mười một là tiếng Latinh, nên
+giáo sư Abel cầm tờ giấy ra ngồi cạnh lò sưởi và dặn đừng ai quấy.
+Oliver chẳng đợi. Cậu bắt đầu từ chỗ người ta vẫn bắt đầu khi xây nhà:
+từ dưới đất.</p>
+<p>Một giờ sau, cậu có hai bậc thấp, một túi đinh vít còn nguyên, và
+chưa có chiếc cầu thang nào. Trong hộp thiếu mất một bậc chăng? Hay là
+phải bắt đầu từ chỗ khác?</p>
+<h2 id="từ-dưới-đất-lên">Từ dưới đất lên</h2>
+<p>Tấm biển trong hộp là thế này:</p>
+<div class="tex-d">N=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;0\\0&amp;1&amp;0\end{pmatrix},\qquad N\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}y\\0\\y\end{pmatrix}</div>
+<p>Máy này chỉ để ý đến mặt số ở giữa. Số
+<span class="tex">y</span>
+trên đó được chép sang mặt thứ nhất và mặt thứ ba, còn lại bỏ hết. Sau
+nhịp đầu, mặt số ở giữa chỉ
+<span class="keep"><span class="tex">0</span>,</span>
+nên sau nhịp thứ hai mọi mặt số đều chỉ
+<span class="keep"><span class="tex">0</span>.</span>
+Vậy
+<span class="keep"><span class="tex">N^2=0</span>,</span>
+máy này lũy linh, đúng loại máy của truyện trước.</p>
+<figure>
+<img alt="Hình 1. Một nhịp của cỗ máy trong hộp, đọc từ trái sang phải: số y ở mặt giữa đi sang mặt thứ nhất và mặt thứ ba. Hai số x và z không đi đâu cả." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 282' width='700' height='282' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EBa m%E1%BA%B7t s%E1%BB%91 b%C3%AAn tr%C3%A1i v%C3%A0 ba m%E1%BA%B7t s%E1%BB%91 b%C3%AAn ph%E1%BA%A3i. Hai m%C5%A9i t%C3%AAn %C4%91i t%E1%BB%AB m%E1%BA%B7t gi%E1%BB%AFa y sang m%E1%BA%B7t th%E1%BB%A9 nh%E1%BA%A5t v%C3%A0 m%E1%BA%B7t th%E1%BB%A9 ba b%C3%AAn ph%E1%BA%A3i, hai m%E1%BA%B7t n%C3%A0y ch%E1%BB%89 y. M%E1%BA%B7t gi%E1%BB%AFa b%C3%AAn ph%E1%BA%A3i ch%E1%BB%89 0%3C/title%3E%3Crect width='700' height='282' fill='%23fff'/%3E%3Ctext x='240' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Etr%C6%B0%E1%BB%9Bc nh%E1%BB%8Bp%3C/text%3E%3Ctext x='460' y='24' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3Esau m%E1%BB%99t nh%E1%BB%8Bp%3C/text%3E%3Cline x1='272' y1='142' x2='416.43' y2='67.93' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='428,62 418.42,73.99 412.67,62.78' fill='%23d9730d' fill-opacity='1'/%3E%3Cellipse cx='240' cy='62' rx='28' ry='28' fill='none' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='240' y='68' fill='%238a8a8a' text-anchor='middle' font-size='20' font-weight='600'%3Ex%3C/text%3E%3Cellipse cx='460' cy='62' rx='28' ry='28' fill='none' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='460' y='68' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3Ey%3C/text%3E%3Ctext x='200' y='67' fill='%232b2b2b' text-anchor='end' font-size='15'%3Em%E1%BA%B7t th%E1%BB%A9 nh%E1%BA%A5t%3C/text%3E%3Cellipse cx='240' cy='142' rx='28' ry='28' fill='none' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='240' y='148' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3Ey%3C/text%3E%3Cellipse cx='460' cy='142' rx='28' ry='28' fill='none' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='460' y='148' fill='%238a8a8a' text-anchor='middle' font-size='20' font-weight='600'%3E0%3C/text%3E%3Ctext x='200' y='147' fill='%232b2b2b' text-anchor='end' font-size='15'%3Em%E1%BA%B7t gi%E1%BB%AFa%3C/text%3E%3Cline x1='272' y1='142' x2='416.43' y2='216.07' stroke='%23d9730d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='428,222 412.67,221.22 418.42,210.01' fill='%23d9730d' fill-opacity='1'/%3E%3Cellipse cx='240' cy='222' rx='28' ry='28' fill='none' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='240' y='228' fill='%238a8a8a' text-anchor='middle' font-size='20' font-weight='600'%3Ez%3C/text%3E%3Cellipse cx='460' cy='222' rx='28' ry='28' fill='none' stroke='%232b2b2b' stroke-width='2.5'/%3E%3Ctext x='460' y='228' fill='%232b2b2b' text-anchor='middle' font-size='20' font-weight='600'%3Ey%3C/text%3E%3Ctext x='200' y='227' fill='%232b2b2b' text-anchor='end' font-size='15'%3Em%E1%BA%B7t th%E1%BB%A9 ba%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 1. Một nhịp của cỗ máy trong hộp,
+đọc từ trái sang phải: số y ở mặt giữa đi sang mặt thứ nhất và mặt thứ
+ba. Hai số x và z không đi đâu cả.</figcaption>
+</figure>
+<p>Cầu thang là gì thì ta cũng biết rồi: một chuỗi vector, mỗi vector
+rơi xuống vector ngay bên dưới, vector thấp nhất rơi về vector 0. Vậy để
+làm bậc thấp nhất, Oliver tìm thứ gì rơi về vector 0 ngay lập tức. Tha
+hồ mà chọn, vì mọi cú đẩy có
+<span class="tex">y=0</span>
+đều như thế. Cậu lấy
+<span class="keep"><span class="tex">(1;\ 0;\ 0)</span>,</span>
+bắt vít xuống sàn, rồi đi tìm cú đẩy nào rơi trúng bậc ấy. Muốn vậy phải
+có
+<span class="keep"><span class="tex">(y;\ 0;\ y)=(1;\ 0;\ 0)</span>,</span>
+tức là
+<span class="tex">y</span>
+vừa bằng
+<span class="tex">1</span>
+vừa bằng
+<span class="keep"><span class="tex">0</span>.</span>
+Không có cú đẩy nào như thế. Cậu thử
+<span class="keep"><span class="tex">(0;\ 0;\ 1)</span>,</span>
+và cũng chẳng khá hơn.</p>
+<figure>
+<img alt="Hình 2. Công trình của Oliver sau một giờ. Trên sàn có hai bậc thấp, và chẳng có gì rơi xuống bậc nào." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 210' width='700' height='210' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EHai b%E1%BA%ADc r%E1%BB%9Di mang vector (1; 0; 0) v%C3%A0 (0; 0; 1). Ph%C3%ADa tr%C3%AAn m%E1%BB%97i b%E1%BA%ADc l%C3%A0 m%E1%BB%99t b%E1%BA%ADc tr%E1%BB%91ng n%C3%A9t %C4%91%E1%BB%A9t c%C3%B3 d%E1%BA%A5u h%E1%BB%8Fi%3C/title%3E%3Crect width='700' height='210' fill='%23fff'/%3E%3Cline x1='60' y1='172' x2='640' y2='172' stroke='%235a4632' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='140,170 140,130 230,130 230,170' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Ctext x='185' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(1; 0; 0)%3C/text%3E%3Crect x='230' y='90' width='90' height='80' rx='0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='6 5'/%3E%3Ctext x='275' y='126' fill='%238a8a8a' text-anchor='middle' font-size='24' font-weight='600'%3E?%3C/text%3E%3Cpath d='M268.0 80.0Q192.0 70.0 186.1 114.1' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='5 4'/%3E%3Cpolygon points='185,122 181.87,111.49 190.79,112.69' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='230' y='58' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ech%E1%BA%B3ng c%C3%B3 g%C3%AC r%C6%A1i xu%E1%BB%91ng%3C/text%3E%3Cpolygon points='420,170 420,130 510,130 510,170' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Ctext x='465' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(0; 0; 1)%3C/text%3E%3Crect x='510' y='90' width='90' height='80' rx='0' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='6 5'/%3E%3Ctext x='555' y='126' fill='%238a8a8a' text-anchor='middle' font-size='24' font-weight='600'%3E?%3C/text%3E%3Cpath d='M548.0 80.0Q472.0 70.0 466.1 114.1' fill='none' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='5 4'/%3E%3Cpolygon points='465,122 461.87,111.49 470.79,112.69' fill='%238a8a8a' fill-opacity='1'/%3E%3Ctext x='510' y='58' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Ech%E1%BA%B3ng c%C3%B3 g%C3%AC r%C6%A1i xu%E1%BB%91ng%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 2. Công trình của Oliver sau một
+giờ. Trên sàn có hai bậc thấp, và chẳng có gì rơi xuống bậc
+nào.</figcaption>
+</figure>
+<p>“Thế thì máy này không có cầu thang,” Oliver bảo, “mà trong hộp lại
+còn thiếu một bậc.” Cậu có hai bậc, trong khi không gian có ba chiều.
+Nhưng hãy xem cậu được chọn trong những gì:</p>
+<table>
+<thead>
+<tr>
+<th>Bậc thấp nhất</th>
+<th><span class="tex">y</span>
+phải bằng</th>
+<th>Có gì rơi xuống đó không?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">(1;\ 0;\ 0)</span></td>
+<td><span class="tex">1</span>
+và
+<span class="tex">0</span></td>
+<td>không có</td>
+</tr>
+<tr>
+<td><span class="tex">(0;\ 0;\ 1)</span></td>
+<td><span class="tex">0</span>
+và
+<span class="tex">1</span></td>
+<td>không có</td>
+</tr>
+<tr>
+<td><span class="tex">(2;\ 0;\ 3)</span></td>
+<td><span class="tex">2</span>
+và
+<span class="tex">3</span></td>
+<td>không có</td>
+</tr>
+<tr>
+<td><span class="tex">(1;\ 0;\ 1)</span></td>
+<td><span class="tex">1</span></td>
+<td>có, chẳng hạn
+<span class="tex">(0;\ 1;\ 0)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Cả bốn đều rơi về vector 0, và đứng dưới đất mà nhìn thì chẳng khác
+gì nhau. Chỉ bậc nào có số đầu bằng số cuối thì phía trên mới có thứ rơi
+xuống. Mặt đất không cho ta biết chỗ nào dựng được cầu thang.</p>
+<h2 id="từ-trên-xuống">Từ trên xuống</h2>
+<p>Alice làm ngược lại. Cô bé lấy một cú đẩy <em>chưa</em> mất sau nhịp
+đầu, rồi để chính cỗ máy cho biết bên dưới có gì:</p>
+<div class="tex-d">(0;\ 1;\ 0)\ \to\ (1;\ 0;\ 1)\ \to\ (0;\ 0;\ 0)</div>
+<p>Thế là được một cầu thang hai bậc, mà cô chỉ phải tìm một bậc. Bậc
+kia do nhịp máy đặt xuống.</p>
+<p>Không gian có ba chiều, vậy còn thiếu một bậc. Những gì rơi về vector
+0 ngay nhịp đầu họp thành một mặt phẳng, gồm các cú đẩy
+<span class="keep"><span class="tex">(x;\ 0;\ z)</span>.</span>
+Một hướng của mặt phẳng ấy đã dùng rồi, là
+<span class="keep"><span class="tex">(1;\ 0;\ 1)</span>.</span>
+Mặt phẳng còn chỗ cho một hướng nữa, và cái bậc
+<span class="tex">(1;\ 0;\ 0)</span>
+của Oliver bây giờ lại đắc dụng. Đó là một bậc rời đứng cạnh cầu thang.
+Ba bậc này có bậc nào thừa không? Một hỗn hợp của chúng là</p>
+<div class="tex-d">a\,(1;\ 0;\ 1)+b\,(0;\ 1;\ 0)+c\,(1;\ 0;\ 0)=(a+c;\ b;\ a),</div>
+<p>và chỉ bằng vector 0 khi
+<span class="keep"><span class="tex">a</span>,</span>
+<span class="keep"><span class="tex">b</span>,</span>
+<span class="tex">c</span>
+đều bằng
+<span class="keep"><span class="tex">0</span>.</span>
+Vậy ba bậc ấy là một cơ sở. Viết tấm biển trong cơ sở này thì thấy ngay
+cả bộ. Mỗi cột ghi số phận của một bậc: bậc thứ nhất rơi về vector 0,
+bậc thứ hai rơi xuống bậc thứ nhất, bậc thứ ba rơi về vector 0.</p>
+<div class="tex-d">\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix}</div>
+<p>Bấy giờ Oliver cũng lắp từ trên xuống, nhưng cậu lấy một cú đẩy khác
+là
+<span class="keep"><span class="tex">(2;\ 1;\ 0)</span>.</span>
+Cú đẩy ấy rơi xuống
+<span class="tex">(1;\ 0;\ 1)</span>
+rồi về vector 0. Bậc rời thì cậu dùng
+<span class="tex">(0;\ 0;\ 1)</span>
+của mình. Cách này cũng được việc như cách kia, và tấm biển viết trong
+cơ sở <em>của cậu</em> cũng y như thế.</p>
+<figure>
+<img alt="Hình 3. Hai người lắp, một cỗ máy. Vector ghi trên các bậc thì khác nhau, nhưng ai cũng được một cầu thang hai bậc và một bậc rời." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 200' width='700' height='200' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EHai b%E1%BB%99 c%E1%BA%A1nh nhau. Alice: c%E1%BA%A7u thang c%C3%B3 (1; 0; 1) v%C3%A0 (0; 1; 0), c%C3%B9ng b%E1%BA%ADc r%E1%BB%9Di (1; 0; 0). Oliver: c%E1%BA%A7u thang c%C3%B3 (1; 0; 1) v%C3%A0 (2; 1; 0), c%C3%B9ng b%E1%BA%ADc r%E1%BB%9Di (0; 0; 1)%3C/title%3E%3Crect width='700' height='200' fill='%23fff'/%3E%3Ctext x='175' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EAlice%3C/text%3E%3Cpolygon points='30,176 30,128 120,128 120,80 210,80 210,176' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Cpolygon points='230,176 230,128 320,128 320,176' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Ctext x='75' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(1; 0; 1)%3C/text%3E%3Ctext x='165' y='108' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(0; 1; 0)%3C/text%3E%3Ctext x='275' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(1; 0; 0)%3C/text%3E%3Ctext x='525' y='28' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EOliver%3C/text%3E%3Cpolygon points='380,176 380,128 470,128 470,80 560,80 560,176' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Cpolygon points='580,176 580,128 670,128 670,176' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Ctext x='425' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(1; 0; 1)%3C/text%3E%3Ctext x='515' y='108' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(2; 1; 0)%3C/text%3E%3Ctext x='625' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15' font-weight='600'%3E(0; 0; 1)%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 3. Hai người lắp, một cỗ máy. Vector
+ghi trên các bậc thì khác nhau, nhưng ai cũng được một cầu thang hai bậc
+và một bậc rời.</figcaption>
+</figure>
+<div class="verse">
+<p><strong>Tự lắp cầu thang</strong></p>
+<div class="line-block">Đặt liều một bậc dưới nhà,<br>
+Ngó lên chờ mãi, chẳng ra bậc nào.<br>
+Hãy tìm cú đẩy trên cao,<br>
+Thả rơi, mỗi nhịp đặt vào bậc sau.<br>
+Nhìn xem còn trống nơi đâu,<br>
+Kê thêm bậc lẻ cho mau kín sàn.<br>
+Còn dư đinh vít một bàn,<br>
+Ai xây cũng thế, chớ than thở gì.</div>
+</div>
+<h2 id="khi-bộ-cầu-thang-lớn-hơn">Khi bộ cầu thang lớn hơn</h2>
+<p>Trong một chiếc hộp lớn có thể có nhiều cầu thang, và nếu cứ chọn bậc
+trên cùng tùy thích, hai bậc có khi lại rơi xuống cùng một bậc. Cần một
+thứ tự làm việc không thể hỏng.</p>
+<p>Ông Edmund có sẵn một thứ tự như thế mà không biết. Mỗi lần gửi cầu
+thang đi, ông tháo các bậc trên cùng trước, vì chúng thò ra ngoài hộp.
+Rồi ông tháo lớp tiếp theo, cho đến khi đậy được nắp.</p>
+<figure>
+<img alt="Hình 4. Bộ 4; 2 và 1. Mỗi lần tháo các bậc trên cùng (nét đứt), phần còn lại vẫn là một bộ cầu thang nhỏ hơn. Cuối cùng chỉ còn một bậc, và lần sau tháo nốt bậc ấy." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 176' width='700' height='176' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EB%E1%BB%99 4; 2; 1 th%C3%A0nh b%E1%BB%99 3; 1, r%E1%BB%93i ch%E1%BB%89 c%C3%B2n 2, r%E1%BB%93i c%C3%B2n 1. M%E1%BB%97i l%E1%BA%A7n c%C3%A1c b%E1%BA%ADc tr%C3%AAn c%C3%B9ng v%E1%BA%BD n%C3%A9t %C4%91%E1%BB%A9t%3C/title%3E%3Crect width='700' height='176' fill='%23fff'/%3E%3Cpolygon points='16,128 16,102 48,102 48,76 80,76 80,50 112,50 112,128' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='112' y='24' width='32' height='104' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Cpolygon points='152,128 152,102 184,102 184,128' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='184' y='76' width='32' height='52' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Crect x='224' y='102' width='32' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Ctext x='136' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15'%3El%C3%BAc %C4%91%E1%BA%A7u%3C/text%3E%3Cline x1='264' y1='116' x2='288' y2='116' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='298,116 287,120.95 287,111.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cpolygon points='310,128 310,102 342,102 342,76 374,76 374,128' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='374' y='50' width='32' height='78' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Crect x='414' y='102' width='32' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Ctext x='378' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E1 nh%E1%BB%8Bp%3C/text%3E%3Cline x1='454' y1='116' x2='478' y2='116' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='488,116 477,120.95 477,111.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cpolygon points='500,128 500,102 532,102 532,128' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='532' y='76' width='32' height='52' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Ctext x='532' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2 nh%E1%BB%8Bp%3C/text%3E%3Cline x1='574' y1='116' x2='598' y2='116' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='608,116 597,120.95 597,111.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='620' y='102' width='32' height='26' rx='0' fill='%23fff' fill-opacity='1' stroke='%238a8a8a' stroke-width='2' stroke-dasharray='4 4'/%3E%3Ctext x='636' y='156' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E3 nh%E1%BB%8Bp%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 4. Bộ 4; 2 và 1. Mỗi lần tháo các
+bậc trên cùng (nét đứt), phần còn lại vẫn là một bộ cầu thang nhỏ hơn.
+Cuối cùng chỉ còn một bậc, và lần sau tháo nốt bậc ấy.</figcaption>
+</figure>
+<p>Trên một bộ cầu thang, mỗi nhịp mọi thứ rơi xuống một bậc, và chẳng
+có gì rơi xuống bậc trên cùng. Vậy tất cả những gì có thể đi ra khỏi
+máy, tức là <strong>ảnh</strong> của
+<span class="keep"><span class="tex">N</span>,</span>
+chính là bộ ấy bỏ đi các bậc trên cùng. Trong truyện 6.3, mỗi cầu thang
+mất một đồng xu ở dưới cùng. Ở đây, mỗi cầu thang mất một chỗ ở trên
+cùng. Vẫn là nhịp ấy thôi: một đồng xu rơi ra ở dưới, các đồng khác
+xuống một bậc, và bậc trên cùng bỏ trống.</p>
+<p>Bây giờ hãy đọc ngược lại. Cho
+<span class="tex">N</span>
+là một máy lũy linh bất kỳ trên không gian
+<span class="tex">n</span>
+chiều, và ta chưa biết trong đó có cầu thang hay không. Hãy nhìn vào ảnh
+của máy. Đó là một không gian nhỏ hơn. Thật vậy, nếu nhịp đầu không làm
+mất gì thì mọi thứ lại đi ra đủ, nhịp sau cũng không mất gì, và máy
+chẳng bao giờ lặng. Trong không gian nhỏ ấy máy vẫn chạy được, vì cho
+vào thứ gì thì cái đi ra cũng nằm trong ảnh. Vậy ta xét ảnh của ảnh, rồi
+ảnh của ảnh ấy, cho đến khi không gian có số chiều bằng
+<span class="keep"><span class="tex">0</span>.</span>
+Ở đó chẳng phải lắp gì. Từ đó ta quay về, lần lượt qua từng không gian.
+Mỗi lần như thế, cầu thang trong ảnh đã có sẵn, ta chỉ thêm hai thứ:</p>
+<ol>
+<li><strong>Các bậc trên cùng.</strong> Bậc cao nhất
+<span class="tex">w</span>
+của mỗi cầu thang trong ảnh là thứ đã đi ra khỏi máy. Vậy có một vector
+<span class="tex">u</span>
+với
+<span class="keep"><span class="tex">Nu=w</span>.</span>
+Đặt
+<span class="tex">u</span>
+lên trên cùng. Lúc nãy Oliver cũng ngó lên như thế, nhưng hai bậc thấp
+của cậu chưa từng đi ra khỏi máy, và chẳng ai báo cho cậu biết.</li>
+<li><strong>Các bậc rời.</strong> Các bậc thấp nhất đều rơi về vector 0.
+Những vector rơi về vector 0 họp thành hạt nhân. Nếu số chiều của hạt
+nhân lớn hơn số cầu thang thì thêm bậc rời cho đến khi đủ số chiều.</li>
+</ol>
+<figure>
+<img alt="Hình 5. Từ ảnh lên cả không gian. Trong ảnh có hai cầu thang 2 và 1 (màu gỗ). Mỗi chiếc được thêm một bậc trên cùng (màu cam), và hai bậc rời (màu xanh) lấp phần còn lại của hạt nhân. Tất cả có 3 + 2 + 2 = 7 bậc." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 190' width='700' height='190' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3EB%C3%AAn tr%C3%A1i l%C3%A0 c%C3%A1c c%E1%BA%A7u thang 2 v%C3%A0 1. B%C3%AAn ph%E1%BA%A3i l%C3%A0 c%C3%A1c c%E1%BA%A7u thang 3 v%C3%A0 2 c%C3%B3 b%E1%BA%ADc tr%C3%AAn c%C3%B9ng m%C3%A0u cam, v%C3%A0 hai b%E1%BA%ADc r%E1%BB%9Di m%C3%A0u xanh%3C/title%3E%3Crect width='700' height='190' fill='%23fff'/%3E%3Cpolygon points='24,144 24,108 70,108 70,72 116,72 116,144' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Cpolygon points='128,144 128,108 174,108 174,144' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Ctext x='98' y='172' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E%E1%BA%A3nh: r = 3, s = 2%3C/text%3E%3Cline x1='194' y1='108' x2='230' y2='108' stroke='%232b2b2b' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='240,108 229,112.95 229,103.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Cpolygon points='262,144 262,108 308,108 308,72 354,72 354,144' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='354' y='36' width='46' height='108' rx='0' fill='%23d9730d' fill-opacity='0.75' stroke='%235a4632' stroke-width='2'/%3E%3Cpolygon points='412,144 412,108 458,108 458,144' fill='%23e3cfa8' fill-opacity='1' stroke='%235a4632' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='458' y='72' width='46' height='72' rx='0' fill='%23d9730d' fill-opacity='0.75' stroke='%235a4632' stroke-width='2'/%3E%3Ctext x='388' y='172' fill='%232b2b2b' text-anchor='middle' font-size='15'%3Es = 2 b%E1%BA%ADc tr%C3%AAn c%C3%B9ng%3C/text%3E%3Crect x='534' y='108' width='46' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.7' stroke='%235a4632' stroke-width='2'/%3E%3Crect x='592' y='108' width='46' height='36' rx='0' fill='%232a6fbb' fill-opacity='0.7' stroke='%235a4632' stroke-width='2'/%3E%3Ctext x='586' y='172' fill='%232b2b2b' text-anchor='middle' font-size='15'%3E2 b%E1%BA%ADc r%E1%BB%9Di%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 5. Từ ảnh lên cả không gian. Trong
+ảnh có hai cầu thang 2 và 1 (màu gỗ). Mỗi chiếc được thêm một bậc trên
+cùng (màu cam), và hai bậc rời (màu xanh) lấp phần còn lại của hạt nhân.
+Tất cả có 3 + 2 + 2 = 7 bậc.</figcaption>
+</figure>
+<p>Ta đi hết con đường ấy một lần, với cỗ máy biến
+<span class="tex">(a;\ b;\ c;\ d)</span>
+thành
+<span class="keep"><span class="tex">(b+d;\ c;\ 0;\ 0)</span>.</span>
+Hai nhịp cho
+<span class="keep"><span class="tex">(c;\ 0;\ 0;\ 0)</span>,</span>
+ba nhịp thì được vector 0.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr>
+<th>Không gian</th>
+<th>Gồm những gì</th>
+<th>Thêm vào</th>
+<th>Cầu thang</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ảnh của ảnh</td>
+<td><span class="tex">(p;\ 0;\ 0;\ 0)</span></td>
+<td>bậc rời
+<span class="tex">(1;\ 0;\ 0;\ 0)</span></td>
+<td>1</td>
+</tr>
+<tr>
+<td>ảnh</td>
+<td><span class="tex">(p;\ q;\ 0;\ 0)</span></td>
+<td>bậc trên cùng
+<span class="tex">(0;\ 1;\ 0;\ 0)</span></td>
+<td>2</td>
+</tr>
+<tr>
+<td>cả không gian</td>
+<td><span class="tex">(a;\ b;\ c;\ d)</span></td>
+<td>bậc trên cùng
+<span class="keep"><span class="tex">(0;\ 0;\ 1;\ 0)</span>,</span>
+bậc rời
+<span class="tex">(0;\ 1;\ 0;\ -1)</span></td>
+<td>3 và 1</td>
+</tr>
+</tbody>
+</table>
+<p>Vậy rốt cuộc có phải là “từ trên xuống” không? Với một cầu thang thì
+phải: lấy một cú đẩy lâu mất, các nhịp máy sẽ đặt nốt phần còn lại. Với
+nhiều cầu thang, ta bắt đầu từ những gì trụ lại lâu nhất, tức là ảnh nhỏ
+nhất, vì phía trên các bậc ở đó chắc chắn có thứ rơi xuống. Rồi mỗi vòng
+lại đặt thêm một lớp bậc trên cùng.</p>
+<p>Số bậc như thế đã đúng chưa? Gọi
+<span class="tex">r</span>
+là số chiều của ảnh và
+<span class="tex">s</span>
+là số cầu thang trong đó. Các bậc trên cùng thêm vào là
+<span class="tex">s</span>
+bậc. Phần rơi về vector 0, tức hạt nhân, có
+<span class="tex">n-r</span>
+chiều, vì với một ánh xạ tuyến tính, số chiều bị mất và số chiều còn lại
+cộng lại đúng bằng
+<span class="tex">n</span>
+(quyển A1, Chương 6). Các bậc thấp nhất đã chiếm
+<span class="tex">s</span>
+chiều, vậy phải thêm
+<span class="tex">n-r-s</span>
+bậc rời:</p>
+<div class="tex-d">r+s+(n-r-s)=n.</div>
+<p>Với chiếc hộp của Oliver thì đó là
+<span class="keep"><span class="tex">1+1+1=3</span>.</span>
+Cũng không có bậc nào là hỗn hợp, tức là tổ hợp tuyến tính, của các bậc
+khác. Giả sử một hỗn hợp của tất cả các bậc bằng vector 0, và cho máy
+chạy một nhịp. Các bậc thấp nhất và các bậc rời mất hết. Mỗi bậc khác
+rơi xuống một bậc của ảnh. Hai bậc khác nhau không bao giờ rơi trúng
+cùng một chỗ, vì cầu thang nào cũng chỉ rơi dọc theo chính mình. Mà các
+bậc của ảnh thì độc lập với nhau. Vậy những con số đứng trước các bậc ấy
+phải bằng
+<span class="keep"><span class="tex">0</span>.</span>
+Chỉ còn lại hỗn hợp của các bậc thấp nhất và các bậc rời, nhưng ta đã
+chọn chúng độc lập với nhau. Vậy mọi con số đều bằng
+<span class="keep"><span class="tex">0</span>.</span></p>
+<p>Thế là trả lời xong câu hỏi bên quầy. Trên không gian hữu hạn chiều,
+máy lũy linh nào cũng tháo được thành những cầu thang, và điều này đúng
+trên mọi trường.</p>
+<h2 id="trả-phần-kéo-giãn-về-chỗ-cũ">Trả phần kéo giãn về chỗ cũ</h2>
+<p>Từ đầu đến giờ ta mới chỉ nói chuyện rơi. Nhưng cỗ máy của truyện 6.2
+có hai cánh cửa, và sau cửa
+<span class="tex">2</span>
+mọi thứ được gấp đôi. Ở đó ta đã bớt phần gấp đôi đi, và phần còn lại là
+lũy linh:
+<span class="tex">P-2I</span>
+đưa
+<span class="tex">(0;\ 1;\ 0)</span>
+xuống
+<span class="keep"><span class="tex">(1;\ 1;\ 0)</span>,</span>
+rồi đưa về vector 0. Một cầu thang hai bậc! Trả phần gấp đôi về chỗ cũ
+thì mỗi bậc vừa gấp đôi <em>vừa</em> rơi:</p>
+<div class="tex-d">\begin{gathered}P\,(1;\ 1;\ 0)=2\,(1;\ 1;\ 0),\\P\,(0;\ 1;\ 0)=2\,(0;\ 1;\ 0)+(1;\ 1;\ 0).\end{gathered}</div>
+<p>Trên tấm biển, chuyện rơi là số
+<span class="tex">1</span>
+nằm ngay phía trên đường chéo chính, còn chuyện kéo giãn là số
+<span class="tex">2</span>
+nằm trên đường chéo ấy. Cứ thế, một cầu thang
+<span class="tex">k</span>
+bậc ứng với số
+<span class="tex">\lambda</span>
+cho một tấm biển vuông gọi là <strong>khối Jordan</strong>
+<span class="keep"><span class="tex">J_k(\lambda)</span>.</span>
+Đây là khối ba bậc, và khối hai bậc của ta:</p>
+<div class="tex-d">J_3(\lambda)=\begin{pmatrix}\lambda&amp;1&amp;0\\0&amp;\lambda&amp;1\\0&amp;0&amp;\lambda\end{pmatrix},\qquad J_2(2)=\begin{pmatrix}2&amp;1\\0&amp;2\end{pmatrix}</div>
+<p>Theo truyện 6.2, nếu đa thức đặc trưng tách được thành các nhân tử
+<span class="tex">t-\lambda</span>
+trên trường đang xét thì các không gian riêng suy rộng lấp đầy cả không
+gian. Bây giờ ta biết thêm rằng trong mỗi căn phòng ấy đều có những cầu
+thang. Vậy có một cơ sở mà trong đó tấm biển chỉ gồm các khối Jordan xếp
+dọc đường chéo chính, còn lại toàn số
+<span class="keep"><span class="tex">0</span>.</span>
+Đó là <strong>dạng chuẩn Jordan</strong> của cỗ máy. Trên các số phức,
+đa thức nào cũng tách được, nên ở đó mọi tấm biển vuông đều có dạng
+chuẩn Jordan. Trên các số thực, phép quay một phần tư vòng không có, vì
+không có trị riêng thực. Máy vẫn là máy cũ, ta chỉ chọn những vector
+tiện hơn để mô tả.</p>
+<p>Nhiều khi đọc ra được dạng chuẩn mà chưa cần lắp gì. Một khách hàng
+đánh mất tấm biển và chỉ còn nhớ hai điều: đa thức đặc trưng
+<span class="tex">\chi=(t-1)^3(t+2)^2</span>
+và đa thức tối tiểu
+<span class="keep"><span class="tex">m=(t-1)^2(t+2)</span>.</span>
+Hai đa thức này cho biết gì, truyện 6.2 đã kể. Số mũ trong
+<span class="tex">\chi</span>
+là số chiều của căn phòng, tức là tổng số bậc thang. Số mũ trong
+<span class="tex">m</span>
+là số lần cân để căn phòng trống hẳn, tức là độ dài của cầu thang dài
+nhất.</p>
+<table>
+<thead>
+<tr>
+<th>Số</th>
+<th>Tổng số bậc thang</th>
+<th>Cầu thang dài nhất</th>
+<th>Bộ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tex">1</span></td>
+<td>3</td>
+<td>2</td>
+<td>2 và 1</td>
+</tr>
+<tr>
+<td><span class="tex">-2</span></td>
+<td>2</td>
+<td>1</td>
+<td>1 và 1</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="Hình 6. Cỗ máy của người khách ở dạng chuẩn Jordan. Mỗi hình vuông có màu là một cầu thang: một chiếc hai bậc và một chiếc một bậc ứng với số 1, hai bậc rời ứng với số −2." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 250' width='700' height='250' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ET%E1%BA%A5m bi%E1%BB%83n n%C4%83m h%C3%A0ng c%C3%B3 b%E1%BB%91n kh%E1%BB%91i m%C3%A0u d%E1%BB%8Dc %C4%91%C6%B0%E1%BB%9Dng ch%C3%A9o ch%C3%ADnh: kh%E1%BB%91i 1 1 tr%C3%AAn 0 1, kh%E1%BB%91i 1, v%C3%A0 hai kh%E1%BB%91i %E2%88%922%3C/title%3E%3Crect width='700' height='250' fill='%23fff'/%3E%3Crect x='216' y='18' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='241' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='271' y='18' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='296' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='326' y='18' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='351' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='381' y='18' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='406' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='436' y='18' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='461' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='216' y='61' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='241' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='271' y='61' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.3'/%3E%3Ctext x='296' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='326' y='61' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='351' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='381' y='61' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='406' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='436' y='61' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='461' y='86' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='216' y='104' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='241' y='129' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='271' y='104' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='296' y='129' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='326' y='104' width='50' height='38' rx='4' fill='%232a6fbb' fill-opacity='0.16'/%3E%3Ctext x='351' y='129' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E1%3C/text%3E%3Crect x='381' y='104' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='406' y='129' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='436' y='104' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='461' y='129' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='216' y='147' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='241' y='172' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='271' y='147' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='296' y='172' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='326' y='147' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='351' y='172' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='381' y='147' width='50' height='38' rx='4' fill='%23d9730d' fill-opacity='0.32'/%3E%3Ctext x='406' y='172' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%922%3C/text%3E%3Crect x='436' y='147' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='461' y='172' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='216' y='190' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='241' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='271' y='190' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='296' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='326' y='190' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='351' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='381' y='190' width='50' height='38' rx='4' fill='%23f5f1e8' fill-opacity='1'/%3E%3Ctext x='406' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E0%3C/text%3E%3Crect x='436' y='190' width='50' height='38' rx='4' fill='%23d9730d' fill-opacity='0.18'/%3E%3Ctext x='461' y='215' fill='%232b2b2b' text-anchor='middle' font-size='16'%3E%E2%88%922%3C/text%3E%3Cpath d='M216 13H209V233H216' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Cpath d='M486 13H493V233H486' fill='none' fill-opacity='1' stroke='%232b2b2b' stroke-width='2' /%3E%3Ctext x='196' y='88' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E%E1%BB%A9ng v%E1%BB%9Bi s%E1%BB%91 1%3C/text%3E%3Ctext x='196' y='194' fill='%232b2b2b' text-anchor='end' font-size='15' font-weight='600'%3E%E1%BB%A9ng v%E1%BB%9Bi s%E1%BB%91 %E2%88%922%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 6. Cỗ máy của người khách ở dạng
+chuẩn Jordan. Mỗi hình vuông có màu là một cầu thang: một chiếc hai bậc
+và một chiếc một bậc ứng với số 1, hai bậc rời ứng với số
+−2.</figcaption>
+</figure>
+<p>Ở đây còn đọc được cả số cầu thang ứng với
+<span class="keep"><span class="tex">\lambda</span>.</span>
+Mỗi cầu thang có đúng một bậc thấp nhất, và các bậc thấp nhất sinh ra
+không gian riêng
+<span class="keep"><span class="tex">E_\lambda</span>.</span>
+Vậy có
+<span class="tex">\dim E_\lambda</span>
+cầu thang, trong ví dụ này là hai chiếc cho mỗi số. Nhưng không phải lúc
+nào chỉ hai đa thức ấy cũng đủ để quyết định. Nếu có tất cả bốn bậc và
+cầu thang dài nhất có hai bậc thì có thể là 2 và 2, cũng có thể là 2; 1
+và 1.</p>
+<p>Lúc lên đèn, giáo sư Abel từ chỗ lò sưởi quay lại. Ông đã dịch xong
+phần tiếng Latinh. Không kể dòng chữ nhỏ thì phần ấy chỉ có một câu, dặn
+rằng phải bắt đầu từ bậc trên cùng.</p>
+<section id="con-đường-đã-đi" class="part road">
+<h2>Con đường đã đi</h2>
+<figure>
+<img alt="Hình 7. Con đường đã đi." src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 212' width='700' height='212' role='img' font-family='Helvetica, Arial, Liberation Sans, sans-serif'%3E%3Ctitle%3ES%C3%A1u b%C6%B0%E1%BB%9Bc: t%E1%BB%AB d%C6%B0%E1%BB%9Bi %C4%91%E1%BA%A5t, t%E1%BB%AB tr%C3%AAn c%C3%B9ng, %E1%BA%A3nh, quay tr%E1%BB%9F v%E1%BB%81, kh%E1%BB%91i Jordan, d%E1%BA%A1ng chu%E1%BA%A9n Jordan%3C/title%3E%3Crect width='700' height='212' fill='%23fff'/%3E%3Crect x='12' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ET%E1%BB%AB d%C6%B0%E1%BB%9Bi %C4%91%E1%BA%A5t%3C/text%3E%3Ctext x='110' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ech%E1%BA%B3ng c%C3%B3 g%C3%AC r%C6%A1i xu%E1%BB%91ng%3C/text%3E%3Cline x1='212' y1='48' x2='238' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='248,48 237,52.95 237,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ET%E1%BB%AB tr%C3%AAn c%C3%B9ng%3C/text%3E%3Ctext x='350' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Enh%E1%BB%8Bp m%C3%A1y %C4%91%E1%BA%B7t ph%E1%BA%A7n c%C3%B2n l%E1%BA%A1i%3C/text%3E%3Cline x1='452' y1='48' x2='478' y2='48' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='488,48 477,52.95 477,43.05' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='14' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='43' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3E%E1%BA%A2nh%3C/text%3E%3Ctext x='590' y='65' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eb%E1%BB%99 %C4%91%C3%A3 b%E1%BB%8F b%E1%BA%ADc tr%C3%AAn c%C3%B9ng%3C/text%3E%3Cline x1='590' y1='86' x2='590' y2='118' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='590,128 585.05,117 594.95,117' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='492' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='590' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EQuay tr%E1%BB%9F v%E1%BB%81%3C/text%3E%3Ctext x='590' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Eth%C3%AAm b%E1%BA%ADc tr%C3%AAn, b%E1%BA%ADc r%E1%BB%9Di%3C/text%3E%3Cline x1='488' y1='166' x2='462' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='452,166 463,161.05 463,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='252' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='350' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3EKh%E1%BB%91i Jordan%3C/text%3E%3Ctext x='350' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ev%E1%BB%ABa k%C3%A9o gi%C3%A3n v%E1%BB%ABa r%C6%A1i%3C/text%3E%3Cline x1='248' y1='166' x2='222' y2='166' stroke='%232b2b2b' stroke-width='2' stroke-linecap='round'/%3E%3Cpolygon points='212,166 223,161.05 223,170.95' fill='%232b2b2b' fill-opacity='1'/%3E%3Crect x='12' y='132' width='196' height='68' rx='9' fill='%23f5f1e8' fill-opacity='1' stroke='%232b2b2b' stroke-width='1.5'/%3E%3Ctext x='110' y='161' fill='%232b2b2b' text-anchor='middle' font-size='16' font-weight='600'%3ED%E1%BA%A1ng chu%E1%BA%A9n Jordan%3C/text%3E%3Ctext x='110' y='183' fill='%232b2b2b' text-anchor='middle' font-size='14'%3Ec%E1%BA%A7u thang d%E1%BB%8Dc %C4%91%C6%B0%E1%BB%9Dng ch%C3%A9o%3C/text%3E%3C/svg%3E">
+<figcaption aria-hidden="true">Hình 7. Con đường đã đi.</figcaption>
+</figure>
+<p>Alice và Oliver chọn những vector khác nhau, vậy mà cả hai đều được
+một cầu thang hai bậc và một bậc rời. Đó có phải là may không? Ông
+Edmund bảo không. Theo ông, bộ cầu thang đã định sẵn từ khi chưa ai mở
+hộp, và ông gọi được tên của bộ ấy khi trùm khăn kín mắt. Làm sao biết
+được cầu thang của một cỗ máy mà mình không nhìn thấy?</p>
+</section>
+<section id="bí-mật-toán-học" class="part secret">
+<h2>Bí mật toán học</h2>
+<blockquote>
+<p><strong>Bao giờ cũng có cầu thang.</strong> Cho
+<span class="tex">N</span>
+lũy linh trên không gian hữu hạn chiều
+<span class="keep"><span class="tex">V</span>.</span>
+Khi đó
+<span class="tex">V</span>
+có một cơ sở gồm toàn các chuỗi của
+<span class="keep"><span class="tex">N</span>.</span></p>
+<p><strong>Khối Jordan.</strong>
+<span class="tex">J_k(\lambda)</span>
+là ma trận cỡ
+<span class="tex">k\times k</span>
+có
+<span class="tex">\lambda</span>
+ở mọi vị trí trên đường chéo chính, số
+<span class="tex">1</span>
+ở các vị trí ngay phía trên đường chéo ấy, và
+<span class="tex">0</span>
+ở mọi chỗ khác.</p>
+<p><strong>Dạng chuẩn Jordan.</strong> Cho
+<span class="tex">V\neq\{0\}</span>
+hữu hạn chiều, và
+<span class="tex">\chi_T</span>
+tách được thành các nhân tử
+<span class="tex">t-\lambda</span>
+trên trường
+<span class="keep"><span class="tex">F</span>.</span>
+Khi đó
+<span class="tex">V</span>
+có một cơ sở mà trong đó ma trận của
+<span class="tex">T</span>
+gồm các khối Jordan xếp dọc đường chéo chính. Trên các số phức, điều này
+đúng với mọi
+<span class="keep"><span class="tex">T</span>.</span></p>
+<p><strong>Cách đọc.</strong> Với mỗi trị riêng
+<span class="keep"><span class="tex">\lambda</span>:</span>
+tổng cỡ của các khối bằng bội của
+<span class="tex">\lambda</span>
+trong
+<span class="keep"><span class="tex">\chi_T</span>,</span>
+số khối là
+<span class="keep"><span class="tex">\dim E_\lambda</span>,</span>
+và cỡ của khối lớn nhất là số mũ của
+<span class="tex">t-\lambda</span>
+trong
+<span class="keep"><span class="tex">m_T</span>.</span></p>
+</blockquote>
+<p><span class="tex">T</span>
+là cỗ máy,
+<span class="tex">\chi_T</span>
+là đa thức đặc trưng và
+<span class="tex">m_T</span>
+là đa thức tối tiểu của máy, còn
+<span class="tex">E_\lambda</span>
+gồm các vector
+<span class="tex">v</span>
+có
+<span class="keep"><span class="tex">Tv=\lambda v</span>.</span>
+Ở đây mỗi chuỗi được viết từ bậc thấp nhất lên bậc trên cùng, nên các số
+1 nằm <em>phía trên</em> đường chéo chính. Có sách viết theo chiều ngược
+lại, và các số 1 nằm phía dưới.</p>
+</section>
+<section id="sổ-tay-của-alice" class="part notebook">
+<h2>Sổ tay của Alice</h2>
+<table>
+
+
+
+
+
+<thead>
+<tr>
+<th>Ý tưởng</th>
+<th>Hình ảnh để nhớ</th>
+<th>Dùng để làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bắt đầu từ bậc trên cùng</td>
+<td>Nhịp máy tự đặt các bậc bên dưới</td>
+<td>Tìm được một chuỗi mà không phải đoán</td>
+</tr>
+<tr>
+<td>Ảnh của
+<span class="tex">N</span></td>
+<td>Bộ cầu thang đã tháo các bậc trên cùng</td>
+<td>Làm bài toán nhỏ dần cho đến hết</td>
+</tr>
+<tr>
+<td>Khối Jordan
+<span class="tex">J_k(\lambda)</span></td>
+<td>Cầu thang mà mỗi bậc còn được kéo giãn</td>
+<td>Mọi việc của máy trong một căn phòng đều ghép từ những khối này</td>
+</tr>
+<tr>
+<td>Dạng chuẩn Jordan</td>
+<td>Các cầu thang đứng cạnh nhau dọc đường chéo chính</td>
+<td>Đọc được ngay các bậc thang, kể cả khi máy không chéo hóa được</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="thử-nghĩ-xem" class="part think">
+<h2>Thử nghĩ xem</h2>
+<ol>
+<li>Một máy biến
+<span class="tex">(x;\ y;\ z)</span>
+thành
+<span class="keep"><span class="tex">(x-y;\ x-y;\ 0)</span>.</span>
+Hãy lắp các cầu thang của máy.</li>
+<li>Một máy biến
+<span class="tex">(a;\ b;\ c;\ d)</span>
+thành
+<span class="keep"><span class="tex">(b;\ 0;\ d;\ 0)</span>.</span>
+Có người chọn hai bậc trên cùng là
+<span class="tex">(0;\ 1;\ 0;\ 0)</span>
+và
+<span class="keep"><span class="tex">(1;\ 1;\ 0;\ 0)</span>.</span>
+Hỏng ở chỗ nào, và nên chọn bậc trên cùng thứ hai ra sao?</li>
+<li>Một tấm biển cỡ 3 có đa thức đặc trưng
+<span class="keep"><span class="tex">(t-5)^3</span>,</span>
+và không gian riêng ứng với
+<span class="tex">5</span>
+là một mặt phẳng. Dạng chuẩn Jordan là gì?</li>
+</ol>
+<div class="answers">
+<p><strong>Lời giải</strong></p>
+<ol>
+<li><span class="tex">(1;\ 0;\ 0)</span>
+rơi xuống
+<span class="keep"><span class="tex">(1;\ 1;\ 0)</span>,</span>
+rồi về vector 0. Vector
+<span class="tex">(0;\ 0;\ 1)</span>
+rơi về vector 0 ngay, và không phải là bội của
+<span class="keep"><span class="tex">(1;\ 1;\ 0)</span>.</span>
+Vậy có một cầu thang hai bậc và một bậc rời.</li>
+<li>Cả hai rơi xuống cùng một bậc
+<span class="keep"><span class="tex">(1;\ 0;\ 0;\ 0)</span>.</span>
+Vậy chỉ có ba vector khác nhau, mà
+<span class="tex">(1;\ 1;\ 0;\ 0)</span>
+lại là tổng của hai vector kia. Hãy lấy
+<span class="tex">(0;\ 0;\ 0;\ 1)</span>
+làm bậc trên cùng thứ hai. Bậc ấy rơi xuống
+<span class="keep"><span class="tex">(0;\ 0;\ 1;\ 0)</span>,</span>
+và ta có hai cầu thang hai bậc.</li>
+<li>Mặt phẳng có hai chiều, nên có hai cầu thang, tất cả có ba bậc. Đó
+là bộ 2 và 1. Dạng chuẩn gồm hai khối
+<span class="tex">J_2(5)</span>
+và
+<span class="keep"><span class="tex">J_1(5)</span>.</span></li>
+</ol>
+</div>
+</section>
+<section id="ghi-chú-lịch-sử" class="part history">
+<h2>Ghi chú lịch sử</h2>
+<p><strong>Không phải trên các số phức.</strong> Năm 1870, Camille
+Jordan xuất bản cuốn “Traité des substitutions et des équations
+algébriques”, cuốn sách đầu tiên viết về nhóm. Trang 114 mở đầu mục
+“Réduction d’une substitution linéaire à sa forme canonique”, và ở đó có
+dạng chuẩn ngày nay mang tên ông. Trong sách, Jordan không tính với số
+phức mà với một trường hữu hạn, chỉ có hữu hạn con số. Karl Weierstrass
+đã tìm ra một định lý tương đương từ năm 1868, viết bằng một ngôn ngữ
+toán học khác, và có vẻ Jordan không biết điều đó. Suốt năm 1874, Jordan
+và Leopold Kronecker tranh cãi về hai định lý ấy. Trong tiếng Anh, cái
+tên “Jordan’s canonical form” được thấy từ năm 1889.</p>
+<div class="source">
+<p>Nguồn: “Marie Ennemond Camille Jordan”, MacTutor, Đại học St Andrews;
+Jeff Miller, “Earliest Known Uses of Some of the Words of Mathematics
+(J)”; F. Brechenmacher, “Algebraic generality vs arithmetic generality
+in the controversy between C. Jordan and L. Kronecker (1874)”, arXiv
+0712.2566.</p>
+</div>
+</section>
+</article>
+<nav class="tale-way" aria-label="Truyện trước và truyện sau"><a rel="prev" href="/vi/tales/read/A2/06-03/">← 6.3 Xuống cầu thang</a><a href="/vi/tales/read/A2/">Các truyện của A2</a><a rel="next" href="/vi/tales/read/A2/06-05/">6.5 Nhắm mắt gọi tên bộ cầu thang →</a></nav>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p>Toàn bộ toán học, từ đếm số đến nghiên cứu hiện nay. Tác giả Duc-Tam Nguyen.</p>
+    <p class="fine"><a href="https://github.com/tamnd/math3-tales">Mã nguồn của các truyện</a>, v0.11.0, theo giấy phép CC BY-NC-SA 4.0. Trang web không đặt cookie và không tải gì từ trang khác.</p>
+  </div>
+</footer>
+</body>
+</html>
